@@ -17,7 +17,6 @@ Completed reference designs are provided with a Quick Start guide, Platform Arch
 1. [Prerequisites for Developers *** Do this first if intentions are to build any of the designs ***](prerequisites-for-developers)
 1. [Developer Starter Guides](#developer-starter-guides)
 1. [Additional Developer Documentation](#additional-developer-documentation)
-1. [Completed Reference Designs](#completed-reference-designs)
 1. [Terms of Use](#terms-of-use)
 
 ## Introduction
@@ -63,25 +62,11 @@ These starter guides help developers through the process of creating their own r
 ## Additional Developer Documentation
 
 * [Board Block Diagrams](https://github.com/ArrowElectronics/Agilex-5/wiki/AXE5300-block-diagrams)
-* [Board Schematics](https://github.com/ArrowElectronics/data-storm-daq/wiki/TEI0022-schematics)
-* [Connector Pinout](https://github.com/ArrowElectronics/data-storm-daq/wiki/DataStorm-DAQ-(TEI0022)-CC-fmc-pinout)
-* [DataStorm DAQ (TEI0022) Resources](https://wiki.trenz-electronic.de/display/PD/TEI0022)
-* [IIO](https://github.com/ArrowElectronics/arrow-adi-intel-psg/wiki/iio)
-* [LibIIO](https://github.com/ArrowElectronics/arrow-adi-intel-psg/wiki/libiio)
-* [IIO Oscilloscope](https://github.com/ArrowElectronics/arrow-adi-intel-psg/wiki/iio-oscilloscope)
+* [Board Schematics](https://github.com/ArrowElectronics/Agilex-5/wiki/TEI0022-schematics)
+* [Connector Pinout](https://github.com/ArrowElectronics/Agilex-5/wiki/AXE5300-fmc-pinout)
+* [AXE5300 Resources](https://github.com/ArrowElectronics/Agilex-5/wiki/Resources)
 
-## Completed Reference Designs
 
-The following platforms are ready to be used in their existing state and do not require additional development effort 
-
-* [AD40xx/ADAQ40xx Reference Platform](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Reference-Platform)
-* [AD7768 Reference Platform](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7768-Reference-Platform)
-* [AD7768&hyphen;1 Reference Platform](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7768‐1-Reference-Platform)
-* [AD7606B Reference Platform](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7606B-Reference-Platform) 
-* [AD738x Reference Platform](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD738x-Reference-Platform) 
-* [AD469x Reference Platform](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD469x-Reference-Platform) 
-* [AD463x Reference Platform](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD463x-Reference-Platform) 
-* [ADRV9001/2 Reference Platform](https://github.com/ArrowElectronics/data-storm-daq/wiki/ADRV9002-Reference-Platform) 
 
 ## Terms of Use
 
@@ -94,7 +79,7 @@ All rights in intellectual property owned or licensed by Seller or Supplier are 
 
 ***
 
-**[Return - Table of Contents](https://github.com/ArrowElectronics/data-storm-daq/wiki#table-of-contents)**  
-**[Return - Top of Page](https://github.com/ArrowElectronics/data-storm-daq/wiki)**  
+**[Return - Table of Contents](https://github.com/ArrowElectronics/Agilex-5/wiki#table-of-contents)**  
+**[Return - Top of Page](https://github.com/ArrowElectronics/Agilex-5/wiki)**  
 
   
