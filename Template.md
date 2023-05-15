@@ -10,7 +10,7 @@ Sub-Topics use multiple "#" showing their level.
 
 Images (example) are added using the format below
 
-<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/common/dot_1.png" width="500" hspace="40" />
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/common/dot_1.png" width="50" hspace="40" />
 
 Below is a table:
 
