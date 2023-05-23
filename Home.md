@@ -1,6 +1,7 @@
 # Under Construction
 
-# Arrow [AXE5300 Development Platform] featuring the Intel Agilex&reg; 5 E-Series
+## Development Platforms
+* Arrow [AXE5300 Development Platform] featuring the Intel Agilex&reg; 5 E-Series
 
 
   
