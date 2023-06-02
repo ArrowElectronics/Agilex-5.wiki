@@ -1,5 +1,16 @@
 # Under Construction
 
+## Seminars
+
+Arrow Electronics developed various seminars on topics related to the Intel&reg; Agilex&reg; 5 E-Series 
+<br>
+
+## Workshops
+
+Arrow Electronics developed various workshops using the Intel&reg; Agilex&reg; 5 E-Series
+
+<br>
+
 ## Development Platforms
 * Arrow [AXE5300 Development Platform] featuring the Intel Agilex&reg; 5 E-Series
 
