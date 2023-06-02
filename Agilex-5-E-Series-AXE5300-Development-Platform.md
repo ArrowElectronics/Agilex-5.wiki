@@ -4,9 +4,9 @@
 
 # Overview
 
-This site provides content for how to create new FMC Card reference designs or access to completed reference designs for the AXE5300 platform. The AXE5300 features an Intel&reg; Agilex&reg; 5 E-Series SoC FPGA. 
+This Arrow Electronics full featured development kit uses the latest Intel® Agilex™ 5 E-series SoC FPGA (codename Sundance Mesa).
 
-Developers of new FMC Card reference designs are provided with step by step instruction for both hardware and software build flows.
+Arrow’s Devkit enables customers to evaluate the features of the Agilex™ 5 E and speed up their development. With the FMC and CRUVI LS/HS connectors, various adapter boards can be connected, to add more peripherals.
 
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/promo3_main.png" width="500" hspace="30" />
 
