@@ -11,7 +11,7 @@ The AXE5300 board contains an SoC FPGA device and many peripheral devices. The P
 
 <br><br>
 
-<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/common/dot_1.png" valign="middle" />  [Intel Cyclone-V SoC]
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/common/dot_1.png" valign="middle" />  [Intel Agilex 5 E_series SoC]
   - HPS:
     -	Dual ARM&reg; A55 and Dual ARM&reg; A76 CPUs
     -	Up to 800 MHz max clock speed
@@ -69,3 +69,6 @@ The AXE5300 board contains an SoC FPGA device and many peripheral devices. The P
 ***
 #### [Return to AXE5300 Development Platform](https://github.com/ArrowElectronics/Agilex-5/wiki/Agilex-5-E-Series-AXE5300-Development-Platform)
 #### [Return to Developer Resources Page](https://github.com/ArrowElectronics/Agilex-5/wiki#developer-resources)
+
+[Intel Agilex 5 E_series SoC]: <https://www.intel.com/content/www/us/en/products/docs/programmable/agilex-5-e-series-fpga.html>
+
