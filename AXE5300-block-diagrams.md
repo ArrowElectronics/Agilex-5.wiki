@@ -67,5 +67,5 @@ The AXE5300 board contains an SoC FPGA device and many peripheral devices. The P
 <br>
 
 ***
-
+#### [Return to AXE5300 Development Platform](https://github.com/ArrowElectronics/Agilex-5/wiki/Agilex-5-E-Series-AXE5300-Development-Platform)
 #### [Return to Developer Resources Page](https://github.com/ArrowElectronics/Agilex-5/wiki#developer-resources)
