@@ -80,6 +80,6 @@ All rights in intellectual property owned or licensed by Seller or Supplier are 
 ***
 
 **[Return - Table of Contents](#table-of-contents)**  
-**[Return - Top of Page](https://github.com/ArrowElectronics/Agilex-5/wiki)**  
+**[Return - Top of Page](#arrow-axe5300-development-platform-featuring-the-intel-agilex-5-e-series)**  
 
   
