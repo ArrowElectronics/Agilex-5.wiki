@@ -32,7 +32,7 @@ The AXE5300 is an SoC board, based on Intel&reg; Agilex&reg; 5 E-Series SoC FPGA
 #### __Memory/Storage__
 - 1 GB LPDDR4 SDRAM for HPS
 - 1 GB LPDDR4 SDRAM for FPGA Fabric
-- 1 Gb QSPI for configuration via the SDM
+- 2 Gb QSPI for configuration via the SDM
 #### __On Board__
 - EEPROM
 - Temperature Sensor
@@ -44,7 +44,8 @@ The AXE5300 is an SoC board, based on Intel&reg; Agilex&reg; 5 E-Series SoC FPGA
 - JTAG 
 - UART via micro USB B Connector (for FPGA)
 - UART via micro USB B Connector (for HPS)
-- 4 x USB 2.0 Host
+- 3x USB 2.0 Host
+- 1x USB 3.1 Host
 - 2x 1Gb Ethernet via RJ45 Connector
 - SD Card
 - HDMI output
