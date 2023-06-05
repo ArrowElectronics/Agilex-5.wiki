@@ -15,6 +15,12 @@ The Intel&reg; Agilex&reg; 5 E-Series extends Intel's Agilex family of FPGA's fo
 ## Seminars
 
 Arrow Electronics developed various seminars on topics related to the Intel&reg; Agilex&reg; 5 E-Series 
+
+   * Agilex&reg; 5-E Power Estimation
+   * A5E Architecture
+   * FPGA AI Suite
+   * Quartus Standard to Pro Migration
+
 <br>
 
 ## Workshops
