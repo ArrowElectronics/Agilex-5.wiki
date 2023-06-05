@@ -79,7 +79,7 @@ All rights in intellectual property owned or licensed by Seller or Supplier are 
 
 ***
 
-**[Return - Table of Contents](https://github.com/ArrowElectronics/Agilex-5/wiki#table-of-contents)**  
+**[Return - Table of Contents](#table-of-contents)**  
 **[Return - Top of Page](https://github.com/ArrowElectronics/Agilex-5/wiki)**  
 
   
