@@ -39,5 +39,5 @@ The three asterisks below, draw a grey separator line on the Wiki page
 <!-- The \ character keeps the 2 lines below close to each other. 
 Without it, they need a blank line between them and they show as having a blank line between them -->
 
-__[Return to a Specific Page](Page address in the Wiki)__ \
+__[Return to a topic on this Page](#PMOD-Pinout)__ \
 __[Return to a different Page](Page address in the Wiki)__ 
