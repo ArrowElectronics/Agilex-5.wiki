@@ -39,7 +39,7 @@ The AXE5-Eagle board contains an SoC FPGA device and many peripheral devices. Th
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/common/dot_3.png" valign="middle" />  HPS LPDDR4  
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/common/dot_4.png" valign="middle" />  FMC+ Connector  
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/common/dot_5.png" valign="middle" />  CRUVI HS  
-<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/common/dot_6.png" valign="middle" />  CRUVI LS
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/common/dot_6.png" valign="middle" />  CRUVI LS  
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/common/dot_7.png" valign="middle" />  microSD  Card Connector  
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/common/dot_8.png" valign="middle" />  Ethernet PHY  
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/common/dot_9.png" valign="middle" />  RJ-45 Ethernet Connector  
