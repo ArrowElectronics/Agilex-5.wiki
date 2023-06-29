@@ -35,8 +35,8 @@ The AXE5-Eagle board contains an SoC FPGA device and many peripheral devices. Th
     - 4x 1Gb EMACs
     - 2nd generation Intel Hyperflex Core architecture
 
-<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/common/dot_2.png" valign="middle" />  FPGA LPDDR4
-<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/common/dot_3.png" valign="middle" />  HPS LPDDR4
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/common/dot_2.png" valign="middle" />  FPGA LPDDR4  
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/common/dot_3.png" valign="middle" />  HPS LPDDR4  
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/common/dot_4.png" valign="middle" />  FMC+ Connector  
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/common/dot_5.png" valign="middle" />  CRUVI HS  
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/common/dot_6.png" valign="middle" />  CRUVI LS
