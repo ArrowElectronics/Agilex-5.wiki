@@ -1,6 +1,6 @@
 # AXE5300 Block Diagram
 
-The AXE5300 board contains an SoC FPGA device and many peripheral devices. The Primary FPGA is the Agilex-5 E-Series SoC.
+The AXE5-Eagle board contains an SoC FPGA device and many peripheral devices. The Primary FPGA is the Agilex-5 E-Series SoC.
 
 
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/promo3_BD.png" width="600" hspace="30"/>
@@ -67,7 +67,7 @@ The AXE5300 board contains an SoC FPGA device and many peripheral devices. The P
 <br>
 
 ***
-**[Return to AXE5300 Development Platform](https://github.com/ArrowElectronics/Agilex-5/wiki/Agilex-5-E-Series-AXE5300-Development-Platform)**  
+**[Return to AXE5-Eagle Development Platform](https://github.com/ArrowElectronics/Agilex-5/wiki/Agilex-5-E-Series-AXE5-Eagle-Development-Platform)**  
 **[Return to Developer Resources Page](https://github.com/ArrowElectronics/Agilex-5/wiki#developer-resources)**
 
 [Intel Agilex 5 E_series SoC]: <https://www.intel.com/content/www/us/en/products/docs/programmable/agilex-5-e-series-fpga.html>
