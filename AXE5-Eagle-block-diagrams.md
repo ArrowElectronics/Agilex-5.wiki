@@ -64,6 +64,8 @@ The AXE5-Eagle board contains an SoC FPGA device and many peripheral devices. Th
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/common/dot_28.png" width="30" valign="middle" />  Temperature Sensor  
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/common/dot_29.png" width="30" valign="middle" />  EEPROM  
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/common/dot_30.png" width="30" valign="middle" />  10Gb SFP+ cage
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/common/dot_31.png" width="30" valign="middle" />  AD5590 16-ch ADC+DAC
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/common/dot_32.png" width="30" valign="middle" />  PCIe Gen4 x4 Edge Connector
 
 
 <br>
