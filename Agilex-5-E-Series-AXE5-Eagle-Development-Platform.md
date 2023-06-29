@@ -1,6 +1,6 @@
 # Under Construction
 
-# Arrow AXE5300 Development Platform featuring the Intel Agilex&reg; 5 E-Series
+# Arrow AXE5-Eagle Development Platform featuring the Intel Agilex&reg; 5 E-Series
 
 # Overview
 
@@ -20,7 +20,7 @@ Completed reference designs are provided with a Quick Start guide, Platform Arch
 1. [Terms of Use](#terms-of-use)
 
 ## Introduction
-The AXE5300 is an SoC board, based on Intel&reg; Agilex&reg; 5 E-Series SoC FPGA, an ethernet PHY, 1 GB LPDDR4 SDRAM per HPS and FPGA fabric, and one 1Gb Quad SPI Flash memory for configuration and operation, and powerful switching-mode power supplies for all on-board voltages.
+The AXE5-Eagle is an SoC board, based on Intel&reg; Agilex&reg; 5 E-Series SoC FPGA, an ethernet PHY, 1 GB LPDDR4 SDRAM per HPS and FPGA fabric, and one 1Gb Quad SPI Flash memory for configuration and operation, and powerful switching-mode power supplies for all on-board voltages.
 
 ### Key Features
 
@@ -55,7 +55,7 @@ The AXE5300 is an SoC board, based on Intel&reg; Agilex&reg; 5 E-Series SoC FPGA
 
 ## Developer Starter Guides
 
-These starter guides help developers through the process of creating their own reference designs for the AXE5300 and act as a starting point for future customization.
+These starter guides help developers through the process of creating their own reference designs for the AXE5-Eagle and act as a starting point for future customization.
 
 * [Golden System Reference Design (GSRD)](https://github.com/ArrowElectronics/Agilex-5/wiki/Home)
 * [Add FMC interface support to the GSRD](https://github.com/ArrowElectronics/Agilex-5/wiki/Home)
@@ -65,7 +65,7 @@ These starter guides help developers through the process of creating their own r
 * [Board Block Diagrams](https://github.com/ArrowElectronics/Agilex-5/wiki/AXE5300-block-diagrams)
 * [Board Schematics](https://github.com/ArrowElectronics/Agilex-5/wiki/TEI0022-schematics)
 * [Connector Pinout](https://github.com/ArrowElectronics/Agilex-5/wiki/AXE5300-fmc-pinout)
-* [AXE5300 Resources](https://github.com/ArrowElectronics/Agilex-5/wiki/Resources)
+* [AXE5-Eagle Resources](https://github.com/ArrowElectronics/Agilex-5/wiki/Resources)
 
 
 
@@ -81,6 +81,6 @@ All rights in intellectual property owned or licensed by Seller or Supplier are 
 ***
 
 **[Return - Table of Contents](#table-of-contents)**  
-**[Return - Top of Page](#arrow-axe5300-development-platform-featuring-the-intel-agilex-5-e-series)**  
+**[Return - Top of Page](#arrow-axe5-eagle-development-platform-featuring-the-intel-agilex-5-e-series)**  
 
   
