@@ -12,7 +12,7 @@ The AXE5-Eagle board contains an SoC FPGA device and many peripheral devices. Th
 
 <br><br>
 
-<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/common/dot_1.png" valign="middle" />  [Intel Agilex 5 E_series SoC]
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/common/dot_1.png" width="30" valign="middle" />  [Intel Agilex 5 E_series SoC]
   - HPS:
     -	Dual ARM&reg; A55 and Dual ARM&reg; A76 CPUs
     -	Up to 800 MHz max clock speed
