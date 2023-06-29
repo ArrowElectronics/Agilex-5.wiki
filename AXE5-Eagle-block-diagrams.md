@@ -61,8 +61,8 @@ The AXE5-Eagle board contains an SoC FPGA device and many peripheral devices. Th
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/common/dot_25.png" valign="middle" />  Clock Generator  
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/common/dot_26.png" valign="middle" />  Programmable Clock Generator  
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/common/dot_27.png" valign="middle" />  QSPI for Configuration  
-<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/common/dot_28.png" valign="middle" />  Temperature Sensor  
-<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/common/dot_29.png" valign="middle" />  EEPROM  
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/common/dot_28.png" width="30" valign="middle" />  Temperature Sensor  
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/common/dot_29.png" width="30" valign="middle" />  EEPROM  
 
 
 <br>
