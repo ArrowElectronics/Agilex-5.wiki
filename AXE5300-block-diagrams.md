@@ -1,4 +1,4 @@
-# AXE5300 Block Diagram
+# AXE5-Eagle Block Diagram
 
 The AXE5-Eagle board contains an SoC FPGA device and many peripheral devices. The Primary FPGA is the Agilex-5 E-Series SoC.
 
