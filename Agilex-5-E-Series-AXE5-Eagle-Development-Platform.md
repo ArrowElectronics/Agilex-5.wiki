@@ -64,7 +64,7 @@ These starter guides help developers through the process of creating their own r
 
 * [Board Block Diagrams](https://github.com/ArrowElectronics/Agilex-5/wiki/AXE5-Eagle-block-diagrams)
 * [Board Schematics](https://github.com/ArrowElectronics/Agilex-5/wiki/TEI00185-schematics)
-* [Connector Pinout](https://github.com/ArrowElectronics/Agilex-5/wiki/AXE5-Eagle-fmc-pinout)
+* [Connector Pinout](https://github.com/ArrowElectronics/Agilex-5/wiki/AXE5-Eagle-connector-pinout)
 * [AXE5-Eagle Resources](https://github.com/ArrowElectronics/Agilex-5/wiki/Resources)
 
 
