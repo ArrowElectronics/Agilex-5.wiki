@@ -6,51 +6,51 @@ The FMC+ is a High Serial Pin Connector (HSPC) with 560 pins arranged in a 14x40
 ### FMC+ (J3) Pinout
 | FMC+ Pin | FPGA Ball |Signal Name | | FMC+Pin | FPGA Ball | Signal Name |
 | --- | --- | --- | --- | --- | --- | --- |
-| A1 | | GND | | B1 | | FMC_PG_C2M |
-| A2 | | DP0_C2M_P | | B2 | | GND |
-| A3 | | DP0_C2M_N | | B3 | | GND |
-| A4 | | GND | | B4 | | GBTCLK0_M2C_P |
-| A5 | | GND | | B5 | | GBTCLK0_M2C_N |
-| A6 | | DP0_M2C_P | | B6 | | GND |
-| A7 | | DP0_M2C_N | | B7 | | GND |
-| A8 | | GND | | B8 | F15 | LA01_CC_P |
-| A9 | | GND | | B9 | F14 | LA01_CC_N |
-| A10 | C12 | LA06_P | | B10 | | GND |
-| A11 | B11 | LA06_N | | B11| H13 | LA05_P |
-| A12 | | GND | | B12 | H12 | LA05_N |
-| A13 | | GND | | B13 | | GND |
-| A14 | E8 | LA10_P | | B14 | E9 | LA09_P |
-| A15 | D7 | LA10_N | | B15 | D9 | LA09_N |
-| A16 | | GND | | B16 | | GND |
-| A17 | | GND | | B17 | B6 | LA13_P |
-| A18 | C8| LA14_P | | B18| B5| LA13_N |
-| A19 | B8| LA14_N | | B19 | | GND |
-| A20 | | GND | | B20 | F13| LA17_CC_P |
-| A21 | | GND | | B21 | E13| LA17_CC_N |
-| A22 | D6| LA18_CC_P | | B22 | | GND |
-| A23 | C5| LA18_CC_N | | B23 | G12| LA23_P |
-| A24 | | GND | | B24 | G11| LA23_N |
-| A25 | | GND | | B25	 | | GND |
-| A26 | G10| LA27_P | | B26 | A4| LA26_P |
-| A27 | F10| LA27_N | | B27 | A3| LA26_N |
-| A28 | | GND | | B28 | | GND |
-| A29 | | GND | | B29 | M8 | FMC_TCK |
-| A30 | N12 | FMC_SCL | | B30 | M9 | FMC_TDI |
-| A31 | M13 | FMC_SDA | | B31 | M10 | FMC_TDO |
-| A32 | | GND | | B32 | | 3.3V_AUX |
-| A33 | | GND | | B33 | M11 | FMC_TMS |
-| A34 | | GND | | B34 | M12 | FMC_TRST_L |
-| A35 | | 12.0V_FMC | | B35 | | GND |
-| A36 | | GND | | B36 | | 3.3V_FMC |
-| A37 | | 12.0V_FMC | | B37 | | GND |
-| A38 | | GND | | B38 | | 3.3V_FMC |
-| A39 | | 3.3V_FMC | | B39 | | GND |
-| A40 | | GND | | B40 | | 3.3V_FMC |
+| A1 | | GND | | B1 | | CLK_DIR |
+| A2 | | DP1_M2C_P | | B2 | | GND |
+| A3 | | DP1_M2C_N | | B3 | | GND |
+| A4 | | GND | | B4 | | DP9_M2C_P |
+| A5 | | GND | | B5 | | DP9_M2C_N |
+| A6 | | DP2_M2C_P | | B6 | | GND |
+| A7 | | DP2_M2C_N | | B7 | | GND |
+| A8 | | GND | | B8 | F15 | DP9_M2C_P |
+| A9 | | GND | | B9 | F14 | DP9_M2C_N |
+| A10 | C12 | DP3_M2C_P| | B10 | | GND |
+| A11 | B11 | DP3_M2C_N| | B11| | GND |
+| A12 | | GND | | B12 | H12 | DP7_M2C_P|
+| A13 | | GND | | B13 | | DP7_M2C_N|
+| A14 | E8 | DP4_M2C_P| | B14 | | GND |
+| A15 | D7 | DP4_M2C_N| | B15 | | GND |
+| A16 | | GND | | B16 | | DP6_M2C_P |
+| A17 | | GND | | B17 | B6 | DP6_M2C_N |
+| A18 | C8| DP5_M2C_P| | B18| | GND |
+| A19 | B8| DP5_M2C_N| | B19 | | GND |
+| A20 | | GND | | B20 | F13| GBTCLK1_M2C_P |
+| A21 | | GND | | B21 | E13| GBTCLK1_M2C_N |
+| A22 | D6| DP1_C2M_P| | B22 | | GND |
+| A23 | C5| DP1_C2M_N| | B23 | | GND |
+| A24 | | GND | | B24 | G11| DP9_C2M_P |
+| A25 | | GND | | B25	 | | DP9_C2M_N |
+| A26 | G10| DP2_C2M_P| | | | GND |
+| A27 | F10| DP2_C2M_N| | | | GND |
+| A28 | | GND | | B28 | | DP8_C2M_P|
+| A29 | | GND | | B29 | M8 | DP8_C2M_N |
+| A30 | N12 | DP3_C2M_P| | B30 | | GND |
+| A31 | M13 | DP3_C2M_N| | B31 | | GND |
+| A32 | | GND | | B32 | | DP7_C2M_P |
+| A33 | | GND | | B33 | M11 | DP7_C2M_N |
+| A34 | | DP4_C2M_P | | B34 | | GND |
+| A35 | | DP4_C2M_N | | B35 | | GND |
+| A36 | | GND | | B36 | | DP6_C2M_P |
+| A37 | | GND | | B37 | | DP6_C2M_N |
+| A38 | | DP5_C2M_P| | B38 | | GND |
+| A39 | | DP5_C2M_N | | B39 | | GND |
+| A40 | | GND | | B40 | | RES0 |
 
 
 | FMC+ Pin | FPGA Ball |Signal Name | | FMC+ Pin | FPGA Ball | Signal Name |
 | --- | --- | --- | --- | --- | --- | --- |
-| C1 | | GND | | D1 | | FMC_PG_C2M |
+| C1 | | GND | | D1 | | PG_C2M |
 | C2 | | DP0_C2M_P | | D2 | | GND |
 | C3 | | DP0_C2M_N | | D3 | | GND |
 | C4 | | GND | | D4 | | GBTCLK0_M2C_P |
@@ -94,6 +94,45 @@ The FMC+ is a High Serial Pin Connector (HSPC) with 560 pins arranged in a 14x40
 | FMC+ Pin | FPGA Ball |Signal Name | | FMC+ Pin | FPGA Ball | Signal Name |
 | --- | --- | --- | --- | --- | --- | --- |
 | E1 | | GND | | F1 | B10 | PG_M2C |
+| E2 | | HA01_CC_P | | F2 | | GND |
+| E3 | | HA01_CC_N | | F3 | | GND |
+| E4 | | GND | | F4 | | HA00_CC_P |
+| E5 | | GND | | F5 | | HA00_CC_N |
+| E6 | | HA05_P | | F6 | | GND |
+| E7 | | HA05_N | | F7 | | HA04_P |
+| E8 | | GND | | F8 | | HA04_N |
+| E9 | | HA09_P | | F9 | | GND |
+| E10 | | HA09_N | | F10 | | HA08_P |
+| E11 | | GND | | F11 | | HA08_N |
+| E12 | | HA13_P | | F12 | | GND |
+| E13 | | HA13_N | | F13 | | HA12_P |
+| E14 | | GND | | F14 | | HA12_N |
+| E15 | | HA16_P | | F15 | | GND |
+| E16 | | HA16_N | | F16 | | HA15_P |
+| E17 | | GND | | F17 | | HA15_N |
+| E18 | | HA20_P | | F18 | | GND |
+| E19 | | HA20_N | | F19 | | HA19_P |
+| E20 | | GND | | F20 | | HA19_N |
+| E21 | | HB03_P | | F21 | | GND |
+| E22 | | HB03_N | | F22 | | HB02_P |
+| E23 | | GND | | F23 | | HB02_N |
+| E24 | | HB05_P | | F24 | | GND |
+| E25 | | HB05_N | | F25 | | HB04_P |
+| E26 | | GND | | F26 | | HB04_N |
+| E27 | | HHB09_P | | F27 | | GND |
+| E28 | | HB09_N | | F28 | | HB08_P |
+| E29 | | GND | | F29 | | HB08_N |
+| E30 | | HB13_P | | F30 | | GND |
+| E31 | | HB13_N | | F31 | | HB12_P |
+| E32 | | GND | | F32 | | HB12_N |
+| E33 | | HB19_P | | F33 | | GND |
+| E34 | | HB19_N | | F34 | | HB16_P |
+| E35 | | GND | | F35 | | HB16_N |
+| E36 | | HB21_P | | F36 | | GND |
+| E37 | | HB21_N | | F37 | | HB20_P |
+| E38 | | GND | | F38 | | HB20_N |
+| E39 | | VADJ | | F39 | | GND |
+| E40 | | GND | | F40 | | VADJ |
 
 | FMC+ Pin | FPGA Ball |Signal Name | | FMC+ Pin | FPGA Ball | Signal Name |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -141,6 +180,46 @@ The FMC+ is a High Serial Pin Connector (HSPC) with 560 pins arranged in a 14x40
 | FMC+ Pin | FPGA Ball |Signal Name | | FMC+ Pin | FPGA Ball | Signal Name |
 | --- | --- | --- | --- | --- | --- | --- |
 | J1 | | GND | | K1 | K10 | VREF_B_M2C |
+| J2 | | CLK3_BIDIR_P | | K2 | | GND|
+| J3 | | CLK3_BIDIR_N | | K3 | | GND |
+| J4 | | GND | | K4 | K10 | CLK2_BIDIR_P |
+| J5 | | GND | | K5 | K10 | CLK2_BIDIR_N |
+| J6 | | HA03_P | | K6 | | GND |
+| J7 | | HA03_N | | K7 | | HA02_P |
+| J8 | | GND | | K8 | | HA02_N |
+| J9 | | HA07_P | | K9 | | GND |
+| J10 | | HA07_N | | K10 | | HA06_P |
+| J11 | | GND | | K11 | | HA06_N |
+| J12 | | HA11_P | | K12 | | GND |
+| J13 | | HA11_N | | K13 | | HA10_P |
+| J14 | | GND | | K14 | | HA10_N |
+| J15 | | HA14_P | | K15 | | GND |
+| J16 | | HA14_N | | K16 | | HA17_CC_P |
+| J17 | | GND | | K17 | | HA17_CC_N |
+| J18 | | HA18_P | | K18 | | GND |
+| J19 | | HA18_N | | K19 | | HA21_P |
+| J20 | | GND | | K20 | | HA21_N |
+| J21 | | HA22_P | | K21 | | GND |
+| J22 | | HA22_N | | K22 | | HA23_P |
+| J23 | | GND | | K23 | | HA23_N |
+| J24 | | HB01_P | | K24 | | GND |
+| J25 | | HB01_N | | K25 | | HB00_CC_P |
+| J26 | | GND | | K26 | | Hb00_CC_N |
+| J27 | | HB07_P | | K27 | | GND |
+| J28 | | HB07_N | | K28 | | HB06_CC_P |
+| J29 | | GND | | K29 | | HB06_CC_N |
+| J30 | | HB11_P | | K30 | | GND |
+| J31 | | HB11_N | | K31 | | HB10_P |
+| J32 | | GND | | K32 | | HB10_N |
+| J33 | | HB15_P | | K33 | | GND |
+| J34 | | HB15_N | | K34 | | HB14_P |
+| J35 | | GND | | K35 | | HB14_N |
+| J36 | | HB18_P | | K36 | | GND |
+| J37 | | HB18_N | | K37 | | HB17_CC_P |
+| J38 | | GND | | K38 | | HB17_CC_N |
+| J39 | | VIO_B_M2C| | K39 | | GND |
+| J40 | | GND| | K40 | | VIO_B_M2C |
+
 
 
 | FMC+ Pin | FPGA Ball |Signal Name | | FMC+ Pin | FPGA Ball | Signal Name |
