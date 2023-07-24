@@ -3,7 +3,7 @@
 ## FMC+ Connector
 The FMC+ is a High Serial Pin Connector (HSPC) with 560 pins arranged in a 14x40 array.
 
-<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/FMC+.png" width="300" hspace="30" />
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/FMC+.png" width="900" hspace="10" />
 
 ### FMC+ (J3) Pinout
 | FMC+ Pin | FPGA Ball |Signal Name | | FMC+Pin | FPGA Ball | Signal Name |
