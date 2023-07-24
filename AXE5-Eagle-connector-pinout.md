@@ -226,14 +226,89 @@ The FMC+ is a High Serial Pin Connector (HSPC) with 560 pins arranged in a 14x40
 
 | FMC+ Pin | FPGA Ball |Signal Name | | FMC+ Pin | FPGA Ball | Signal Name |
 | --- | --- | --- | --- | --- | --- | --- |
-| L1 | | RES1 | | M1 | B10 | GND |
+| L1 | | RES1 | | M1 | | GND |
+| L2 | | GND | | M2 | | DP23_M2C_P |
+| L3 | | GND | | M3 | | DP23_M2C_n |
+| L4 | | BGTCLK4_M2C_P | | M4 | | GND |
+| L5 | | BGTCLK4_M2C_N | | M5 | | GND |
+| L6 | | GND | | M6 | | DP22_M2C_P |
+| L7 | | GND | | M7 | | DP22_M2C_n |
+| L8 | | BGTCLK3_M2C_P | | M8 | | GND |
+| L9 | | BGTCLK3_M2C_N | | M9 | | GND |
+| L10 | | GND | | M10 | | DP21_M2C_P |
+| L11 | | GND | | M11 | | DP21_M2C_n |
+| L12 | | BGTCLK2_M2C_P | | M12 | | GND |
+| L13 | | BGTCLK2_M2C_N | | M13 | | GND |
+| L14 | | GND | | M14 | | DP20_M2C_P |
+| L15 | | GND | | M15 | | DP20_M2C_n |
+| L16 | | SYNC_C2M_P | | M16 | | GND |
+| L17 | | SYNC_C2M_N | | M17 | | GND |
+| L18 | | GND | | M18 | | DP14_C2M_P |
+| L19 | | GND | | M19 | | DP23_M2C_n |
+| L20 | | REFCLK_C2M_P | | M20 | | GND |
+| L21 | | REFCLK_C2M_N | | M21 | | GND |
+| L22 | | GND | | M22 | | DP15_C2M_P |
+| L23 | | GND | | M23 | | DP15_C2M_n |
+| L24 | | REFCLK_M2C_P | | M24 | | GND |
+| L25 | | REFCLK_M2C_N | | M25 | | GND |
+| L26 | | GND | | M26 | | DP16_C2M_P |
+| L27 | | GND | | M27 | | DP16_C2M_n |
+| L28 | | SYNC_M2C_P | | M28 | | GND |
+| L29 | | SYNC_M2C_N | | M29 | | GND |
+| L30 | | GND | | M30 | | DP17_C2M_P |
+| L31 | | GND | | M31 | | DP17_C2M_n |
+| L32 | | RES2 | | M32 | | GND |
+| L33 | | RES3 | | M33 | | GND |
+| L34 | | GND | | M34 | | DP18_C2M_P |
+| L35 | | GND | | M35 | | DP18_C2M_n |
+| L36 | | 12.0V | | M36 | | GND |
+| L37 | | 12.0V | | M37 | | GND |
+| L38 | | GND | | M38 | | DP19_C2M_P |
+| L39 | | GND | | M39 | | DP19_C2M_n |
+| L40 | | 12.0V | | M40 | | GND |
 
 | FMC+ Pin | FPGA Ball |Signal Name | | FMC+ Pin | FPGA Ball | Signal Name |
 | --- | --- | --- | --- | --- | --- | --- |
-| Z1 | | HSPC+PRSNT_M2C_L | | Y1 | B10 | GND |
-
-
-
+| Z1 | | HSPC_PRSNT_M2C_L | | Y1 | B10 | GND |
+| Z2 | | GND | | Y2 | B10 | DP23_C2M_P |
+| Z3 | | GND | | Y3 | B10 | DP23_C2M_N |
+| Z4 | | DP22_C2M_P| | Y4 | | GND |
+| Z5 | | DP22_C2M_P| | Y5 | | GND |
+| Z6 | | GND | | Y6 | B10 | DP21_C2M_P |
+| Z7 | | GND | | Y7 | B10 | DP21_C2M_N |
+| Z8 | | DP20_C2M_P| | Y8 | | GND |
+| Z9 | | DP20_C2M_P| | Y9 | | GND |
+| Z10 | | GND | | Y10 | B10 | DP10_M2C_P |
+| Z11 | | GND | | Y11 | B10 | DP10_M2C_N |
+| Z12 | | DP11_M2C_P | | Y12 | | GND |
+| Z13 | | DP11_M2C_N | | Y13 | | GND |
+| Z14 | | GND | | Y14 | B10 | DP12_M2C_P |
+| Z15 | | GND | | Y15 | B10 | DP12_M2C_N |
+| Z16 | | DP13_M2C_P | | Y16 | | GND |
+| Z17 | | DP13_M2C_N | | Y17 | | GND |
+| Z18 | | GND | | Y18 | B10 | DP14_M2C_P |
+| Z19 | | GND | | Y19 | B10 | DP14_M2C_N | 
+| Z20 | | GBTCLK5_M2C_P | | Y20 | | GND |
+| Z21 | | GBTCLK5_M2C_N | | Y921 | | GND |
+| Z22 | | GND | | Y22 | B10 | DP15_M2C_P |
+| Z23 | | GND | | Y23 | B10 | DP15_M2C_N |
+| Z24 | | DP10_C2M_P| | Y24 | | GND |
+| Z25 | | DP10_C2M_P| | Y25 | | GND |
+| Z26 | | GND | | Y26 | B10 | DP11_C2M_P |
+| Z27 | | GND | | Y27 | B10 | DP11_C2M_N |
+| Z28 | | DP12_C2M_P| | Y28 | | GND |
+| Z29 | | DP12_C2M_P| | Y29 | | GND |
+| Z30 | | GND | | Y30 | B10 | DP13_C2M_P |
+| Z31 | | GND | | Y31 | B10 | DP13_C2M_N |
+| Z32 | | DP16_M2C_P | | Y32 | | GND |
+| Z33 | | DP16_M2C_N | | Y33 | | GND |
+| Z34 | | GND | | Y34 | B10 | DP17_M2C_P |
+| Z35 | | GND | | Y35 | B10 | DP17_M2C_N |
+| Z36 | | DP18_M2C_P | | Y16 | | GND |
+| Z37 | | DP18_M2C_N | | Y37 | | GND |
+| Z38 | | GND | | Y38 | B10 | DP19_M2C_P |
+| Z39 | | GND | | Y39 | B10 | DP19_M2C_N |
+| Z40 | | 3.3V| | Y40 | | GND |
 
 <br>
 
