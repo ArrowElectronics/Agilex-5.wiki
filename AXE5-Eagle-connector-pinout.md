@@ -5,15 +5,19 @@ The FMC+ is a High Pin Count Connector with 10 rows of 40 pins
 
 <br>
 
-## SFP+
+## SFP+ Connector
 
 <br>
 
-## HDMI
+## HDMI Connector
 
 <br>
 
-## Ethernet
+## RJ-45 Connector
+
+<br>
+
+## SD Card Connector
 
 
 <br>
@@ -26,4 +30,4 @@ The FMC+ is a High Pin Count Connector with 10 rows of 40 pins
 
 <br>
 
-## USB micro-B
+## Micro USB (UART) Connector
