@@ -46,7 +46,7 @@ The FMC+ is a High Serial Pin Connector (HSPC) with 560 pins arranged in a 14x40
 | A36 | | GND | | B36 | GTSR4B_TX_CH2P(BA7) | DP6_C2M_P |
 | A37 | | GND | | B37 | GTSR4B_TX_CH2N(BA10) | DP6_C2M_N |
 | A38 | GTSR4B_TX_CH1P(BC7) | DP5_C2M_P| | B38 | | GND |
-| A39 | GTSR4B_TX_CH1P(BV10) | DP5_C2M_N | | B39 | | GND |
+| A39 | GTSR4B_TX_CH1N(BC10) | DP5_C2M_N | | B39 | | GND |
 | A40 | | GND | | B40 | | RES0 |
 
 
@@ -262,7 +262,7 @@ The FMC+ is a High Serial Pin Connector (HSPC) with 560 pins arranged in a 14x40
 | L34 | | GND | | M34 | | DP18_C2M_P |
 | L35 | | GND | | M35 | | DP18_C2M_n |
 | L36 | | 12P0V | | M36 | | GND |
-| L37 | | 12.0V | | M37 | | GND |
+| L37 | | 12P0V | | M37 | | GND |
 | L38 | | GND | | M38 | | DP19_C2M_P |
 | L39 | | GND | | M39 | | DP19_C2M_n |
 | L40 | | 12P0V | | M40 | | GND |
