@@ -25,9 +25,9 @@ The AXE5-Eagle is an SoC board, based on Intel&reg; Agilex&reg; 5 E-Series SoC F
 ### Key Features
 
 #### __SoC FPGA__
-- Intel&reg; Agilex&reg; 5 E-Series SoC FPGA (A5ED043BB32AE5S)
+- Intel&reg; Agilex&reg; 5 E-Series SoC FPGA (A5ED065BB32AE4S)
 - Package: BBGA 1596-pin 32mm x 32mm (B32A)
-- Speed Grade: 5
+- Speed Grade: 4
 - Temperature: Extended (Tj = 0 °C to 100 °C)
 #### __Memory/Storage__
 - 1 GB LPDDR4 SDRAM for HPS
@@ -42,14 +42,17 @@ The AXE5-Eagle is an SoC board, based on Intel&reg; Agilex&reg; 5 E-Series SoC F
 - 2x CRUVI HS Connector
 - 2x CRUVI LS Connector
 - JTAG 
-- UART via micro USB B Connector (for FPGA)
+- UART via JTAG header (for FPGA)
 - UART via micro USB B Connector (for HPS)
-- 3x USB 2.0 Host
-- 1x USB 3.1 Host
+- 4-port USB HUB supporting 2.0 or 3.1 devices
 - 2x 1Gb Ethernet via RJ45 Connector
-- SD Card
+- microSD Card cage
 - HDMI output
 - 2x 10Gb SFP+ cages
+- LEDs
+- Push-Buttons
+- DIP Switches
+
 #### __Power__
 - 12 V Input supply voltage
 
