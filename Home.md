@@ -1,12 +1,12 @@
 # Under Construction
 
-The Intel&reg; Agilex&reg; 5 E-Series extends Intel's Agilex family of FPGA's fortfolio to midrange FPGA applications. This new family of FPGA/SoC devices has, and not limited to:
+The Intel&reg; Agilex&reg; 5 E-Series extends Intel's Agilex family of FPGA's fortfolio to midrange FPGA applications. This new family of FPGA/SoC devices has, and is not limited to:
 
    * Dual-core 64-bit Arm Cortex-A76, and dual-core 64-bit Arm Cortex-A55 (SoC only)
    * Intel 7 process, on monolithic die
    * Enhanced DSP with AI Tensor block
    * High-Speed transceivers, up to 17.1 Gbps (group B) and 28.1 Gbps (group A)
-   * PCIe Gen4
+   * PCIe Gen4 x4
    * DDR4/LPDDR4/LPDDR5, and DDR5 (group A)
    * MIPI D-PHY v2.5 (multiple channels)
    * Secure Device Manager (SDM) to support secure configuration and tamper prevention, and hardened cryptographic engines
