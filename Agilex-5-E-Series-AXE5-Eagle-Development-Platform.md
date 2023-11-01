@@ -32,7 +32,7 @@ The AXE5-Eagle is an SoC board, based on Intel&reg; Agilex&reg; 5 E-Series SoC F
 #### __Memory/Storage__
 - 1 GB LPDDR4 SDRAM for HPS
 - 1 GB LPDDR4 SDRAM for FPGA Fabric
-- 2 Gb QSPI for configuration via the SDM
+- 1 Gb QSPI for configuration via the SDM
 #### __On Board__
 - EEPROM
 - Temperature Sensor
