@@ -3,7 +3,7 @@
 The AXE5-Eagle board contains an SoC FPGA device and many peripheral devices. The Primary FPGA is the Agilex-5 E-Series SoC.
 
 
-<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/promo3_BD.png" width="600" hspace="30"/>
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/AXE5-Eagle BD.png" width="600" hspace="30"/>
 
 <br><br>
 
@@ -40,7 +40,7 @@ The AXE5-Eagle board contains an SoC FPGA device and many peripheral devices. Th
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/common/dot_4.png" width="30" valign="middle" />  FMC+ Connector  
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/common/dot_5.png" width="30" valign="middle" />  CRUVI HS  
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/common/dot_6.png" width="30" valign="middle" />  CRUVI LS  
-<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/common/dot_7.png" width="30" valign="middle" />  microSD  Card Connector  
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/common/dot_7.png" width="30" valign="middle" />  microSD Card Connector  
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/common/dot_8.png" width="30" valign="middle" />  Ethernet PHY  
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/common/dot_9.png" width="30" valign="middle" />  RJ-45 Ethernet Connector  
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/common/dot_10.png" width="30" valign="middle" />  USB PHY  
@@ -48,21 +48,21 @@ The AXE5-Eagle board contains an SoC FPGA device and many peripheral devices. Th
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/common/dot_12.png" width="30" valign="middle" />  dual USB-A Connector  
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/common/dot_13.png" width="30" valign="middle" />  HDMI Transmitter  
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/common/dot_14.png" width="30" valign="middle" />  HDMI Connector  
-<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/common/dot_16.png" width="30" valign="middle" />  micro-USB to UART Connector   
-<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/common/dot_17.png" width="30" valign="middle" />  HPS 2x Push Button  
-<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/common/dot_18.png" width="30" valign="middle" />  FPGA 2x Push Button  
-<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/common/dot_19.png" width="30" valign="middle" />  HPS LEDs  
-<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/common/dot_20.png" width="30" valign="middle" />  FPGA LEDs  
-<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/common/dot_21.png" width="30" valign="middle" />  HPS 2x DIP Switch  
-<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/common/dot_22.png" width="30" valign="middle" />  FPGA 2x DIP Switch  
-<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/common/dot_23.png" width="30" valign="middle" />  12 VDC Power Jack  
-<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/common/dot_24.png" width="30" valign="middle" />  Programmable Clock Generator  
-<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/common/dot_25.png" width="30" valign="middle" />  QSPI for Configuration  
-<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/common/dot_26.png" width="30" valign="middle" />  Temperature Sensor  
-<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/common/dot_27.png" width="30" valign="middle" />  EEPROM  
-<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/common/dot_28.png" width="30" valign="middle" />  10Gb SFP+ cage  
-<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/common/dot_29.png" width="30" valign="middle" />  AD5590 16-ch ADC+DAC  
-<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/common/dot_30.png" width="30" valign="middle" />  PCIe Gen4 x4 Edge Connector  
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/common/dot_15.png" width="30" valign="middle" />  micro-USB to UART Connector   
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/common/dot_16.png" width="30" valign="middle" />  HPS 2x Push Button  
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/common/dot_17.png" width="30" valign="middle" />  FPGA 2x Push Button  
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/common/dot_18.png" width="30" valign="middle" />  HPS LEDs  
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/common/dot_19.png" width="30" valign="middle" />  4x FPGA RGB LEDs  
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/common/dot_20.png" width="30" valign="middle" />  HPS 2x DIP Switch  
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/common/dot_21.png" width="30" valign="middle" />  FPGA 2x DIP Switch  
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/common/dot_22.png" width="30" valign="middle" />  12 VDC Power Jack  
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/common/dot_23.png" width="30" valign="middle" />  Programmable Clock Generator  
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/common/dot_24.png" width="30" valign="middle" />  QSPI for Configuration  
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/common/dot_25.png" width="30" valign="middle" />  10Gb SFP+ cage  
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/common/dot_26.png" width="30" valign="middle" />  AD5590 16-ch ADC+DAC  
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/common/dot_27.png" width="30" valign="middle" />  PCIe Gen4 x4 Edge Connector  
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/common/dot_28.png" width="30" valign="middle" />  Temperature Sensor  
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/common/dot_29.png" width="30" valign="middle" />  EEPROM  
 
 
 <br>
