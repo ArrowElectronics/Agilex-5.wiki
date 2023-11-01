@@ -9,56 +9,56 @@ The FMC+ is a High Serial Pin Connector (HSPC) with 560 pins arranged in a 14x40
 | FMC+ Pin | FPGA Ball |Signal Name | | FMC+ Pin | FPGA Ball | Signal Name |
 | --- | --- | --- | --- | --- | --- | --- |
 | A1 | | GND | | B1 | | CLK_DIR |
-| A2 | GTSR4B_RX_CH1P(BD1) | DP1_M2C_P | | B2 | | GND |
-| A3 | GTSR4B_RX_CH1N(BD3) | DP1_M2C_N | | B3 | | GND |
+| A2 | GTSR4B_RX_CH1P (BD1) | DP1_M2C_P | | B2 | | GND |
+| A3 | GTSR4B_RX_CH1N (BD3) | DP1_M2C_N | | B3 | | GND |
 | A4 | | GND | | B4 | | |
 | A5 | | GND | | B5 | | |
-| A6 | GTSR4B_RX_CH2P(BB1)| DP2_M2C_P | | B6 | | GND |
-| A7 | GTSR4B_RX_CH2N(BB3)| DP2_M2C_N | | B7 | | GND |
+| A6 | GTSR4B_RX_CH2P (BB1)| DP2_M2C_P | | B6 | | GND |
+| A7 | GTSR4B_RX_CH2N (BB3)| DP2_M2C_N | | B7 | | GND |
 | A8 | | GND | | B8 | | |
 | A9 | | GND | | B9 | | |
-| A10 | GTSR4B_RX_CH3P(AY1)| DP3_M2C_P| | B10 | | GND |
-| A11 | GTSR4B_RX_CH3N(AY3)| DP3_M2C_N| | B11| | GND |
-| A12 | | GND | | B12 | GTSR4C_RX_CH3P(AM1) | DP7_M2C_P|
-| A13 | | GND | | B13 | GTSR4C_RX_CH3N(AM3) | DP7_M2C_N|
-| A14 | GTSR4C_RX_CH0P(AV1)| DP4_M2C_P| | B14 | | GND |
-| A15 | GTSR4C_RX_CH0N(AV3)| DP4_M2C_N| | B15 | | GND |
-| A16 | | GND | | B16 | GTSR4C_RX_CH2P(AP1) | DP6_M2C_P |
-| A17 | | GND | | B17 | GTSR4C_RX_CH2N(AP3)| DP6_M2C_N |
-| A18 | GTSR4C_RX_CH1P(AT1)| DP5_M2C_P| | B18| | GND |
-| A19 | GTSR4C_RX_CH1N(AT3)| DP5_M2C_N| | B19 | | GND |
-| A20 | | GND | | B20 | REFCLK_GTSR4C_CH1P(AP16) | GBTCLK1_M2C_P |
-| A21 | | GND | | B21 | REFCLK_GTSR4C_CH1N(AP21) | GBTCLK1_M2C_N |
-| A22 | GTSR4B_TX_CH1P(BC7) | DP1_C2M_P| | B22 | | GND |
-| A23 | GTSR4B_TX_CH1N(BC10) | DP1_C2M_N| | B23 | | GND |
+| A10 | GTSR4B_RX_CH3P (AY1)| DP3_M2C_P| | B10 | | GND |
+| A11 | GTSR4B_RX_CH3N (AY3)| DP3_M2C_N| | B11| | GND |
+| A12 | | GND | | B12 | GTSR4C_RX_CH3P (AM1) | DP7_M2C_P|
+| A13 | | GND | | B13 | GTSR4C_RX_CH3N (AM3) | DP7_M2C_N|
+| A14 | GTSR4C_RX_CH0P (AV1)| DP4_M2C_P| | B14 | | GND |
+| A15 | GTSR4C_RX_CH0N (AV3)| DP4_M2C_N| | B15 | | GND |
+| A16 | | GND | | B16 | GTSR4C_RX_CH2P (AP1) | DP6_M2C_P |
+| A17 | | GND | | B17 | GTSR4C_RX_CH2N (AP3)| DP6_M2C_N |
+| A18 | GTSR4C_RX_CH1P (AT1)| DP5_M2C_P| | B18| | GND |
+| A19 | GTSR4C_RX_CH1N (AT3)| DP5_M2C_N| | B19 | | GND |
+| A20 | | GND | | B20 | REFCLK_GTSR4C_CH1P (AP16) | GBTCLK1_M2C_P |
+| A21 | | GND | | B21 | REFCLK_GTSR4C_CH1N (AP21) | GBTCLK1_M2C_N |
+| A22 | GTSR4B_TX_CH1P (BC7) | DP1_C2M_P| | B22 | | GND |
+| A23 | GTSR4B_TX_CH1N (BC10) | DP1_C2M_N| | B23 | | GND |
 | A24 | | GND | | B24 | | |
 | A25 | | GND | | B25 | | |
-| A26 | GTSR4B_TX_CH2P(BA7) | DP2_C2M_P| | | | GND |
-| A27 | GTSR4B_TX_CH2N(BA10) | DP2_C2M_N| | | | GND |
+| A26 | GTSR4B_TX_CH2P (BA7) | DP2_C2M_P| | | | GND |
+| A27 | GTSR4B_TX_CH2N (BA10) | DP2_C2M_N| | | | GND |
 | A28 | | GND | | B28 | | |
 | A29 | | GND | | B29 | | |
-| A30 | GTSR4B_TX_CH3P(AW7) | DP3_C2M_P| | B30 | | GND |
-| A31 | GTSR4B_TX_CH3N(AW10) | DP3_C2M_N| | B31 | | GND |
-| A32 | | GND | | B32 | GTSR4C_TX_CH3P(AL7) | DP7_C2M_P |
-| A33 | | GND | | B33 | GTSR4C_TX_CH3N(AL10) | DP7_C2M_N |
-| A34 | GTSR4C_TX_CH0P(AU7) | DP4_C2M_P | | B34 | | GND |
-| A35 | GTSR4C_TX_CH0N(AU10) | DP4_C2M_N | | B35 | | GND |
-| A36 | | GND | | B36 | GTSR4C_TX_CH2P(AN7) | DP6_C2M_P |
-| A37 | | GND | | B37 | GTSR4C_TX_CH2N(AN10) | DP6_C2M_N |
-| A38 | GTSR4C_TX_CH1P(AR7) | DP5_C2M_P| | B38 | | GND |
-| A39 | GTSR4C_TX_CH1N(AR10) | DP5_C2M_N | | B39 | | GND |
+| A30 | GTSR4B_TX_CH3P (AW7) | DP3_C2M_P| | B30 | | GND |
+| A31 | GTSR4B_TX_CH3N (AW10) | DP3_C2M_N| | B31 | | GND |
+| A32 | | GND | | B32 | GTSR4C_TX_CH3P (AL7) | DP7_C2M_P |
+| A33 | | GND | | B33 | GTSR4C_TX_CH3N (AL10) | DP7_C2M_N |
+| A34 | GTSR4C_TX_CH0P (AU7) | DP4_C2M_P | | B34 | | GND |
+| A35 | GTSR4C_TX_CH0N (AU10) | DP4_C2M_N | | B35 | | GND |
+| A36 | | GND | | B36 | GTSR4C_TX_CH2P (AN7) | DP6_C2M_P |
+| A37 | | GND | | B37 | GTSR4C_TX_CH2N (AN10) | DP6_C2M_N |
+| A38 | GTSR4C_TX_CH1P (AR7) | DP5_C2M_P| | B38 | | GND |
+| A39 | GTSR4C_TX_CH1N (AR10) | DP5_C2M_N | | B39 | | GND |
 | A40 | | GND | | B40 | | 3P3V|
 
 
 | FMC+ Pin | FPGA Ball |Signal Name | | FMC+ Pin | FPGA Ball | Signal Name |
 | --- | --- | --- | --- | --- | --- | --- |
 | C1 | | GND | | D1 | | PG_C2M |
-| C2 | GTSR4B_TX_CH0P(BE7) | DP0_C2M_P | | D2 | | GND |
-| C3 | GTSR4B_TX_CH0N(BE10) | DP0_C2M_N | | D3 | | GND |
-| C4 | | GND | | D4 | REFCLK_GTSR4B_CH1P(AV16) | GBTCLK0_M2C_P |
-| C5 | | GND | | D5 | REFCLK_GTSR4B_CH1N(AV21) | GBTCLK0_M2C_N |
-| C6 | GTSR4B_RX_CH0P(BF1) | DP0_M2C_P | | D6 | | GND |
-| C7 | GTSR4B_RX_CH0N(BF3) | DP0_M2C_N | | D7 | | GND |
+| C2 | GTSR4B_TX_CH0P (BE7) | DP0_C2M_P | | D2 | | GND |
+| C3 | GTSR4B_TX_CH0N (BE10) | DP0_C2M_N | | D3 | | GND |
+| C4 | | GND | | D4 | REFCLK_GTSR4B_CH1P (AV16) | GBTCLK0_M2C_P |
+| C5 | | GND | | D5 | REFCLK_GTSR4B_CH1N (AV21) | GBTCLK0_M2C_N |
+| C6 | GTSR4B_RX_CH0P (BF1) | DP0_M2C_P | | D6 | | GND |
+| C7 | GTSR4B_RX_CH0N (BF3) | DP0_M2C_N | | D7 | | GND |
 | C8 | | GND | | D8 | CF22 | LA01_P |
 | C9 | | GND | | D9 | CH22 | LA01_N |
 | C10 | CK8 | LA06_P | | D10 | | GND |
@@ -139,10 +139,10 @@ The FMC+ is a High Serial Pin Connector (HSPC) with 560 pins arranged in a 14x40
 | FMC+ Pin | FPGA Ball |Signal Name | | FMC+ Pin | FPGA Ball | Signal Name |
 | --- | --- | --- | --- | --- | --- | --- |
 | G1 | | GND | | H1 | | VREF_A_M2C |
-| G2 | REFCLK_GTSR4C_RX_P(AT16) | CLK1_M2C_P | | H2 | | PRSNT_M2C_L |
-| G3 | REFCLK_GTSR4C_RX_N(AT21) | CLK1_M2C_N | | H3 | | GND |
-| G4 | | GND | | H4 | REFCLK_GTSR4B_RX_P(AY16) | CLK0_M2C_P |
-| G5 | | GND | | H5 | REFCLK_GTSR4B_RX_N(AY16) | CLK0_M2C_N |
+| G2 | REFCLK_GTSR4C_RX_P (AT16) | CLK1_M2C_P | | H2 | | PRSNT_M2C_L |
+| G3 | REFCLK_GTSR4C_RX_N (AT21) | CLK1_M2C_N | | H3 | | GND |
+| G4 | | GND | | H4 | REFCLK_GTSR4B_RX_P (AY16) | CLK0_M2C_P |
+| G5 | | GND | | H5 | REFCLK_GTSR4B_RX_N (AY16) | CLK0_M2C_N |
 | G6 | CF19 | LA00_P | | H6 | | GND |
 | G7 | CC19| LA00_N | | H7 | CC22 | LA02_P |
 | G8 | | GND | | H8 | CA22 | LA02_N |
@@ -241,20 +241,20 @@ The FMC+ is a High Serial Pin Connector (HSPC) with 560 pins arranged in a 14x40
 | L13 | | | | M13 | | GND |
 | L14 | | GND | | M14 | | |
 | L15 | | GND | | M15 | | |
-| L16 | DIFF_IO_2B_B9P(CH41) | SYNC_C2M_P | | M16 | | GND |
-| L17 | DIFF_IO_2B_B9N(CF41) | SYNC_C2M_N | | M17 | | GND |
+| L16 | DIFF_IO_2B_B9P (CH41) | SYNC_C2M_P | | M16 | | GND |
+| L17 | DIFF_IO_2B_B9N (CF41) | SYNC_C2M_N | | M17 | | GND |
 | L18 | | GND | | M18 | | |
 | L19 | | GND | | M19 | | |
-| L20 | DIFF_IO_2B_T16P(BE61) | REFCLK_C2M_P | | M20 | | GND |
-| L21 | DIFF_IO_2B_T16N(BE57) | REFCLK_C2M_N | | M21 | | GND |
+| L20 | DIFF_IO_2B_T16P (BE61) | REFCLK_C2M_P | | M20 | | GND |
+| L21 | DIFF_IO_2B_T16N (BE57) | REFCLK_C2M_N | | M21 | | GND |
 | L22 | | GND | | M22 | | |
 | L23 | | GND | | M23 | | |
-| L24 | CLK_B_2B_0P(CH38) | REFCLK_M2C_P | | M24 | | GND |
-| L25 | CLK_B_2B_0N(CF38) | REFCLK_M2C_N | | M25 | | GND |
+| L24 | CLK_B_2B_0P (CH38) | REFCLK_M2C_P | | M24 | | GND |
+| L25 | CLK_B_2B_0N (CF38) | REFCLK_M2C_N | | M25 | | GND |
 | L26 | | GND | | M26 | | |
 | L27 | | GND | | M27 | | |
-| L28 | DIFF_IO_2B_T23P(BH49) | SYNC_M2C_P | | M28 | | GND |
-| L29 | DIFF_IO_2B_T23N(BH52) | SYNC_M2C_N | | M29 | | GND |
+| L28 | DIFF_IO_2B_T23P (BH49) | SYNC_M2C_P | | M28 | | GND |
+| L29 | DIFF_IO_2B_T23N (BH52) | SYNC_M2C_N | | M29 | | GND |
 | L30 | | GND | | M30 | | |
 | L31 | | GND | | M31 | | |
 | L32 | | RES2 | | M32 | | GND |
