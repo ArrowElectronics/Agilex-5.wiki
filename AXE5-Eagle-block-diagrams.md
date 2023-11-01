@@ -48,8 +48,7 @@ The AXE5-Eagle board contains an SoC FPGA device and many peripheral devices. Th
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/common/dot_12.png" width="30" valign="middle" />  dual USB-A Connector  
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/common/dot_13.png" width="30" valign="middle" />  HDMI Transmitter  
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/common/dot_14.png" width="30" valign="middle" />  HDMI Connector  
-<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/common/dot_15.png" width="30" valign="middle" />  USB to JTAG and UART  
-<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/common/dot_16.png" width="30" valign="middle" />  micro-USB to JTAG and UART  Connector   
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/common/dot_16.png" width="30" valign="middle" />  micro-USB to UART Connector   
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/common/dot_17.png" width="30" valign="middle" />  HPS Push Button  
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/common/dot_18.png" width="30" valign="middle" />  FPGA Push Button  
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/common/dot_19.png" width="30" valign="middle" />  HPS LEDs  
