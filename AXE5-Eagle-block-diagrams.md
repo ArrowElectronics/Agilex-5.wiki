@@ -16,23 +16,23 @@ The AXE5-Eagle board contains an SoC FPGA device and many peripheral devices. Th
   - HPS:
     -	Dual ARM&reg; A55 and Dual ARM&reg; A76 CPUs
     -	Up to 1.5 GHz max clock speed
-    -	Cortex-A55: 32 KB L1, 128KB Cache
-    -	Cortex-A76: 64KB L1, 256KB Cache
-    -   2 MB L3 Cache (shared)
+    -	Cortex-A55: 1.333 GHz, 32 KB L1, 128KB L2 Cache
+    -	Cortex-A76: 1.6 GHz, 64KB L1, 256KB L2 Cache
+    -   2 MB shared L3 Cache
     -	48 Dedicated HPS I/O pins
-    -   1 Hard Memory Controller (LPDDR4, DDR4, LDDR5)
+    -   4 Hard Memory Controllers (LPDDR4, DDR4, LPDDR5)
   - FPGA Fabric:
-    - 434,240 Logic Elements (LE)
-    - 1,050 (20.51Mb) M20K Memory
-    - 6,720 (4.1Mb) MLAB Memory
-    - 1,128 18x19 Multipliers 
+    - 656,080 Logic Elements (LE)
+    - 1,611 (31.46Mb) M20K Memory
+    - 11,120 (6.79Mb) MLAB Memory
+    - 1,692 18x19 Multipliers 
     - 120 HVIO (1.8V - 3.3V) I/O pins
     - 384 HSIO (1.05V - 1.3V) I/O pins
     - 4 Hard Memory Controllers (LPDDR4, LPDDR5, DDR4), x32
     - 28 MIPI D-PHY channels
-    - 16x 17Gbps Transceivers
-    - 4x PCIe Gen4 blocks
-    - 4x 1Gb EMACs
+    - 24x 17.1Gbps Transceivers
+    - 6x PCIe Gen4 blocks
+    - 6x 1Gb EMACs
     - 2nd generation Intel Hyperflex Core architecture
 
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/common/dot_2.png" width="30" valign="middle" />  FPGA LPDDR4  
