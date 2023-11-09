@@ -1,7 +1,6 @@
 # AXE5-Eagle Block Diagram
 
-The AXE5-Eagle board contains an SoC FPGA device and many peripheral devices. The initial release of boards will have the Engineering Silicon SOC with a density of 656KLE. When the Production 434KLE device comes out, the board will be shipped with an A5ED043BB32AE4S SOC FPGA.
-
+The AXE5-Eagle board contains an SoC FPGA device and many peripheral devices. 
 
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/AXE5-Eagle BD.png" width="600" hspace="30"/>
 
@@ -13,6 +12,8 @@ The AXE5-Eagle board contains an SoC FPGA device and many peripheral devices. Th
 <br><br>
 
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/common/dot_1.png" width="30" valign="middle" />  [Intel Agilex 5 E_series SoC]
+
+The initial release of boards will have the Engineering Silicon SoC with a density of 656KLE. When the Production 434KLE device comes out, the board will be shipped with an A5ED043BB32AE4S SoC FPGA.
   - HPS:
     -	Dual ARM&reg; A55 and Dual ARM&reg; A76 CPUs
     -	Up to 1.5 GHz max clock speed
