@@ -32,8 +32,8 @@ The initial release of boards will have the Engineering Silicon SoC with a densi
     - 4 Hard Memory Controllers (LPDDR4, LPDDR5, DDR4), x32
     - 28 MIPI D-PHY channels
     - 24x 17.1Gbps Transceivers
-    - 6x PCIe Gen4 blocks
-    - 6x 1Gb EMACs
+    - 6x PCIe Gen4 Hard blocks
+    - 6x 10Gb EMAC Hard IP blocks
     - 2nd generation Intel Hyperflex Core architecture
 
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/common/dot_2.png" width="30" valign="middle" />  FPGA LPDDR4  
