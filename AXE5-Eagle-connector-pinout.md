@@ -1,13 +1,15 @@
 # AXE5-Eagle Connector Pin Assignments
 
 ## FMC+ Connector
-The FMC+ is a High Serial Pin Connector (HSPC) with 560 pins arranged in a 14x40 array.
+The FMC+ is a High Serial Pin Connector (HSPC) with 560 pins arranged in a 14x40 array. Only the colored signal boxes listed in the diagram below are connected to the Agilex 5.
+
+A mezzanine board with an FMC HSPC (red region) can be used if the user doesn't need the signals in column L.
 
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/fmc_pin_array.png" width="900" hspace="10" />
 
-The connector image an a tabular pin assignment are shown below:
+The connector image and a tabular pin assignment are shown below:
 
-<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/FMC+.png" width="900" hspace="10" />
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/FMC+.png" width="600" hspace="10" />
 
 ### FMC+ (J3) Pinout
 | FMC+ Pin | FPGA Ball |Signal Name | | FMC+ Pin | FPGA Ball | Signal Name |
