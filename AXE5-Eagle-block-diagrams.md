@@ -1,6 +1,6 @@
 # AXE5-Eagle Block Diagram
 
-The AXE5-Eagle board contains an SoC FPGA device and many peripheral devices. The Primary FPGA is the Agilex-5 E-Series SoC.
+The AXE5-Eagle board contains an SoC FPGA device and many peripheral devices. The initial release of boards will have the Engineering Silicon SOC with a density of 656KLE. When the Production 434KLE device comes out, the board will be shipped with an A5ED043BB32AE4S SOC FPGA.
 
 
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/AXE5-Eagle BD.png" width="600" hspace="30"/>
