@@ -36,14 +36,15 @@ The AXE5-Eagle is an SoC board, based on Intel&reg; Agilex&reg; 5 E-Series SoC F
 - microSD Card cage connected to the HPS
 #### __On Board__
 - EEPROM
-- Temperature Sensor
+- 2x Temperature Sensors
 - LED's & Buttons
 #### __Interfaces__
 - FMC+ Connector
-- 2x CRUVI HS Connector
-- 2x CRUVI LS Connector
+- 1x CRUVI HS Connector
+- 1x CRUVI LS Connector
+- 1x CURVI HS/LS combo Connector
 - JTAG 
-- UART via JTAG header (for FPGA)
+- UART via JTAG header
 - UART via micro USB B Connector (for HPS)
 - 4-port USB HUB supporting 2.0 or 3.1 devices
 - 2x 1Gb Ethernet via RJ45 Connector
