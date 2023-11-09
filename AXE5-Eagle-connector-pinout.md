@@ -366,9 +366,96 @@ The SFP+ control signals go through a 1.2V to 3.3V level translator between the 
 
 ## HDMI Connector
 
+The HDMI connector (J11) is driven by an Analog Device ADV7511W HDMI Transmitter device.
+The ADV7511W is driven from the SoC FPGA with a parallel 24-bit bus and control signals described in the table below.
+All signals are driven from HVIO banks powered at 1.8V.
+
+The HDMI I2C signals are driven by the I2C MUX (see TCA9544A above).
+
+| HDMI Signal | FPGA Ball |
+| --- | --- |
+| HDMI_I2C_SCL | MUX_I2C_SCL (D4) |
+| HDMI_I2C_SDA | MUX_I2C_SDA (F4) |
+| CEC_CLK | BF25 |
+| CT_HPD | BW19 |
+| HDMI_CLK | BK31 |
+| HDMI_HS | CF12 |
+| HDMI_VS | BH19 |
+| HDMI_DE | BK19 |
+| HDMI_INT | BF16 |
+| HDMI_D0 | BF32 |
+| HDMI_D1 | CH12 |
+| HDMI_D2 | BM22 |
+| HDMI_D3 | BF21 |
+| HDMI_D4 | BE21 |
+| HDMI_D5 | BP22 |
+| HDMI_D6 | BR22 |
+| HDMI_D7 | BE25 |
+| HDMI_D8 | BU22 |
+| HDMI_D9 | BW28 |
+| HDMI_D10 | BU28 |
+| HDMI_D11 | BM33 |
+| HDMI_D12 | BR28 |
+| HDMI_D13 | BM28 |
+| HDMI_D14 | BK28 |
+| HDMI_D15 | BH28 |
+| HDMI_D16 | BF36 |
+| HDMI_D17 | BE43 |
+| HDMI_D18 | BU31 |
+| HDMI_D19 | BP31 |
+| HDMI_D20 | BR31 |
+| HDMI_D21 | BF29 |
+| HDMI_D22 | BF40 |
+| HDMI_D23 | BE29 |
+
+
 <br>
 
-## RJ-45 Connector
+## RJ-45 Connectors
+
+There are 2 RJ-45 Ethernet connectors on the AXE5-Eagle board which are driven by ADIN1300 Ethernet PHY devices.
+Each of the PHY devices is driven by the RGMII signals described below.
+
+The RJ45 (J4) is driven from the HPS EMAC connected to the HPS MUX and driven a 1.8V logic levels.
+
+| Signal Name | FPGA Ball | | 
+| --- | --- |
+| ETH_RST | T124 |
+| ETH_MDC | Y132 |
+| ETH_MDIO | T127 |
+| ETH_TXCK | M127 |
+| ETH_TXCTL | K127 |
+| ETH_RXCK | M124 |
+| ETH_RXCTL | AB127 |
+| ETH_TXD0 | K124 |
+| ETH_TXD1 | Y127 |
+| ETH_TXD2 | F127 |
+| ETH_TXD3 | Y124 |
+| ETH_RXD0 | H127 |
+| ETH_RXD1 | AB124 |
+| ETH_RXD2 | F124 |
+| ETH_RXD3 | D124 |
+
+
+The RJ45 (J28) is driven from the FPGA Fabric.
+
+| Signal Name | FPGA Ball |
+| --- | --- |
+| ETH1_RST | F27|
+| ETH1_MDC | G1|
+| ETH1_MDIO | J1|
+| ETH1_TXCK | F24|
+| ETH1_TXCTL | F15|
+| ETH1_RXCK | D8|
+| ETH1_RXCTL | F18|
+| ETH1_TXD0 | H27|
+| ETH1_TXD1 | D24|
+| ETH1_TXD2 | H18|
+| ETH1_TXD3 | D15|
+| ETH1_RXD0 | K8|
+| ETH1_RXD1 | F8|
+| ETH1_RXD2 | H8|
+| ETH1_RXD3 | C2|
 
 <br>
 
