@@ -324,7 +324,9 @@ There are 2x SFP+ connectors on the AXE5-Eagle board and they are both connected
 
 The SFP+ control signals go through a 1.2V to 3.3V level translator between the SoC FPGA and the connector. Similarly, the MUX_I2C signals go through a 1.8V to 3.3V level translation through the I2C MUX.
 
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/mux_i2c.png" width="400" hspace="10" />
 
+<br>
 
 | SFPA Signal | FPGA Ball | VCCIO |
 | --- | --- | --- |
@@ -334,27 +336,31 @@ The SFP+ control signals go through a 1.2V to 3.3V level translator between the 
 | SFPA_RS0 | AC64 | 1.2V |
 | SFPA_LOS | AG64 | 1.2V |
 | SFPA_M-DEF0 | A80 | 1.2V |
-| SFPA_SDA | MUX_I2C_SDA (F4) | 1.8V |
-| SFPA_SCL | MUX_I2C_SCL (D4) | 1.8V |
+| SFPA_SDA* | MUX_I2C_SDA (F4) | 1.8V |
+| SFPA_SCL* | MUX_I2C_SCL (D4) | 1.8V |
 | SFPA_TD_P | GTSL1C_TX_CH0P (AU129) | 1.8V |
 | SFPA_TD_N | GTSL1C_TX_CH0N (AU126) | 1.8V |
 | SFPA_RD_P | GTSL1C_RX_CH0P (AT135) | 1.8V |
 | SFPA_RD_N | GTSL1C_RX_CH0N (AT133) | 1.8V |
 
+<br>
 
 | SFPB Signal | FPGA Ball | VCCIO |
 | --- | --- | --- |
-| SFPB_TX_DIS| Y77 | 1.2V |
-| SFPB_TX_FAULT | Y74 | 1.2V |
-| SFPB_RS1 | Y48| 1.2V |
-| SFPB_RS0 | AC64 | 1.2V |
-| SFPB_LOS | AG64 | 1.2V |
-| SFPB_M-DEF0 | A80 | 1.2V |
-| SFPB_TD_P | GTSL1C_TX_CH0P (AU129) | 1.8V |
-| SFPB_TD_N | GTSL1C_TX_CH0N (AU126) | 1.8V |
-| SFPB_RD_P | GTSL1C_RX_CH0P (AT135) | 1.8V |
-| SFPB_RD_N | GTSL1C_RX_CH0N (AT133) | 1.8V |
+| SFPB_TX_DIS| AC50| 1.2V |
+| SFPB_TX_FAULT | Y55| 1.2V |
+| SFPB_RS1 | AC53| 1.2V |
+| SFPB_RS0 | AG57| 1.2V |
+| SFPB_LOS | AC61 | 1.2V |
+| SFPB_M-DEF0 | AG83| 1.2V |
+| SFPB_SDA* | MUX_I2C_SDA (F4) | 1.8V |
+| SFPB_SCL* | MUX_I2C_SCL (D4) | 1.8V |
+| SFPB_TD_P | GTSL1C_TX_CH3P (AL129) | 1.8V |
+| SFPB_TD_N | GTSL1C_TX_CH3N (AL126) | 1.8V |
+| SFPB_RD_P | GTSL1C_RX_CH3P (AK135) | 1.8V |
+| SFPB_RD_N | GTSL1C_RX_CH3N (AK133) | 1.8V |
 
+*Note: The user must set up the TCA9544A I2C MUX to select the appropriate SFP+ port to communicate with.
 
 <br>
 
