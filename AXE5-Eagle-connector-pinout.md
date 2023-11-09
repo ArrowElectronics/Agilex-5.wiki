@@ -320,6 +320,42 @@ The connector image and a tabular pin assignment are shown below:
 
 ## SFP+ Connector
 
+There are 2x SFP+ connectors on the AXE5-Eagle board and they are both connected to the same IO bank on the SoC FPGA. However, an HSIO bank can support only 1x 10Gb Ethernet Hard IP per bank. This means that if the user needs to use both 10Gb Ethernet ports, one will have to use a Soft IP.
+
+The SFP+ control signals go through a 1.2V to 3.3V level translator between the SoC FPGA and the connector. Similarly, the MUX_I2C signals go through a 1.8V to 3.3V level translation through the I2C MUX.
+
+
+
+| SFPA Signal | FPGA Ball | VCCIO |
+| --- | --- | --- |
+| SFPA_TX_DIS| Y77 | 1.2V |
+| SFPA_TX_FAULT | Y74 | 1.2V |
+| SFPA_RS1 | Y48| 1.2V |
+| SFPA_RS0 | AC64 | 1.2V |
+| SFPA_LOS | AG64 | 1.2V |
+| SFPA_M-DEF0 | A80 | 1.2V |
+| SFPA_SDA | MUX_I2C_SDA (F4) | 1.8V |
+| SFPA_SCL | MUX_I2C_SCL (D4) | 1.8V |
+| SFPA_TD_P | GTSL1C_TX_CH0P (AU129) | 1.8V |
+| SFPA_TD_N | GTSL1C_TX_CH0N (AU126) | 1.8V |
+| SFPA_RD_P | GTSL1C_RX_CH0P (AT135) | 1.8V |
+| SFPA_RD_N | GTSL1C_RX_CH0N (AT133) | 1.8V |
+
+
+| SFPB Signal | FPGA Ball | VCCIO |
+| --- | --- | --- |
+| SFPB_TX_DIS| Y77 | 1.2V |
+| SFPB_TX_FAULT | Y74 | 1.2V |
+| SFPB_RS1 | Y48| 1.2V |
+| SFPB_RS0 | AC64 | 1.2V |
+| SFPB_LOS | AG64 | 1.2V |
+| SFPB_M-DEF0 | A80 | 1.2V |
+| SFPB_TD_P | GTSL1C_TX_CH0P (AU129) | 1.8V |
+| SFPB_TD_N | GTSL1C_TX_CH0N (AU126) | 1.8V |
+| SFPB_RD_P | GTSL1C_RX_CH0P (AT135) | 1.8V |
+| SFPB_RD_N | GTSL1C_RX_CH0N (AT133) | 1.8V |
+
+
 <br>
 
 ## HDMI Connector
