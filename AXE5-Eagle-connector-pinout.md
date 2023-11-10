@@ -327,6 +327,7 @@ The SFP+ control signals go through a 1.2V to 3.3V level translator between the 
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/mux_i2c.png" width="400" hspace="10" />
 
 <br>
+<br>
 
 | SFPA Signal | FPGA Ball | VCCIO |
 | --- | --- | --- |
@@ -551,4 +552,25 @@ USB interface signals:
 
 <br>
 
-## Micro USB (UART) Connector
+## Micro USB (UART) Connector (J5)
+
+J5 is connected to UART0 of the HPS MUX via an FTDI USB to UART bridge device (FT234XD).
+
+| Signal Name | FPGA Ball |
+| --- | --- |
+| UART0_TX | W134 |
+| UART0_RX | AK15 |
+
+## Debug UART Connector (J34)
+
+The 10-pin JTAG header provides a UART COM port into the FPGA fabric via the Arrow USB Blaster.
+These pins are connected to a 1.8V bank.
+
+| Signal Name | FPGA Ball |
+| --- | --- |
+| DBG_TXD | BK22|
+| DBG_RXD | CH4|
+
+
+
+
