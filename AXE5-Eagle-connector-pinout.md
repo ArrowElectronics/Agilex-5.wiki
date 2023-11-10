@@ -411,7 +411,7 @@ The HDMI I2C signals are driven by the I2C MUX (see TCA9544A above).
 
 <br>
 
-## RJ-45 Connectors
+## RJ-45 Connectors (J4 and J28)
 
 There are 2 RJ-45 Ethernet connectors on the AXE5-Eagle board which are driven by ADIN1300 Ethernet PHY devices.
 Each of the PHY devices is driven by the RGMII signals described below.
@@ -459,16 +459,91 @@ The RJ45 (J28) is driven from the FPGA Fabric.
 
 <br>
 
-## SD Card Connector
+## SD Card Connector (J24)
+
+The SD Card interface comes from the HPS MUX pins which are powered by a 1.8V rail.
+The SD_DETECT is implemented using a GPIO.
+All pins, except SD_DETECT, go though a level translator between the SoC FPGA 1.8V rail to the connector's 3.3V rail.
+
+| Signal Name | FPGA Ball |
+| --- | --- |
+| SD_CLK | D132 |
+| SD_CMD | AB132 |
+| SD_DETECT | P124 |
+| SD_DAT0 | E135 |
+| SD_DAT1 | F132 |
+| SD_DAT2 | AA135 |
+| SD_DAT3 | V127 |
 
 
 <br>
 
-## PCIe
+## PCIex4 Edge Connector (J1)
+
+The PCIe on the AXE5-Eagle is implemented as x4 Gen4 endpoint. The Agilex-5 is capable of supporting root port as well.
+The transceivers driving the data bus are powered by a 1.0V rail.
+
+There is differential 100MHz signal provided to the SoC FPGA related to the IP needs.
+
+| Signal Name | FPGA Ball | Signal Type |
+| --- | --- | --- |
+| PCIE_100M_CK_P | AY120 | Clock Generator(1.8V) |
+| PCIE_100M_CK_N | AY115 | Clock Generator (1.8V) |
+
+J1 Edge Connector
+
+| Signal Name | FPGA Ball | Signal Type |
+| --- | --- | --- |
+| PCIE_RSTb | CF132 | GPIO (3.3V) |
+| PCIE_R_WAKE | D34 | GPIO (3.3V) |
+| PCIE_CLK_P | AV120 | J1 |
+| PCIE_CLK_N | AV115 | J1 |
+| PET0_P | GTSL1B_RX_CH0P (BD135) | J1 |
+| PET0_N | GTSL1B_RX_CH0N (BD133) | J1 |
+| PET1_P | GTSL1B_RX_CH1P (BB135) | J1 |
+| PET1_N | GTSL1B_RX_CH1N (BB133) | J1 |
+| PET2_P | GTSL1B_RX_CH2 () | J1 |
+| PET2_N | GTSL1B_RX_CH2 () | J1 |
+| PET3_P | GTSL1B_RX_CH3P (AV135) | J1 |
+| PET3_N | GTSL1B_RX_CH3N (AV133) | J1 |
+| PER0_P | GTSL1B_TX_CH0P (BE129) | J1 |
+| PER0_N | GTSL1B_TX_CH0N (BE126) | J1 |
+| PER1_P | GTSL1B_TX_CH1P (BC129) | J1 |
+| PER1_N | GTSL1B_TX_CH1N (BC126) | J1 |
+| PER2_P | GTSL1B_TX_CH2P (BA129) | J1 |
+| PER2_N | GTSL1B_TX_CH2N (BA126) | J1 |
+| PER3_P | GTSL1B_TX_CH3P (AW129) | J1 |
+| PER3_N | GTSL1B_TX_CH3N (AW126) | J1 |
+
 
 <br>
 
 ## USB Type-A
+
+The Quad-USB Type A connectors are driven from a Microchip 4-port USB HUB (USB5734T). This HUB interfaces to the SoC FPGA via USB ULP PHY (USB3320C) and a PIPE3 interfaces.
+
+The ULPI signals are connected to the HPS MUX and the PIPE3 is connected to transceiver L1C_CH1
+
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/usb blobk diagram.png" width="600" hspace="10" />
+
+USB interface signals:
+
+| Signal Name | FPGA Ball |
+| --- | --- |
+| USB_STP | L135 |
+| USB_NXT | AD134 |
+| USB_DIR | J135 |
+| USB_CLK | P132 |
+| USB_RST | B134 |
+| USB_DATA0 | AD135 |
+| USB_DATA1 | M132 |
+| USB_DATA2 | K132 |
+| USB_DATA3 | AG129 |
+| USB_DATA4 | J134 |
+| USB_DATA5 | AG120 |
+| USB_DATA6 | G134 |
+| USB_DATA7 | G135 |
+
 
 <br>
 
