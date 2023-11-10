@@ -524,7 +524,7 @@ The Quad-USB Type A connectors are driven from a Microchip 4-port USB HUB (USB57
 
 The ULPI signals are connected to the HPS MUX and the PIPE3 is connected to transceiver L1C_CH1
 
-<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/usb blobk diagram.png" width="600" hspace="10" />
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/USB_Block_Diagram.png" width="600" hspace="10" />
 
 USB interface signals:
 
@@ -543,6 +543,10 @@ USB interface signals:
 | USB_DATA5 | AG120 |
 | USB_DATA6 | G134 |
 | USB_DATA7 | G135 |
+| USB_SSTX_P | GTSL1C_TX_CH2P (AN129) |
+| USB_SSTX_N | GTSL1C_TX_CH2N (AN126) |
+| USB_SSRX_P | GTSL1C_RX_CH2P (AM135) |
+| USB_SSRX_N | GTSL1C_RX_CH2N (AM133) |
 
 
 <br>
