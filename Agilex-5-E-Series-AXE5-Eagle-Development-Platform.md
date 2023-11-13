@@ -62,7 +62,7 @@ The AXE5-Eagle is an SoC board, based on Intel&reg; Agilex&reg; 5 E-Series SoC F
 
 These starter guides help developers through the process of creating their own reference designs for the AXE5-Eagle and act as a starting point for future customization.
 
-* [Golden System Reference Design (GSRD)](https://github.com/ArrowElectronics/Agilex-5/wiki/Home)
+* [Golden System Reference Design (GSRD)](https://github.com/ArrowElectronics/Agilex-5/wiki/GSRD)
 
 ## Additional Developer Documentation
 
