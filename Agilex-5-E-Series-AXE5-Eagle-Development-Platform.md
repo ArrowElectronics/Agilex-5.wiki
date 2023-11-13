@@ -86,6 +86,6 @@ All rights in intellectual property owned or licensed by Seller or Supplier are 
 ***
 
 **[Return - Table of Contents](https://github.com/ArrowElectronics/Agilex-5/wiki/Agilex-5-E-Series-AXE5-Eagle-Development-Platform#table-of-contents)**  
-**[Return - Top of Page](#arrow-axe5-eagle-development-platform-featuring-the-intel-agilex-5-e-series)**  
+**[Return - AXE5-Eagle Platform](#arrow-axe5-eagle-development-platform-featuring-the-intel-agilex-5-e-series)**  
 
   
