@@ -53,7 +53,7 @@ The Golden Hardware Reference Design is an important part of the GSRD and consis
 
 </details>
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/ghrd_bd.png" width="800" /> 
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/AXE5-Eagle%20GHRD.png" width="800" /> 
 
 ## MPU Address Maps
 
