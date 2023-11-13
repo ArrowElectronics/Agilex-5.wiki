@@ -21,4 +21,5 @@ The GSRD for the _Datastorm DAQ_ Board consists of the following
 ***
   
 
-**[Back top Developer Resources](https://github.com/ArrowElectronics/data-storm-daq/wiki#developer-resources)**
+**[Return - AXE5-Eagle Development Platform](https://github.com/ArrowElectronics/Agilex-5/wiki/Agilex-5-E-Series-AXE5-Eagle-Development-Platform)**  
+**[Return - Developer Resources Page](https://github.com/ArrowElectronics/Agilex-5/wiki/Agilex-5-E-Series-AXE5-Eagle-Development-Platform#developer-starter-guides)**
