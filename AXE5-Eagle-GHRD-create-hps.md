@@ -45,6 +45,68 @@ This action opens the **HPS** configuration window.
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/ghrd/hps_fpga_interface.png" width="700" />  
 <br><br>  
 
+- Select the **FPGA Interfaces** tab, 
+   - Wait until 23.4 to add EMIF here
+
+- Select the **SDRAM** tab, 
+   - Wait until 23.4 to add EMIF here
+
+- Skip to selecting the **Pin Mux and Peripherals** tab, 
+   - In the **Advanced IP Placement** sub-tab. make the following selections:
+      - HPS_IOA_1 to HCLK:HPS_OSC_CLK
+      - HPS_IOA_2 to NONE
+      - HPS_IOA_3 to UART0:TX
+      - HPS_IOA_4 to UART0:RX
+      - HPS_IOA_5 to I2C0:SDA
+      - HPS_IOA_6 to I2C0:SCL
+      - HPS_IOA_7 to GPIO0:IO6
+      - HPS_IOA_8 to GPIO0:IO7
+      - HPS_IOA_9 to GPIO0:IO8
+      - HPS_IOA_10 to GPIO0:IO9
+      - HPS_IOA_11 to GPIO0:IO10
+      - HPS_IOA_12 to GPIO0:IO11
+      - HPS_IOA_13 to USB1:CLK
+      - HPS_IOA_14 to USB1:STP
+      - HPS_IOA_15 to USB1:DIR
+      - HPS_IOA_16 to USB1:DATA0
+      - HPS_IOA_17 to USB1:DATA1
+      - HPS_IOA_18 to USB1:NXT
+      - HPS_IOA_19 to USB1:DATA2
+      - HPS_IOA_20 to USB1:DATA3
+      - HPS_IOA_21 to USB1:DATA4
+      - HPS_IOA_22 to USB1:DATA5
+      - HPS_IOA_23 to USB1:DATA6
+      - HPS_IOA_24 to USB1:DATA7
+      - HPS_IOB_1 to SDMMC:DATA0
+      - HPS_IOB_2 to SDMMC:DATA1
+      - HPS_IOB_3 to SDMMC:CCLK
+      - HPS_IOB_4 to NONE
+      - HPS_IOB_5 to GPIO1:IO4
+      - HPS_IOB_6 to SDMMC:DATA2
+      - HPS_IOB_7 to SDMMC:DATA3
+      - HPS_IOB_8 to SDMMC:CMD
+      - HPS_IOB_9 to MDIO2:MDIO
+      - HPS_IOB_10 to MDIO2:MDC
+      - HPS_IOB_11 to GPIO1:IO10
+      - HPS_IOB_12 to GPIO1:IO11
+      - HPS_IOB_13 to EMAC2:TX_CLK
+      - HPS_IOB_14 to EMAC2:TX_CTL
+      - HPS_IOB_15 to EMAC2:RX_CLK
+      - HPS_IOB_16 to EMAC2:RX_CTL
+      - HPS_IOB_17 to EMAC2:TXD0
+      - HPS_IOB_18 to EMAC2:TXD1
+      - HPS_IOB_19 to EMAC2:RXD0
+      - HPS_IOB_20 to EMAC2:RXD1
+      - HPS_IOB_21 to EMAC2:TXD2
+      - HPS_IOB_22 to EMAC2:TXD3
+      - HPS_IOB_23 to EMAC2:RXD2
+      - HPS_IOB_24 to EMAC2:RXD3
+
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/ghrd/hps_pin_mux.png" width="700" />  
+
+- Select the **HPS Clocks, Resets, Power** tab, 
+   - Wait until 23.4 to add EMIF here
+
 - Select the **Peripheral Pins** tab and set the peripheral pins as follows:  
      | Controller | Pin | Setting | Mode | Setting |
      |:---|:---|:---|:---|:--|  
