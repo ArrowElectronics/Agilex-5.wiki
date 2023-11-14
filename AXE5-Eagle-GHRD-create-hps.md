@@ -1,15 +1,17 @@
 ## Create the Processor System using _Platform Designer_
 
-- Open _[Platform Designer](https://www.youtube.com/watch?v=6srZw3kGXA8&list=PL0pU5hg9yniZ2ka-XBXROXNR0pAEAEFCB&index=12)_ from [_Quartus Prime_](https://www.intel.com/content/www/us/en/programmable/documentation/yoq1529444104707.html) via one of the two methods below:   
+- Open _Platform Designer_ from _Quartus Prime_ via one of the two methods below:   
   
 
    - `Tools -> Platform Designer` menu, or 
-   - Click on its icon <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/qsys_symbol.png" width="30" valign="middle"/> 
-in the tool bar.&nbsp;&nbsp;A blank project is created with a default name of **unsaved.qsys**. 
-- Do a `File -> Save As …` to give it the name **system_bd.qsys**. This saves the file in the project folder .../partial_source/.
-- When _Saving_ is done, click __Close__.
+   - Click on its icon <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/ghrd/qsys_symbol.png" width="25" /> 
+in the tool bar.&nbsp;&nbsp;An __Open System__ window opens where you specify the name of the Platform Designer System. 
+   - Click this icon <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/ghrd/create_new.png" width="50"/> on the __Platform Designer system__ selection and name it __ghrd_hps_system__ and click __Create__. Click __Create__ again in the __Open System__ Window.
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/ghrd/open_system.png" width="800" hspace="70" />
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/system_bd_VM.png" width="800" /> 
+- After the __Create New System Completed__ window is done successfully, click __Close__.
+
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/ghrd/system_bd.png" width="800" hspace="40" /> 
 
 ### Add peripheral modules from the IP Catalog
 
