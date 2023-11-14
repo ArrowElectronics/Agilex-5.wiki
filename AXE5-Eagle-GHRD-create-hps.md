@@ -101,8 +101,20 @@ This action opens the **HPS** configuration window.
       - HPS_IOB_22 to EMAC2:TXD3
       - HPS_IOB_23 to EMAC2:RXD2
       - HPS_IOB_24 to EMAC2:RXD3
+      - Click __Apply Selections__.
 
-<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/ghrd/hps_pin_mux.png" width="700" />  
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/ghrd/hps_pin_mux.png" width="750" hspace="60" />  
+
+   - In the **Advanced FPGA Placement** sub-tab. make the following selections:
+      - EMAC 0 to Yes
+      - I2C 1 to Yes
+      - SPIM 0 to Yes
+      - EMAC 0 Interface to GMII, EMAC 0 PHY to MDIO
+      - EMAC 1 Interface to MII, EMAC 1 PHY to None
+      - Click **Apply Selections**
+
+
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/ghrd/fpga_pin_mux.png" width="750" hspace="60" />  
 
 - Select the **HPS Clocks, Resets, Power** tab, 
    - Wait until 23.4 to add EMIF here
