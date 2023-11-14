@@ -117,7 +117,21 @@ This action opens the **HPS** configuration window.
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/ghrd/fpga_pin_mux.png" width="750" hspace="60" />  
 
 - Select the **HPS Clocks, Resets, Power** tab, 
-   - Wait until 23.4 to add EMIF here
+   - In the **Input Clocks** sub-tab, keep all defaults.
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/ghrd/hps_input_clocks.png" width="750" hspace="60" />  
+   - In the **PLL Clocks** sub-tab,
+      - In the **Peripheral Clocks** section, 
+        - set EMAC 0 Clock Frequency Select to 250 Mhz
+        - set EMAC 2 Clock Frequency Select to 250 Mhz
+      - In the **HPS-to-FPGA User Clocks** section,
+        - check the boxes to enable User 0 and User 1 clocks
+        - set the H2F User0 Clock Source Selects to **MainC1** with a frequency of 250.0 MHz
+        - set the H2F User1 Clock Source Selects to **MainC1** with a frequency of 100.0 MHz
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/ghrd/hps_pll.png" width="750" hspace="60" />  
+
+   - In the **Power & Reset** sub-tab,
+      - check all boxes except **Enable Watchdog Reset**
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/ghrd/hps_power_reset.png" width="750" hspace="60" />  
 
 - Select the **Peripheral Pins** tab and set the peripheral pins as follows:  
      | Controller | Pin | Setting | Mode | Setting |
