@@ -4,13 +4,13 @@
 
     __Note:__ The very first time you open Quartus Pro 23.4, you may get a pop-up which asks about a license.
 
-- Use the **New Project Wizard** to create a new project.
+- Use the **New Project Wizard** button to create a new project.
 
-        File --> New Project Wizard 
+        File --> New --> New Quartus Prime Project
 
 - Set the project’s working directory to the folder where you deposited the source files in the previous step, i.e. __C:/Projects/AXE5_EAGLE_GHRD__ . Set the project name to be **axe5_eagle_top**, and click **Next**.
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/project_name.png" width="700" />  
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/ghrd_images/project_name.png" width="700" />  
   
 - On the next screen select **Empty project** and click **Next**.  
 
