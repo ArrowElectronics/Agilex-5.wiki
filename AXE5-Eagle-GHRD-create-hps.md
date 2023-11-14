@@ -17,22 +17,32 @@ in the tool bar.&nbsp;&nbsp;An __Open System__ window opens where you specify th
 
 #### Add the HPS IP (Hard Processor System IP)
 
-Either type `HPS` in the _IP Catalog_ search bar or, expand the `Processors and Peripherals -> Hard Processor Systems` and double-click **Arria V/Cyclone V Hard Processor System** to add it to the system. 
+Expand the `Processors and Peripherals -> Hard Processor Systems` and double-click **Hard Processor System Intel Agilex 5 FPGA IP** to add it to the system. 
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/add_hps_VM.png" width="800" />  
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/ghrd/add_hps.png" width="800" hspace="30" />  
 <br><br>  
 
 This action opens the **HPS** configuration window.
 
 - In the **FPGA Interfaces** tab, 
-   - un-check all boxes.  
-   - Leave the **AXI Bridges** set to their defaults.
-   - In the **FPGA-to-HPS SDRAM Interface** section:
-     - Change **f2h_sdram0** type to be **Avalon-MM Bidirectional** and keep it 64-bit. 
-     - Use the `+` to add 2 more interfaces: **f2h_sdram1** and **f2h_sdram2** as type **AXI-3** 64-bit.
-- In the Interrupts section, check the box to **Enable FPGA-to-HPS interrupts**.
+   - un-check all boxes in the __General__ section.  
+   - In the **FPGA to HPS Subordinate** section, change settings to:
+     - **Interface Specification** to AXI-4
+     - **Enable/Data Width** to 256-bit
+     - **Interface Address Width** to 31-bit 2GB
+   - In the **FPGA to SDRAM Subordinate** section, change settings to:
+     - **Enable/Data Width** to to 64-bit
+     - **Interface Address Width** to 32-bit 4GB
+   - In the **HPS to FPGA Manager** section, change settings to:
+     - **Enable/Data Width** to to 32-bit
+     - **Interface Address Width** to 32-bit 4GB
+   - In the **Lightweight HPS to FPGA Manager** section, change settings to:
+     - **Enable/Data Width** to to 32-bit
+     - **Interface Address Width** to 29-bit 512MB
+   - In the **DMA Peripheral Request** section, leave all setting at the default **No**.
+   - In the Interrupts section, check the box to **Enable FPGA-to-HPS interrupts**.
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/fpga_interfaces_VM.png" width="800" />  
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/ghrd/hps_fpga_interface.png" width="700" />  
 <br><br>  
 
 - Select the **Peripheral Pins** tab and set the peripheral pins as follows:  
