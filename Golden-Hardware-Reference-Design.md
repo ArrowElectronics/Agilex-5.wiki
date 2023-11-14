@@ -72,4 +72,4 @@ The build will produce the following items:
 
 ***
 <br>  
- 
+ **[ Return - GSRD](https://github.com/ArrowElectronics/Agilex-5/wiki/Golden-System-Reference-Design-(GSRD))**
