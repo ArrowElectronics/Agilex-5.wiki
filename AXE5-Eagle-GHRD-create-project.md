@@ -6,33 +6,26 @@
 
 - Use the **New Project Wizard** button to create a new project.
 
-        File --> New --> New Quartus Prime Project
 
-- Set the project’s working directory to the folder where you deposited the source files in the previous step, i.e. __C:/Projects/AXE5_EAGLE_GHRD__ . Set the project name to be **axe5_eagle_top**, and click **Next**.
 
-<img src="https://github.com/ArrowElectronics/Agilex-5/blob/ghrd_images/project_name.png" width="700" />  
+- Set the project’s working directory to the folder where you deposited the source files in the previous step, i.e. __C:/Projects/AXE5_EAGLE_GHRD__ . Set the project name to be **axe5_eagle_top**, select "empty Project", and click **Next**.
+
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/ghrd/project_name.png" width="700" hspace="30" />  
   
-- On the next screen select **Empty project** and click **Next**.  
+- On the next screen, select a device. Select Agilex 5 (E-series) for __Family__. Select the __A5ED065BB32AE4SR0 devices then click **Next**
+
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/ghrd/device_selection.png" width="700" hspace="30" />  
 
 - On the **Add Files** screen, navigate to the C:/Projects/AXE5_EAGLE_GHRD/sources folder in the repository and select the `.v` and `.sdc` files. Click __Open__.  
 
   ___Note:___ _Only the `.v` file may be visible.  In the File Name category, select __All Files__ to see all files._  
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/add_files2.png" width="700" />  
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/ghrd/add_files.png" width="700" hspace="30" />  
 <br>    
 
-- click **Next** to add files.  
+- click **Finish**.  
   
-
-- On the next screen, select a device. Use the filtering boxes or scroll through the list of available Agilex&reg; 5 (E-series) devices to arrive at the **A5ED065BB32AE4SR0** and select it. Then click **Next**, then **Finish**.
-
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/device_selection3.png" width="700" />  
-<br><br>  
-  
-   - Click __OK__.
 <br>  
-<br>  
-
 
 ***
 
