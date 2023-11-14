@@ -137,6 +137,8 @@ This action opens the **HPS** configuration window.
 <br>  
 <br>  
 
+- Click **Finish**.
+
 ***
 <br>  
 <br>  
