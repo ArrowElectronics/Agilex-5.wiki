@@ -139,6 +139,9 @@ This action opens the **HPS** configuration window.
 
 - Click **Finish**.
 
+- Rename the HPS module as **agilex_5_soc**.
+   - Right-click the HPS instance name and select **Rename**.
+   - Edit the name.
 
 ***
 <br>  
