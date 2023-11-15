@@ -2,8 +2,34 @@
 
 This design uses the Analog Devices&reg; AXI_HDMI_TX IP core to implement the HDMI interface to the display monitor.
 
-
 The [HDMI](https://en.wikipedia.org/wiki/HDMI) interface requires multiple IP cores from the IP Catalog
+
+- Open _Platform Designer_ from _Quartus Prime_ via one of the two methods below:   
+  
+   - `Tools -> Platform Designer` menu, or 
+   - Click on its icon <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/ghrd/qsys_symbol.png" width="25" /> 
+in the tool bar.&nbsp;&nbsp;An __Open System__ window opens where you specify the name of the Platform Designer System. 
+   - Click this icon <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/ghrd/create_new.png" width="50"/> on the __Platform Designer system__ selection and name it __video_sys__ and click __Create__. Click __Create__ again in the __Open System__ Window.
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/ghrd/open_video.png" width="700" hspace="70" />
+
+- After the __Create New System Completed__ window is done successfully, click __Close__.
+
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/ghrd/video_bd.png" width="700" hspace="40" /> 
+
+### Add Video peripheral modules from the IP Catalog
+
+###  Add Avalon Memory Mapped Pipeline Bridge IP
+- type `avalon memory` in the _IP Catalog_ search bar and find the **Avalon Memory Mapped Pipeline Bridge Intel FPGA IP**,
+- Double click it to add it to the System Contents. 
+- In the wizard, make the following settings:
+   - In the **Address** section, set the **Address Width** to 24,
+   - Leave all other setting to their defaults.
+   - Click **Finish**.
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/ghrd/add_mem_bridge.png" width="700" hspace="40" /> 
+
+   - Right-click the **mm_bridge_0** and select **Rename**. Change name to **mm_video_bridge**.
+   - Double-click in the ___Export___ the column export the **s0** as **mm_video_bridge_s0**.
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/ghrd/add_mem_bridge_bd.png" width="700" hspace="40" /> 
 
 
 ###  Add HDMI PLL IP
