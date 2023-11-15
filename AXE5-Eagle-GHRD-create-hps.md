@@ -144,6 +144,6 @@ This action opens the **HPS** configuration window.
 <br>  
 <br>  
 
-**[Next - Adding Display IP](https://github.com/ArrowElectronics/data-storm-daq/wiki/Datastorm-DAQ-GHRD-add-display)**  
-**[Back to Create the Project Framework](https://github.com/ArrowElectronics/data-storm-daq/wiki/Datastorm-DAQ-GHRD-create-project)**  
-**[Back to GHRD Top](https://github.com/ArrowElectronics/data-storm-daq/wiki/Golden-Hardware-Reference-Design)** 
+**[Next - Adding Display IP](https://github.com/ArrowElectronics/Agilex-5/wiki/AXE5-Eagle-GHRD-add-display)**  
+**[Back to Create the Project Framework](https://github.com/ArrowElectronics/Agilex-5/wiki/AXE5-Eagle-GHRD-create-project)**  
+**[Back to GHRD Top](https://github.com/ArrowElectronics/Agilex-5/wiki/Golden-Hardware-Reference-Design)** 
