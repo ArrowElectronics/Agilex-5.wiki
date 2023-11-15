@@ -25,6 +25,9 @@ in the tool bar.&nbsp;&nbsp;An __Open System__ window opens where you specify th
 
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/ghrd/peripherals_bd.png" width="600" hspace="40" /> 
 
+## Add Avalon Memory Mapped Pipeline Bridge IP
+
+
 ## Add the System ID Peripheral IP
 - Find the **System ID Peripheral Intel FPGA IP** in the IP Catalog. 
 - Double-click it to add it to the **System Contents**. 
