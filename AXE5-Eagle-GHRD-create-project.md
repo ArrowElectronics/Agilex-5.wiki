@@ -28,5 +28,5 @@
 
 ***
 
-**[Next - Add Display subsystem](https://github.com/ArrowElectronics/Agilex-5/wiki/AXE5-Eagle-GHRD-add-display)**  
+**[Next - Adding Display system](https://github.com/ArrowElectronics/Agilex-5/wiki/AXE5-Eagle-GHRD-add-display)**  
 **[Back to AXE5-Eagle GHRD Top Level Files](https://github.com/ArrowElectronics/Agilex-5/wiki/Golden-Hardware-Reference-Design)**  
