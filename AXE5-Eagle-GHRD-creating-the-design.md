@@ -11,30 +11,20 @@ Files needed:
 | File | Description |
 | --- | --- |
 |axe5_eagle_top.v | top-level Verilog file |
-|agx5e065_pin_assignment.tcl| Pin Assignment |
-|ip_generate.tcl | IP generation script |
+|agx5e065_pin_assignmenr.tcl| Pin Assignment |
+|not_ready_yet.sdc | Timing Constraints |
   
 ## Acquiring Source Files
 
-Create a folder on your Windows PC, where the hdl repository can be cloned from github.
+On a Windows PC, create a folder where the hdl repository can be cloned from github.
 
-* Open a shell in the VM player (Ctrl+Alt+T)
+- In a browser, go to https://github.com/ArrowElectronics/hdl
+- Select the R23.2.1 branch
+- Click on the green ***<> Code*** button and select **Download ZIP**
 
-        $ cd ~
+- unzip the **hdl-23.2.1.zip** file in the folder you created previously.
 
-        $ mkdir datastorm_daq  && cd datastorm_daq
-  
-- clone the HDL repository 
-
-        $ git clone https://github.com/ArrowElectronics/hdl.git 
-
-  
-- then do the following to update the files in the working tree...  
-
-        $ cd hdl  
-        $ git checkout R20.1_TE_DSD_1.0
-
-- The 4 files listed in the table above are in __~/datastorm_daq/hdl/projects/arrow_ghrd/tei0022/partial_source__
+- The 4 files listed in the table above are in __<folder>/hdl-23.2.1/exe5_eagle/projects/axe5_ghrd/sources/__
 
 
 <br>  
