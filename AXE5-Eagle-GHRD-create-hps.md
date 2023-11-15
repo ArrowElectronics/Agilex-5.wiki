@@ -13,7 +13,7 @@ in the tool bar.&nbsp;&nbsp;An __Open System__ window opens where you specify th
 
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/ghrd/system_bd.png" width="800" hspace="40" /> 
 
-### Add peripheral modules from the IP Catalog
+### Add HPS and peripheral modules from the IP Catalog
 
 #### Add the HPS IP (Hard Processor System IP)
 
@@ -138,6 +138,7 @@ This action opens the **HPS** configuration window.
 <br>  
 
 - Click **Finish**.
+
 
 ***
 <br>  
