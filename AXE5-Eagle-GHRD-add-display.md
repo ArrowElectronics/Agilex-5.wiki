@@ -103,6 +103,5 @@ Save the video_sys.qsys using __File --> Save__, __Close__, the exit Platform De
 
 
 **[ Next - Adding Other Peripherals](https://github.com/ArrowElectronics/Agilex-5/wiki/AXE5-Eagle-GHRD-adding-other-peripherals)**    
-**[ Back to Create Video System](https://github.com/ArrowElectronics/data-storm-daq/wiki/Datastorm-DAQ-GHRD-create-hps)**  
 **[ Back to GHRD top](https://github.com/ArrowElectronics/data-storm-daq/wiki/Golden-Hardware-Reference-Design)**  
 
