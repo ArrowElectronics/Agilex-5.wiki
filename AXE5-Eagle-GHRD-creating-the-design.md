@@ -24,7 +24,7 @@ On a Windows PC, create a folder where the hdl repository can be cloned from git
 
 - unzip the **hdl-23.2.1.zip** file in the folder you created previously.
 
-- The 4 files listed in the table above are in __<folder>/hdl-23.2.1/exe5_eagle/projects/axe5_ghrd/sources/__
+- The 4 files listed in the table above are in __\<folder\>/hdl-23.2.1/exe5_eagle/projects/axe5_ghrd/sources/__
 
 
 <br>  
