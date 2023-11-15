@@ -97,6 +97,9 @@ in the tool bar.&nbsp;&nbsp;An __Open System__ window opens where you specify th
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/ghrd/hdmi_tx_bd.png" width="600" hspace="40"/>  
 
 Save the video_sys.qsys using __File --> Save__, __Close__, the exit Platform Designer.
+
+When asked to __Generate Now?__, click __No__.
+
 <br>  
 
 ***   
