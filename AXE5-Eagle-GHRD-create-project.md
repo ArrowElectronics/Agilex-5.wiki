@@ -8,7 +8,7 @@
 
 
 
-- Set the project’s working directory to the folder where you deposited the source files in the previous step, i.e. __C:/Projects/AXE5_EAGLE_GHRD__ . Set the project name to be **axe5_eagle_top**, select "empty Project", and click **Next**.
+- Set the project’s working directory to the folder where you extracted the source files in the previous step, i.e. __C:/hdl-23.2.1/axe5_eagle/projects/axe5_ghrd__ . Set the project name to be **axe5_eagle_top**, select "empty Project", and click **Next**.
 
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/ghrd/project_name.png" width="700" hspace="30" />  
   
