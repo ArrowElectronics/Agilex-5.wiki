@@ -25,12 +25,8 @@
 
 - click **Finish**.  
   
-<br>  
 
 ***
-
-<br>  
-<br>  
 
 **[Next - Create Processor System](https://github.com/ArrowElectronics/Agilex-5/wiki/AXE5-Eagle-GHRD-create-hps)**  
 **[Back to AXE5-Eagle GHRD Top Level Files](https://github.com/ArrowElectronics/Agilex-5/wiki/Golden-Hardware-Reference-Design)**  
