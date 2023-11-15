@@ -31,13 +31,13 @@ in the tool bar.&nbsp;&nbsp;An __Open System__ window opens where you specify th
 - In the wizard, change the **32 bit System ID** parameter to `0xa5e065be`
 - Click **Finish**.
 
-<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/ghrd/sys_id.png" width="500" hspace="30" /> 
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/ghrd/sys_id.png" width="600" hspace="30" /> 
 
 - Right-click **sysid_qsys_0** and select __Rename__ to __sys_id__.
 - Connect its __clk__ port to __clock_in/out_clk__ port,
 - Connect its __reset__ port to __reset_in/out_reset__ port
 
-<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/ghrd/sys_id_bd.png" width="500" hspace="30" /> 
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/ghrd/sys_id_bd.png" width="600" hspace="30" /> 
 
 ## Add jtag_uart IP
 - Find the **JTAG UART Intel FPGA IP** in the [IP Catalog](https://www.intel.com/content/www/us/en/programmable/quartushelp/18.1/index.htm#hdl/mega/mega_view_megawiz.htm). 
