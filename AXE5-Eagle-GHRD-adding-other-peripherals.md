@@ -1,33 +1,43 @@
 Other peripherals which the user may find useful are added and the finishing touches are done to the Platform Designer build.
 
+[Add Avalon Memory Mapped Pipeline Bridge](#add-the-avalon-memory-mapped-pipeline-bridge-ip)
 [Add System ID Peripheral](#add-the-System-id-peripheral-ip)\
 [Add JTAG UART](#add-jtag_uart-ip)\
-[Add DIP Switch IP](#add-dip-switch-ip)\
-[Add LED IP](#add-led-ip)\
 [Add Push Button IP](#add-push-button-ip)\
+[Add DIP Switch IP](#add-dip-switch-ip)\
+[Add Push Button IP](#add-push-button-ip)\
+[Add RGB LED0 IP](#add-grb-led0-ip)\
+[Add RGB LED1 IP](#add-grb-led1-ip)\
+[Add RGB LED2 IP](#add-grb-led2-ip)\
+[Add RGB LED3 IP](#add-grb-led3-ip)\
 [Assign Base Addresses and Interrupt Numbers](#assign-base-addresses-and-interrupt-numbers)
+
+
+- Open _Platform Designer_ from _Quartus Prime_ via one of the two methods below:   
+  
+   - `Tools -> Platform Designer` menu, or 
+   - Click on its icon <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/ghrd/qsys_symbol.png" width="25" /> 
+in the tool bar.&nbsp;&nbsp;An __Open System__ window opens where you specify the name of the Platform Designer System. 
+   - Click this icon <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/ghrd/create_new.png" width="50"/> on the __Platform Designer system__ selection and name it __peripheral_sys__ and click __Create__. Click __Create__ again in the __Open System__ Window.
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/ghrd/open_peripherals.png" width="700" hspace="70" />
+
+- After the __Create New System Completed__ window is done successfully, click __Close__.
+
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/ghrd/peripherals_bd.png" width="600" hspace="40" /> 
 
 ## Add the System ID Peripheral IP
 - Find the **System ID Peripheral Intel FPGA IP** in the IP Catalog. 
 - Double-click it to add it to the **System Contents**. 
-- In the wizard, change the **32 bit System ID** parameter to `0xa5065bbe`
-- At the bottom of the window, change the **IP folder** to **ip\peripheral_sys**.
-- At the bottom of the window, change the **HDL entity name** to **qsys_id**.
+- In the wizard, change the **32 bit System ID** parameter to `0xa5e065be`
 - Click **Finish**.
-- Right-click **sys_id** and select **Push Down...**.
-   - In the **Push Down...** pop-up window, double-click **New subsystem**.
-   - Rename **sysA.qsys** to peripheral_sys.qsys**.
-   - Rename the **instance** to **sys_id**.
-   - Click **OK**.
-<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/ghrd/push_down.png" width="300" hspace="50" /> 
 
-- Right-click the **peripheral_sys** and select **Drill into subsystem**.
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/ghrd/sys_id.png" width="500" hspace="30" /> 
 
-Now that we are in the peripheral subsystem, we can add the other peripherals. The sys_id module should be visible.
-- double-click each of the 3 ports in the **Export** column and delete the labels.
+- Right-click **sysid_qsys_0** and select __Rename__ to __sys_id__.
+- Connect its __clk__ port to __clock_in/out_clk__ port,
+- Connect its __reset__ port to __reset_in/out_reset__ port
 
-<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/ghrd/sys_id.png" width="700" hspace="30" /> 
-
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/ghrd/sys_id_bd.png" width="500" hspace="30" /> 
 
 ## Add jtag_uart IP
 - Find the **JTAG UART Intel FPGA IP** in the [IP Catalog](https://www.intel.com/content/www/us/en/programmable/quartushelp/18.1/index.htm#hdl/mega/mega_view_megawiz.htm). 
