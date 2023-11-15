@@ -8,19 +8,26 @@ Other peripherals which the user may find useful are added and the finishing tou
 [Assign Base Addresses and Interrupt Numbers](#assign-base-addresses-and-interrupt-numbers)
 
 ## Add the System ID Peripheral IP
-- Find the **System ID Peripheral** in the [IP Catalog](https://www.intel.com/content/www/us/en/programmable/quartushelp/18.1/index.htm#hdl/mega/mega_view_megawiz.htm). 
+- Find the **System ID Peripheral Intel FPGA IP** in the IP Catalog. 
 - Double-click it to add it to the **System Contents**. 
-- In the wizard, change the **32 bit System ID** parameter to `0xacd51302`
+- In the wizard, change the **32 bit System ID** parameter to `0xa5065bbe`
+- At the bottom of the window, change the **IP folder** to **ip\peripheral_sys**.
+- At the bottom of the window, change the **HDL entity name** to **qsys_id**.
 - Click **Finish**.
+- Right-click **sys_id** and select **Push Down...**.
+   - In the **Push Down...** pop-up window, double-click **New subsystem**.
+   - Rename **sysA.qsys** to peripheral_sys.qsys**.
+   - Rename the **instance** to **sys_id**.
+   - Click **OK**.
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/ghrd/push_down.png" width="300" hspace="50" /> 
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/system_id_VM.png" width="600" /> 
+- Right-click the **peripheral_sys** and select **Drill into subsystem**.
 
-- Rename it **sys_id**.
-- Connect its **clk** port to **sys_hps/h2f_user1_clock** spine.
-- Connect its **reset** port to the **sys_clk/clk_reset** spine.
-- Connect its **control_slave** bus to the **sys_hps/h2f_lw_axi_master** bus.
+Now that we are in the peripheral subsystem, we can add the other peripherals. The sys_id module should be visible.
+- double-click each of the 3 ports in the **Export** column and delete the labels.
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/system_id_connections_VM.png" width="700" /> 
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/ghrd/sys_id.png" width="700" hspace="30" /> 
+
 
 ## Add jtag_uart IP
 - Find the **JTAG UART Intel FPGA IP** in the [IP Catalog](https://www.intel.com/content/www/us/en/programmable/quartushelp/18.1/index.htm#hdl/mega/mega_view_megawiz.htm). 
