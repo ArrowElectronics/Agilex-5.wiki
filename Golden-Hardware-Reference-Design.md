@@ -11,9 +11,9 @@ The user can either __Create the Design__ from scratch or __Use the Completed De
 1. [Create the Design](https://github.com/ArrowElectronics/Agilex-5/wiki/AXE5-Eagle-GHRD-creating-the-design)
     1. [Acquiring top-level files](https://github.com/ArrowElectronics/Agilex-5/wiki/AXE5-Eagle-GHRD-top-level-files)  
     1. [Creating project framework](https://github.com/ArrowElectronics/Agilex-5/wiki/AXE5-Eagle-GHRD-create-project)
-    1. [Creating Processor System](https://github.com/ArrowElectronics/Agilex-5/wiki/AXE5-Eagle-GHRD-create-hps)
     1. [Adding display IP](https://github.com/ArrowElectronics/Agilex-5/wiki/AXE5-Eagle-GHRD-add-display)
     1. [Adding other Peripherals](https://github.com/ArrowElectronics/Agilex-5/wiki/AXE5-Eagle-GHRD-adding-other-peripherals)
+    1. [Creating Processor System](https://github.com/ArrowElectronics/Agilex-5/wiki/AXE5-Eagle-GHRD-create-hps)
     1. [Creating top-level design](https://github.com/ArrowElectronics/Agilex-5/wiki/AXE5-Eagle-GHRD-create-top-level)
 1. [Use the Completed Design](use-the-completed-design)
   
