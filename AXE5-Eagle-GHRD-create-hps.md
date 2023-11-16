@@ -14,7 +14,11 @@ in the tool bar.&nbsp;&nbsp;An __Open System__ window opens where you specify th
 
 - Remove the __clock_in_ IP from the __System View__, and answer __Yes__.
 
+<br>
+
 ### Add HPS and peripheral modules from the IP Catalog
+
+<br>
 
 #### Add the HPS IP (Hard Processor System IP)
 
@@ -44,6 +48,7 @@ This action opens the **HPS** configuration window.
    - In the Interrupts section, check the box to **Enable FPGA-to-HPS interrupts**.
 
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/ghrd/hps_fpga_interface.png" width="600" hspace="30" />  
+
 <br>
 
 - Select the **SDRAM** tab, 
@@ -159,6 +164,8 @@ This action opens the **HPS** configuration window.
 
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/ghrd/add_hps_bd.png" width="600" hspace="60" />  
 
+<br>
+
 #### Add the on-chip SRAM
 
 - Type `onchip` in the _IP Catalog_ search bar and find the __On-Chip Memory II (RAM or ROM) Intel FPGA IP**,
@@ -181,14 +188,69 @@ This action opens the **HPS** configuration window.
 
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/ghrd/onchip_sram_bd.png" width="600" hspace="30" />  
 
+<br>
 
+#### Add the Peripheral and Video subsystems
 
+- In the _IP Catalog_, expand the __system__ category,
 
-   
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/ghrd/add_system_periph_video.png" width="400" hspace="30" />  
 
+- Double-click the __peripheral_sys__ and click __Finish__ to add it to the System Contents. Rename it __peripheral_sys__.
+- Double-click the __video_sys__ and click __Finish__ to add it to the System Contents. Rename it __video_sys__.
 
+<br>
 
+- Connect the __h2f_user1_clk__ to the __peripheral_sys/clk__ and the __video_sys/clk__,
+- Connect the __reset_in/out_reset__ port to the __peripheral_sys/reset__ and __video_sys_reset__ ports.
+- Connect the __peripheral_sys'__ __dipsw_irq__, __jtag_uart_irq__, and __button_irq__ ports to the __agilex_5_soc/fpga2hps_interrupt__ port.
+- Connect the __video_sys/hdmi_dmac__ port to the __agilex_5_soc/fpga2hps_interrupt__ port.
+- Connect the __video_sys/mm_video_bridge_s0__ port to the __agilex_5_soc/lwhps2fpga__ port.
+- Connect the __video_sys/hdmi_dmac_master__ port to the __agilex_5_soc/f2sdram__ port.
 
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/ghrd/add_system_periph_video_bd.png" width="500" hspace="30" />  
+
+<br>
+
+#### Add a JTAG Master for the FPGA
+
+- Type `jtag` in the _IP Catalog_ search bar and find the __JTAG to Avalon Master Bridge Intel FPGA IP__ IP,
+- Double-click it and click __Finish__ to add it to the System Contents. 
+- Rename it __fpga_only_master__,
+- Connect its __clk__ port to the __agilex_5_soc/h2f_user1_clk__ spine,
+- Connect its __reset__ port to the __reset_in/out_reset__ spine,
+- Connect its __master__ port to the __onchip_sram/axi_s1__ and __peripheral_sys/mm_peripheral_bridge_s0__ ports,
+- Connect its __master_reset__ port to its __clk_reset__ port
+
+<br>
+
+#### Add a JTAG Master for the SDRAM
+- Type `jtag` in the _IP Catalog_ search bar and find the __JTAG to Avalon Master Bridge Intel FPGA IP__ IP,
+- Double-click it and click __Finish__ to add it to the System Contents. 
+- Rename it __f2sdram_only_master__,
+- Connect its __clk__ port to the __agilex_5_soc/h2f_user1_clk__ spine,
+- Connect its __reset__ port to the __reset_in/out_reset__ spine,
+- Connect its __master__ port to the __agilex_5_soc/f2sdram__ port
+
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/ghrd/add_jtag_masters_bd.png" width="500" hspace="30" />  
+
+<br>
+
+### Assign Addresses
+
+The CPU address map need to me assigned to the various peripherals.
+
+- Click on the menu __System --> Assign Base Addresses__
+- Right-click on the __video_sys__ and _Drill into Subsystem__
+   - Perform System --> Assign Base Addresses
+   - Return to ghrd_hps_system
+- Right-click on the __peripheral_sys__ and _Drill into Subsystem__
+   - Perform System --> Assign Base Addresses
+   - Return to ghrd_hps_system
+
+- With no errors in the __System Messages__ window, click the __Generate HDL__ button in the lower right corner of Platform Designer,
+   - Click __Generate__.
+   - Click __Yes__ at the Save Changes pop-up
 
 
 ***
