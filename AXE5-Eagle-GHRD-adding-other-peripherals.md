@@ -151,9 +151,9 @@ Interrupt and their numbers, for each IP block, will be assigned at the higher l
 ***  
 
 
-**[ Next - Creating Top-Level Design](https://github.com/ArrowElectronics/data-storm-daq/wiki/Datastorm-DAQ-GHRD-create-top-level)**  
-**[Back to Adding Display IP](https://github.com/ArrowElectronics/data-storm-daq/wiki/Datastorm-DAQ-GHRD-add-display)**  
-**[Back to GHRD Top](https://github.com/ArrowElectronics/data-storm-daq/wiki/Golden-Hardware-Reference-Design)** 
+**[ Next - Creating Processor System](https://github.com/ArrowElectronics/Agilex-5/wiki/AXE5-Eagle-GHRD-create-hps)**  
+**[Back to Adding Display IP](https://github.com/ArrowElectronics/Agilex-5/wiki/AXE5-Eagle-GHRD-add-display)**  
+**[Back to GHRD Top](https://github.com/ArrowElectronics/Agilex-5/wiki/Golden-Hardware-Reference-Design)** 
 
 
 
