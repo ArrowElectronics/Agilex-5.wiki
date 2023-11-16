@@ -5,7 +5,6 @@ Other peripherals which the user may find useful are added and the finishing tou
 [Add JTAG UART](#add-jtag_uart-ip)\
 [Add Push Button IP](#add-push-button-ip)\
 [Add DIP Switch IP](#add-dip-switch-ip)\
-[Add Push Button IP](#add-push-button-ip)\
 [Add RGB LED0 IP](#add-grb-led0-ip)\
 [Add RGB LED1 IP](#add-grb-led1-ip)\
 [Add RGB LED2 IP](#add-grb-led2-ip)\
@@ -26,7 +25,19 @@ in the tool bar.&nbsp;&nbsp;An __Open System__ window opens where you specify th
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/ghrd/peripherals_bd.png" width="600" hspace="40" /> 
 
 ## Add Avalon Memory Mapped Pipeline Bridge IP
+- Find the IP in the IP Catalog by typing **pipeline bridge" in the search field.
+- Double-click it to add it to the **System Contents**. 
+- In the wizard, change the **Address width** parameter to 24.
+- Click **Finish**.
 
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/ghrd/add_mem_bridge.png" width="600" hspace="30" /> 
+
+- Right-click **mm_bridge_0** and select __Rename__ to __mm_bridge__
+- Connect its **clk** port to **clock_in/out_clk** spine. 
+- Connect its **reset** port to the **reset_in/out_reset** spine. 
+- Export its **s0** bus as **mm_peripheral_bridge_s0**
+
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/ghrd/add_periph_mem_bridge_bd.png" width="600" hspace="30" /> 
 
 ## Add the System ID Peripheral IP
 - Find the **System ID Peripheral Intel FPGA IP** in the IP Catalog. 
