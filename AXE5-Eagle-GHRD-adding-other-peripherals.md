@@ -1,6 +1,6 @@
 Other peripherals which the user may find useful are added and the finishing touches are done to the Platform Designer build.
 
-[Add Avalon Memory Mapped Pipeline Bridge](#add-the-avalon-memory-mapped-pipeline-bridge-ip)
+[Add Avalon Memory Mapped Pipeline Bridge](#add-the-avalon-memory-mapped-pipeline-bridge-ip)\
 [Add System ID Peripheral](#add-the-System-id-peripheral-ip)\
 [Add JTAG UART](#add-jtag_uart-ip)\
 [Add Push Button IP](#add-push-button-ip)\
