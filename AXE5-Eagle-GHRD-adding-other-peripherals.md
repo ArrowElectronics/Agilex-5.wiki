@@ -48,22 +48,26 @@ in the tool bar.&nbsp;&nbsp;An __Open System__ window opens where you specify th
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/ghrd/sys_id.png" width="600" hspace="30" /> 
 
 - Right-click **sysid_qsys_0** and select __Rename__ to __sys_id__.
-- Connect its __clk__ port to __clock_in/out_clk__ port,
-- Connect its __reset__ port to __reset_in/out_reset__ port
+- Connect its __clk__ port to __clock_in/out_clk__ spine,
+- Connect its __reset__ port to the __reset_in/out_reset__ spine. 
+- Connect its __control_slave__ port to __mm_bridge/m0__ port
 
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/ghrd/sys_id_bd.png" width="600" hspace="30" /> 
 
 ## Add jtag_uart IP
-- Find the **JTAG UART Intel FPGA IP** in the [IP Catalog](https://www.intel.com/content/www/us/en/programmable/quartushelp/18.1/index.htm#hdl/mega/mega_view_megawiz.htm). 
+- Find the **JTAG UART Intel FPGA IP** in the IP Catalog. 
 - Double-click it to add it to the **System Contents**. 
 - Click **Finish**.
-- Rename it **jtag_uart**. 
-- Connect its **clk** port to **sys_hps/h2f_user1_clock** spine. 
-- Connect its **reset** port to the **sys_clk/clk_reset** spine. 
-- Connect its **avalon_jtag_slave** bus to the **sys_hps/h2f_lw_axi_master** bus.
-- Connect its **irq** port to both **sys_hps/f2h_irq0** and **sys_hps/f2h_irq1** ports
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/jtag_uart_connections_VM.png" width="700" /> 
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/ghrd/jtag_uart.png" width="600" hspace="30" /> 
+
+- Rename it **jtag_uart**. 
+- Connect its __clk__ port to __clock_in/out_clk__ spine,
+- Connect its __reset__ port to the __reset_in/out_reset__ spine. 
+- Connect its __avalon_jtag_slave__ port to __mm_bridge/m0__ spine.
+- Export its __irq__ port as __jtag_uart_irq__.
+
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/ghrd/jtag_uart_bd.png" width="600" hspace="30" /> 
 
 
 ## Add DIP Switch IP
