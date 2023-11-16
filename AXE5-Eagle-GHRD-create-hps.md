@@ -7,11 +7,11 @@
    - Click on its icon <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/ghrd/qsys_symbol.png" width="25" /> 
 in the tool bar.&nbsp;&nbsp;An __Open System__ window opens where you specify the name of the Platform Designer System. 
    - Click this icon <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/ghrd/create_new.png" width="50"/> on the __Platform Designer system__ selection and name it __ghrd_hps_system__ and click __Create__. Click __Create__ again in the __Open System__ Window.
-<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/ghrd/open_system.png" width="800" hspace="70" />
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/ghrd/open_system.png" width="700" hspace="70" />
 
 - After the __Create New System Completed__ window is done successfully, click __Close__.
 
-<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/ghrd/system_bd.png" width="800" hspace="40" /> 
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/ghrd/system_bd.png" width="700" hspace="40" /> 
 
 ### Add HPS and peripheral modules from the IP Catalog
 
@@ -19,7 +19,7 @@ in the tool bar.&nbsp;&nbsp;An __Open System__ window opens where you specify th
 
 Expand the `Processors and Peripherals -> Hard Processor Systems` and double-click **Hard Processor System Intel Agilex 5 FPGA IP** to add it to the system. 
 
-<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/ghrd/add_hps.png" width="800" hspace="30" />  
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/ghrd/add_hps.png" width="400" hspace="30" />  
 <br><br>  
 
 This action opens the **HPS** configuration window.
