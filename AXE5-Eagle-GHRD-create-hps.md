@@ -256,6 +256,6 @@ The CPU address map need to me assigned to the various peripherals.
 ***
 
 
-**[Next - Adding Display IP](https://github.com/ArrowElectronics/Agilex-5/wiki/AXE5-Eagle-GHRD-add-display)**  
+**[Next - Create Top-Level Design](https://github.com/ArrowElectronics/Agilex-5/wiki/AXE5-Eagle-GHRD-create-top-level)**  
 **[Back to Create the Project Framework](https://github.com/ArrowElectronics/Agilex-5/wiki/AXE5-Eagle-GHRD-create-project)**  
 **[Back to GHRD Top](https://github.com/ArrowElectronics/Agilex-5/wiki/Golden-Hardware-Reference-Design)** 
