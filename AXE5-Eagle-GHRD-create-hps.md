@@ -2,7 +2,6 @@
 
 - Open _Platform Designer_ from _Quartus Prime_ via one of the two methods below:   
   
-
    - `Tools -> Platform Designer` menu, or 
    - Click on its icon <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/ghrd/qsys_symbol.png" width="25" /> 
 in the tool bar.&nbsp;&nbsp;An __Open System__ window opens where you specify the name of the Platform Designer System. 
@@ -11,7 +10,9 @@ in the tool bar.&nbsp;&nbsp;An __Open System__ window opens where you specify th
 
 - After the __Create New System Completed__ window is done successfully, click __Close__.
 
-<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/ghrd/system_bd.png" width="700" hspace="40" /> 
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/ghrd/system_bd.png" width="550" hspace="40" /> 
+
+- Remove the __clock_in_ IP from the __System View__, and answer __Yes__.
 
 ### Add HPS and peripheral modules from the IP Catalog
 
@@ -19,7 +20,7 @@ in the tool bar.&nbsp;&nbsp;An __Open System__ window opens where you specify th
 
 Expand the `Processors and Peripherals -> Hard Processor Systems` and double-click **Hard Processor System Intel Agilex 5 FPGA IP** to add it to the system. 
 
-<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/ghrd/add_hps.png" width="400" hspace="30" />  
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/ghrd/add_hps.png" width="350" hspace="30" />  
 <br><br>  
 
 This action opens the **HPS** configuration window.
@@ -27,26 +28,23 @@ This action opens the **HPS** configuration window.
 - In the **FPGA Interfaces** tab, 
    - un-check all boxes in the __General__ section.  
    - In the **FPGA to HPS Subordinate** section, change settings to:
-     - **Interface Specification** to AXI-4
-     - **Enable/Data Width** to 256-bit
-     - **Interface Address Width** to 31-bit 2GB
+     - set **Interface Specification** to AXI-4
+     - set **Enable/Data Width** to 256-bit
+     - set **Interface Address Width** to 31-bit 2GB
    - In the **FPGA to SDRAM Subordinate** section, change settings to:
-     - **Enable/Data Width** to to 64-bit
-     - **Interface Address Width** to 32-bit 4GB
+     - set **Enable/Data Width** to to 64-bit
+     - set **Interface Address Width** to 32-bit 4GB
    - In the **HPS to FPGA Manager** section, change settings to:
-     - **Enable/Data Width** to to 32-bit
-     - **Interface Address Width** to 32-bit 4GB
+     - set **Enable/Data Width** to to 32-bit
+     - set **Interface Address Width** to 32-bit 4GB
    - In the **Lightweight HPS to FPGA Manager** section, change settings to:
-     - **Enable/Data Width** to to 32-bit
-     - **Interface Address Width** to 29-bit 512MB
+     - set **Enable/Data Width** to to 32-bit
+     - set **Interface Address Width** to 29-bit 512MB
    - In the **DMA Peripheral Request** section, leave all setting at the default **No**.
    - In the Interrupts section, check the box to **Enable FPGA-to-HPS interrupts**.
 
-<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/ghrd/hps_fpga_interface.png" width="700" />  
-<br><br>  
-
-- Select the **FPGA Interfaces** tab, 
-   - Wait until 23.4 to add EMIF here
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/ghrd/hps_fpga_interface.png" width="600" hspace="30" />  
+<br>
 
 - Select the **SDRAM** tab, 
    - Wait until 23.4 to add EMIF here
@@ -105,7 +103,7 @@ This action opens the **HPS** configuration window.
 
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/ghrd/hps_pin_mux.png" width="750" hspace="60" />  
 
-   - In the **Advanced FPGA Placement** sub-tab. make the following selections:
+   - Select the **Advanced FPGA Placement** sub-tab. make the following selections:
       - EMAC 0 to Yes
       - I2C 1 to Yes
       - SPIM 0 to Yes
@@ -114,12 +112,14 @@ This action opens the **HPS** configuration window.
       - Click **Apply Selections**
 
 
-<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/ghrd/fpga_pin_mux.png" width="750" hspace="60" />  
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/ghrd/fpga_pin_mux.png" width="600" hspace="60" />  
 
 - Select the **HPS Clocks, Resets, Power** tab, 
    - In the **Input Clocks** sub-tab, keep all defaults.
-<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/ghrd/hps_input_clocks.png" width="750" hspace="60" />  
-   - In the **PLL Clocks** sub-tab,
+
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/ghrd/hps_input_clocks.png" width="600" hspace="60" /> 
+ 
+   - Select the **PLL Clocks** sub-tab,
       - In the **Peripheral Clocks** section, 
         - set EMAC 0 Clock Frequency Select to 250 Mhz
         - set EMAC 2 Clock Frequency Select to 250 Mhz
@@ -127,25 +127,71 @@ This action opens the **HPS** configuration window.
         - check the boxes to enable User 0 and User 1 clocks
         - set the H2F User0 Clock Source Selects to **MainC1** with a frequency of 250.0 MHz
         - set the H2F User1 Clock Source Selects to **MainC1** with a frequency of 100.0 MHz
-<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/ghrd/hps_pll.png" width="750" hspace="60" />  
 
-   - In the **Power & Reset** sub-tab,
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/ghrd/hps_pll.png" width="600" hspace="60" />  
+
+   - Select the **Power & Reset** sub-tab,
       - check all boxes except **Enable Watchdog Reset**
-<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/ghrd/hps_power_reset.png" width="750" hspace="60" />  
-
-
-<br>  
-<br>  
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/ghrd/hps_power_reset.png" width="600" hspace="60" />  
 
 - Click **Finish**.
-
 - Rename the HPS module as **agilex_5_soc**.
-   - Right-click the HPS instance name and select **Rename**.
-   - Edit the name.
+- Rename the exported __reset_in/in_reset__ to __sys_reset__,
+- Connect the __h2f_user1_clk__ to the __hps2fpga_axi_clock__, __lwhps2fpga_axi_clock__, __f2sdram_axi_clock__, __fpga2hps_clock__, and the __reset_in/clk__,
+- Connect the __h2f_user0_clk__ to the __emac_timestamp_clk__ and __emac_ptp_clk__,
+- Connect the __reset_in/out_reset__ port to the __agilex_5_soc's__ __hps2fpga_axi_reset__, __lwhps2fpga_axi_reset__, __f2sdram_axi_reset__, __fpga2hps_reset__ ports.
+
+<br>
+
+- Export the __agilx-5_soc/emac0_mdio__ port as ___emac0_mdio__,
+- Export the __agilx-5_soc/emac0_app_rst__ port as ___emac0_app_rst__,
+- Export the __agilx-5_soc/emac0__ port as ___emac0__,
+- Export the __agilx-5_soc/emac2_app_rst__ port as ___emac2_app_rst__,
+- Export the __agilx-5_soc/spim0__ port as ___spim0__,
+- Export the __agilx-5_soc/spim0_sclk_out__ port as ___spim0_sclk_out__,
+- Export the __agilx-5_soc/I2C1_scl_i__ port as ___i2c1_scl_i__,
+- Export the __agilx-5_soc/I2C1_scl_oe__ port as ___i2c1_scl_oe__,
+- Export the __agilx-5_soc/I2C1__ port as ___i2c1__,
+- Export the __agilx-5_soc/hps_io__ port as ___hps_io__,
+- Export the __agilx-5_soc/usb31_io__ port as ___usb_31_io__,
+
+
+
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/ghrd/add_hps_bd.png" width="600" hspace="60" />  
+
+#### Add the on-chip SRAM
+
+- Type `onchip` in the _IP Catalog_ search bar and find the __On-Chip Memory II (RAM or ROM) Intel FPGA IP**,
+- Double click it to add it to the System Contents. 
+- In the wizard, make the following settings:
+   - Set __Interface type__ to AXI-4,
+   - Set __Block type__ to M20K,
+   - Set __S1 Data width__ to 64,
+   - Set __S1 AXI Transaction ID Width__ to 7,
+   - Set __Total memory size__ to 32768,
+   - Uncheck the __Initialize memory content__.
+
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/ghrd/onchip_sram.png" width="600" hspace="30" />  
+
+- Click __Finish__.
+- Rename it __onchip_sram__.
+- Connect its __clk1__ port to the __agilex_5_soc/h2f_user0_clk__ port,
+- Connect its __reset1__ port to the __reset_in/out_reset__ port,
+- Connect its __axi_s1__ port to the __agilex_5_soc/hps2fpga__ port.
+
+
+
+
+
+   
+
+
+
+
+
 
 ***
-<br>  
-<br>  
+
 
 **[Next - Adding Display IP](https://github.com/ArrowElectronics/Agilex-5/wiki/AXE5-Eagle-GHRD-add-display)**  
 **[Back to Create the Project Framework](https://github.com/ArrowElectronics/Agilex-5/wiki/AXE5-Eagle-GHRD-create-project)**  
