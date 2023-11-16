@@ -179,6 +179,7 @@ This action opens the **HPS** configuration window.
 - Connect its __reset1__ port to the __reset_in/out_reset__ port,
 - Connect its __axi_s1__ port to the __agilex_5_soc/hps2fpga__ port.
 
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/ghrd/onchip_sram_bd.png" width="600" hspace="30" />  
 
 
 
