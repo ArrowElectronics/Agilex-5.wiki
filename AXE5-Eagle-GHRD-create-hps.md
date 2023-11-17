@@ -29,9 +29,9 @@ Expand the `Processors and Peripherals -> Hard Processor Systems` and double-cli
 
 The HPS peripherals used in the GHRD are:
 - Via the 48-pin HPS MUX pins:
-   - UART0, I2C0, GPIOA[11:6], USB1, SDMMC (uSD), EMAC2+MDIO.
+   - UART0, I2C0, GPIOA[11:6], USB1, SDMMC (as SD Card), EMAC2+MDIO2.
 - Via the FPGA fabric pins:
-   - EMAC0+MDIO, I2C1, SPIM0, GPIOB[11,10,4].
+   - EMAC0+MDIO0, I2C1, SPIM0, GPIOB[11,10,4].
 
 This action opens the **HPS** configuration window.
 
@@ -58,7 +58,11 @@ This action opens the **HPS** configuration window.
 <br>
 
 - Select the **SDRAM** tab, 
-   - Wait until 23.4 to add EMIF here
+   - Check the box __Enable EMIF INIU AXI Interface__
+   - Set the __EMIF Topology__ to 1x32 bit
+   - Click __Finish__.
+
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/ghrd/hps_sdram.png" width="600" hspace="30" />  
 
 - Skip to selecting the **Pin Mux and Peripherals** tab, 
    - In the **Advanced IP Placement** sub-tab. make the following selections:
