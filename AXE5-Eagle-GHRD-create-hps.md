@@ -155,6 +155,8 @@ This action opens the **HPS** configuration window.
 - Connect the __h2f_user1_clk__ to the __hps2fpga_axi_clock__, __lwhps2fpga_axi_clock__, __f2sdram_axi_clock__, __fpga2hps_clock__, and the __reset_in/clk__,
 - Connect the __h2f_user0_clk__ to the __emac_timestamp_clk__ and __emac_ptp_clk__,
 - Connect the __reset_in/out_reset__ port to the __agilex_5_soc's__ __hps2fpga_axi_reset__, __lwhps2fpga_axi_reset__, __f2sdram_axi_reset__, __fpga2hps_reset__ ports.
+- Connect the __emif0_ch0_axi_clk__ and __emif0_csr_axi_clk__ ports to the __h2f_user1_clk__ spine,
+- Connect the __emif0_ch0_axi_rst__ and __emif0_csr_axi_rst__ ports to the __reset_in/in_reset__ spine,
 
 <br>
 
@@ -186,15 +188,18 @@ This action opens the **HPS** configuration window.
 
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/ghrd/hps_emif.png" width="600" hspace="60" />  
 
+- Rename it __emif_bank3a__,
 - Export the __ref_clk_0__ port as __bank3a_lpddr3_refclk__,
 - Export __mem_0__ port as __bank3a_lpddr4__,
 - Export __oct_0__ port as __bank3a_lpddr4_oct__,
+
 - Connect __core_init_n_0__ port to __agilex_5_soc/h2f_reset__ port,
 - Connect __usr_async_clk_0__ port to __agilex_5_soc/h2f_user1_clk__ spine,
-- Connect __s0_axi__ port to __agilex_5_soc/hps2fpga__ port,
+- Connect __s0_axi__ port to __agilex_5_soc/emif0_ch0_axi__ port,
 - Connect __s0_axil_clk__ port to __agilex_5_soc/h2f_user1_clk__ spine,
 - Connect __s0_axil_rst_n__ port to __agilex_5_soc/h2f_reset__ port,
-- Connect __s0_axil__ port to __agilex_5_soc/lwhps2fpga__ port,
+- Connect __s0_axil__ port to __agilex_5_soc/emif0_csr_axi__ port,
+
 
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/ghrd/hps_emif_bd.png" width="600" hspace="60" />  
 
