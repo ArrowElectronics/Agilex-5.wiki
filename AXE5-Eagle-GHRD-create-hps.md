@@ -27,6 +27,12 @@ Expand the `Processors and Peripherals -> Hard Processor Systems` and double-cli
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/ghrd/add_hps.png" width="350" hspace="30" />  
 <br><br>  
 
+The HPS peripherals used in the GHRD are:
+- Via the 48-pin HPS MUX pins:
+   - UART0, I2C0, GPIOA[11:6], USB1, SDMMC (uSD), EMAC2+MDIO.
+- Via the FPGA fabric pins:
+   - EMAC0+MDIO, I2C1, SPIM0, GPIOB[11,10,4].
+
 This action opens the **HPS** configuration window.
 
 - In the **FPGA Interfaces** tab, 
