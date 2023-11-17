@@ -28,4 +28,5 @@
 **[Next - Build Bootloader](https://github.com/ArrowElectronics/data-storm-daq/wiki/Bootloader)**  
 **[Back to Making Connections in Platform Designer](https://github.com/ArrowElectronics/data-storm-daq/wiki/Datastorm-DAQ-GHRD-finish-qsys)**  
 **[Back to Building the GHRD](https://github.com/ArrowElectronics/data-storm-daq/wiki/Golden-Hardware-Reference-Design)**
+**[ Return to GSRD](https://github.com/ArrowElectronics/Agilex-5/wiki/Golden-System-Reference-Design-(GSRD))**
 
