@@ -282,18 +282,18 @@ The CPU address map need to me assigned to the various peripherals.
 - Click on the menu __System --> Assign Base Addresses__
 - Right-click on the __video_sys__ and _Drill into Subsystem__
    - Perform System --> Assign Base Addresses
-   - Return to ghrd_hps_system
+   - Return to ghrd_hps_system. <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/ghrd/pd_return.png" width="120" /> 
+
 - Right-click on the __peripheral_sys__ and _Drill into Subsystem__
    - Perform System --> Assign Base Addresses
-   - Return to ghrd_hps_system
+   - Return to ghrd_hps_system. <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/ghrd/pd_return.png" width="120" />
 
 - With no errors in the __System Messages__ window, click the __Generate HDL__ button in the lower right corner of Platform Designer,
-   - Click __Generate__.
+   - Click the __Generate__ button.
    - Click __Yes__ at the Save Changes pop-up
-
+   - Click __Close__ in the __Generate Completed__ window.
 
 ***
-
 
 **[Next - Create Top-Level Design](https://github.com/ArrowElectronics/Agilex-5/wiki/AXE5-Eagle-GHRD-create-top-level)**  
 **[Back to Adding other Peripherals](https://github.com/ArrowElectronics/Agilex-5/wiki/AXE5-Eagle-GHRD-adding-other-peripherals)**  
