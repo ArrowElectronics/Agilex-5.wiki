@@ -205,12 +205,14 @@ This action opens the **HPS** configuration window.
 
 #### Add the on-chip SRAM
 
+The SRAM is added to the AXI-Lite interface.
+
 - Type `onchip` in the _IP Catalog_ search bar and find the __On-Chip Memory II (RAM or ROM) Intel FPGA IP**,
 - Double click it to add it to the System Contents. 
 - In the wizard, make the following settings:
    - Set __Interface type__ to AXI-4,
    - Set __Block type__ to M20K,
-   - Set __S1 Data width__ to 64,
+   - Set __S1 Data width__ to 32,
    - Set __S1 AXI Transaction ID Width__ to 7,
    - Set __Total memory size__ to 32768,
    - Uncheck the __Initialize memory content__.
@@ -221,7 +223,7 @@ This action opens the **HPS** configuration window.
 - Rename it __onchip_sram__.
 - Connect its __clk1__ port to the __agilex_5_soc/h2f_user0_clk__ port,
 - Connect its __reset1__ port to the __reset_in/out_reset__ port,
-- Connect its __axi_s1__ port to the __agilex_5_soc/hps2fpga__ port.
+- Connect its __axi_s1__ port to the __agilex_5_soc/lwhps2fpga__ port.
 
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/ghrd/onchip_sram_bd.png" width="600" hspace="30" />  
 
