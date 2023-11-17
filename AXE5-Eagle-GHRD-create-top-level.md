@@ -1,9 +1,8 @@
 ## Top-Level design
 
-- In [Quartus Prime](https://www.youtube.com/watch?v=f2UQjNAfcOY), Add the **system_bd.qsys** to the project.
-   - `Click Project -> Add/Remove Files in Project...` 
-   - Navigate to the __/home/soceds/datastorm_daq/hdl/projects/arrow_ghrd/tei0022/partial_source__ folder and select the **system_bd.qsys** file and click **Open**,
-   - Click **OK** in the **Settings - system_top** window.
+- Some editing to the top-level _axe5_eagle_top.v_ needs to be done because some features are not used and need to be commented out.
+   - Open the _axe4_eagle_top.v_ in the Quartus Prime editor window.
+   - 
 
 - Before pin assignment can be done, the design has to at least be analyzed. To do so, perform the **Analysis & Synthesis** by pressing the <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/synthesis_symbol.png" width="25" valign="middle" /> symbol,
 - After the above step is completed, Open a Tcl Console in [Quartus Prime](https://www.youtube.com/watch?v=f2UQjNAfcOY) by selecting `View -> Utility Windows -> Tcl Console`,
@@ -26,6 +25,6 @@
 <br> 
  
 **[ Next - Build Bootloader](https://github.com/ArrowElectronics/Agilex-5/wiki/Bootloader)**  
-**[ Return to Building the GHRD](https://github.com/ArrowElectronics/data-storm-daq/wiki/Golden-Hardware-Reference-Design)**
+**[ Return to Building the GHRD](https://github.com/ArrowElectronics/Agilex-5/wiki/Golden-Hardware-Reference-Design)**
 **[ Return to GSRD](https://github.com/ArrowElectronics/Agilex-5/wiki/Golden-System-Reference-Design-(GSRD))**
 
