@@ -170,11 +170,33 @@ This action opens the **HPS** configuration window.
 - Export the __agilx-5_soc/hps_io__ port as ___hps_io__,
 - Export the __agilx-5_soc/usb31_io__ port as ___usb_31_io__,
 
-
-
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/ghrd/add_hps_bd.png" width="600" hspace="60" />  
 
 <br>
+
+#### Add the LPDDR4 EMIF
+
+- Type `emif` in the _IP Catalog_ search bar and find the __External Memory Interface (EMIF) IP**,
+- Double click it to add it to the System Contents. 
+- In the wizard, make the following settings:
+   - Uncheck the __Technology Generation__ box and set it to `LPDDR4`,
+   - Set the __Device DQ Width__ to `16`,
+   - Make sure the __Memory Preset__ has the `LPDDR4-2667 CL24 Single-Component 1R 1CPR 16GB` is selected
+   -Click Finish
+
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/ghrd/hps_emif.png" width="600" hspace="60" />  
+
+- Export the __ref_clk_0__ port as __bank3a_lpddr3_refclk__,
+- Export __mem_0__ port as __bank3a_lpddr4__,
+- Export __oct_0__ port as __bank3a_lpddr4_oct__,
+- Connect __core_init_n_0__ port to __agilex_5_soc/h2f_reset__ port,
+- Connect __usr_async_clk_0__ port to __agilex_5_soc/h2f_user1_clk__ spine,
+- Connect __s0_axi__ port to __agilex_5_soc/hps2fpga__ port,
+- Connect __s0_axil_clk__ port to __agilex_5_soc/h2f_user1_clk__ spine,
+- Connect __s0_axil_rst_n__ port to __agilex_5_soc/h2f_reset__ port,
+- Connect __s0_axil__ port to __agilex_5_soc/lwhps2fpga__ port,
+
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/ghrd/hps_emif_bd.png" width="600" hspace="60" />  
 
 #### Add the on-chip SRAM
 
