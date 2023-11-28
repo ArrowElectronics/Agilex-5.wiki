@@ -11,8 +11,8 @@ Files needed:
 | File | Description |
 | --- | --- |
 |axe5_eagle_top.v | top-level Verilog file |
-|agx5e065_pin_assignmenr.tcl| Pin Assignment |
-|not_ready_yet.sdc | Timing Constraints |
+|agx5e065_pin_assignment.tcl| Pin Assignment |
+|axe5_eagle_top.sdc | Timing Constraints |
   
 ## Acquiring Source Files
 
