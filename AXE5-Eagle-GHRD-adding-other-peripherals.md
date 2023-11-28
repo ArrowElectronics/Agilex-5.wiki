@@ -51,7 +51,7 @@ in the tool bar.&nbsp;&nbsp;An __Open System__ window opens where you specify th
 
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/ghrd/sys_id_bd.png" width="600" hspace="30" /> 
 
-## Add jtag_uart IP
+## Add JTAG UART IP
 - Find the **JTAG UART Intel FPGA IP** in the IP Catalog. 
 - Double-click it to add it to the **System Contents**. 
 - Click **Finish**.
