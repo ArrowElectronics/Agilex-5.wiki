@@ -105,6 +105,6 @@ When asked to __Generate Now?__, click __No__.
 ***   
 
 
-**[ Next - Adding Other Peripherals](https://github.com/ArrowElectronics/Agilex-5/wiki/AXE5-Eagle-GHRD-adding-other-peripherals)**    
+**[ Next - Adding Other Peripherals sub-system](https://github.com/ArrowElectronics/Agilex-5/wiki/AXE5-Eagle-GHRD-adding-other-peripherals)**    
 **[ Back to GHRD top](https://github.com/ArrowElectronics/Agilex-5/wiki/Golden-Hardware-Reference-Design)**  
 
