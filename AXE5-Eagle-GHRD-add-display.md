@@ -106,6 +106,6 @@ When asked to __Generate Now?__, click __No__.
 
 
 **[ Next - Adding Other Peripherals sub-system](https://github.com/ArrowElectronics/Agilex-5/wiki/AXE5-Eagle-GHRD-adding-other-peripherals)**   
-**[ Back to Adding Display IP](https://github.com/ArrowElectronics/Agilex-5/wiki/AXE5-Eagle-GHRD-create-project)**   
+**[ Back to Create the project framework](https://github.com/ArrowElectronics/Agilex-5/wiki/AXE5-Eagle-GHRD-create-project)**   
 **[ Back to GHRD top](https://github.com/ArrowElectronics/Agilex-5/wiki/Golden-Hardware-Reference-Design)**  
 
