@@ -26,8 +26,9 @@ On a Windows PC, create a folder where the hdl repository can be cloned from git
 
 - The 4 files listed in the table above are in __\<folder\>/hdl-23.2.1/exe5_eagle/projects/axe5_ghrd/sources/__
 
+<br>
 
-<br>  
+***
 
 **[Next - Create Project Framework](https://github.com/ArrowElectronics/Agilex-5/wiki/AXE5-Eagle-GHRD-create-project)**  
 **[Back to Golden Hardware Reference Design](https://github.com/ArrowElectronics/Agilex-5/wiki/Golden-Hardware-Reference-Design)**
