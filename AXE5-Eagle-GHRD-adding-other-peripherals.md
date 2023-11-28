@@ -106,7 +106,7 @@ in the tool bar.&nbsp;&nbsp;An __Open System__ window opens where you specify th
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/ghrd/dip_switch_bd.png" width="600"  hspace="30" /> 
 
 
-## Add LED IP
+## Add RGB LED IP
 - Find the **PIO (Parallel I/O) Intel FPGA IP** in the IP Catalog. 
 - Double-click it to add it to the **System Contents**. 
 - Set the Width to `3` and the Direction to **Output**
