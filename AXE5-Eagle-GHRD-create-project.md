@@ -24,7 +24,9 @@
 <br>    
 
 - click **Finish**.  
-  
+
+
+The next steps are to build the sub-systems bottom-up.
 
 ***
 
