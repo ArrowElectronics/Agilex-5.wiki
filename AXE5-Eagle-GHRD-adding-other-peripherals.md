@@ -5,7 +5,7 @@ Other peripherals which the user may find useful are added and the finishing tou
 [Add JTAG UART](#add-jtag_uart-ip)\
 [Add Push Button IP](#add-push-button-ip)\
 [Add DIP Switch IP](#add-dip-switch-ip)\
-[Add RGB LED0 IP](#add-grb-led0-ip)\
+[Add RGB LED0 IP](#add-rgb-led0-ip)\
 [Assign Base Addresses](#assign-base-addresses)
 
 
