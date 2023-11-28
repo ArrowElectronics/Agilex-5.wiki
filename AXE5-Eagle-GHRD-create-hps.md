@@ -1,5 +1,7 @@
 ## Create the Processor System using _Platform Designer_
 
+In this step, we create the Processor sub-system and add to it the previously created diaplat and peripheral sub-systems.
+
 - Open _Platform Designer_ from _Quartus Prime_ via one of the two methods below:   
   
    - `Tools -> Platform Designer` menu, or 
