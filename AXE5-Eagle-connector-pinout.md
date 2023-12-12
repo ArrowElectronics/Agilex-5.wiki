@@ -174,8 +174,8 @@ The connector image and a tabular pin assignment are shown below:
 | G28 | CF38 | LA25_N | | H28 | BR49 | LA24_P |
 | G29 | | GND | | H29 | BU49 | LA24_N |
 | G30 | CC52 | LA29_P | | H30 | | GND |
-| G31 | CA52 | LA29_N | | H31 | CF49 | LA28_P |
-| G32 | | GND | | H32 | CH49 | LA28_N |
+| G31 | CA52 | LA29_N | | H31 | BP41| LA28_P |
+| G32 | | GND | | H32 | BM41| LA28_N |
 | G33 | CK30 | LA31_P | | H33 | | GND |
 | G34 | CL26| LA31_N | | H34 | CF52| LA30_P |
 | G35 | | GND | | H35 | CH52 | LA30_N |
