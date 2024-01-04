@@ -11,12 +11,15 @@ To run a demo, follow the steps below:
 ## Configuration for Standalone Linux
 The configuration for this example design is comprised of the following components:
 
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/linux-platform.png" width="800" hspace="20"/><br>
+
 * AXE5-Eagle (TEI0185-01) development board,
    * includes a 12VDC 40W power supply
    * includes Arrow-USB-Blaster (TEI-0004-02) for downloading to the FPGA
 * Monitor with HDMI input
 * HDMI cable
 * Keyboard and Mouse with USB connectors
+* Arrow-USB-Blaster download cable (adapter board)
 
 ### Configure the MSEL DIP Switches
 Select the SD card as the boot source for the HPS processor system by setting MSEL2 and MSEL1 to __ONNN/OFFF__
