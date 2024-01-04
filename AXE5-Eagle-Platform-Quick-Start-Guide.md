@@ -46,6 +46,8 @@ In addition to the SD card, the FPGA needs to be configured with its hardware co
 
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/arrow-blaster.png" width="200" hspace="20"/><br>
 
+* Open a Quartus Programmer window and download the .sof into the FPGA
+
 
 
 
