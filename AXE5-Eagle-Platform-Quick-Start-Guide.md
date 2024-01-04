@@ -50,5 +50,7 @@ In addition to the SD card, the FPGA needs to be configured with its hardware co
 
 
 
-
 ***
+
+**[Return - Table of Contents](https://github.com/ArrowElectronics/Agilex-5/wiki/Agilex-5-E-Series-AXE5-Eagle-Development-Platform#table-of-contents)**  
+**[Return - AXE5-Eagle Platform](#arrow-axe5-eagle-development-platform-featuring-the-intel-agilex-5-e-series)**  
