@@ -18,6 +18,7 @@ The configuration for this example design is comprised of the following componen
    * includes Arrow-USB-Blaster (TEI-0004-02) for downloading to the FPGA
 * Monitor with HDMI input
 * HDMI cable
+* micro-USB Cable
 * Keyboard and Mouse with USB connectors
 * Arrow-USB-Blaster download cable (adapter board)
 
@@ -33,6 +34,10 @@ Select the SD card as the boot source for the HPS processor system by setting MS
 
 * Attach the monitor to the AXE5-Eagle using an HDMI cable
 * Attach the keyboard and mouse to the AXE5-Eagle using any of the 4 USB ports
+* Attach the micro-USB cable to UART (J5) connector
+ 
+ <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/uart_j5.png" width="200" hspace="20"/><br>
+
 * Connect the power supply to the AXE5-Eagle J29 barrel connector
 * Plug the AC-DC adapter into an AC outlet
 
