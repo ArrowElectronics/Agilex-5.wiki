@@ -1,7 +1,6 @@
 This _Quick Start Guide_ describes the hardware and software setup needed to run the _Yocto Linux Command-Line demo_.
 
-In the demo configuration there is one possible software environment one hardware configurations:
-1. _AXE5-Eagle runs a Linux Operating System_
+In this demo configuration, hardware configurations runs a Yocto Linux which uses a terminal emulator to communicate with the user.
 
 To run a demo, follow the steps below:
 1. Need to have a terminal emulator available capable of running at 115200 baud rate.
@@ -11,15 +10,12 @@ To run a demo, follow the steps below:
 ## Configuration for Standalone Linux
 The configuration for this example design is comprised of the following components:
 
-<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/linux-platform.png" width="800" hspace="20"/><br>
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/yocto-linux.png" width="800" hspace="20"/><br>
 
 * AXE5-Eagle (TEI0185-01) development board,
    * includes a 12VDC 40W power supply
    * includes Arrow-USB-Blaster (TEI-0004-02) for downloading to the FPGA
-* Monitor with HDMI input
-* HDMI cable
 * micro-USB Cable
-* Keyboard and Mouse with USB connectors
 * Arrow-USB-Blaster download cable (adapter board)
 
 ### Configure the MSEL DIP Switches
@@ -32,8 +28,6 @@ Select the SD card as the boot source for the HPS processor system by setting MS
 
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/sdcard_j24.png" width="200" hspace="20"/><br>
 
-* Attach the monitor to the AXE5-Eagle using an HDMI cable
-* Attach the keyboard and mouse to the AXE5-Eagle using any of the 4 USB ports
 * Attach the micro-USB cable to UART (J5) connector
  
  <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/uart_j5.png" width="200" hspace="20"/><br>
