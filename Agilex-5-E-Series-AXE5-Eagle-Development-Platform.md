@@ -17,7 +17,6 @@ Completed reference designs are provided with a Quick Start guide, Platform Arch
 1. [Prerequisites for Developers *** Do this first if intentions are to build any of the designs ***](prerequisites-for-developers)
 1. [Developer Starter Guides](#developer-starter-guides)
 1. [Additional Developer Documentation](#additional-developer-documentation)
-1. [Quick Start Guide](https://github.com/ArrowElectronics/Agilex-5/wiki/AXE5-Eagle-Platform-Quick-Start-Guide)
 1. [Terms of Use](#terms-of-use)
 
 ## Introduction
