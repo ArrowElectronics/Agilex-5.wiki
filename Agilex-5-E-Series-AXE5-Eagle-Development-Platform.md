@@ -76,9 +76,9 @@ These starter guides help developers through the process of creating their own r
 
 The following platforms are ready to be used in their existing state and do not require additional development effort
 
-[Yocto Command-line Linus](https://github.com/ArrowElectronics/Agilex-5/wiki/AXE5-Eagle-Yocto-Quick-Start-Guide)
-[Desktop Linux](https://github.com/ArrowElectronics/Agilex-5/wiki/AXE5-Eagle-Desktop-Quick-Start-Guide)
-[MIPI Camera with HDMI Display](https://github.com/ArrowElectronics/Agilex-5/wiki/AXE5-Eagle-MIPI-Quick-Start-Guide)
+* [Yocto Command-line Linus](https://github.com/ArrowElectronics/Agilex-5/wiki/AXE5-Eagle-Yocto-Quick-Start-Guide)
+* [Desktop Linux](https://github.com/ArrowElectronics/Agilex-5/wiki/AXE5-Eagle-Desktop-Quick-Start-Guide)
+* [MIPI Camera with HDMI Display](https://github.com/ArrowElectronics/Agilex-5/wiki/AXE5-Eagle-MIPI-Quick-Start-Guide)
 
 <br><br>
 
