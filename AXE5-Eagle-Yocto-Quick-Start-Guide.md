@@ -1,8 +1,10 @@
 This _Quick Start Guide_ describes the hardware and software setup needed to run the _Yocto Linux Command-Line demo_.
 
+
 In this demo configuration, hardware configurations runs a Yocto Linux which uses a terminal emulator to communicate with the user.
 
 To run a demo, follow the steps below:
+1. [Build the Golden System Reference Design (GSRD)](https://github.com/ArrowElectronics/Agilex-5/wiki/Golden-System-Reference-Design-(GSRD))
 1. Need to have a terminal emulator available capable of running at 115200 baud rate.
 1. Download the .sof FPGA configuration from _Need to add a link_
 1. [prepare and install the SD Card](https://github.com/ArrowElectronics/Agilex-5/wiki/Prepare-and-Install-the-SD-Card).
@@ -19,7 +21,8 @@ The configuration for this example design is comprised of the following componen
 * Arrow-USB-Blaster download cable (adapter board)
 
 ### Configure the MSEL DIP Switches
-Select the SD card as the boot source for the HPS processor system by setting MSEL2 and MSEL1 to __ONNN/OFFF__
+
+The MSEL2 and MSEL1 DIP switched need to be set to either ON:ON or ON:OFF. OFF:OFF is for JTAG ONLY configuration.
 
    * _place holder for DIP switch image_
 
