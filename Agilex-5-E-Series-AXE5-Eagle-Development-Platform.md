@@ -15,8 +15,8 @@ Completed reference designs are provided with a Quick Start guide, Platform Arch
 # Table of Contents
 1. [Introduction](#introduction) 
 1. [Prerequisites for Developers *** Do this first if intentions are to build any of the designs ***](prerequisites-for-developers)
-1. [Developer Starter Guides](#developer-starter-guides)
-1. [Additional Developer Documentation](#additional-developer-documentation)
+1. [Reference Designs](#reference-designss)
+1. [Developer Documentation](#developer-documentation)
 1. [Terms of Use](#terms-of-use)
 
 ## Introduction
@@ -58,26 +58,25 @@ The AXE5-Eagle is an SoC board, based on Intel&reg; Agilex&reg; 5 E-Series SoC F
 #### __Power__
 - 12 V Input supply voltage
 
-## Developer Starter Guides
+## Reference Designs
 
-These starter guides help developers through the process of creating their own reference designs for the AXE5-Eagle and act as a starting point for future customization.
+The following platforms are ready to be used in their existing state and do not require additional development effort
 
-* [Golden System Reference Design (GSRD)](https://github.com/ArrowElectronics/Agilex-5/wiki/Golden-System-Reference-Design-(GSRD))
+* [Yocto Command-line Linux](https://github.com/ArrowElectronics/Agilex-5/wiki/AXE5-Eagle-Yocto-Quick-Start-Guide)
 
-## Additional Developer Documentation
+<!--
+* [Desktop Linux](https://github.com/ArrowElectronics/Agilex-5/wiki/AXE5-Eagle-Desktop-Quick-Start-Guide)
+* [MIPI Camera with HDMI Display](https://github.com/ArrowElectronics/Agilex-5/wiki/AXE5-Eagle-MIPI-Quick-Start-Guide)
+-->
+
+
+## Developer Documentation
 
 * [Board Block Diagrams](https://github.com/ArrowElectronics/Agilex-5/wiki/AXE5-Eagle-block-diagrams)
 * [Board Schematics](https://github.com/ArrowElectronics/Agilex-5/wiki/TEI00185-schematics)
 * [Connector Pinout](https://github.com/ArrowElectronics/Agilex-5/wiki/AXE5-Eagle-connector-pinout)
 * [AXE5-Eagle Resources](https://github.com/ArrowElectronics/Agilex-5/wiki/Resources)
 
-## Completed Reference Designs
-
-The following platforms are ready to be used in their existing state and do not require additional development effort
-
-* [Yocto Command-line Linux](https://github.com/ArrowElectronics/Agilex-5/wiki/AXE5-Eagle-Yocto-Quick-Start-Guide)
-* [Desktop Linux](https://github.com/ArrowElectronics/Agilex-5/wiki/AXE5-Eagle-Desktop-Quick-Start-Guide)
-* [MIPI Camera with HDMI Display](https://github.com/ArrowElectronics/Agilex-5/wiki/AXE5-Eagle-MIPI-Quick-Start-Guide)
 
 <br><br>
 
