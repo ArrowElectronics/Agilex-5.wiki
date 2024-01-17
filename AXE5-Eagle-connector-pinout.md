@@ -58,19 +58,19 @@ The connector image and a tabular pin assignment are shown below:
 
 | FMC+ Pin | FPGA Ball |Signal Name | Voltage | | FMC+ Pin | FPGA Ball | Signal Name | Voltage |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| C1 | | GND | | D1 | | PG_C2M |
+| C1 | | GND | | | D1 | | PG_C2M |
 | C2 | GTSR4B_TX_CH0P (BE7) | DP0_C2M_P | 1.0V | | D2 | | GND | |
 | C3 | GTSR4B_TX_CH0N (BE10) | DP0_C2M_N | 1.0V | | D3 | | GND | |
 | C4 | | GND | | | D4 | REFCLK_GTSR4B_CH1P (AV16) | GBTCLK0_M2C_P | 1.0V |
 | C5 | | GND | | | D5 | REFCLK_GTSR4B_CH1N (AV21) | GBTCLK0_M2C_N | 1.0V |
 | C6 | GTSR4B_RX_CH0P (BF1) | DP0_M2C_P | 1.0V | | D6 | | GND | |
-| C7 | GTSR4B_RX_CH0N (BF3) | DP0_M2C_N | 1.0V | D7 | | GND | |
+| C7 | GTSR4B_RX_CH0N (BF3) | DP0_M2C_N | 1.0V | | D7 | | GND | |
 | C8 | | GND | | | D8 | CF22 | LA01_P | 1.2/1.3V |
 | C9 | | GND | | | D9 | CH22 | LA01_N | 1.2/1.3V |
 | C10 | CK8 | LA06_P | 1.2/1.3V | | D10 | | GND | |
 | C11 | CL6 | LA06_N | 1.2/1.3V | | D11| CH31| LA05_P | 1.2/1.3V |
-| C12 | | GND | | D12 | CF31| LA05_N | 1.2/1.3V |
-| C13 | | GND | | D13 | | GND | |
+| C12 | | GND | | | D12 | CF31| LA05_N | 1.2/1.3V |
+| C13 | | GND | | | D13 | | GND | |
 | C14 | CL20 | LA10_P | 1.2/1.3V | | D14 | CK17| LA09_P | 1.2/1.3V |
 | C15 | CK20 | LA10_N | 1.2/1.3V | | D15 | CL17| LA09_N | 1.2/1.3V |
 | C16 | | GND | | | D16 | | GND | |
