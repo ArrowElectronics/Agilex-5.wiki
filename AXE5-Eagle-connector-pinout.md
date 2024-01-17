@@ -147,48 +147,48 @@ ___Note:___ The LA00-LA33 pins are connected to an HSIO bank on the Agilex-5. Th
 | E39 | | VADJ | | | F39 | | GND | |
 | E40 | | GND | | | F40 | | VADJ | |
 
-| FMC+ Pin | FPGA Ball |Signal Name | | FMC+ Pin | FPGA Ball | Signal Name |
-| --- | --- | --- | --- | --- | --- | --- |
-| G1 | | GND | | H1 | | VREF_A_M2C |
-| G2 | REFCLK_GTSR4C_RX_P (AT16) | CLK1_M2C_P | | H2 | | PRSNT_M2C_L |
-| G3 | REFCLK_GTSR4C_RX_N (AT21) | CLK1_M2C_N | | H3 | | GND |
-| G4 | | GND | | H4 | REFCLK_GTSR4B_RX_P (AY16) | CLK0_M2C_P |
-| G5 | | GND | | H5 | REFCLK_GTSR4B_RX_N (AY16) | CLK0_M2C_N |
-| G6 | CF19 | LA00_P | | H6 | | GND |
-| G7 | CC19| LA00_N | | H7 | CC22 | LA02_P |
-| G8 | | GND | | H8 | CA22 | LA02_N |
-| G9 | CF28 | LA03_P | | H9 | | GND |
-| G10 | CC28 | LA03_N | | H10 | CA31 | LA04_P |
-| G11 | | GND | | H11 | CC31 | LA04_N |
-| G12 | CL14 | LA08_P | | H12 | | GND |
-| G13 | CL11 | LA08_N | | H13 | CK11 | LA07_P |
-| G14 | | GND | | H14 | CL8 | LA07_N |
-| G15 | BE46 | LA12_P | | H15 | | GND |
-| G16 | BF46 | LA12_N | | H16 | CL23 | LA11_P |
-| G17 | | GND | | H17 | CK26 | LA11_N |
-| G18 | BE64 | LA16_P | | H18 | | GND |
-| G19 | BF64 | LA16_N | | H19 | BE61 | LA15_P |
-| G20 | | GND | | H20 | BE57 | LA15_N |
-| G21 | BR38 | LA20_P | | H21 | | GND |
-| G22 | BU38 | LA20_N | | H22 | CA38 | LA19_P |
-| G23 | | GND | | H23 | BW38 | LA19_N |
-| G24 | BW49| LA22_P | | H24 | | GND |
-| G25 | CA49 | LA22_N | | H25 | BR41 | LA21_P |
-| G26 | | GND | | H26 | BU41 | LA21_N |
-| G27 | CH38 | LA25_P | | H27 | | GND |
-| G28 | CF38 | LA25_N | | H28 | BR49 | LA24_P |
-| G29 | | GND | | H29 | BU49 | LA24_N |
-| G30 | CC52 | LA29_P | | H30 | | GND |
-| G31 | CA52 | LA29_N | | H31 | BP41| LA28_P |
-| G32 | | GND | | H32 | BM41| LA28_N |
-| G33 | CK30 | LA31_P | | H33 | | GND |
-| G34 | CL26| LA31_N | | H34 | CF52| LA30_P |
-| G35 | | GND | | H35 | CH52 | LA30_N |
-| G36 | CK35 | LA33_P | | H36 | | GND |
-| G37 | CL35 | LA33_N | | H37 | CK33 | LA32_P |
-| G38 | | GND | | H38 | CL30 | LA32_N |
-| G39 | | VADJ | | H39 | | GND |
-| G40 | | GND | | H40 | | VADJ |
+| FMC+ Pin | FPGA Ball |Signal Name | Voltage | | FMC+ Pin | FPGA Ball | Signal Name | Voltage |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| G1 | | GND | | | H1 | | VREF_A_M2C | |
+| G2 | REFCLK_GTSR4C_RX_P (AT16) | CLK1_M2C_P | 1.0V | | H2 | | PRSNT_M2C_L | |
+| G3 | REFCLK_GTSR4C_RX_N (AT21) | CLK1_M2C_N | 1.0V | | H3 | | GND | |
+| G4 | | GND | | | H4 | REFCLK_GTSR4B_RX_P (AY16) | CLK0_M2C_P | 1.0V |
+| G5 | | GND | | | H5 | REFCLK_GTSR4B_RX_N (AY16) | CLK0_M2C_N | 1.0V |
+| G6 | CF19 | LA00_P | 1.2/1.3V | | H6 | | GND | | |
+| G7 | CC19| LA00_N | 1.2/1.3V | | H7 | CC22 | LA02_P | 1.2/1.3V | 
+| G8 | | GND | | | H8 | CA22 | LA02_N | 1.2/1.3V | 
+| G9 | CF28 | LA03_P | 1.2/1.3V | | H9 | | GND | |
+| G10 | CC28 | LA03_N | 1.2/1.3V | | H10 | CA31 | LA04_P | 1.2/1.3V | 
+| G11 | | GND | | | H11 | CC31 | LA04_N | 1.2/1.3V | 
+| G12 | CL14 | LA08_P | 1.2/1.3V | | H12 | | GND | |
+| G13 | CL11 | LA08_N | 1.2/1.3V | | H13 | CK11 | LA07_P | 1.2/1.3V |
+| G14 | | GND | | | H14 | CL8 | LA07_N | 1.2/1.3V |
+| G15 | BE46 | LA12_P | 1.2/1.3V | | H15 | | GND | |
+| G16 | BF46 | LA12_N | 1.2/1.3V | | H16 | CL23 | LA11_P | 1.2/1.3V |
+| G17 | | GND | | | H17 | CK26 | LA11_N | 1.2/1.3V |
+| G18 | BE64 | LA16_P | 1.2/1.3V | | H18 | | GND | |
+| G19 | BF64 | LA16_N | 1.2/1.3V | | H19 | BE61 | LA15_P | 1.2/1.3V |
+| G20 | | GND | | | H20 | BE57 | LA15_N | 1.2/1.3V |
+| G21 | BR38 | LA20_P | 1.2/1.3V | | H21 | | GND | |
+| G22 | BU38 | LA20_N | 1.2/1.3V | | H22 | CA38 | LA19_P | 1.2/1.3V |
+| G23 | | GND | | | H23 | BW38 | LA19_N | 1.2/1.3V |
+| G24 | BW49| LA22_P | 1.2/1.3V | | H24 | | GND | |
+| G25 | CA49 | LA22_N | 1.2/1.3V | | H25 | BR41 | LA21_P | 1.2/1.3V |
+| G26 | | GND | | | H26 | BU41 | LA21_N | 1.2/1.3V |
+| G27 | CH38 | LA25_P | 1.2/1.3V | | H27 | | GND | |
+| G28 | CF38 | LA25_N | 1.2/1.3V | | H28 | BR49 | LA24_P | 1.2/1.3V |
+| G29 | | GND | | | H29 | BU49 | LA24_N | 1.2/1.3V |
+| G30 | CC52 | LA29_P | 1.2/1.3V | | H30 | | GND | |
+| G31 | CA52 | LA29_N | 1.2/1.3V | | H31 | BP41| LA28_P | 1.2/1.3V |
+| G32 | | GND | || H32 | BM41| LA28_N | 1.2/1.3V |
+| G33 | CK30 | LA31_P | 1.2/1.3V | | H33 | | GND | |
+| G34 | CL26| LA31_N | 1.2/1.3V | | H34 | CF52| LA30_P | 1.2/1.3V |
+| G35 | | GND | | | H35 | CH52 | LA30_N | 1.2/1.3V |
+| G36 | CK35 | LA33_P | 1.2/1.3V | | H36 | | GND | |
+| G37 | CL35 | LA33_N | 1.2/1.3V | | H37 | CK33 | LA32_P | 1.2/1.3V |
+| G38 | | GND | | | H38 | CL30 | LA32_N | 1.2/1.3V |
+| G39 | | VADJ | | | H39 | | GND |
+| G40 | | GND | | | H40 | | VADJ |
 
 | FMC+ Pin | FPGA Ball |Signal Name | | FMC+ Pin | FPGA Ball | Signal Name |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -235,48 +235,48 @@ ___Note:___ The LA00-LA33 pins are connected to an HSIO bank on the Agilex-5. Th
 
 
 
-| FMC+ Pin | FPGA Ball |Signal Name | | FMC+ Pin | FPGA Ball | Signal Name |
-| --- | --- | --- | --- | --- | --- | --- |
-| L1 | | RES1 | | M1 | | GND |
-| L2 | | GND | | M2 | | |
-| L3 | | GND | | M3 | | |
-| L4 | | | | M4 | | GND |
-| L5 | | | | M5 | | GND |
-| L6 | | GND | | M6 | | |
-| L7 | | GND | | M7 | | |
-| L8 | | | | M8 | | GND |
-| L9 | | | | M9 | | GND |
-| L10 | | GND | | M10 | | |
-| L11 | | GND | | M11 | | |
-| L12 | | | | M12 | | GND |
-| L13 | | | | M13 | | GND |
-| L14 | | GND | | M14 | | |
-| L15 | | GND | | M15 | | |
-| L16 | DIFF_IO_2B_B9P (CH41) | SYNC_C2M_P | | M16 | | GND |
-| L17 | DIFF_IO_2B_B9N (CF41) | SYNC_C2M_N | | M17 | | GND |
-| L18 | | GND | | M18 | | |
-| L19 | | GND | | M19 | | |
-| L20 | DIFF_IO_2B_T16P (BE61) | REFCLK_C2M_P | | M20 | | GND |
-| L21 | DIFF_IO_2B_T16N (BE57) | REFCLK_C2M_N | | M21 | | GND |
-| L22 | | GND | | M22 | | |
-| L23 | | GND | | M23 | | |
-| L24 | CLK_B_2B_0P (CH38) | REFCLK_M2C_P | | M24 | | GND |
-| L25 | CLK_B_2B_0N (CF38) | REFCLK_M2C_N | | M25 | | GND |
-| L26 | | GND | | M26 | | |
-| L27 | | GND | | M27 | | |
-| L28 | DIFF_IO_2B_T23P (BH49) | SYNC_M2C_P | | M28 | | GND |
-| L29 | DIFF_IO_2B_T23N (BH52) | SYNC_M2C_N | | M29 | | GND |
-| L30 | | GND | | M30 | | |
-| L31 | | GND | | M31 | | |
-| L32 | | RES2 | | M32 | | GND |
-| L33 | | RES3 | | M33 | | GND |
-| L34 | | GND | | M34 | | |
-| L35 | | GND | | M35 | | |
-| L36 | | 12P0V | | M36 | | GND |
-| L37 | | 12P0V | | M37 | | GND |
-| L38 | | GND | | M38 | | |
-| L39 | | GND | | M39 | | |
-| L40 | | 12P0V | | M40 | | GND |
+| FMC+ Pin | FPGA Ball |Signal Name | Voltage | | FMC+ Pin | FPGA Ball | Signal Name | Voltage |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| L1 | | RES1 | | | M1 | | GND | |
+| L2 | | GND | | | M2 | | | |
+| L3 | | GND | | | M3 | | | |
+| L4 | | | | | M4 | | GND | |
+| L5 | | | | | M5 | | GND | |
+| L6 | | GND | | | M6 | | | |
+| L7 | | GND | | | M7 | | | |
+| L8 | | | | | M8 | | GND | |
+| L9 | | | | | M9 | | GND | |
+| L10 | | GND | | | M10 | | | |
+| L11 | | GND | | | M11 | | | |
+| L12 | | | | | M12 | | GND | |
+| L13 | | | | | M13 | | GND | |
+| L14 | | GND | | | M14 | | | |
+| L15 | | GND | | | M15 | | | |
+| L16 | DIFF_IO_2B_B9P (CH41) | SYNC_C2M_P | 1.0V | | M16 | | GND | |
+| L17 | DIFF_IO_2B_B9N (CF41) | SYNC_C2M_N | 1.0V | | M17 | | GND | |
+| L18 | | GND | | | M18 | | | |
+| L19 | | GND | | | M19 | | | |
+| L20 | DIFF_IO_2B_T16P (BE61) | REFCLK_C2M_P | 1.0V | | M20 | | GND | |
+| L21 | DIFF_IO_2B_T16N (BE57) | REFCLK_C2M_N | 1.0V | | M21 | | GND | |
+| L22 | | GND | | | M22 | | | |
+| L23 | | GND | | | M23 | | | |
+| L24 | CLK_B_2B_0P (CH38) | REFCLK_M2C_P | 1.0V | | M24 | | GND | |
+| L25 | CLK_B_2B_0N (CF38) | REFCLK_M2C_N | 1.0V | | M25 | | GND | |
+| L26 | | GND | | | M26 | | | |
+| L27 | | GND | | | M27 | | | |
+| L28 | DIFF_IO_2B_T23P (BH49) | SYNC_M2C_P | 1.0V | | M28 | | GND | |
+| L29 | DIFF_IO_2B_T23N (BH52) | SYNC_M2C_N | 1.0V | | M29 | | GND | |
+| L30 | | GND | | | M30 | | | |
+| L31 | | GND | | | M31 | | | |
+| L32 | | RES2 | | | M32 | | GND | |
+| L33 | | RES3 | | | M33 | | GND | |
+| L34 | | GND | | | M34 | | | |
+| L35 | | GND | | | M35 | | | |
+| L36 | | 12P0V | 12.0V | | M36 | | GND | |
+| L37 | | 12P0V | 12.0V | | M37 | | GND | |
+| L38 | | GND | | | M38 | | | |
+| L39 | | GND | | | M39 | | | |
+| L40 | | 12P0V | 12.0V | | M40 | | GND | |
 
 | FMC+ Pin | FPGA Ball |Signal Name | | FMC+ Pin | FPGA Ball | Signal Name |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -370,9 +370,9 @@ The SFP+ control signals go through a 1.2V to 3.3V level translator between the 
 
 <br>
 
-## HDMI Connector
+## HDMI Output
 
-The HDMI connector (J11) is driven by an Analog Device ADV7511W HDMI Transmitter device.
+The HDMI connector (J11) is driven by an Analog Device [ADV7511W](https://www.analog.com/en/products/adv7511w.html) HDMI Transmitter device.
 The ADV7511W is driven from the SoC FPGA with a parallel 24-bit bus and control signals described in the table below.
 All signals are driven from HVIO banks powered at 1.8V.
 
@@ -419,12 +419,12 @@ The HDMI I2C signals are driven by the I2C MUX (see TCA9544A above).
 
 ## RJ-45 Connectors (J4 and J28)
 
-There are 2 RJ-45 Ethernet connectors on the AXE5-Eagle board which are driven by ADIN1300 Ethernet PHY devices.
+There are 2 RJ-45 Ethernet connectors on the AXE5-Eagle board which are driven by [ADIN1300](https://www.analog.com/en/products/adin1300.html) Ethernet PHY devices.
 Each of the PHY devices is driven by the RGMII signals described below.
 
-The RJ45 (J4) is driven from the HPS EMAC connected to the HPS MUX and driven a 1.8V logic levels.
+The RJ45 (J4) is driven from the HPS EMAC2 connected to the HPS MUX and driven at 1.8V logic levels.
 
-| Signal Name | FPGA Ball | | 
+| Signal Name | FPGA Ball |
 | --- | --- |
 | ETH_RST | T124 |
 | ETH_MDC | Y132 |
@@ -443,7 +443,10 @@ The RJ45 (J4) is driven from the HPS EMAC connected to the HPS MUX and driven a 
 | ETH_RXD3 | D124 |
 
 
-The RJ45 (J28) is driven from the FPGA Fabric.
+The RJ45 (J28) is driven from the FPGA Fabric with HVIO powered by a 1.8V voltage source.
+
+___Errata:___ The interface to the EMAC requires swapping __ETH1_RXCK__ with either __ETH1_RXD1__ or __ETH1_RXD2__.
+
 
 | Signal Name | FPGA Ball |
 | --- | --- |
@@ -469,7 +472,7 @@ The RJ45 (J28) is driven from the FPGA Fabric.
 
 The SD Card interface comes from the HPS MUX pins which are powered by a 1.8V rail.
 The SD_DETECT is implemented using a GPIO.
-All pins, except SD_DETECT, go though a level translator between the SoC FPGA 1.8V rail to the connector's 3.3V rail.
+All pins, except SD_DETECT, go through a level translator between the SoC FPGA 1.8V rail to the connector's 3.3V rail.
 
 | Signal Name | FPGA Ball |
 | --- | --- |
@@ -565,6 +568,9 @@ J5 is connected to UART0 of the HPS MUX via an FTDI USB to UART bridge device (F
 | --- | --- |
 | UART0_TX | W134 |
 | UART0_RX | AK15 |
+
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/uart_j5.png" width="300" hspace="10" />
+
 
 ## Debug UART Connector (J34)
 
