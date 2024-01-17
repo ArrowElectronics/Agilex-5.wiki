@@ -1,6 +1,6 @@
 # Table of Contents
 [Demo Quick Start Guide](#demo-quick-start-guide)\
-[Demo Build Instructions](#demo-build-instructions)\
+[Demo Build Instructions](#demo-build-instructions)
 
 ## Demo Quick Start Guide
 
