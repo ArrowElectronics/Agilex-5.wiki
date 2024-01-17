@@ -12,6 +12,11 @@ The connector image and a tabular pin assignment are shown below:
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/FMC+.png" width="600" hspace="10" />
 
 ### FMC+ (J3) Pinout
+
+___Note:___ The LA00-LA33 pins are connected to an HSIO bank on the Agilex-5. This bank can only be powered by a 1.2V or 1.3V power source. If using the LA00-LA33 pins as differential pairs, the VCCIO must be set to 1.3V via a DIP switch S10. For 1.3V, The FMC_ADJ_SEL DIP switch should be in the ON position as shown below.
+
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/FMC_VADJ_DIP.png" width="300" hspace="10" />
+
 | FMC+ Pin | FPGA Ball |Signal Name | Voltage | | FMC+ Pin | FPGA Ball | Signal Name | Voltage |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | A1 | | GND | | | B1 | | CLK_DIR |
@@ -87,60 +92,60 @@ The connector image and a tabular pin assignment are shown below:
 | C27 | CF41 | LA27_N | 1.2/1.3V | | D27 | CA41 | LA26_N | 1.2/1.3V |
 | C28 | | GND | | | D28 | | GND | |
 | C29 | | GND | | | D29 | | FMC_TCK | |
-| C30 | | FMC_SCL | 3.3V | | D30 | | FMC_TDI | ? |
-| C31 | | FMC_SDA | 3.3V | | D31 | | FMC_TDO | ? |
+| C30 | | FMC_SCL | 3.3V | | D30 | | FMC_TDI | |
+| C31 | | FMC_SDA | 3.3V | | D31 | | FMC_TDO | |
 | C32 | | GND | | | D32 | | 3.3V_AUX | 3.3V |
-| C33 | | GND | | | D33 | | FMC_TMS | ? |
-| C34 | | GND (GA0) | | | D34 | | FMC_TRST_L | ? |
+| C33 | | GND | | | D33 | | FMC_TMS | |
+| C34 | | GND (GA0) | | | D34 | | FMC_TRST_L | |
 | C35 | | 12P0V | 12.0V | | D35 | | GND | |
 | C36 | | GND | | | D36 | | 3P3V | 3.3V |
 | C37 | | 12P0V | 12.0V | | D37 | | GND | |
-| C38 | | GND | | | D38 | | 3P3V | 3.3V |
+| C38 | | GND | | | D38 | | 3P3V | 3.3V | |
 | C39 | | 3P3V | 3.3V | | D39 | | GND | |
-| C40 | | GND | | | D40 | | 3P3V | 3.3V |
+| C40 | | GND | | | D40 | | 3P3V | 3.3V | |
 
-| FMC+ Pin | FPGA Ball |Signal Name | | FMC+ Pin | FPGA Ball | Signal Name |
-| --- | --- | --- | --- | --- | --- | --- |
-| E1 | | GND | | F1 | | PG_M2C |
-| E2 | | | | F2 | | GND |
-| E3 | | | | F3 | | GND |
-| E4 | | GND | | F4 | | |
-| E5 | | GND | | F5 | | |
-| E6 | | | | F6 | | GND |
-| E7 | | | | F7 | | |
-| E8 | | GND | | F8 | | |
-| E9 | | | | F9 | | GND |
-| E10 | | | | F10 | | |
-| E11 | | GND | | F11 | | |
-| E12 | | | | F12 | | GND |
-| E13 | | | | F13 | | |
-| E14 | | GND | | F14 | | |
-| E15 | | | | F15 | | GND |
-| E16 | | | | F16 | | |
-| E17 | | GND | | F17 | | |
-| E18 | | | | F18 | | GND |
-| E19 | | | | F19 | | |
-| E20 | | GND | | F20 | | |
-| E21 | | | | F21 | | GND |
-| E22 | | | | F22 | | |
-| E23 | | GND | | F23 | | |
-| E24 | | | | F24 | | GND |
-| E25 | | | | F25 | | |
-| E26 | | GND | | F26 | | |
-| E27 | | | | F27 | | GND |
-| E28 | | | | F28 | | |
-| E29 | | GND | | F29 | | |
-| E30 | | | | F30 | | GND |
-| E31 | |  | | F31 | | |
-| E32 | | GND | | F32 | | |
-| E33 | | | | F33 | | GND |
-| E34 | | | | F34 | | |
-| E35 | | GND | | F35 | | |
-| E36 | | | | F36 | | GND |
-| E37 | | | | F37 | | |
-| E38 | | GND | | F38 | | |
-| E39 | | VADJ | | F39 | | GND |
-| E40 | | GND | | F40 | | VADJ |
+| FMC+ Pin | FPGA Ball |Signal Name | Voltage | | FMC+ Pin | FPGA Ball | Signal Name | Voltage |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| E1 | | GND | | | F1 | | PG_M2C | |
+| E2 | | | | | F2 | | GND | |
+| E3 | | | | | F3 | | GND | |
+| E4 | | GND | | | F4 | | | |
+| E5 | | GND | | | F5 | | | |
+| E6 | | | | | F6 | | GND | |
+| E7 | | | | | F7 | | | |
+| E8 | | GND | | | F8 | | | |
+| E9 | | | | |F9 | | GND | |
+| E10 | | | | | F10 | | | |
+| E11 | | GND | | | F11 | | | |
+| E12 | | | | | F12 | | GND | |
+| E13 | | | | | F13 | | | |
+| E14 | | GND | | | F14 | | | |
+| E15 | | | | | F15 | | GND | |
+| E16 | | | | | F16 | | | |
+| E17 | | GND | | | F17 | | | |
+| E18 | | | | | F18 | | GND | |
+| E19 | | | | | F19 | | | |
+| E20 | | GND | | | F20 | | | |
+| E21 | | | | | F21 | | GND | |
+| E22 | | | | | F22 | | | |
+| E23 | | GND | | | F23 | | | |
+| E24 | | | | | F24 | | GND | |
+| E25 | | | | | F25 | | | |
+| E26 | | GND | | | F26 | | | |
+| E27 | | | | | F27 | | GND | |
+| E28 | | | | | F28 | | | |
+| E29 | | GND | | | F29 | | | |
+| E30 | | | | | F30 | | GND | |
+| E31 | | | | | F31 | | | |
+| E32 | | GND | | | F32 | | | |
+| E33 | | | | | F33 | | GND | |
+| E34 | | | | | F34 | | | |
+| E35 | | GND | | | F35 | | | |
+| E36 | | | | | F36 | | GND | |
+| E37 | | | | | F37 | | | |
+| E38 | | GND | | | F38 | | | |
+| E39 | | VADJ | | | F39 | | GND | |
+| E40 | | GND | | | F40 | | VADJ | |
 
 | FMC+ Pin | FPGA Ball |Signal Name | | FMC+ Pin | FPGA Ball | Signal Name |
 | --- | --- | --- | --- | --- | --- | --- |
