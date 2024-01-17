@@ -1,3 +1,9 @@
+# Table of Contents
+[Demo Quick Start Guide](#demo-quick-start-guide)\
+[Demo Build Instructions](#demo-build-instructions)\
+
+## Demo Quick Start Guide
+
 This _Quick Start Guide_ describes the hardware and software setup needed to run the _Yocto Linux Command-Line demo_.
 
 
@@ -49,6 +55,8 @@ In addition to the SD card, the FPGA needs to be configured with its hardware co
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/arrow-blaster.png" width="200" hspace="20"/><br>
 
 * Open a Quartus Programmer window and download the .sof into the FPGA
+
+## Demo Build Instructions
 
 
 
