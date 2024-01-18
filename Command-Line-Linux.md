@@ -1,8 +1,8 @@
 # Table of Contents
-[Demo Quick Start Guide](#demo-quick-start-guide)\
-[Demo Build Instructions](#demo-build-instructions)
+[Quick Start Guide](#quick-start-guide)\
+[Build Instructions](#build-instructions)
 
-## Demo Quick Start Guide
+## Quick Start Guide
 
 This _Quick Start Guide_ describes the hardware and software setup needed to run the _Yocto Linux Command-Line demo_.
 
@@ -56,7 +56,7 @@ In addition to the SD card, the FPGA needs to be configured with its hardware co
 
 * Open a Quartus Programmer window and download the .sof into the FPGA
 
-## Demo Build Instructions
+## Build Instructions
 
 
 
