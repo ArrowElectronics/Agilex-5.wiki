@@ -62,7 +62,8 @@ The AXE5-Eagle is an SoC board, based on Intel&reg; Agilex&reg; 5 E-Series SoC F
 
 The following platforms are ready to be used in their existing state and do not require additional development effort
 
-* [Yocto Command-line Linux](https://github.com/ArrowElectronics/Agilex-5/wiki/AXE5-Eagle-Yocto-Quick-Start-Guide)
+* [Command-line Linux](https://github.com/ArrowElectronics/Agilex-5/wiki/Command-Line-Linux)
+
 
 <!--
 * [Desktop Linux](https://github.com/ArrowElectronics/Agilex-5/wiki/AXE5-Eagle-Desktop-Quick-Start-Guide)
