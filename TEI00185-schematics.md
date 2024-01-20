@@ -2,8 +2,6 @@
 
 Click on the Board name for the schematics for the [TEI0185-01] (Rev. 01).
 
-Click on this link <a href="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/AXE5-Eagle-TEI0185-BOM.xlsx">Download BOM</a>, the "View Raw" for the TEI0185-01 Bill of Material.
-
 <br><br>
 
 ***
