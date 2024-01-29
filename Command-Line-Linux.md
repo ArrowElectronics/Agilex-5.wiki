@@ -58,17 +58,17 @@ In addition to the SD card, the FPGA needs to be configured with its hardware co
 
 ## Build Instructions
 
-# Prerequisites
+### Prerequisites
 
-# Set up the Environment
+### Set up the Environment
 
-# Build the Golden Hardware Reference Design (GHRD)
+### Build the Golden Hardware Reference Design (GHRD)
 
-# Build Arm Trusted Firmware
+### Build Arm Trusted Firmware
 
-# Build u-boot
+### Build u-boot
 
-# Build the Linux kernel
+### Build the Linux kernel
 
 # Build the SD Card Image
 
