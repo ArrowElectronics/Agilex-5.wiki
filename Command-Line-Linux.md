@@ -70,9 +70,9 @@ In addition to the SD card, the FPGA needs to be configured with its hardware co
 
 ### Build the Linux kernel
 
-# Build the SD Card Image
+### Build the SD Card Image
 
-# Create an Integrated SOF file
+### Create an Integrated SOF file
 
 
 
