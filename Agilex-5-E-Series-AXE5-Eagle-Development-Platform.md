@@ -8,7 +8,7 @@
 1. [Prerequisites for Developers *** Do this first if intentions are to build any of the designs ***](prerequisites-for-developers)
 1. [Reference Designs](#reference-designs)
 1. [Developer Documentation](#developer-documentation)
-1. [Notes for ES0 customers](#notes-for-es0-customers)
+1. [Notes for AXE5-Eagle-ES0 ](#notes-for-axe5-eagle-es0)
 1. [Terms of Use](#terms-of-use)
 
 
@@ -84,8 +84,6 @@ The following platforms are ready to be used in their existing state and do not 
 * [Board Bill of Materials](https://github.com/ArrowElectronics/Agilex-5/wiki/TEI00185-bill-of-materials)
 * [Connector Pinout](https://github.com/ArrowElectronics/Agilex-5/wiki/AXE5-Eagle-connector-pinout)
 * [AXE5-Eagle Resources](https://github.com/ArrowElectronics/Agilex-5/wiki/Resources)
-
-## Notes for ES0 customers
 
 
 <br><br>
