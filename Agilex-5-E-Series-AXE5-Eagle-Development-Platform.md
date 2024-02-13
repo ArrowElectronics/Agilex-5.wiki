@@ -5,7 +5,6 @@
 # Table of Contents
 1. [Overview](#overview)
 1. [Introduction](#introduction) 
-1. [Prerequisites for Developers *** Do this first if intentions are to build any of the designs ***](prerequisites-for-developers)
 1. [Reference Designs](#reference-designs)
 1. [Developer Documentation](#developer-documentation)
 1. [Notes for AXE5-Eagle-ES0 ](#notes-for-axe5-eagle-es0)
