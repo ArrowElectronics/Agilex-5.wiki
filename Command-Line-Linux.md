@@ -141,7 +141,7 @@ Download and compile Linux
         $ rm -rf linux-socfpga
         $ git clone -b socfpga_agilex5-ES_RC https://github.com/ArrowElectronics/linux-socfpga linux-socfpga 
         $ cd linux-socfpga 
-        $ make socfpga_agilex5_axe5_eagledefconfig 
+        $ make socfpga_agilex5_axe5_eagle_defconfig 
         $ make -j 48 Image && make arrow/socfpga_agilex5_axe5_eagle.dtb 
 
 The following files are created:
