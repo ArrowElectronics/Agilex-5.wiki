@@ -68,6 +68,20 @@ This build flow is derived from the instructions on the [Building Bootloader for
 
 ### Set up the Environment
 
+Open a shell
+
+        $ mkdir axe5_eagle
+        $ cd axe5_eagle
+
+Download and setup the the toolchain as follows:
+
+        $ wget https://developer.arm.com/-/media/Files/downloads/gnu/11.2-2022.02/binrel\
+        $ /gcc-arm-11.2-2022.02-x86_64-aarch64-none-linux-gnu.tar.xz
+        $ tar xf gcc-arm-11.2-2022.02-x86_64-aarch64-none-linux-gnu.tar.xz
+        $ rm -f gcc-arm-11.2-2022.02-x86_64-aarch64-none-linux-gnu.tar.xz
+        $ export PATH=`pwd`/gcc-arm-11.2-2022.02-x86_64-aarch64-none-linux-gnu/bin:$PATH
+        $ export ARCH=arm64
+        $ export CROSS_COMPILE=aarch64-none-linux-gnu-
 
 ### Build the Golden Hardware Reference Design (GHRD)
 
@@ -75,7 +89,7 @@ This can be built under Windows or Linux.
 
 Clone the repository. Open a shell (niosv command shell for Windows)
 
-        $ cd $TOP_FOLDER (for Linux) or
+        $ cd axe5_eagle
         $ git clone https://github.com/ArrowElectronics/ghrd-socfpga ghrd-socfpga
         $ cd axe5_eagle_ghrd
 
@@ -85,17 +99,55 @@ Build the design
         $ Compile the design. 
         $ axe5_eagle_top.sof located in output_files sub-directory
 
-
-
-
-
 ### Build Arm Trusted Firmware
+
+        $ cd axe5_eagle
+        $ rm -rf arm-trusted-firmware
+        $ git clone -b socfpga_agilex5-ES_RC https://github.com/altera-opensource/arm-trusted-firmware arm-trusted-firmware
+        $ cd arm-trusted-firmware
+        $ make -j 48 PLAT=agilex5 bl31 
+        $ cd ..
+
+The following file is created:
+* axe5_eagle/arm-trusted-firmware/build/agilex5/release/bl31.bin (to used for u-boot.itb generation
 
 ### Build u-boot
 
+        $ cd axe5_eagle 
+        $ rm -rf u-boot-socfpga 
+        $ git clone -b socfpga_agilex5-ES_RC https://github.com/altera-opensource/u-boot-socfpga u-boot-socfpga 
+        $ cd u-boot-socfpga 
+        $ make mrproper 
+        $ make socfpga_agilex5_axe5_eagle_defconfig 
+
+Link to ATF 
+
+        $ ln -s ../arm-trusted-firmware/build/agilex5/release/bl31.bin 
+        $ make -j 48 
+        $ aarch64-none-linux-gnu-objcopy  -I binary -O ihex --change-addresses 0x0 spl/u-boot-spl-dtb.bin spl/u-boot-spl.ihex 
+
+The following files are created:
+* axe5_eagle/u-boot-socfpga/u-boot.itb
+* axe5_eagle/u-boot-socfpga/spl/u-boot-spl.ihex
+
 ### Build the Linux kernel
 
+Download and compile Linux
+
+        $ cd $TOP_FOLDER 
+        $ rm -rf linux-socfpga
+        $ git clone -b socfpga_agilex5-ES_RC https://github.com/altera-opensource/linux-socfpga linux-socfpga 
+        $ cd linux-socfpga 
+        $ make socfpga_agilex5_axe5_eagledefconfig 
+        $ make -j 48 Image && make intel/socfpga_agilex5_axe5_eagle.dtb 
+
+The following files are created:
+* axe5_eagle/linux-socfpga/arch/arm64/boot/Image
+* axe5_eagle/linux-socfpga/arch/arm64/boot/dts/arrow/socfpga_agilex5_axe5_eagle.dtb
+
 ### Build the SD Card Image
+
+
 
 ### Create an Integrated SOF file
 
