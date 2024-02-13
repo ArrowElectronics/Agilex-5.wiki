@@ -58,11 +58,36 @@ In addition to the SD card, the FPGA needs to be configured with its hardware co
 
 ## Build Instructions
 
+This build flow is derived from the instructions on the [Building Bootloader for Agilex 5 page on RocketBoards](https://www.rocketboards.org/foswiki/Documentation/BuildingBootloaderForAgilex5) 
+
 ### Prerequisites
+
+* Host machine running Linux (for Quartus, ATF, U-Boot, Linux & Yocto). Ubuntu 22.04 was used, but other versions may work too. For Quartus only, optionally, a Host Machine running Windows.
+* Internet connection to download the tools and clone the repositories from github. If you are behind a firewall you will need your system administrator to enable you to get to the git trees.
+* Quartus Prime Pro version 23.4
 
 ### Set up the Environment
 
+
 ### Build the Golden Hardware Reference Design (GHRD)
+
+This can be built under Windows or Linux. 
+
+Clone the repository. Open a shell (niosv command shell for Windows)
+
+        $ cd $TOP_FOLDER (for Linux) or
+        $ git clone https://github.com/ArrowElectronics/ghrd-socfpga ghrd-socfpga
+        $ cd axe5_eagle_ghrd
+
+Build the design
+
+        $ Launch Quartus. Open axe5_eagle_top project
+        $ Compile the design. 
+        $ axe5_eagle_top.sof located in output_files sub-directory
+
+
+
+
 
 ### Build Arm Trusted Firmware
 
