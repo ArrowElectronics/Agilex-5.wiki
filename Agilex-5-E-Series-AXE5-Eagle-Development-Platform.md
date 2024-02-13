@@ -12,13 +12,13 @@
 
 # Overview
 
-This Arrow Electronics full featured development kit uses the latest Intel&reg; Agilex&reg; 5 E-series SoC FPGA (codename Sundance Mesa).
+This Arrow Electronics full featured development kit uses the latest Intel&reg; Agilex&reg; 5 E-series SoC FPGA.
 
 Arrow’s Devkit enables customers to evaluate the features of the Agilex( 5 E and speed up their development. With the FMC and CRUVI LS/HS connectors, various adapter boards can be connected, to add more peripherals.
 
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/AXE5-Eagle Angle w logos 4.png" width="800" hspace="30" />
 
-Completed reference designs are provided with a Quick Start guide, Platform Architectural descriptions, and instructions on how to rebuild the design. Complete bootable SD card images are also provided for each reference design. The table below, show a list of the completed designs.
+Completed reference designs are provided with a Quick Start guide, and instructions on how to rebuild the design. Complete bootable SD card images are also provided for each reference design.
 
 ## Introduction
 The AXE5-Eagle is an SoC board, based on Intel&reg; Agilex&reg; 5 E-Series SoC FPGA.
