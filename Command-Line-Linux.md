@@ -99,11 +99,14 @@ Build the design
         $ Compile the design. 
         $ axe5_eagle_top.sof located in output_files sub-directory
 
+The following file is created:
+* axe5_eagle/axe5_eagle/output_files/axe5_eagle_top.sof
+
 ### Build Arm Trusted Firmware
 
         $ cd axe5_eagle
         $ rm -rf arm-trusted-firmware
-        $ git clone -b socfpga_agilex5-ES_RC https://github.com/altera-opensource/arm-trusted-firmware arm-trusted-firmware
+        $ git clone -b socfpga_agilex5-ES_RC https://github.com/ArrowElectronics/arm-trusted-firmware arm-trusted-firmware
         $ cd arm-trusted-firmware
         $ make -j 48 PLAT=agilex5 bl31 
         $ cd ..
@@ -115,7 +118,7 @@ The following file is created:
 
         $ cd axe5_eagle 
         $ rm -rf u-boot-socfpga 
-        $ git clone -b socfpga_agilex5-ES_RC https://github.com/altera-opensource/u-boot-socfpga u-boot-socfpga 
+        $ git clone -b socfpga_agilex5-ES_RC https://github.com/ArrowElectronics/u-boot-socfpga u-boot-socfpga 
         $ cd u-boot-socfpga 
         $ make mrproper 
         $ make socfpga_agilex5_axe5_eagle_defconfig 
@@ -136,10 +139,10 @@ Download and compile Linux
 
         $ cd $TOP_FOLDER 
         $ rm -rf linux-socfpga
-        $ git clone -b socfpga_agilex5-ES_RC https://github.com/altera-opensource/linux-socfpga linux-socfpga 
+        $ git clone -b socfpga_agilex5-ES_RC https://github.com/ArrowElectronics/linux-socfpga linux-socfpga 
         $ cd linux-socfpga 
         $ make socfpga_agilex5_axe5_eagledefconfig 
-        $ make -j 48 Image && make intel/socfpga_agilex5_axe5_eagle.dtb 
+        $ make -j 48 Image && make arrow/socfpga_agilex5_axe5_eagle.dtb 
 
 The following files are created:
 * axe5_eagle/linux-socfpga/arch/arm64/boot/Image
