@@ -74,6 +74,7 @@ The following platforms are ready to be used in their existing state and do not 
 
 ## Developer Documentation
 
+* [AXE5-Eagle User Guide](https://github.com/ArrowElectronics/Agilex-5/wiki/AXE5-Eagle-User-Guide)
 * [Board Block Diagrams](https://github.com/ArrowElectronics/Agilex-5/wiki/AXE5-Eagle-block-diagrams)
 * [Board Schematics](https://github.com/ArrowElectronics/Agilex-5/wiki/TEI00185-schematics)
 * [Board Layout](https://github.com/ArrowElectronics/Agilex-5/wiki/TEI00185-layout)
