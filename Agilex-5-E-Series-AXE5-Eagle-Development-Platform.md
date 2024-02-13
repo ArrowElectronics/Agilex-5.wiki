@@ -82,7 +82,7 @@ The following platforms are ready to be used in their existing state and do not 
 * [Board Layout](https://github.com/ArrowElectronics/Agilex-5/wiki/TEI00185-layout)
 * [Board Bill of Materials](https://github.com/ArrowElectronics/Agilex-5/wiki/TEI00185-bill-of-materials)
 * [Connector Pinout](https://github.com/ArrowElectronics/Agilex-5/wiki/AXE5-Eagle-connector-pinout)
-* [AXE5-Eagle Resources](https://github.com/ArrowElectronics/Agilex-5/wiki/Resources)
+* [Agilex&reg; 5 E-Series Resources](https://github.com/ArrowElectronics/Agilex-5/wiki/Resources)
 
 
 <br><br>
