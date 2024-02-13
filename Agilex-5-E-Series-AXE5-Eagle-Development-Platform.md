@@ -7,7 +7,7 @@
 1. [Introduction](#introduction) 
 1. [Reference Designs](#reference-designs)
 1. [Developer Documentation](#developer-documentation)
-1. [Notes for AXE5-Eagle-ES0 ](#notes-for-axe5-eagle-es0)
+1. [Notes for AXE5-Eagle-ES0 ](https://github.com/ArrowElectronics/Agilex-5/wiki/Resources/notes-for-axe5-eagle-es0)
 1. [Terms of Use](#terms-of-use)
 
 
