@@ -187,10 +187,18 @@ Get disk imaging software [Win32diskimager](http://sourceforge.net/projects/win3
 
 This section presents how to add the FSBL to the SOF file which was the output of the hardware project compilation. This creates a new SOF file which can be used to configure the device through the Quartus Programmer. This is useful during development, as it takes much less time than writing a configuration image to QSPI.
 
-        $ cd $TOP_FOLDER
-        $ cd Quartus_project_path
+#### Linux Environment
+
+        $ cd axe5_eagle/axe5_eagle_ghrd/output_files/
         $ ~/intelFPGA_pro/23.4/nios2eds/nios2_command_shell.sh quartus_pfg \
--c output_files/ghrd_a5ed065bb32ae5sr0.sof  ghrd_a5ed065bb32ae5sr0_hps.sof -o hps_path=$TOP_FOLDER/u-boot-socfpga/spl/u-boot-spl.ihex
+-c axe5_eagle_top.sof  axe5_eagle_top_hps.sof -o hps_path=axe5_eagle/u-boot-socfpga/spl/u-boot-spl.ihex
+
+#### Windows Environment
+
+        $ open a niosv command shell
+        $ cd axe5_eagle/axe5_eagle_ghrd/output_files/
+        $ copy u-boot-spl.ihex from linux to the output_files directory
+        $ quartus_pfg -c axe5_eagle_top.sof  axe5_eagle_top_hps.sof -o hps_path=u-boot-spl.ihex
 
 
 
