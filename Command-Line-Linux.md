@@ -95,9 +95,9 @@ Clone the repository. Open a shell (niosv command shell for Windows)
 
 Build the design
 
-        $ Launch Quartus. Open axe5_eagle_top project
+        $ Launch Quartus. 
+        $ Open axe5_eagle_top project.
         $ Compile the design. 
-        $ axe5_eagle_top.sof located in output_files sub-directory
 
 The following file is created:
 * axe5_eagle/axe5_eagle_ghrd/output_files/axe5_eagle_top.sof
