@@ -60,6 +60,16 @@ In addition to the SD card, the FPGA needs to be configured with its hardware co
 
 This build flow is derived from the instructions on the [Building Bootloader for Agilex 5 page on RocketBoards](https://www.rocketboards.org/foswiki/Documentation/BuildingBootloaderForAgilex5) 
 
+[Prerequisites](#quick-start-guide)\
+[Set up the Environment](set-up-the-environment)\
+[Build the Golden Hardware Reference Design (GHRD)](#build-the-golden-hardware-reference-design-(ghrd))\
+[Build Arm Trusted Firmware](#build-arm-trusted-firmware)\
+[Build u-boot](#build-u-boot)\
+[Build the Yocto Rootfs](#build-the-yocto-rootfs)\
+[Build the SD Card Image](#build-the-sd-card-image)\
+[Create an Integrated SOF file](#cerate-an-integrated-sof-file)\
+[Create an Integrated JIC file](#create-an-integrated-jic-file)
+
 ### Prerequisites
 
 * Host machine running Linux (for Quartus, ATF, U-Boot, Linux & Yocto). Ubuntu 22.04 was used, but other versions may work too. For Quartus only, optionally, a Host Machine running Windows.
