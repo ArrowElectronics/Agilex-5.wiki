@@ -199,9 +199,33 @@ This section presents how to add the FSBL to the SOF file which was the output o
         $ copy u-boot-spl.ihex from linux to the output_files directory
         $ quartus_pfg -c axe5_eagle_top.sof  axe5_eagle_top_hps.sof -o hps_path=u-boot-spl.ihex
 
+### Create an Integrated JIC file
 
+This section shows how to take the integrated sof file and create a jic file that can be programmed into the SDM QSPI flash. Note that downloading a sof file will not support the functionality of the linux reboot command or the HPS COLD RESET due to SDM requirements. It is useful to flash the QSPI when these functions are necessary.
 
+#### Linux Environment
 
+Generate the sof
+
+        $ cd axe5_eagle/axe5_eagle_ghrd/output_files/
+        $ quartus_pfg -c axe5_eagle_top.sof axe5_eagle_top_hps.jic -o device=MT25QU01G -o flash_loader=A5ED065BB32AE5SR0 -o hps_path=u-boot-spl.ihex -o mode=ASX4
+
+Flash the QSPI
+
+        $ quartus_pgm -c 1 -m jtag -o "pvi;axe5_eagle_top_hps.jic@2"
+
+#### Windows Environment
+
+Generate the sof
+
+        $ open a niosv command shell
+        $ cd axe5_eagle/axe5_eagle_ghrd/output_files/
+        $ copy u-boot-spl.ihex from linux to the output_files directory
+        $ quartus_pfg -c axe5_eagle_top.sof axe5_eagle_top_hps.jic -o device=MT25QU01G -o flash_loader=A5ED065BB32AE5SR0 -o hps_path=u-boot-spl.ihex -o mode=ASX4
+
+Flash the QSPI
+
+        $ quartus_pgm -c 1 -m jtag -o "pvi;axe5_eagle_top_hps.jic@2"
 
 
 
