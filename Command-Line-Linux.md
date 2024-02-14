@@ -190,8 +190,7 @@ This section presents how to add the FSBL to the SOF file which was the output o
 #### Linux Environment
 
         $ cd axe5_eagle/axe5_eagle_ghrd/output_files/
-        $ ~/intelFPGA_pro/23.4/nios2eds/nios2_command_shell.sh quartus_pfg \
--c axe5_eagle_top.sof  axe5_eagle_top_hps.sof -o hps_path=axe5_eagle/u-boot-socfpga/spl/u-boot-spl.ihex
+        $ ~/intelFPGA_pro/23.4/nios2eds/nios2_command_shell.sh quartus_pfg -c axe5_eagle_top.sof  axe5_eagle_top_hps.sof -o hps_path=axe5_eagle/u-boot-socfpga/spl/u-boot-spl.ihex
 
 #### Windows Environment
 
