@@ -192,6 +192,11 @@ This section presents how to add the FSBL to the SOF file which was the output o
         $ cd axe5_eagle/axe5_eagle_ghrd/output_files/
         $ ~/intelFPGA_pro/23.4/nios2eds/nios2_command_shell.sh quartus_pfg -c axe5_eagle_top.sof  axe5_eagle_top_hps.sof -o hps_path=axe5_eagle/u-boot-socfpga/spl/u-boot-spl.ihex
 
+Download the sof
+
+        $ quartus_pgm -c 1 -m jtag -o "p;axe5_eagle_top_hps.sof"
+
+
 #### Windows Environment
 
         $ open a niosv command shell
@@ -212,7 +217,7 @@ Generate the sof
 
 Flash the QSPI
 
-        $ quartus_pgm -c 1 -m jtag -o "pvi;axe5_eagle_top_hps.jic@2"
+        $ quartus_pgm -c 1 -m jtag -o "pvi;axe5_eagle_top_hps.jic"
 
 #### Windows Environment
 
@@ -225,7 +230,7 @@ Generate the sof
 
 Flash the QSPI
 
-        $ quartus_pgm -c 1 -m jtag -o "pvi;axe5_eagle_top_hps.jic@2"
+        $ quartus_pgm -c 1 -m jtag -o "pvi;axe5_eagle_top_hps.jic"
 
 
 
