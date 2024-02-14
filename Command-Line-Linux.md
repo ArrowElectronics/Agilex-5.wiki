@@ -122,7 +122,7 @@ The following file is created:
         $ cd ..
 
 The following file is created:
-* axe5_eagle/arm-trusted-firmware/build/agilex5/release/bl31.bin (to used for u-boot.itb generation
+* axe5_eagle/arm-trusted-firmware/build/agilex5/release/bl31.bin (used for u-boot.itb generation)
 
 ### Build u-boot
 
