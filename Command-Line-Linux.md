@@ -60,7 +60,7 @@ In addition to the SD card, the FPGA needs to be configured with its hardware co
 
 This build flow is derived from the instructions on the [Building Bootloader for Agilex 5 page on RocketBoards](https://www.rocketboards.org/foswiki/Documentation/BuildingBootloaderForAgilex5) 
 
-[Prerequisites](#prerequsites)\
+[Prerequisites](#prerequisites)\
 [Set up the Environment](set-up-the-environment)\
 [Build the Golden Hardware Reference Design (GHRD)](#build-the-golden-hardware-reference-design-(ghrd))\
 [Build Arm Trusted Firmware](#build-arm-trusted-firmware)\
