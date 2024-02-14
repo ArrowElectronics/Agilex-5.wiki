@@ -148,7 +148,35 @@ The following files are created:
 * axe5_eagle/linux-socfpga/arch/arm64/boot/Image
 * axe5_eagle/linux-socfpga/arch/arm64/boot/dts/arrow/socfpga_agilex5_axe5_eagle.dtb
 
+### Build the Yocto Rootfs
+
+Use [these instructions](https://www.rocketboards.org/foswiki/Documentation/BuildingBootloaderForAgilex5#Building_Yocto_Rootfs) on Rocketboards to build the Rootfs. This is useful if you'd like to customize packages included in the rootfs.
+
+The following file is created:
+* $TOP_FOLDER/yocto/build/tmp/deploy/images/agilex5/core-image-minimal-agilex5.rootfs-<custom-date-based number>.wic
+
+Alternatively, an SD card image file is available for download here.
+
 ### Build the SD Card Image
+
+#### Linux Environment
+
+Determine the device associated with the SD card on the host. Run the command below before and after inserting the SD card. The new drive letter will show up as /dev/sdx/ where x represents the actual letter (a,b,c,d etc). Substitute the letter x with the actual letter in the dd commands listed below.
+
+        $ cat /proc/partitions
+
+Use dd utility to write the SD image to the SD card. Use soceds1 as the password when prompted. Substitute the letter x with the actual drive letter discovered above.
+
+        $ sudo dd if=~/Downloads/ core-image-minimal-agilex5.rootfs-<custom-date-based number>.wic of=/dev/sdx bs=1M status=progress
+
+Flush the changes to the SD card.
+
+        $ sudo sync
+
+#### Windows Environment
+
+
+
 
 
 
