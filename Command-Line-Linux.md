@@ -185,11 +185,11 @@ Flush the changes to the SD card.
 
 Get disk imaging software [Win32diskimager](http://sourceforge.net/projects/win32diskimager)
 
-Insert the SD Adaptor. Use Windows Explorer to determine the drive letter
+* Insert the SD Adaptor. Use Windows Explorer to determine the drive letter
 
-Select the ___Image File___. Navigate to _mitysom_a10s_gen2_9371_20200521r1.img_
+* Select the ___Image File___. Navigate to _mitysom_a10s_gen2_9371_20200521r1.img_
 
-Press the ___Write___ button
+* Press the ___Write___ button
 
 
 
