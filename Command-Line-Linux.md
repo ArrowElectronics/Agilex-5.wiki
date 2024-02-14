@@ -74,7 +74,7 @@ This build flow is derived from the instructions on the [Building Bootloader for
 
 * Host machine running Linux (for Quartus, ATF, U-Boot, Linux & Yocto). Ubuntu 22.04 was used, but other versions may work too. For Quartus only, optionally, a Host Machine running Windows.
 * Internet connection to download the tools and clone the repositories from github. If you are behind a firewall you will need your system administrator to enable you to get to the git trees.
-* Quartus Prime Pro version 23.4
+* Quartus Prime Pro version 23.4.1
 
 ### Set up the Environment
 
