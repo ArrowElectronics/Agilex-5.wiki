@@ -62,12 +62,12 @@ This build flow is derived from the instructions on the [Building Bootloader for
 
 [Prerequisites](#prerequisites)\
 [Set up the Environment](#set-up-the-environment)\
-[Build the Golden Hardware Reference Design (GHRD)](#build-the-golden-hardware-reference-design-(ghrd))\
+[Build the Golden Hardware Reference Design](#build-the-golden-hardware-reference-design)\
 [Build Arm Trusted Firmware](#build-arm-trusted-firmware)\
 [Build u-boot](#build-u-boot)\
 [Build the Yocto Rootfs](#build-the-yocto-rootfs)\
 [Build the SD Card Image](#build-the-sd-card-image)\
-[Create an Integrated SOF file](#cerate-an-integrated-sof-file)\
+[Create an Integrated SOF file](#create-an-integrated-sof-file)\
 [Create an Integrated JIC file](#create-an-integrated-jic-file)
 
 ### Prerequisites
@@ -93,7 +93,7 @@ Download and setup the the toolchain as follows:
         $ export ARCH=arm64
         $ export CROSS_COMPILE=aarch64-none-linux-gnu-
 
-### Build the Golden Hardware Reference Design (GHRD)
+### Build the Golden Hardware Reference Design
 
 This can be built under Windows or Linux. 
 
