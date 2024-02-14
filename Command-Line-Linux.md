@@ -185,6 +185,11 @@ Get disk imaging software [Win32diskimager](http://sourceforge.net/projects/win3
 
 ### Create an Integrated SOF file
 
+This section presents how to add the FSBL to the SOF file which was the output of the hardware project compilation. This creates a new SOF file which can be used to configure the device through the Quartus Programmer. This is useful during development, as it takes much less time than writing a configuration image to QSPI.
+        $ cd $TOP_FOLDER
+        $ cd Quartus_project_path
+        $ ~/intelFPGA_pro/23.4/nios2eds/nios2_command_shell.sh quartus_pfg \
+-c output_files/ghrd_a5ed065bb32ae5sr0.sof  ghrd_a5ed065bb32ae5sr0_hps.sof -o hps_path=$TOP_FOLDER/u-boot-socfpga/spl/u-boot-spl.ihex
 
 
 
