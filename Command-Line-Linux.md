@@ -214,6 +214,10 @@ Download the sof
         $ copy u-boot-spl.ihex from linux to the output_files directory
         $ quartus_pfg -c axe5_eagle_top.sof  axe5_eagle_top_hps.sof -o hps_path=u-boot-spl.ihex
 
+Download the sof
+
+        $ quartus_pgm -c 1 -m jtag -o "p;axe5_eagle_top_hps.sof"
+
 ### Create an Integrated JIC file
 
 This section shows how to take the integrated sof file and create a jic file that can be programmed into the SDM QSPI flash. Note that downloading a sof file will not support the functionality of the linux reboot command or the HPS COLD RESET due to SDM requirements. It is useful to flash the QSPI when these functions are necessary.
