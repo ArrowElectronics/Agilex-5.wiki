@@ -133,7 +133,6 @@ The following file is created:
         $ cd u-boot-socfpga 
         $ make mrproper 
         $ make socfpga_agilex5_axe5_eagle_defconfig
-# link to ATF 
         $ ln -s ../arm-trusted-firmware/build/agilex5/release/bl31.bin 
         $ make -j 48 
         $ aarch64-none-linux-gnu-objcopy  -I binary -O ihex --change-addresses 0x0 spl/u-boot-spl-dtb.bin spl/u-boot-spl.ihex  
