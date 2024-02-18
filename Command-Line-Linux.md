@@ -65,6 +65,7 @@ This build flow is derived from the instructions on the [Building Bootloader for
 [Build the Golden Hardware Reference Design](#build-the-golden-hardware-reference-design)\
 [Build Arm Trusted Firmware](#build-arm-trusted-firmware)\
 [Build u-boot](#build-u-boot)\
+[Build the Linux kernel](#build-the-linux-kernel)\
 [Build the Yocto Rootfs](#build-the-yocto-rootfs)\
 [Build the SD Card Image](#build-the-sd-card-image)\
 [Create an Integrated SOF file](#create-an-integrated-sof-file)\
