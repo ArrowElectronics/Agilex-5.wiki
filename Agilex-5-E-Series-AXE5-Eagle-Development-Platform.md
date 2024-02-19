@@ -9,7 +9,7 @@
 1. [Tutorials](#tutorials)
 1. [Workshops](#workshops)
 1. [Developer Documentation](#developer-documentation)
-1. [Notes for AXE5-Eagle-ES0 ](https://github.com/ArrowElectronics/Agilex-5/wiki/notes-for-axe5-eagle-es0)
+1. [Notes for AXE5-Eagle-ES0 ](https://github.com/ArrowElectronics/Agilex-5/wiki/Notes-for-AXE5-Eagle-ES0)
 1. [Terms of Use](#terms-of-use)
 
 
