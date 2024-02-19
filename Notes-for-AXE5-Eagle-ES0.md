@@ -6,6 +6,9 @@
 | Configuration | CvP | N |
 | Memory | LPDDR4 x 32 | Y | 
 | PCIe | 3.0 EP | N |
+| Transceivers | 1x10G PMA-Direct | N |
+| Ethernet | EHIP 10G | N |
+| MIPI | MIPI D-PHY  | N |
 | HPS Configuration & HPS EMIF | LPDDR4 x 32, HPS Linux Boot | Y |
 | HPS UART | U-Boot, Linux | Y |
 | HPS SD | U-Boot, Linux | Y |
