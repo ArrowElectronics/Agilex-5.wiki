@@ -231,7 +231,7 @@ This section shows how to take the integrated sof file and create a jic file tha
 Generate the sof
 
         $ cd ~/axe5_eagle/axe5_eagle_ghrd/output_files/
-        $ quartus_pfg -c axe5_eagle_top.sof axe5_eagle_top_hps.jic -o device=MT25QU01G -o flash_loader=A5ED065BB32AE5SR0 -o hps_path=u-boot-spl.ihex -o mode=ASX4
+        $ quartus_pfg -c axe5_eagle_top.sof axe5_eagle_top_hps.jic -o device=MT25QU01G -o flash_loader=A5ED065BB32AE5SR0 -o hps_path=~/axe5_eagle/u-boot-socfpga/spl/u-boot-spl.ihex -o mode=ASX4
 
 Flash the QSPI
 
