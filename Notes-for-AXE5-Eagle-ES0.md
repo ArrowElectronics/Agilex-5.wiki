@@ -1,17 +1,24 @@
-Development Kit Contents
+# Table of Contents
+[Development Kit Contents](#development-kit-contents)\
+[Required equipment](#required-equipment)\
+[Kit status](#kit-status)
 
-AXE5-Eagle-ES0
-** Arrow Blaster 
-Micro USB cable
+## Development Kit Contents
+
+1. AXE5-Eagle-ES0
+1. ** Arrow Blaster 
+1. Micro USB cable
 
 ** Arrow Blaster is compatible with Windows Operating Systems. Not compatible with Linux. If using Linux, use a USB Blaster from Intel
 
-Required equipment
+## Required equipment
 
-Power supply
-Ethernet Cable
-SD card
-Micro USB Cable
+1. Power supply
+1. Ethernet Cable
+1. SD card
+1. Micro USB Cable
+
+## Kit status
 
 The validated functionality of the AXE5-Eagle-ES0 board is listed below.
 
