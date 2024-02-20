@@ -28,7 +28,7 @@ The validated functionality of the AXE5-Eagle-ES0 board is listed below.
 | Configuration | CvP | N |
 | Memory | LPDDR4 x 32 | Y | 
 | PCIe | 3.0 EP | N |
-| Transceivers | 1x10G PMA-Direct | N |
+| Transceivers | 1x10G PMA-Direct | Y |
 | Ethernet | EHIP 10G | N |
 | MIPI | MIPI D-PHY  | N |
 | FMC ** | Loopback mode  | Y |
