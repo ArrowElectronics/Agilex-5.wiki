@@ -55,7 +55,7 @@ They use Vadj from the carrier to power level shifters onboard or devices on the
 | HPS I2C0, I2C1 | U-Boot, Linux | Y |
 | HPS I3C | Linux | N |
 | HPS EMAC0 | Linux | Y |
-| HPS EMAC2 | Linux | N |
+| HPS EMAC2 | Linux | In progress |
 | HPS USB 3.1 | U-Boot, Linux | Y (2.0 mode only) |
 | HPS USB 2.0 | U-Boot, Linux | N |
 | HPS LWH2F | U-Boot | Y |
