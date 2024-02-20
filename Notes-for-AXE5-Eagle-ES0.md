@@ -34,6 +34,7 @@ The validated functionality of the AXE5-Eagle-ES0 board is listed below.
 | FMC ** | Loopback mode  | Y |
 | CRUVI HS | Loopback mode  | Y |
 | CRUVI LS | Loopback mode  | Y |
+| HDMI | FPGA  | In progress |
 
 <br>
 
