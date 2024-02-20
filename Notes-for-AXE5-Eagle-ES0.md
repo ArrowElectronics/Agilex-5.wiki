@@ -1,6 +1,21 @@
+Development Kit Contents
 
+AXE5-Eagle-ES0
+** Arrow Blaster 
+Micro USB cable
 
-| Features | Validated Hardware Support |Quartus 23.4.1 | 
+** Arrow Blaster is compatible with Windows Operating Systems. Not compatible with Linux. If using Linux, use a USB Blaster from Intel
+
+Required equipment
+
+Power supply
+Ethernet Cable
+SD card
+Micro USB Cable
+
+The validated functionality of the AXE5-Eagle-ES0 board is listed below.
+
+| FPGA Features | Validated Hardware Support |Quartus 23.4.1 | 
 | --- | --- | --- | 
 | Configuration | JTAG, ASx4 | Y |
 | Configuration | CvP | N |
@@ -9,6 +24,23 @@
 | Transceivers | 1x10G PMA-Direct | N |
 | Ethernet | EHIP 10G | N |
 | MIPI | MIPI D-PHY  | N |
+| FMC ** | Loopback mode  | Y |
+| CRUVI HS | Loopback mode  | Y |
+| CRUVI LS | Loopback mode  | Y |
+
+<br>
+
+** The FMC signals are connected to the High-Speed I/O (HSIO) bank in the FPGA (1.2 or 1.3 Volts). Signals connected via the FMC, from higher voltage I/O devices to the HSIO bank will damage the FPGA. Care must be taken before plugging in FMC cards to the Eagle board.
+
+Mezzanine cards plugged into the Eagle board FMC connector must follow these guidelines.
+
+They use Vadj from the carrier to power level shifters onboard or devices on the mezzanine card are compatible with the HSIO banks I/O standards.
+
+
+<br>
+
+| HPS Features | Validated Hardware Support |Quartus 23.4.1 | 
+| --- | --- | --- | 
 | HPS Configuration & HPS EMIF | LPDDR4 x 32, HPS Linux Boot | Y |
 | HPS UART | U-Boot, Linux | Y |
 | HPS SD | U-Boot, Linux | Y |
