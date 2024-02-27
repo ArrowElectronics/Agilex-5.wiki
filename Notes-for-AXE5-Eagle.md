@@ -38,11 +38,13 @@ The current status of the development kit is listed below.
 | --- | --- | --- | 
 | Configuration | JTAG, ASx4 | Y |
 | Configuration | CvP | N |
-| Memory | LPDDR4 x 32 | Y | 
+| HPS EMIF | LPDDR4 x 32 | Y | 
+| FPGA EMIF | LPDDR4 x 32 | Y |
 | PCIe | 3.0 EP | N |
 | Transceivers | 1x10G PMA-Direct | Y |
-| Ethernet | EHIP 10G | N |
-| MIPI | MIPI D-PHY  | N |
+| SFPA *** | EHIP 10G | Y |
+| SFPB *** | EHIP 10G | Y |
+| MIPI | MIPI D-PHY  | In progress |
 | FMC ** | Loopback mode  | Y |
 | CRUVI HS | Loopback mode  | Y |
 | CRUVI LS | Loopback mode  | Y |
@@ -53,6 +55,8 @@ The current status of the development kit is listed below.
 ** The FMC signals are connected to the High-Speed I/O (HSIO) bank in the FPGA (1.2 or 1.3 Volts). 
 
 **FMC Mezzanine cards plugged into the Eagle board FMC connector must be FMC compliant.**
+
+*** SFPA & SFPB are driven by transceivers located in FPGA bank 1C. Only one 10G Ethernet Hard IP (EHIP) is available in bank 1. Use soft 10G EHIP IP to drive the second SFP.
 
 
 
