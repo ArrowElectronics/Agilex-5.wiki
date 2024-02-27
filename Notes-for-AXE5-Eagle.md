@@ -34,7 +34,7 @@
 
 The current status of the development kit is listed below.
 
-| FPGA Features | Validated Hardware Support |AXE5-Eagle-ES0 | 
+| FPGA Features | Validated Hardware Support | AXE5-Eagle-ES0 | 
 | --- | --- | --- | 
 | Configuration | JTAG, ASx4 | Y |
 | Configuration | CvP | N |
@@ -59,7 +59,7 @@ The current status of the development kit is listed below.
 
 <br>
 
-| HPS Features | Validated Hardware Support | 
+| HPS Features | Validated Hardware Support | AXE5-Eagle-ES0 |
 | --- | --- | --- | 
 | HPS EMIF | LPDDR4 x 32 | Y |
 | HPS UART | U-Boot, Linux | Y |
@@ -77,7 +77,8 @@ The current status of the development kit is listed below.
 
 <br>
 **  EMAC2 functionality available in AXE5-Eagle-ES release
-*** USB 3.1 SuperSpeed will be available in production revision Agilex 5E devices
+
+*** USB 3.1 SuperSpeed available in production devices
 
 
 
