@@ -18,7 +18,7 @@
 
 This Arrow Electronics full featured development kit uses the latest Intel&reg; Agilex&reg; 5 E-series SoC FPGA.
 
-Arrow’s Devkit enables customers to evaluate the features of the Agilex( 5 E and speed up their development. With the FMC and CRUVI LS/HS connectors, various adapter boards can be connected, to add more peripherals.
+Arrow’s Devkit enables customers to evaluate the features of the Agilex&reg; 5 E and speed up their development. With the FMC and CRUVI LS/HS connectors, various adapter boards can be connected, to add more peripherals.
 
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/AXE5-Eagle Angle w logos 4.png" width="800" hspace="30" />
 
@@ -31,13 +31,13 @@ The AXE5-Eagle is an SoC board, based on Intel&reg; Agilex&reg; 5 E-Series SoC F
 
 #### __SoC FPGA__
 - Intel&reg; Agilex&reg; 5 E-Series SoC FPGA (A5ED065BB32AE4S)
-- Package: BBGA 1596-pin 32mm x 32mm (B32A)
+- Package: BGA 1596-pin 32mm x 32mm (B32A)
 - Speed Grade: 4
 - Temperature: Extended (Tj = 0 °C to 100 °C)
 #### __Memory/Storage__
 - 1 GB LPDDR4 SDRAM for HPS
 - 1 GB LPDDR4 SDRAM for FPGA Fabric
-- 1 Gb QSPI for configuration via the SDM
+- 2 Gb QSPI for configuration via the SDM
 - microSD Card cage connected to the HPS
 #### __On Board__
 - EEPROM
@@ -45,15 +45,14 @@ The AXE5-Eagle is an SoC board, based on Intel&reg; Agilex&reg; 5 E-Series SoC F
 - LED's & Buttons
 #### __Interfaces__
 - FMC+ Connector
-- 1x CRUVI HS Connector
-- 1x CRUVI LS Connector
-- 1x CURVI HS/LS combo Connector
+- 2x CRUVI HS Connector
+- 2x CRUVI LS Connector
 - JTAG 
-- UART via JTAG header
+- UART via JTAG header (for FPGA)
 - UART via micro USB B Connector (for HPS)
 - 4-port USB HUB supporting 2.0 or 3.1 devices
 - 2x 1Gb Ethernet via RJ45 Connector
-- microSD Card cage
+- microSD connector
 - HDMI output
 - 2x 10Gb SFP+ cages
 - RGB LEDs
