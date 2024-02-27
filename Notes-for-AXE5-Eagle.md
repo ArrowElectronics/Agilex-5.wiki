@@ -9,7 +9,7 @@
 1. ** Arrow Blaster 
 1. Micro USB cable
 
-** Arrow Blaster is compatible with Windows Operating Systems. Not compatible with Linux. If using Linux, use an Intel FPGA Download Cable.
+** Arrow Blaster is compatible with Windows Operating Systems. Not compatible with Linux. If using Linux, use an Intel FPGA Download Cable II.
 
 ## Required equipment
 
@@ -20,9 +20,13 @@
 
 ## Kit status
 
-The validated functionality of the AXE5-Eagle-ES0 board is listed below.
+The current status of the development kit is listed below.
 
-| FPGA Features | Validated Hardware Support |Quartus 23.4.1 | 
+AXE5-Eagle-ES0 (TEI0185-02)
+AXE5-Eagle-ES  (TEI0185-03)
+
+
+| FPGA Features | Validated Hardware Support |PCB Revision TEI0185-02 | 
 | --- | --- | --- | 
 | Configuration | JTAG, ASx4 | Y |
 | Configuration | CvP | N |
