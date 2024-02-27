@@ -38,7 +38,6 @@ The current status of the development kit is listed below.
 | --- | --- | --- | 
 | Configuration | JTAG, ASx4 | Y |
 | Configuration | CvP | N |
-| HPS EMIF | LPDDR4 x 32 | Y | 
 | FPGA EMIF | LPDDR4 x 32 | Y |
 | PCIe | 3.0 EP | N |
 | Transceivers | 1x10G PMA-Direct | Y |
@@ -66,6 +65,7 @@ The current status of the development kit is listed below.
 | HPS Features | Validated Hardware Support |Quartus 23.4.1 | 
 | --- | --- | --- | 
 | HPS Configuration & HPS EMIF | LPDDR4 x 32, HPS Linux Boot | Y |
+| HPS EMIF | LPDDR4 x 32 | Y |
 | HPS UART | U-Boot, Linux | Y |
 | HPS SD | U-Boot, Linux | Y |
 | HPS I2C0, I2C1 | U-Boot, Linux | Y |
