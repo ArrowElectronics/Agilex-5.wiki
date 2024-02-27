@@ -38,11 +38,11 @@ The validated functionality of the AXE5-Eagle-ES0 board is listed below.
 
 <br>
 
-** The FMC signals are connected to the High-Speed I/O (HSIO) bank in the FPGA (1.2 or 1.3 Volts). Signals connected via the FMC, from higher voltage I/O devices to the HSIO bank will damage the FPGA. Care must be taken before plugging in FMC cards to the Eagle board.
+** The FMC signals are connected to the High-Speed I/O (HSIO) bank in the FPGA (1.2 or 1.3 Volts). 
 
-Mezzanine cards plugged into the Eagle board FMC connector must follow these guidelines.
+**FMC Mezzanine cards plugged into the Eagle board FMC connector must be FMC compliant.**
 
-They use Vadj from the carrier to power level shifters onboard or devices on the mezzanine card are compatible with the HSIO banks I/O standards.
+
 
 
 <br>
