@@ -23,6 +23,7 @@
 The current status of the development kit is listed below.
 
 AXE5-Eagle-ES0 (TEI0185-02)
+<br>
 AXE5-Eagle-ES  (TEI0185-03)
 
 
