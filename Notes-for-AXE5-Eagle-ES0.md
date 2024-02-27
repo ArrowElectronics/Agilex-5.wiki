@@ -9,7 +9,7 @@
 1. ** Arrow Blaster 
 1. Micro USB cable
 
-** Arrow Blaster is compatible with Windows Operating Systems. Not compatible with Linux. If using Linux, use a USB Blaster from Intel
+** Arrow Blaster is compatible with Windows Operating Systems. Not compatible with Linux. If using Linux, use an Intel FPGA Download Cable.
 
 ## Required equipment
 
