@@ -57,12 +57,9 @@ The current status of the development kit is listed below.
 
 *** SFPA & SFPB are driven by transceivers located in FPGA bank 1C. Only one 10G Ethernet Hard IP (EHIP) is available in bank 1. Use soft 10G EHIP IP to drive the second SFP.
 
-
-
-
 <br>
 
-| HPS Features | Validated Hardware Support | AXE5-Eagle-ES0 | 
+| HPS Features | Validated Hardware Support | 
 | --- | --- | --- | 
 | HPS EMIF | LPDDR4 x 32 | Y |
 | HPS UART | U-Boot, Linux | Y |
@@ -71,12 +68,16 @@ The current status of the development kit is listed below.
 | HPS I3C | Linux | N |
 | HPS EMAC0 | Linux | Y |
 | HPS EMAC2 | Linux | N ** |
-| HPS USB 3.1 | U-Boot, Linux *** | Y (2.0 mode only) |
+| HPS USB 3.1 | U-Boot, Linux | Y (2.0 mode only) *** |
 | HPS USB 2.0 | U-Boot, Linux | N |
 | HPS LWH2F | U-Boot | Y |
 | HPS H2F | U-Boot | Y |
 | HPS F2S | U-Boot | Y (w/adapter 64-bit only) |
 | HPS F2A | | N |
+
+<br>
+**  EMAC2 functionality available in AXE5-Eagle-ES release
+*** USB 3.1 SuperSpeed will be available in production revision Agilex 5E devices
 
 
 
