@@ -2,14 +2,20 @@
 [Kit Revisions](#kit-revisions)
 [Development Kit Contents](#development-kit-contents)\
 [Required equipment](#required-equipment)\
-[Kit status](#kit-status)
+[Development Kit status](#development-kit-status)
+
+<br>
 
 ## Kit Revisions
 
 1. AXE5-Eagle-ES0 (PCB Revision: TEI0185-02)
 1. AXE5-Eagle-ES  (PCB Revision: TEI0185-03)
 
+<br>
+
 ## Development Kit Contents
+
+<br>
 
 | Item | AXE5-Eagle-ES0 | AXE5-Eagle-ES |
 | --- | --- | --- |
@@ -22,7 +28,9 @@
 
 ** Arrow Blaster is compatible with Windows Operating Systems. Not compatible with Linux. If using Linux, use an Intel FPGA Download Cable II.
 
-## Kit status
+## Development Kit status
+
+<br>
 
 The current status of the development kit is listed below.
 
