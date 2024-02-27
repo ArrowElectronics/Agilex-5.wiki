@@ -344,8 +344,8 @@ The SFP+ control signals go through a 1.2V to 3.3V level translator between the 
 | SFPA_M-DEF0 | A80 | 1.2V |
 | SFPA_SDA* | MUX_I2C_SDA (F4) | 1.8V |
 | SFPA_SCL* | MUX_I2C_SCL (D4) | 1.8V |
-| SFPA_TD_P | GTSL1C_TX_CH0P (AU129) | 1.8V |
-| SFPA_TD_N | GTSL1C_TX_CH0N (AU126) | 1.8V |
+| SFPA_TD_P | GTSL1C_TX_CH0P (AU129) |  |
+| SFPA_TD_N | GTSL1C_TX_CH0N (AU126) |  |
 | SFPA_RD_P | GTSL1C_RX_CH0P (AT135) | 1.8V |
 | SFPA_RD_N | GTSL1C_RX_CH0N (AT133) | 1.8V |
 
@@ -361,8 +361,8 @@ The SFP+ control signals go through a 1.2V to 3.3V level translator between the 
 | SFPB_M-DEF0 | AG83| 1.2V |
 | SFPB_SDA* | MUX_I2C_SDA (F4) | 1.8V |
 | SFPB_SCL* | MUX_I2C_SCL (D4) | 1.8V |
-| SFPB_TD_P | GTSL1C_TX_CH3P (AL129) | 1.8V |
-| SFPB_TD_N | GTSL1C_TX_CH3N (AL126) | 1.8V |
+| SFPB_TD_P | GTSL1C_TX_CH3P (AL129) |  |
+| SFPB_TD_N | GTSL1C_TX_CH3N (AL126) |  |
 | SFPB_RD_P | GTSL1C_RX_CH3P (AK135) | 1.8V |
 | SFPB_RD_N | GTSL1C_RX_CH3N (AK133) | 1.8V |
 
@@ -422,7 +422,7 @@ The HDMI I2C signals are driven by the I2C MUX (see TCA9544A above).
 There are 2 RJ-45 Ethernet connectors on the AXE5-Eagle board which are driven by [ADIN1300](https://www.analog.com/en/products/adin1300.html) Ethernet PHY devices.
 Each of the PHY devices is driven by the RGMII signals described below.
 
-The RJ45 (J4) is driven from the HPS EMAC2 connected to the HPS MUX and driven at 1.8V logic levels.
+The RJ45 (J4) is driven from the HPS EMAC0 connected to the HPS MUX and driven at 1.8V logic levels.
 
 | Signal Name | FPGA Ball |
 | --- | --- |
@@ -443,9 +443,9 @@ The RJ45 (J4) is driven from the HPS EMAC2 connected to the HPS MUX and driven a
 | ETH_RXD3 | D124 |
 
 
-The RJ45 (J28) is driven from the FPGA Fabric with HVIO powered by a 1.8V voltage source.
+The RJ45 (J28) is driven from the FPGA Fabric with HVIO powered by a 1.8V voltage source. This can be driven by HPS EMAC2 (through the FPGA fabric) or by an Ethernet Triple Speed Ethernet (TSE) IP in the FPGA.
 
-___Errata:___ The interface to the EMAC requires swapping __ETH1_RXCK__ with either __ETH1_RXD1__ or __ETH1_RXD2__.
+___Errata:___ The interface to EMAC requires swapping __ETH1_RXCK__ with either __ETH1_RXD1__ or __ETH1_RXD2__.
 
 
 | Signal Name | FPGA Ball |
