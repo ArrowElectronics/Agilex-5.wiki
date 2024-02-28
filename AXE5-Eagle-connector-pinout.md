@@ -445,7 +445,7 @@ The RJ45 (J4) is driven from the HPS EMAC2 connected to the HPS MUX and driven a
 
 The RJ45 (J28) is driven from the FPGA Fabric with HVIO powered by a 1.8V voltage source. This can be driven by HPS EMAC0 (through the FPGA fabric) or by an Ethernet Triple Speed Ethernet (TSE) IP in the FPGA.
 
-___Errata:___ The interface to EMAC0 requires the __ETH1_RXCK__ and __ETH1_RXD1__ pins are swapped. This is implemented in the AXE5-Eagle-ES release. EMAC 0 functionality will not be available with the AXE5-Eagle-ES0 release.
+The interface to EMAC0 requires the __ETH1_RXCK__ and __ETH1_RXD1__ pins are swapped. This is implemented in the AXE5-Eagle-ES release. EMAC0 functionality will not be available with the AXE5-Eagle-ES0 release.
 
 
 | Signal Name | FPGA Ball |
