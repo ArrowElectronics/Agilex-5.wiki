@@ -7,12 +7,11 @@
 This _Quick Start Guide_ describes the hardware and software setup needed to run the _Yocto Linux Command-Line demo_.
 
 
-In this demo configuration, hardware configurations runs a Yocto Linux which uses a terminal emulator to communicate with the user.
+In this demo configuration, the Agilex&reg; 5 E boots a Yocto Linux Distribution which uses a terminal emulator to communicate with the user.
 
 To run a demo, follow the steps below:
-1. [Build the Golden System Reference Design (GSRD)](https://github.com/ArrowElectronics/Agilex-5/wiki/Golden-System-Reference-Design-(GSRD))
-1. Need to have a terminal emulator available capable of running at 115200 baud rate.
-1. Download the .sof FPGA configuration from _Need to add a link_
+1. Download and install a terminal emulator capable of running at 115200 baud rate.
+1. Flash the FPGA configuration file into the AXE5-Eagle board QSPI device. 
 1. [prepare and install the SD Card](https://github.com/ArrowElectronics/Agilex-5/wiki/Prepare-and-Install-the-SD-Card).
 
 ## Configuration for Standalone Linux
@@ -48,13 +47,9 @@ The MSEL2 and MSEL1 DIP switched need to be set to either ON:ON or ON:OFF. OFF:O
 
 The AXE5-Eagle board powers up when the 12VDC power is applied to it.
 
-In addition to the SD card, the FPGA needs to be configured with its hardware configuration.
-
 * Plug the Arrow-USB-Blaster (TEI0004-02) into J34 with the USB connector facing to the right.
 
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/arrow-blaster.png" width="200" hspace="20"/><br>
-
-* Open a Quartus Programmer window and download the .sof into the FPGA
 
 ## Build Instructions
 
