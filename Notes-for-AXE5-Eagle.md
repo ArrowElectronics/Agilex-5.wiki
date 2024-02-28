@@ -66,8 +66,8 @@ The current status of the development kit is listed below.
 | HPS SD | U-Boot, Linux | Y |
 | HPS I2C0, I2C1 | U-Boot, Linux | Y |
 | HPS I3C | Linux | N |
-| HPS EMAC0 | Linux | Y |
-| HPS EMAC2 | Linux | N ** |
+| HPS EMAC0 | Linux | N ** |
+| HPS EMAC2 | Linux | Y |
 | HPS USB 3.1 | U-Boot, Linux | Y (2.0 mode only) *** |
 | HPS USB 2.0 | U-Boot, Linux | N |
 | HPS LWH2F | U-Boot | Y |
@@ -76,9 +76,9 @@ The current status of the development kit is listed below.
 | HPS F2A | | N |
 
 <br>
-**  EMAC2 functionality not available with AXE5-Eagle-ES0 release. Will be available in with the AXE5-Eagle-ES release.
+**  EMAC0 functionality not available with AXE5-Eagle-ES0 release. It will be available with the AXE5-Eagle-ES release.
 
-*** USB 3.1 SuperSpeed functionality not available with AXE5-Eagle-ES0 and AXE5-Eagle-ES releases. Will be available with the AXE5-Eagle release.
+*** USB 3.1 SuperSpeed functionality is not available with AXE5-Eagle-ES0 and AXE5-Eagle-ES releases. It will be available with the AXE5-Eagle release.
 
 
 
