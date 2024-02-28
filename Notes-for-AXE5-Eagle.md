@@ -78,7 +78,7 @@ The current status of the development kit is listed below.
 | HPS F2A | | N |
 
 <br>
-**  EMAC0 functionality not available with AXE5-Eagle-ES0 release. It will be available with the AXE5-Eagle-ES release.
+**  HPS EMAC0 functionality not available with AXE5-Eagle-ES0 release. It will be available with the AXE5-Eagle-ES release.
 
 *** USB 3.1 SuperSpeed functionality is not available with AXE5-Eagle-ES0 and AXE5-Eagle-ES releases. It will be available with the AXE5-Eagle release.
 
