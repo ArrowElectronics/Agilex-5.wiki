@@ -346,8 +346,8 @@ The SFP+ control signals go through a 1.2V to 3.3V level translator between the 
 | SFPA_SCL* | MUX_I2C_SCL (D4) | 1.8V |
 | SFPA_TD_P | GTSL1C_TX_CH0P (AU129) |  |
 | SFPA_TD_N | GTSL1C_TX_CH0N (AU126) |  |
-| SFPA_RD_P | GTSL1C_RX_CH0P (AT135) | 1.8V |
-| SFPA_RD_N | GTSL1C_RX_CH0N (AT133) | 1.8V |
+| SFPA_RD_P | GTSL1C_RX_CH0P (AT135) |  |
+| SFPA_RD_N | GTSL1C_RX_CH0N (AT133) |  |
 
 <br>
 
@@ -363,8 +363,8 @@ The SFP+ control signals go through a 1.2V to 3.3V level translator between the 
 | SFPB_SCL* | MUX_I2C_SCL (D4) | 1.8V |
 | SFPB_TD_P | GTSL1C_TX_CH3P (AL129) |  |
 | SFPB_TD_N | GTSL1C_TX_CH3N (AL126) |  |
-| SFPB_RD_P | GTSL1C_RX_CH3P (AK135) | 1.8V |
-| SFPB_RD_N | GTSL1C_RX_CH3N (AK133) | 1.8V |
+| SFPB_RD_P | GTSL1C_RX_CH3P (AK135) |  |
+| SFPB_RD_N | GTSL1C_RX_CH3N (AK133) |  |
 
 *Note: The user must set up the TCA9544A I2C MUX to select the appropriate SFP+ port to communicate with.
 
@@ -445,7 +445,7 @@ The RJ45 (J4) is driven from the HPS EMAC2 connected to the HPS MUX and driven a
 
 The RJ45 (J28) is driven from the FPGA Fabric with HVIO powered by a 1.8V voltage source. This can be driven by HPS EMAC0 (through the FPGA fabric) or by an Ethernet Triple Speed Ethernet (TSE) IP in the FPGA.
 
-The interface to EMAC0 requires the __ETH1_RXCK__ and __ETH1_RXD1__ pins are swapped. This is implemented in the AXE5-Eagle-ES release. EMAC0 functionality will not be available with the AXE5-Eagle-ES0 release.
+The interface to the HPS EMAC0 requires that the __ETH1_RXCK__ and __ETH1_RXD1__ pins are swapped. This is implemented in the AXE5-Eagle-ES release. HPS EMAC0 functionality will not be available with the AXE5-Eagle-ES0 release.
 
 
 | Signal Name | FPGA Ball |
@@ -492,7 +492,7 @@ All pins, except SD_DETECT, go through a level translator between the SoC FPGA 1
 The PCIe on the AXE5-Eagle is implemented as x4 Gen4 endpoint. The Agilex-5 is capable of supporting root port as well.
 The transceivers driving the data bus are powered by a 1.0V rail.
 
-There is differential 100MHz signal provided to the SoC FPGA related to the IP needs.
+There is a differential 100MHz signal provided to the SoC FPGA related to the IP needs.
 
 | Signal Name | FPGA Ball | Signal Type |
 | --- | --- | --- |
