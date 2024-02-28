@@ -5,9 +5,11 @@
 # Table of Contents
 1. [Overview](#overview)
 1. [Introduction](#introduction) 
+1. [Unboxing](#unboxing)
 1. [Reference Designs](#reference-designs)
-1. [Tutorials](#tutorials)
+<!--1. [Tutorials](#tutorials)
 1. [Workshops](#workshops)
+-->
 1. [Documentation](#developer-documentation)
 1. [Notes](https://github.com/ArrowElectronics/Agilex-5/wiki/Notes-for-AXE5-Eagle)
 1. [Terms of Use](#terms-of-use)
