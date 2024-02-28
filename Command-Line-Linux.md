@@ -30,9 +30,9 @@ Depending on the kit revision, additional components may need to be obtained. Pl
 
 ### Configure the MSEL DIP Switches
 
-The MSEL2 and MSEL1 DIP switched need to be set to either ON:ON or ON:OFF. OFF:OFF is for JTAG ONLY configuration.
+The MSEL2 and MSEL1 DIP switches need to be set to the ON position (left) for Boot from QSPI configuration.
 
-   * _place holder for DIP switch image_
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/msel_for_qspi_boot.png" width="200" hspace="20"/><br>
 
 ### Assemble the Hardware
 * Insert the SD card in the J24 cage, on the right hand of the board.
