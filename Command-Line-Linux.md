@@ -26,6 +26,8 @@ The following components are required for the demo:
 * Arrow-USB-Blaster (TEI-0004-02) for downloading to the FPGA
 * 2 x micro-USB Cable (one for the Arrow Blaster, one for the HPS UART)
 
+Depending on the kit revision, additional components may need to be obtained. Please click on [this link](https://github.com/ArrowElectronics/Agilex-5/wiki/Notes-for-AXE5-Eagle#development-kit-contents) to review.
+
 ### Configure the MSEL DIP Switches
 
 The MSEL2 and MSEL1 DIP switched need to be set to either ON:ON or ON:OFF. OFF:OFF is for JTAG ONLY configuration.
