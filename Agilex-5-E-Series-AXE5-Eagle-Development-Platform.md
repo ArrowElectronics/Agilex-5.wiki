@@ -13,6 +13,7 @@
 1. [Terms of Use](#terms-of-use)
 
 <!--
+1. [Demos](#demos)
 1. [Workshops](#workshops)
 -->
 
@@ -20,7 +21,7 @@
 
 # Overview
 
-This Arrow Electronics full featured development kit uses the latest Intel&reg; Agilex&reg; 5 E-series SoC FPGA.
+This Arrow Electronics full-featured development kit uses the latest Intel&reg; Agilex&reg; 5 E-series SoC FPGA.
 
 Arrow’s Devkit enables customers to evaluate the features of the Agilex&reg; 5 E and speed up their development. With the FMC and CRUVI LS/HS connectors, various adapter boards can be connected, to add more peripherals.
 
