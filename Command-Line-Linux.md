@@ -19,12 +19,12 @@ To run a demo, follow the steps below:
 
 The following components are required for the demo:
 
-<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/yocto-linux.png" width="800" hspace="20"/><br>
-
-* AXE5-Eagle (TEI0185-01) development board,
+* AXE5-Eagle (TEI0185) development board,
 * 12VDC 40W power supply
 * Arrow-USB-Blaster (TEI-0004-02) for downloading to the FPGA
 * 2 x micro-USB Cable (one for the Arrow Blaster, one for the HPS UART)
+
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/yocto-linux.png" width="800" hspace="20"/><br>
 
 Depending on the kit revision, additional components may need to be obtained. Please click on [this link](https://github.com/ArrowElectronics/Agilex-5/wiki/Notes-for-AXE5-Eagle#development-kit-contents) to review.
 
