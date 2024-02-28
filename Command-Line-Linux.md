@@ -10,20 +10,21 @@ This _Quick Start Guide_ describes the hardware and software setup needed to run
 In this demo configuration, the Agilex&reg; 5 E boots a Yocto Linux Distribution which uses a terminal emulator to communicate with the user.
 
 To run a demo, follow the steps below:
+1. [Configure the Board for the Demo](configure-the-board-for-the-demo)
 1. Download and install a terminal emulator capable of running at 115200 baud rate.
 1. Flash the FPGA configuration file into the AXE5-Eagle board QSPI device. 
 1. [prepare and install the SD Card](https://github.com/ArrowElectronics/Agilex-5/wiki/Prepare-and-Install-the-SD-Card).
 
-## Configuration for Standalone Linux
-The configuration for this example design is comprised of the following components:
+## Configure the Board for the Demo
+
+The following components are required for the demo:
 
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/yocto-linux.png" width="800" hspace="20"/><br>
 
 * AXE5-Eagle (TEI0185-01) development board,
-   * includes a 12VDC 40W power supply
-   * includes Arrow-USB-Blaster (TEI-0004-02) for downloading to the FPGA
-* micro-USB Cable
-* Arrow-USB-Blaster download cable (adapter board)
+* 12VDC 40W power supply
+* Arrow-USB-Blaster (TEI-0004-02) for downloading to the FPGA
+* 2 x micro-USB Cable (one for the Arrow Blaster, one for the HPS UART)
 
 ### Configure the MSEL DIP Switches
 
