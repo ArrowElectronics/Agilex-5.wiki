@@ -27,6 +27,7 @@
 | SD card | N | N |
 
 ** Arrow Blaster is compatible with Windows Operating Systems. Not compatible with Linux. If using Linux, use an Intel FPGA Download Cable II.
+
 *** 12V, 40W, 2.5mm barrel. 
 
 ## Development Kit status
