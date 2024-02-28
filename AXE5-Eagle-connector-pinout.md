@@ -422,7 +422,7 @@ The HDMI I2C signals are driven by the I2C MUX (see TCA9544A above).
 There are 2 RJ-45 Ethernet connectors on the AXE5-Eagle board which are driven by [ADIN1300](https://www.analog.com/en/products/adin1300.html) Ethernet PHY devices.
 Each of the PHY devices is driven by the RGMII signals described below.
 
-The RJ45 (J4) is driven from the HPS EMAC0 connected to the HPS MUX and driven at 1.8V logic levels.
+The RJ45 (J4) is driven from the HPS EMAC2 connected to the HPS MUX and driven at 1.8V logic levels.
 
 | Signal Name | FPGA Ball |
 | --- | --- |
@@ -443,9 +443,9 @@ The RJ45 (J4) is driven from the HPS EMAC0 connected to the HPS MUX and driven a
 | ETH_RXD3 | D124 |
 
 
-The RJ45 (J28) is driven from the FPGA Fabric with HVIO powered by a 1.8V voltage source. This can be driven by HPS EMAC2 (through the FPGA fabric) or by an Ethernet Triple Speed Ethernet (TSE) IP in the FPGA.
+The RJ45 (J28) is driven from the FPGA Fabric with HVIO powered by a 1.8V voltage source. This can be driven by HPS EMAC0 (through the FPGA fabric) or by an Ethernet Triple Speed Ethernet (TSE) IP in the FPGA.
 
-___Errata:___ The interface to EMAC requires swapping __ETH1_RXCK__ with either __ETH1_RXD1__ or __ETH1_RXD2__.
+___Errata:___ The interface to EMAC0 requires the __ETH1_RXCK__ and __ETH1_RXD1__ pins are swapped. This is implemented in the AXE5-Eagle-ES release. EMAC 0 functionality will not be available with the AXE5-Eagle-ES0 release.
 
 
 | Signal Name | FPGA Ball |
