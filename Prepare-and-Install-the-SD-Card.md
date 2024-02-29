@@ -1,5 +1,5 @@
 This can be done with a Windows host.
-Follow the instructions included in the case in which your kit was shipped to determine whether this step is required, or check the contents of the SD card on your host file system.  If you don't see the image already installed, then proceed with the instructions below. 
+
 
 **Note : This requires a 8GB micro-SD card**
 
