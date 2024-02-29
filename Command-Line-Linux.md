@@ -61,7 +61,7 @@ The MSEL2 and MSEL1 DIP switches need to be set to the ON position (left) for Bo
 * Click the 'Program/Configure' check box.
 * Click the 'Start' button. This will take a few minutes to complete.
 
-<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/flash_jic.png" width="200" hspace="20"/><br>
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/flash_jic.png" width="900" hspace="20"/><br>
 
 
 
@@ -74,7 +74,19 @@ The MSEL2 and MSEL1 DIP switches need to be set to the ON position (left) for Bo
 
 ## Run the demo
 
-The AXE5-Eagle board powers up when the 12VDC power is applied to it.
+Press the 'NCONFIG' button to boot the demo. This will initiate the following boot process.
+
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/nconfig_button.png" width="300" hspace="20"/><br>
+
+* The Secure Device Manager (SDM) will read the jic file. This contains the FPGA image and the U-boot First Stage Boot Loader (FSBL)
+* When the FPGA is configured, the SDM will release the Arm processor cluster in the Hard Processing System (HPS) from reset.
+* The Arm processor cluster then boots U-boot and Linux from the SD card
+* An example boot log is shown below
+
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/boot_log.txt" width="300" hspace="20"/><br>
+
+https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/boot_log.txt
+
 
 ## Build Instructions
 
