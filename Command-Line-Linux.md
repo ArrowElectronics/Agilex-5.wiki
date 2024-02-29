@@ -10,10 +10,11 @@ This _Quick Start Guide_ describes the hardware and software setup needed to run
 In this demo configuration, the Agilex&reg; 5 E boots a Yocto Linux Distribution which uses a terminal emulator to communicate with the user.
 
 To run a demo, follow the steps below:
+1. [Prepare and install the SD Card](https://github.com/ArrowElectronics/Agilex-5/wiki/Prepare-and-Install-the-SD-Card).
 1. [Configure the Board for the Demo](#configure-the-board-for-the-demo)
-1. Download and install a terminal emulator capable of running at 115200 baud rate.
-1. Flash the FPGA configuration file into the AXE5-Eagle board QSPI device. 
-1. [prepare and install the SD Card](https://github.com/ArrowElectronics/Agilex-5/wiki/Prepare-and-Install-the-SD-Card).
+1. [Flash the FPGA configuration file](flash-the-fpga-configuration-file). 
+1. [Connect to the HPS target terminal](connect-to-the-target-terminal).
+
 
 ## Configure the Board for the Demo
 
@@ -45,6 +46,13 @@ The MSEL2 and MSEL1 DIP switches need to be set to the ON position (left) for Bo
 
 * Connect the power supply to the AXE5-Eagle J29 barrel connector
 * Plug the AC-DC adapter into an AC outlet
+
+### Connect to the target terminal
+
+* A wired Micro USB serial port connection between the host PC and the embedded target is required
+* Launch a terminal program (like _Tera Term VT_ or _Putty_) and connect using __serial port__
+* Select __115200__ baud
+* __[Select the appropriate target COM port](https://superuser.com/questions/1059447/how-to-check-com-ports-in-windows-10)__
 
 ### Run the demo
 
