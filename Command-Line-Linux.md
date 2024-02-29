@@ -10,6 +10,7 @@ This _Quick Start Guide_ describes the hardware and software setup needed to run
 In this demo configuration, the Agilex&reg; 5 E boots a Yocto Linux Distribution which uses a terminal emulator to communicate with the user.
 
 To run a demo, follow the steps below:
+1. Install the Quartus Prime Pro Programmer
 1. [Prepare and install the SD Card](https://github.com/ArrowElectronics/Agilex-5/wiki/Prepare-and-Install-the-SD-Card).
 1. [Configure the Board for the Demo](#configure-the-board-for-the-demo)
 1. [Flash the FPGA configuration file](flash-the-fpga-configuration-file). 
