@@ -13,7 +13,7 @@ To run a demo, follow the steps below:
 1. Install the Quartus Prime Pro Programmer
 1. [Prepare and install the SD Card](https://github.com/ArrowElectronics/Agilex-5/wiki/Prepare-and-Install-the-SD-Card).
 1. [Configure the Board for the Demo](#configure-the-board-for-the-demo)
-1. [Flash the FPGA configuration file](flash-the-fpga-configuration-file). 
+1. [Flash the FPGA configuration file](#flash-the-fpga-configuration-file). 
 1. [Connect to the HPS target terminal](connect-to-the-target-terminal).
 
 
