@@ -5,7 +5,7 @@
 # Table of Contents
 1. [Overview](#overview)
 1. [Introduction](#introduction) 
-1. [Unboxing](https://github.com/ArrowElectronics/Agilex-5/wiki/unboxing)
+1. [Unboxing](https://github.com/ArrowElectronics/Agilex-5/wiki/Unboxing)
 1. [Reference Designs](#reference-designs)
 1. [Documentation](#developer-documentation)
 1. [Notes](https://github.com/ArrowElectronics/Agilex-5/wiki/Notes-for-AXE5-Eagle)
