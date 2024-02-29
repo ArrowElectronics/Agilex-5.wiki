@@ -1,6 +1,6 @@
 # Under Construction
 
-# Arrow AXE5-Eagle Development Platform featuring the [Intel Agilex 5 E-Series](https://www.intel.com/content/www/us/en/products/details/fpga/agilex/5.html)
+# Arrow AXE5-Eagle Development Platform featuring the [Intel Agilex&reg; 5 E-Series](https://www.intel.com/content/www/us/en/products/details/fpga/agilex/5.html)
 
 # Table of Contents
 1. [Overview](#overview)
