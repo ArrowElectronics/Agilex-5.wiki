@@ -1,19 +1,31 @@
-## Configure the Board for the Demo
+The AXE5-Eagle development board is shipped with a default power-on "Blinky LED" demonstration. Follow the instructions listed below to view the demonstration.
+
+## Configure the Board
 
 The following components are required for the demo:
 
 * AXE5-Eagle (TEI0185) development board,
 * 12VDC 40W power supply
-* Arrow-USB-Blaster (TEI-0004-02) for downloading to the FPGA
-* 2 x micro-USB Cable (one for the Arrow Blaster, one for the HPS UART)
-* 8GB SD card
+
+Depending on the kit revision, additional components may need to be obtained. Please click on [this link](https://github.com/ArrowElectronics/Agilex-5/wiki/Notes-for-AXE5-Eagle#development-kit-contents) to review.
 
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/yocto-linux.png" width="800" hspace="20"/><br>
 
-Depending on the kit revision, additional components may need to be obtained. Please click on [this link](https://github.com/ArrowElectronics/Agilex-5/wiki/Notes-for-AXE5-Eagle#development-kit-contents) to review.
 
 ### Configure the MSEL DIP Switches
 
 The MSEL2 and MSEL1 DIP switches need to be set to the ON position (left) for Boot from QSPI configuration.
 
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/msel_for_qspi_boot.png" width="200" hspace="20"/><br>
+
+### Run the demonstration.
+
+Apply power to the board. There are four RGB LEDs placed in the four corners of the board. When power is applied they will begin flashing.
+
+The brightness of the LEDs can be modified. 
+
+* Press FPGAPB2 to increase the brightness
+* Press FPGAPB3 to decrease the brightness
+
+
+
