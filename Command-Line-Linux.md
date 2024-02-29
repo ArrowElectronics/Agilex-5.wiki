@@ -25,6 +25,7 @@ The following components are required for the demo:
 * 12VDC 40W power supply
 * Arrow-USB-Blaster (TEI-0004-02) for downloading to the FPGA
 * 2 x micro-USB Cable (one for the Arrow Blaster, one for the HPS UART)
+* 8GB SD card
 
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/yocto-linux.png" width="800" hspace="20"/><br>
 
@@ -45,23 +46,29 @@ The MSEL2 and MSEL1 DIP switches need to be set to the ON position (left) for Bo
  
  <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/uart_j5.png" width="200" hspace="20"/><br>
 
+* Plug the Arrow-USB-Blaster (TEI0004-02) into J34 with the USB connector facing to the right.
+
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/arrow-blaster.png" width="200" hspace="20"/><br>
+
 * Connect the power supply to the AXE5-Eagle J29 barrel connector
 * Plug the AC-DC adapter into an AC outlet
 
-### Connect to the target terminal
+## Flash the FPGA configuration file
+
+1. Download the FPGA jic image [axe5_eagle_top_hps.jic](https://axe5-eagle.s3.amazonaws.com/axe5_eagle_top_hps.jic)
+
+* Open the Quartus Prime Pro Programmer
+
+## Connect to the target terminal
 
 * A wired Micro USB serial port connection between the host PC and the embedded target is required
 * Launch a terminal program (like _Tera Term VT_ or _Putty_) and connect using __serial port__
 * Select __115200__ baud
 * __[Select the appropriate target COM port](https://superuser.com/questions/1059447/how-to-check-com-ports-in-windows-10)__
 
-### Run the demo
+## Run the demo
 
 The AXE5-Eagle board powers up when the 12VDC power is applied to it.
-
-* Plug the Arrow-USB-Blaster (TEI0004-02) into J34 with the USB connector facing to the right.
-
-<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/arrow-blaster.png" width="200" hspace="20"/><br>
 
 ## Build Instructions
 
