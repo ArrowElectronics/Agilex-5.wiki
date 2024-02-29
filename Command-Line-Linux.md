@@ -14,7 +14,7 @@ To run a demo, follow the steps below:
 1. [Prepare and install the SD Card](https://github.com/ArrowElectronics/Agilex-5/wiki/Prepare-and-Install-the-SD-Card).
 1. [Configure the Board for the Demo](#configure-the-board-for-the-demo)
 1. [Flash the FPGA configuration file](#flash-the-fpga-configuration-file). 
-1. [Connect to the HPS target terminal](connect-to-the-target-terminal).
+1. [Connect to the HPS target terminal](#connect-to-the-target-terminal).
 1. [Boot log](#boot-log)
 
 
@@ -82,7 +82,6 @@ Press the 'NCONFIG' button to boot the demo. This will initiate the following bo
 * The Secure Device Manager (SDM) will read the jic file. This contains the FPGA image and the U-boot First Stage Boot Loader (FSBL)
 * When the FPGA is configured, the SDM will release the Arm processor cluster in the Hard Processing System (HPS) from reset.
 * The Arm processor cluster then boots U-boot and Linux from the SD card
-* An example boot log is shown below
 
 ## Boot log
 
