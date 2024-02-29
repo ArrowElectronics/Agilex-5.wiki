@@ -24,8 +24,10 @@ Apply power to the board. There are four RGB LEDs placed in the four corners of 
 
 The brightness of the LEDs can be modified. 
 
-* Press FPGAPB2 to increase the brightness
-* Press FPGAPB3 to decrease the brightness
+* Press FPGAPB2 to decrease the brightness
+* Press FPGAPB3 to increase the brightness
+
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/fpga_pb2_3.png" width="200" hspace="20"/><br>
 
 
 
