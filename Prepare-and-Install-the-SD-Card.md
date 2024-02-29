@@ -1,0 +1,32 @@
+This can be done with a Windows host.
+Follow the instructions included in the case in which your kit was shipped to determine whether this step is required, or check the contents of the SD card on your host file system.  If you don't see the image already installed, then proceed with the instructions below. 
+
+**Note : This requires a 16GB micro-SD card**
+
+### Copy the bootable image to the SD card using a Windows host
+1. Download the SD card image [adrv9002_tei0022_03_20211103.tar.gz](https://datastormdaq.s3.us-east-2.amazonaws.com/adrv9002_tei0022_03_20211103.tar.gz)
+
+2. Extract the SD card image from the binaries archive using [7-Zip  ](https://www.7-zip.org/download.html)
+  
+ `Since the file is a tar.gz, two passes of 7-Zip will be required to extract the SD card image file.` 
+
+3. Get disk imaging software [Win32diskimager](http://sourceforge.net/projects/win32diskimager)
+
+4. Insert the SD Adaptor. Use Windows Explorer to determine the drive letter
+
+5. Select the ___Image File___. Navigate to _adrv9002_tei0022_03_20211103_
+
+6. Press the ___Write___ button
+
+<img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/win32diskimager.jpg" hspace="40"/>
+
+<br><br>
+
+***
+
+__[Return to ADRV9002 Quick Start Guide](https://github.com/ArrowElectronics/data-storm-daq/wiki/ADRV9002-Platform-Quick-Start-Guide)__   
+__[Next - Run the Demonstration Standalone](https://github.com/ArrowElectronics/data-storm-daq/wiki/Run-the-ADRV9002-Demonstration-Standalone)__   or   
+__[Next - Run the Demonstration via Ethernet](https://github.com/ArrowElectronics/data-storm-daq/wiki/Run-the-ADRV9002-Demonstration-via-Ethernet)__ or    
+__[Next - Run the no-OS Demonstration Standalone](https://github.com/ArrowElectronics/data-storm-daq/wiki/Run-the-no-OS-Demonstration-Standalone-(ADRV9002))__
+  
+
