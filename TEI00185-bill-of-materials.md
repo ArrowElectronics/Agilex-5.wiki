@@ -1,6 +1,6 @@
 # AXE5-Eagle with Engineering Silicon (ES) Bill of Material
 
-Click on this link <a href="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/BOM-TEI0185-02-P001.csv">Download BOM</a>, the "View Raw" for the TEI0185-02 Bill of Material.
+Click on this link <a href="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/BOM-TEI0185-02-P001.csv">Download BOM</a>, to view the TEI0185-02 Bill of Materials.
 
 <br><br>
 
