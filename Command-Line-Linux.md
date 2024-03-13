@@ -736,11 +736,6 @@ Open Platform Designer,load the top level Project and generate
         $ When prompted select 'ghrd_hps_system.qsys' in the Platform Designer system field
         $ Generate --> Generate HDL
 
-Build the design
-
-        $ Open Platform Designer
-        $ Compile the design. 
-
 Compile the Quartus project
 
         $ Processing --> Start Compilation
