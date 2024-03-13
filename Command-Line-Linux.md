@@ -726,11 +726,24 @@ Clone the repository. Open a shell (niosv command shell for Windows)
         $ git clone https://github.com/ArrowElectronics/ghrd-socfpga ghrd-socfpga
         $ cd axe5_eagle_ghrd
 
+Open the Quartus Project and load the Project
+
+        $ File --> Open Project. Select axe5_eagle_top.
+
+Open Platform Designer,load the top level Project and generate
+
+        $ Tools --> Platform Designer.
+        $ When prompted select 'ghrd_hps_system.qsys' in the Platform Designer system field
+        $ Generate --> Generate HDL
+
 Build the design
 
-        $ Launch Quartus. 
-        $ Open axe5_eagle_top project.
+        $ Open Platform Designer
         $ Compile the design. 
+
+Compile the Quartus project
+
+        $ Processing --> Start Compilation
 
 The following file is created:
 * axe5_eagle/axe5_eagle_ghrd/output_files/axe5_eagle_top.sof
