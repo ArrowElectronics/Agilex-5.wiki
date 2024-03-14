@@ -63,7 +63,7 @@ ___Note:___ The LA00-LA33 pins are connected to an HSIO bank on the Agilex-5. Th
 
 | FMC+ Pin | FPGA Ball |Signal Name | Voltage | | FMC+ Pin | FPGA Ball | Signal Name | Voltage |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| C1 | | GND | | | D1 | | PG_C2M |
+| C1 | | GND | | | D1 | PG_GROUP3 (3.3V rail) | PG_C2M |
 | C2 | GTSR4B_TX_CH0P (BE7) | DP0_C2M_P | 1.0V | | D2 | | GND | |
 | C3 | GTSR4B_TX_CH0N (BE10) | DP0_C2M_N | 1.0V | | D3 | | GND | |
 | C4 | | GND | | | D4 | REFCLK_GTSR4B_CH1P (AV16) | GBTCLK0_M2C_P | 1.0V |
@@ -79,8 +79,8 @@ ___Note:___ The LA00-LA33 pins are connected to an HSIO bank on the Agilex-5. Th
 | C14 | CL20 | LA10_P | 1.2/1.3V | | D14 | CK17| LA09_P | 1.2/1.3V |
 | C15 | CK20 | LA10_N | 1.2/1.3V | | D15 | CL17| LA09_N | 1.2/1.3V |
 | C16 | | GND | | | D16 | | GND | |
-| C17 | | GND | | | D17 | | LA13_P | 1.2/1.3V |
-| C18 | BF57 | LA14_P | 1.2/1.3V | | D18 | | LA13_N | 1.2/1.3V |
+| C17 | | GND | | | D17 | BF57 | LA13_P | 1.2/1.3V |
+| C18 | BF57 | LA14_P | 1.2/1.3V | | D18 | BF53 | LA13_N | 1.2/1.3V |
 | C19 | BF53 | LA14_N | 1.2/1.3V | | D19 | | GND | |
 | C20 | | GND | | | D20 | BF68 | LA17_P | 1.2/1.3V |
 | C21 | | GND | | | D21 | BE68 | LA17_N | 1.2/1.3V |
@@ -96,7 +96,7 @@ ___Note:___ The LA00-LA33 pins are connected to an HSIO bank on the Agilex-5. Th
 | C31 | | FMC_SDA | 3.3V | | D31 | | FMC_TDO | |
 | C32 | | GND | | | D32 | | 3.3V_AUX | 3.3V |
 | C33 | | GND | | | D33 | | FMC_TMS | |
-| C34 | | GND (GA0) | | | D34 | | FMC_TRST_L | |
+| C34 | | GND (GA0) | | | D34 | GND | FMC_TRST_L | |
 | C35 | | 12P0V | 12.0V | | D35 | | GND | |
 | C36 | | GND | | | D36 | | 3P3V | 3.3V |
 | C37 | | 12P0V | 12.0V | | D37 | | GND | |
@@ -153,7 +153,7 @@ ___Note:___ The LA00-LA33 pins are connected to an HSIO bank on the Agilex-5. Th
 | G2 | REFCLK_GTSR4C_RX_P (AT16) | CLK1_M2C_P | 1.0V | | H2 | | PRSNT_M2C_L | |
 | G3 | REFCLK_GTSR4C_RX_N (AT21) | CLK1_M2C_N | 1.0V | | H3 | | GND | |
 | G4 | | GND | | | H4 | REFCLK_GTSR4B_RX_P (AY16) | CLK0_M2C_P | 1.0V |
-| G5 | | GND | | | H5 | REFCLK_GTSR4B_RX_N (AY16) | CLK0_M2C_N | 1.0V |
+| G5 | | GND | | | H5 | REFCLK_GTSR4B_RX_N (AY21) | CLK0_M2C_N | 1.0V |
 | G6 | CF19 | LA00_P | 1.2/1.3V | | H6 | | GND | | |
 | G7 | CC19| LA00_N | 1.2/1.3V | | H7 | CC22 | LA02_P | 1.2/1.3V | 
 | G8 | | GND | | | H8 | CA22 | LA02_N | 1.2/1.3V | 
@@ -300,7 +300,7 @@ ___Note:___ The LA00-LA33 pins are connected to an HSIO bank on the Agilex-5. Th
 | Z18 | | GND | | Y18 | | |
 | Z19 | | GND | | Y19 | | | 
 | Z20 | | | | Y20 | | GND |
-| Z21 | | | | Y921 | | GND |
+| Z21 | | | | Y21 | | GND |
 | Z22 | | GND | | Y22 | | |
 | Z23 | | GND | | Y23 | | |
 | Z24 | | | | Y24 | | GND |
@@ -315,7 +315,7 @@ ___Note:___ The LA00-LA33 pins are connected to an HSIO bank on the Agilex-5. Th
 | Z33 | | | | Y33 | | GND |
 | Z34 | | GND | | Y34 | | |
 | Z35 | | GND | | Y35 | | |
-| Z36 | | | | Y16 | | GND |
+| Z36 | | | | Y36 | | GND |
 | Z37 | | | | Y37 | | GND |
 | Z38 | | GND | | Y38 | | |
 | Z39 | | GND | | Y39 | | |
