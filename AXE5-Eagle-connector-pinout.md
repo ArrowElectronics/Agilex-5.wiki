@@ -150,10 +150,10 @@ ___Note:___ The LA00-LA33 pins are connected to an HSIO bank on the Agilex-5. Th
 | FMC+ Pin | FPGA Ball |Signal Name | Voltage | | FMC+ Pin | FPGA Ball | Signal Name | Voltage |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | G1 | | GND | | | H1 | | VREF_A_M2C | |
-| G2 | REFCLK_GTSR4C_RX_P (AT16) | CLK1_M2C_P | 1.0V | | H2 | | PRSNT_M2C_L | |
-| G3 | REFCLK_GTSR4C_RX_N (AT21) | CLK1_M2C_N | 1.0V | | H3 | | GND | |
-| G4 | | GND | | | H4 | REFCLK_GTSR4B_RX_P (AY16) | CLK0_M2C_P | 1.0V |
-| G5 | | GND | | | H5 | REFCLK_GTSR4B_RX_N (AY21) | CLK0_M2C_N | 1.0V |
+| G2 | REFCLK_GTSR4C_RX_P (AT16) | FMC_CK1_M2C_P | 1.0V | | H2 | | PRSNT_M2C_L | |
+| G3 | REFCLK_GTSR4C_RX_N (AT21) | FMC_CK1_M2C_N | 1.0V | | H3 | | GND | |
+| G4 | | GND | | | H4 | REFCLK_GTSR4B_RX_P (AY16) | FMC_CK0_M2C_P | 1.0V |
+| G5 | | GND | | | H5 | REFCLK_GTSR4B_RX_N (AY21) | FMC_CK0_M2C_N | 1.0V |
 | G6 | CF19 | LA00_P | 1.2/1.3V | | H6 | | GND | | |
 | G7 | CC19| LA00_N | 1.2/1.3V | | H7 | CC22 | LA02_P | 1.2/1.3V | 
 | G8 | | GND | | | H8 | CA22 | LA02_N | 1.2/1.3V | 
@@ -280,7 +280,7 @@ ___Note:___ The LA00-LA33 pins are connected to an HSIO bank on the Agilex-5. Th
 
 | FMC+ Pin | FPGA Ball |Signal Name | | FMC+ Pin | FPGA Ball | Signal Name |
 | --- | --- | --- | --- | --- | --- | --- |
-| Z1 | | HSPC_PRSNT_M2C_L | | Y1 | | GND |
+| Z1 | 3.3V pullup | PRSNT_M2C_L | | Y1 | | GND |
 | Z2 | | GND | | Y2 | | |
 | Z3 | | GND | | Y3 | | |
 | Z4 | | | | Y4 | | GND |
