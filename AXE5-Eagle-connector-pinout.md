@@ -338,7 +338,7 @@ The SFP+ control signals go through a 1.2V to 3.3V level translator between the 
 | --- | --- | --- |
 | SFPA_TX_DIS| Y77 | 1.2V |
 | SFPA_TX_FAULT | Y74 | 1.2V |
-| SFPA_RS1 | Y48| 1.2V |
+| SFPA_RS1 | Y58| 1.2V |
 | SFPA_RS0 | AC64 | 1.2V |
 | SFPA_LOS | AG64 | 1.2V |
 | SFPA_M-DEF0 | A80 | 1.2V |
@@ -400,7 +400,7 @@ The HDMI I2C signals are driven by the I2C MUX (see TCA9544A above).
 | HDMI_D8 | BU22 |
 | HDMI_D9 | BW28 |
 | HDMI_D10 | BU28 |
-| HDMI_D11 | BM33 |
+| HDMI_D11 | BM31 |
 | HDMI_D12 | BR28 |
 | HDMI_D13 | BM28 |
 | HDMI_D14 | BK28 |
@@ -511,8 +511,8 @@ J1 Edge Connector
 | PET0_N | GTSL1B_RX_CH0N (BD133) | J1 |
 | PET1_P | GTSL1B_RX_CH1P (BB135) | J1 |
 | PET1_N | GTSL1B_RX_CH1N (BB133) | J1 |
-| PET2_P | GTSL1B_RX_CH2 () | J1 |
-| PET2_N | GTSL1B_RX_CH2 () | J1 |
+| PET2_P | GTSL1B_RX_CH2N (AY133) | J1 |
+| PET2_N | GTSL1B_RX_CH2P (AY135) | J1 |
 | PET3_P | GTSL1B_RX_CH3P (AV135) | J1 |
 | PET3_N | GTSL1B_RX_CH3N (AV133) | J1 |
 | PER0_P | GTSL1B_TX_CH0P (BE129) | J1 |
@@ -567,7 +567,7 @@ J5 is connected to UART0 of the HPS MUX via an FTDI USB to UART bridge device (F
 | Signal Name | FPGA Ball |
 | --- | --- |
 | UART0_TX | W134 |
-| UART0_RX | AK15 |
+| UART0_RX | AK115 |
 
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/uart_j5.png" width="300" hspace="10" />
 
