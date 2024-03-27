@@ -5,6 +5,7 @@
 # Table of Contents
 1. [Overview](#overview)
 1. [Introduction](#introduction) 
+1. [Getting Started](#getting-started)
 1. [Unboxing](https://github.com/ArrowElectronics/Agilex-5/wiki/Unboxing)
 1. [Reference Designs](#reference-designs)
 1. [Documentation](#developer-documentation)
