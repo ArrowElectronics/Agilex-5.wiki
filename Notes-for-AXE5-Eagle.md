@@ -31,7 +31,7 @@
 
 *** 12V, 40W, 2.5mm barrel. 
 
-**** sdsdf
+**** TBD
 
 ## Required equipment
 
@@ -45,9 +45,7 @@
 | SD card (3) | Y | Y |
 | Micro USB cable (HPS UART) | Y | N |
 
-(1) sdg
-(2) sfd
-(3) gdf
+(1) 12V, 40W, 2.5mm barrel, (2) TBD, (3) 8GB SD card
 
 
 ## Development Kit status
