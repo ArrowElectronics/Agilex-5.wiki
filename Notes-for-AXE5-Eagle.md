@@ -44,7 +44,7 @@ The current status of the development kit is listed below.
 | Configuration | JTAG, ASx4 | Y |
 | Configuration | CvP | N |
 | FPGA EMIF | LPDDR4 x 32 | Y |
-| PCIe | 3.0 EP | N |
+| PCIe | 3.0 EP | In progress |
 | Transceivers | 1x10G PMA-Direct | Y |
 | SFPA *** | EHIP 10G | Y |
 | SFPB *** | EHIP 10G | Y |
