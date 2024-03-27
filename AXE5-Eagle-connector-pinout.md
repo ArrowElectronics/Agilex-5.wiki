@@ -499,7 +499,7 @@ There is a differential 100MHz signal provided to the SoC FPGA related to the IP
 | PCIE_100M_CK_P | AY120 | Clock Generator(1.8V) |
 | PCIE_100M_CK_N | AY115 | Clock Generator (1.8V) |
 
-J1 Edge Connector
+J1 Edge Connector:
 
 | Signal Name | FPGA Ball | Signal Type |
 | --- | --- | --- |
@@ -511,8 +511,8 @@ J1 Edge Connector
 | PET0_N | GTSL1B_RX_CH0N (BD133) | J1 |
 | PET1_P | GTSL1B_RX_CH1P (BB135) | J1 |
 | PET1_N | GTSL1B_RX_CH1N (BB133) | J1 |
-| PET2_P | GTSL1B_RX_CH2N (AY133) | J1 |
-| PET2_N | GTSL1B_RX_CH2P (AY135) | J1 |
+| PET2_P | GTSL1B_RX_CH2N (AY135)* | J1 |
+| PET2_N | GTSL1B_RX_CH2P (AY133)* | J1 |
 | PET3_P | GTSL1B_RX_CH3P (AV135) | J1 |
 | PET3_N | GTSL1B_RX_CH3N (AV133) | J1 |
 | PER0_P | GTSL1B_TX_CH0P (BE129) | J1 |
@@ -524,7 +524,7 @@ J1 Edge Connector
 | PER3_P | GTSL1B_TX_CH3P (AW129) | J1 |
 | PER3_N | GTSL1B_TX_CH3N (AW126) | J1 |
 
-
+\* Must be assigned this way for Quartus to pass. The PCIe takes care of the reversal
 <br>
 
 ## USB Type-A
