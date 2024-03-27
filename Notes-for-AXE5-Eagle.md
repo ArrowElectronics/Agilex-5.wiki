@@ -31,7 +31,24 @@
 
 *** 12V, 40W, 2.5mm barrel. 
 
-**** 
+**** sdsdf
+
+## Required equipment
+
+<br>
+
+| Item | AXE5-Eagle-ES0 | AXE5-Eagle-ES |
+| --- | --- | --- |
+| Power Supply (1) | Y | N |
+| Cooling (2) | Y | N |
+| Ethernet Cable | Y | Y |
+| SD card (3) | Y | Y |
+| Micro USB cable (HPS UART) | Y | N |
+
+(1) sdg
+(2) sfd
+(3) gdf
+
 
 ## Development Kit status
 
