@@ -5,3 +5,9 @@ Upon receipt of a new AXE5-Eagle-ES0 or AXE5-Eagle-ES board
 1. Visit the [Developer Documentation](https://github.com/ArrowElectronics/Agilex-5/wiki/Agilex-5-E-Series-AXE5-Eagle-Development-Platform#developer-documentation) page.
 1. Visit the [Command Line Linux - Quick Start Guide](https://github.com/ArrowElectronics/Agilex-5/wiki/Command-Line-Linux#quick-start-guide) page for instructions on booting Linux.
 1. Visit the [Command Line Linux - Build Instructions](https://github.com/ArrowElectronics/Agilex-5/wiki/Command-Line-Linux#build-instructions) page for instructions on building the Golden Hardware Reference Design (GHRD) and the Linux bootable image.
+
+Please note that there is a **persistent menu** available on the top right hand side of all wiki pages
+
+1. Click on the first link to return to the home page.
+1. Click on **Purchase Platform Boards** to reach the product page on arrow.com
+1. click on **Contact Us** to request support
