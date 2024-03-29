@@ -767,12 +767,6 @@ The following file is created:
         $ make -j 48 
         $ aarch64-none-linux-gnu-objcopy  -I binary -O ihex --change-addresses 0x0 spl/u-boot-spl-dtb.bin spl/u-boot-spl.ihex  
 
-Link to ATF 
-
-        $ ln -s ../arm-trusted-firmware/build/agilex5/release/bl31.bin 
-        $ make -j 48 
-        $ aarch64-none-linux-gnu-objcopy  -I binary -O ihex --change-addresses 0x0 spl/u-boot-spl-dtb.bin spl/u-boot-spl.ihex 
-
 The following files are created:
 * axe5_eagle/u-boot-socfpga/u-boot.itb
 * axe5_eagle/u-boot-socfpga/spl/u-boot-spl.ihex
