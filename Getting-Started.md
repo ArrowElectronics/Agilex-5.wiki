@@ -1,3 +1,5 @@
-Upon receipt of a new AXE5-Eagle-ES0 board
+Upon receipt of a new AXE5-Eagle-ES0 or AXE5-Eagle-ES board
 
-1. Review the [Required Equipment](https://github.com/ArrowElectronics/Agilex-5/wiki/Notes-for-AXE5-Eagle#required-equipment) list to determine which additional equipment is required to utilize this platform
+1. Review the [Required Equipment](https://github.com/ArrowElectronics/Agilex-5/wiki/Notes-for-AXE5-Eagle#required-equipment) list to determine which additional equipment is required to utilize this platform.
+1. Visit the [Unboxing](https://github.com/ArrowElectronics/Agilex-5/wiki/Unboxing) page for an initial power on experience.
+1. Visit the [Command Line Linux Quaick Start Guide](https://github.com/ArrowElectronics/Agilex-5/wiki/Command-Line-Linux#quick-start-guide) for instructions on booting Linux.
