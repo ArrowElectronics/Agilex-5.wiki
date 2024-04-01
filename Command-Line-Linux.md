@@ -724,7 +724,7 @@ Clone the repository. Open a shell (niosv command shell for Windows)
 
         $ cd axe5_eagle
         $ git clone https://github.com/ArrowElectronics/ghrd-socfpga ghrd-socfpga
-        $ cd ghrd-socfpga
+        $ cd ghrd-socfpga/axe5_eagle_ghrd
 
 Open Quartus and load the Project
 
