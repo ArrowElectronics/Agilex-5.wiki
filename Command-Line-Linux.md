@@ -730,12 +730,6 @@ Open Quartus and load the Project
 
         $ File --> Open Project. Select axe5_eagle_top.
 
-Open Platform Designer,load the top level Project and generate
-
-        $ Tools --> Platform Designer.
-        $ When prompted select 'ghrd_hps_system.qsys' in the Platform Designer system field
-        $ Generate --> Generate HDL
-
 Compile the Quartus project
 
         $ Processing --> Start Compilation
