@@ -29,6 +29,8 @@
 
 ** Arrow Blaster is compatible with Windows Operating Systems. Not compatible with Linux. If using Linux, use an Intel FPGA Download Cable II.
 
+** If the Quartus programmer tool is unable to detect the Arrow USB Blaster, follow the instructions in section "Installing Instruction of the newest version" from the following https://wiki.trenz-electronic.de/display/PD/Arrow+USB+Programmer#ArrowUSBProgrammer-InstallingInstructionofthenewestversion
+
 *** 12V, 40W, 2.5mm barrel. 
 
 **** TBD
