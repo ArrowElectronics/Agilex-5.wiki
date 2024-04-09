@@ -20,7 +20,7 @@
 | Item | AXE5-Eagle-ES0 | AXE5-Eagle-ES |
 | --- | --- | --- |
 | Arrow Blaster ** | Y | Y | 
-| Micro USB cable (Arrow Blaster) | Y | Y |
+| Micro USB cable (Arrow Blaster) | N | Y |
 | Micro USB cable (HPS UART) | N | Y |
 | Power supply | N *** | Y |
 | Cooling | N **** | Y |
@@ -45,6 +45,7 @@
 | Cooling (2) | Y | N |
 | Ethernet Cable | Y | Y |
 | SD card (3) | Y | Y |
+| Micro USB cable (Arrow Blaster) | Y | N |
 | Micro USB cable (HPS UART) | Y | N |
 
 (1) 12V, 40W, 2.5mm barrel, (2) TBD, (3) 8GB SD card
