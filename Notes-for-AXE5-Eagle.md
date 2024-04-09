@@ -48,6 +48,9 @@
 | Micro USB cable (Arrow Blaster) | Y | N |
 | Micro USB cable (HPS UART) | Y | N |
 
+Y: Not included in the kit, might be required.
+N: Included in the kit, might be required.
+
 (1) 12V, 40W, 2.5mm barrel, (2) TBD, (3) 8GB SD card
 
 
