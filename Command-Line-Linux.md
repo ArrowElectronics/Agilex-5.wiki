@@ -61,6 +61,7 @@ The MSEL2 and MSEL1 DIP switches need to be set to the ON position (left) for Bo
 * Click 'Add File' and select 'axe5_eagle_top_hps.jic'.
 * Click the 'Program/Configure' check box.
 * Click the 'Start' button. This will take a few minutes to complete.
+* Unplug the Arrow -USB Blaster, when programming is complete.
 
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/flash_jic.png" width="900" hspace="20"/><br>
 
