@@ -812,7 +812,7 @@ Get disk imaging software [Win32diskimager](http://sourceforge.net/projects/win3
 
 * Insert the SD Adaptor. Use Windows Explorer to determine the drive letter
 
-* Select the ___Image File___. Navigate to _mitysom_a10s_gen2_9371_20200521r1.img_
+* Select the ___Image File___. Navigate to _core-image-minimal-agilex5.rootfs-<custom-date-based number>.wic_
 
 * Press the ___Write___ button
 
