@@ -5,6 +5,8 @@ Upon receipt of a new AXE5-Eagle-ES0 or AXE5-Eagle-ES board
 1. Visit the [Developer Documentation](https://github.com/ArrowElectronics/Agilex-5/wiki/Agilex-5-E-Series-AXE5-Eagle-Development-Platform#developer-documentation) page.
 1. Visit the [Command Line Linux - Quick Start Guide](https://github.com/ArrowElectronics/Agilex-5/wiki/Command-Line-Linux#quick-start-guide) page for instructions on booting Linux.
 1. Visit the [Command Line Linux - Build Instructions](https://github.com/ArrowElectronics/Agilex-5/wiki/Command-Line-Linux#build-instructions) page for instructions on building the Golden Hardware Reference Design (GHRD) and the Linux bootable image.
+1. Download [Quartus Prime Pro 24.1](https://www.intel.com/content/www/us/en/software-kit/819138/intel-quartus-prime-pro-edition-design-software-version-24-1-b115-for-windows.html) to build the FPGA reference designs. Login to My Intel to get download access to version 24.1.
+1. Download a free license for Agilex 5 from the [Intel Self Service Licensing Center](https://licensing.intel.com/psg/s/?language=en_US)
 
 Please note that there is a **persistent menu** available on the top right hand side of all wiki pages
 
