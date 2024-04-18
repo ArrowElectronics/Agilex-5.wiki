@@ -1,7 +1,6 @@
 # Table of Contents
 [Kit Revisions](#kit-revisions)\
 [Development Kit Contents](#development-kit-contents)\
-[Required equipment](#required-equipment)\
 [Development Kit status](#development-kit-status)
 
 <br>
@@ -43,25 +42,6 @@ Part number: ATS-61325W-C2-R0
 MaxiGrip clip mounting
 
 (5) 8GB SD card
-
-## Required equipment
-
-<br>
-
-| Item | AXE5-Eagle-ES0 | AXE5-Eagle-ES |
-| --- | --- | --- |
-| Power Supply (1) | Y | N |
-| Cooling (2) | Y | N |
-| Ethernet Cable | Y | Y |
-| SD card (3) | Y | Y |
-| Micro USB cable (Arrow Blaster) | Y | N |
-| Micro USB cable (HPS UART) | Y | N |
-
-Y: Not included in the kit, might be required.
-N: Included in the kit, might be required.
-
-(1) 12V, 40W, 2.5mm barrel, (2) TBD, (3) 8GB SD card
-
 
 ## Development Kit status
 
