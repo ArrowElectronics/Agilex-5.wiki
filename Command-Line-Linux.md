@@ -806,6 +806,13 @@ Flush the changes to the SD card.
 
         $ sudo sync
 
+This Yocto SD card image is intended for the Altera Agilex5 SDK. Drop the following files into the FAT partition (sdx2) to customize it for the AXE5-Eagle. 
+
+* axe5_eagle/u-boot-socfpga/u-boot.itb
+* axe5_eagle/linux-socfpga/arch/arm64/boot/Image
+* axe5_eagle/linux-socfpga/arch/arm64/boot/dts/arrow/socfpga_agilex5_axe5_eagle.dtb 
+
+
 #### Windows Environment
 
 Get disk imaging software [Win32diskimager](http://sourceforge.net/projects/win32diskimager)
@@ -815,6 +822,12 @@ Get disk imaging software [Win32diskimager](http://sourceforge.net/projects/win3
 * Select the ___Image File___. Navigate to _core-image-minimal-agilex5.rootfs-<custom-date-based number>.wic_
 
 * Press the ___Write___ button
+
+This Yocto SD card image is intended for the Altera Agilex5 SDK. Drop the following files into the FAT partition (sdx2) to customize it for the AXE5-Eagle. 
+
+* axe5_eagle/u-boot-socfpga/u-boot.itb
+* axe5_eagle/linux-socfpga/arch/arm64/boot/Image
+* axe5_eagle/linux-socfpga/arch/arm64/boot/dts/arrow/socfpga_agilex5_axe5_eagle.dtb
 
 ### Create an Integrated SOF file
 
