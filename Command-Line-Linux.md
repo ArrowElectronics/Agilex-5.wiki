@@ -788,8 +788,6 @@ Use [these instructions](https://www.rocketboards.org/foswiki/Documentation/Buil
 The following file is created:
 * $TOP_FOLDER/yocto/build/tmp/deploy/images/agilex5/core-image-minimal-agilex5.rootfs-<custom-date-based number>.wic
 
-Alternatively, an SD card image file is available for download here.
-
 ### Build the SD Card Image
 
 #### Linux Environment
