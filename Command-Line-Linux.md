@@ -798,7 +798,7 @@ Determine the device associated with the SD card on the host. Run the command be
 
         $ cat /proc/partitions
 
-Use dd utility to write the SD image to the SD card. Use soceds1 as the password when prompted. Substitute the letter x with the actual drive letter discovered above.
+Use dd utility to write the SD image to the SD card. Substitute the letter x with the actual drive letter discovered above.
 
         $ sudo dd if=~/Downloads/ core-image-minimal-agilex5.rootfs-<custom-date-based number>.wic of=/dev/sdx bs=1M status=progress
 
