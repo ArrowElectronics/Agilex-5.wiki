@@ -770,7 +770,7 @@ The following files are created:
 
 Download and compile Linux
 
-        $ cd $TOP_FOLDER 
+        $ cd axe5_eagle 
         $ rm -rf linux-socfpga
         $ git clone -b socfpga_agilex5-ES_RC https://github.com/ArrowElectronics/linux-socfpga linux-socfpga 
         $ cd linux-socfpga 
