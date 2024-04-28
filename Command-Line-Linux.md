@@ -829,12 +829,13 @@ This Yocto SD card image is intended for the Altera Agilex5 SDK. Drop the follow
 
 ### Create an Integrated SOF file
 
-This section presents how to add the FSBL to the SOF file which was the output of the hardware project compilation. This creates a new SOF file which can be used to configure the device through the Quartus Programmer. This is useful during development, as it takes much less time than writing a configuration image to QSPI.
+This section presents how to add the FSBL to the SOF file which is the output of the hardware project compilation. This creates a new SOF file which can be used to configure the device through the Quartus Programmer. This is useful during development, as it takes much less time than writing a configuration image to QSPI.
 
 #### Linux Environment
 
+        $ export PATH="<path to >/intelFPGA_pro/24.1/quartus/bin:$PATH"
         $ cd ~/axe5_eagle/axe5_eagle_ghrd/output_files/
-        $ ~/intelFPGA_pro/23.4/nios2eds/nios2_command_shell.sh quartus_pfg -c axe5_eagle_top.sof  axe5_eagle_top_hps.sof -o hps_path=~/axe5_eagle/u-boot-socfpga/spl/u-boot-spl.ihex
+        $ quartus_pfg -c axe5_eagle_top.sof  axe5_eagle_top_hps.sof -o hps_path=~/axe5_eagle/u-boot-socfpga/spl/u-boot-spl.ihex
 
 Download the sof
 
@@ -845,7 +846,7 @@ Download the sof
 
         $ open a niosv command shell
         $ cd axe5_eagle/axe5_eagle_ghrd/output_files/
-        $ copy u-boot-spl.ihex from linux to the output_files directory
+        $ copy u-boot-spl.ihex from the linux host to the output_files directory
         $ quartus_pfg -c axe5_eagle_top.sof  axe5_eagle_top_hps.sof -o hps_path=u-boot-spl.ihex
 
 Download the sof
@@ -858,8 +859,9 @@ This section shows how to take the integrated sof file and create a jic file tha
 
 #### Linux Environment
 
-Generate the sof
+Generate the jic
 
+        $ export PATH="<path to >/intelFPGA_pro/24.1/quartus/bin:$PATH"        
         $ cd ~/axe5_eagle/axe5_eagle_ghrd/output_files/
         $ quartus_pfg -c axe5_eagle_top.sof axe5_eagle_top_hps.jic -o device=MT25QU01G -o flash_loader=A5ED065BB32AE5SR0 -o hps_path=~/axe5_eagle/u-boot-socfpga/spl/u-boot-spl.ihex -o mode=ASX4
 
