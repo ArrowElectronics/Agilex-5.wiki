@@ -837,7 +837,7 @@ This section presents how to add the FSBL to the SOF file which is the output of
         $ cd ~/axe5_eagle/axe5_eagle_ghrd/output_files/
         $ quartus_pfg -c axe5_eagle_top.sof  axe5_eagle_top_hps.sof -o hps_path=~/axe5_eagle/u-boot-socfpga/spl/u-boot-spl.ihex
 
-Download the sof
+Download the sof. **Use the Intel Download cable when programming the AXE5-Eagle board from a Linux environment. **
 
         $ quartus_pgm -c 1 -m jtag -o "p;axe5_eagle_top_hps.sof"
 
@@ -865,7 +865,7 @@ Generate the jic
         $ cd ~/axe5_eagle/axe5_eagle_ghrd/output_files/
         $ quartus_pfg -c axe5_eagle_top.sof axe5_eagle_top_hps.jic -o device=MT25QU01G -o flash_loader=A5ED065BB32AE5SR0 -o hps_path=~/axe5_eagle/u-boot-socfpga/spl/u-boot-spl.ihex -o mode=ASX4
 
-Flash the QSPI
+Flash the QSPI. **Use the Intel Download cable when programming the AXE5-Eagle board from a Linux environment. **
 
         $ quartus_pgm -c 1 -m jtag -o "pvi;axe5_eagle_top_hps.jic"
 
