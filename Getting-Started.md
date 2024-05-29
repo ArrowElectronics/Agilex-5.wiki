@@ -14,4 +14,4 @@ Please note that there is a **persistent menu** available on the top right hand 
 
 1. Click on **Agilex 5 E-Series AXE5 Eagle Development Platform** to return to the home page.
 1. Click on **Purchase Platform Boards** to reach the product page on arrow.com
-1. click on **Contact Us** to request support
+1. Click on **Contact Us** to request support
