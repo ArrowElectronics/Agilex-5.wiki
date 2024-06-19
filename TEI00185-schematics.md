@@ -2,6 +2,8 @@
 
 Click on the Board name for the schematics for the [TEI0185-02] (Rev. 02).
 
+Click on the Board name for the schematics for the [TEI0185-03] (Rev. 03).
+
 <br><br>
 
 ***
