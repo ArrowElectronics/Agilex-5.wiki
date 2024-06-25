@@ -10,20 +10,20 @@
 
 ### Set up the Environment
 
-Open a shell
+Open a shell (niosv command shell for Windows)
 
         $ mkdir axe5_eagle
         $ cd axe5_eagle
 
-### Build the Golden Hardware Reference Design
+### Build the Reference Design
 
 This can be built under Windows or Linux. 
 
 Clone the repository. Open a shell (niosv command shell for Windows)
 
         $ cd axe5_eagle
-        $ git clone https://github.com/ArrowElectronics/ghrd-socfpga ghrd-socfpga
-        $ cd ghrd-socfpga/axe5_eagle_ghrd
+        $ git clone https://github.com/ArrowElectronics/refdes-agilex5 refdes-agilex5
+        $ cd refdes-agilex5/axe5_eagle/first_agilex5_refdes
 
 Open Quartus and load the Project
 
@@ -34,4 +34,41 @@ Compile the Quartus project
         $ Processing --> Start Compilation
 
 The following file is created:
-* axe5_eagle/axe5_eagle_ghrd/output_files/axe5_eagle_top.sof
+* axe5_eagle/refdes-agilex5/axe5_eagle/first_agilex5_refdes/output_files/axe5_eagle_top.sof
+
+## Configure the Board for the Demo
+
+The following components are required for the demo:
+
+* AXE5-Eagle (TEI0185) development board,
+* 12VDC 40W power supply
+* Arrow-USB-Blaster (TEI-0004-02) for downloading to the FPGA
+
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/yocto-linux.png" width="800" hspace="20"/><br>
+
+Depending on the kit revision, additional components may need to be obtained. Please click on [this link](https://github.com/ArrowElectronics/Agilex-5/wiki/Notes-for-AXE5-Eagle#development-kit-contents) to review.
+
+### Assemble the Hardware
+
+* Plug the Arrow-USB-Blaster (TEI0004-02) into J34 with the USB connector facing to the right.
+
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/arrow-blaster.png" width="200" hspace="20"/><br>
+
+* Connect the power supply to the AXE5-Eagle J29 barrel connector
+* Plug the AC-DC adapter into an AC outlet
+
+## Program the FPGA configuration file
+
+* Download the FPGA sof image [axe5_eagle_top_hps.jic](https://axe5-eagle.s3.amazonaws.com/axe5_eagle_top_hps.jic)
+* Open the Quartus Prime Pro Programmer
+* Click 'Add File' and select 'axe5_eagle_top.sof'.
+* Click the 'Program/Configure' check box.
+* Click the 'Start' button. This will take a few seconds to complete.
+
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/flash_jic.png" width="900" hspace="20"/><br>
+
+## Run the demo
+
+Press the 'RST' button to reset the FPGA design. 
+
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/nconfig_button.png" width="300" hspace="20"/><br>
