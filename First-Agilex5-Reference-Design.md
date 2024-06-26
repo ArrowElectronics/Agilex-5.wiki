@@ -59,6 +59,20 @@ Depending on the kit revision, additional components may need to be obtained. Pl
 
 ## Program the FPGA configuration file
 
+The FPGA JTAG chain will expose 1 or 2 endpoints when Auto Detected from the programmer. Follow the appropriate instructions to program the Agilex 5 FPGA for either scenario. 
+
+Open the Quartus Programmer
+
+        $ Tools --> Programmer
+
+Detect the JTAG chain
+
+        $ Processing --> Auto Detect
+
+Option 1: One Device
+
+[axe5_eagle_top_hps.jic](https://axe5-eagle.s3.amazonaws.com/axe5_eagle_top_hps.jic)
+
 * Download the FPGA sof image [axe5_eagle_top_hps.jic](https://axe5-eagle.s3.amazonaws.com/axe5_eagle_top_hps.jic)
 * Open the Quartus Prime Pro Programmer
 * Click 'Add File' and select 'axe5_eagle_top.sof'.
