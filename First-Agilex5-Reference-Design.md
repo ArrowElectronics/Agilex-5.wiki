@@ -34,6 +34,11 @@ Open Quartus and load the Project located in the folder shown above
 
         $ File --> Open Project. Select axe5_eagle_top.qpf
 
+Add pin assignments
+
+        $ View --> Tcl Console
+        $ In the Tcl Console window type **source sources/axe5_eagle_pin_assignment** and press Enter
+
 Compile the Quartus project
 
         $ Processing --> Start Compilation
