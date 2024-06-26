@@ -71,15 +71,16 @@ Detect the JTAG chain
 
 Option 1: One Device
 
-[axe5_eagle_top_hps.jic](https://axe5-eagle.s3.amazonaws.com/axe5_eagle_top_hps.jic)
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/prog_auto_1_jtag.PNG" width="900" hspace="20"/><br>
 
-* Download the FPGA sof image [axe5_eagle_top_hps.jic](https://axe5-eagle.s3.amazonaws.com/axe5_eagle_top_hps.jic)
+
+
 * Open the Quartus Prime Pro Programmer
 * Click 'Add File' and select 'axe5_eagle_top.sof'.
 * Click the 'Program/Configure' check box.
 * Click the 'Start' button. This will take a few seconds to complete.
 
-<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/flash_jic.png" width="900" hspace="20"/><br>
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/prog_auto_1_jtag.PNG" width="900" hspace="20"/><br>
 
 ## Run the demo
 
