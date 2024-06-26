@@ -69,16 +69,21 @@ Detect the JTAG chain
 
         $ Processing --> Auto Detect
 
-Option 1: One Device
-
-<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/prog_auto_1_jtag.png" width="900" hspace="20"/><br>
 
 
+Option 1: Two Devices
 
-* Open the Quartus Prime Pro Programmer
-* Click 'Add File' and select 'axe5_eagle_top.sof'.
-* Click the 'Program/Configure' check box.
-* Click the 'Start' button. This will take a few seconds to complete.
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/prog_auto_2_jtag.png" width="400" hspace="20"/><br>
+
+Select A5ED065BB32AE4SR0
+
+Program the device
+
+        $ Edit --> Change File. Select output_files/axe5_eagle_top.sof
+        $ Click the 'Program/Configure' check box.
+        $ Processing --> Start
+
+This will take a few seconds to complete.
 
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/prog_auto_1_jtag.PNG" width="900" hspace="20"/><br>
 
