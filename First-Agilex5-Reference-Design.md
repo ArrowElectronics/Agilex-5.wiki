@@ -82,7 +82,7 @@ Detect the JTAG chain
 
 Option 1: One Device
 
-<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/first_agilex5_refdes/prog_auto_1_jtag.png" width="400" hspace="20"/><br>
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/prog_auto_1_jtag.png" width="400" hspace="20"/><br>
 
 Option 2: Two Devices
 
