@@ -30,9 +30,9 @@ Clone the repository. Open a shell (niosv command shell for Windows)
         $ git clone -b QPDS24.1.0.115.008_REL_GHRD https://github.com/ArrowElectronics/refdes-agilex5 refdes-agilex5
         $ cd refdes-agilex5/axe5_eagle/first_agilex5_refdes
 
-Open Quartus and load the Project
+Open Quartus and load the Project located in the folder shown above
 
-        $ File --> Open Project. Select axe5_eagle_top.
+        $ File --> Open Project. Select axe5_eagle_top.qpf
 
 Compile the Quartus project
 
