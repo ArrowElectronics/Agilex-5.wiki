@@ -69,9 +69,11 @@ Detect the JTAG chain
 
         $ Processing --> Auto Detect
 
+Option 1: One Device
 
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/prog_auto_1_jtag.png" width="400" hspace="20"/><br>
 
-Option 1: Two Devices
+Option 2: Two Devices
 
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/prog_auto_2_jtag.png" width="400" hspace="20"/><br>
 
