@@ -87,7 +87,6 @@ Program the device
 
 This will take a few seconds to complete.
 
-<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/prog_auto_1_jtag.PNG" width="900" hspace="20"/><br>
 
 ## Run the demo
 
