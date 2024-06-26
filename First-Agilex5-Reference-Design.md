@@ -2,7 +2,7 @@
 
 ## Introduction
 
-This reference design uses only FPGA fabric resources. A differential 25MHz clock drives a 25-bit counter. When bit 24 gets set, it triggers a 3-bit shift register to march a "0" in a loop. This 3-bit output, drives the 3 LED colors in RGB_LED0.
+This reference design uses only FPGA fabric resources. A differential 25MHz clock drives a 25-bit counter. When bit 24 gets set, it triggers a 3-bit shift register to march a "0" in a loop, and the counter resets to 0. This 3-bit output, drives the 3 LED colors in RGB_LED0.
 Additionally, the FPGA_PB2 and FPGA_PB3 push-buttons are tied directly to the Green and Blue LEDs of RGB_LED1.
 
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/first_agilex5_refdes/block_diagram.png" width="500" hspace="20"/><br>
