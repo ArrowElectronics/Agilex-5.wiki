@@ -73,7 +73,7 @@ The AXE5-Eagle is an SoC board, based on Intel&reg; Agilex&reg; 5 E-Series SoC F
 The following platforms are ready to be used in their existing state and do not require additional development effort
 
 * [First Agilex 5 Reference Design](https://github.com/ArrowElectronics/Agilex-5/wiki/First-Agilex5-Reference-Design)
-* [Golden Hardware Reference Design (GHRD)](https://github.com/ArrowElectronics/Agilex-5/wiki/Golden-Hardware-Reference-Design)
+* [Golden Hardware Reference Design (GHRD)](https://github.com/ArrowElectronics/Agilex-5/wiki/GHRD)
 * [Command-line Linux](https://github.com/ArrowElectronics/Agilex-5/wiki/Command-Line-Linux)
 
 
@@ -82,6 +82,10 @@ The following platforms are ready to be used in their existing state and do not 
 * [MIPI Camera with HDMI Display](https://github.com/ArrowElectronics/Agilex-5/wiki/AXE5-Eagle-MIPI-Quick-Start-Guide)
 -->
 
+<!--
+SJK Tutorial
+* [Golden Hardware Reference Design (GHRD)](https://github.com/ArrowElectronics/Agilex-5/wiki/Golden-Hardware-Reference-Design)
+-->
 
 ## Developer Documentation
 
