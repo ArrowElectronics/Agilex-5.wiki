@@ -3,19 +3,9 @@
 The Golden Hardware Reference Design (GHRD) for the AXE5-Eagle Development Platform provides a starter reference design. It includes a _[Platform Designer](https://www.youtube.com/watch?v=6srZw3kGXA8&list=PL0pU5hg9yniZ2ka-XBXROXNR0pAEAEFCB&index=12)_ reference design that maps a number of HDL based [FPGA](
 https://www.intel.com/content/www/us/en/products/programmable/fpga/new-to-fpgas/resource-center/overview.html) peripherals to the HPS (Hard Processor System) and the ARM Cortex-76/Cortex-A55 processors. This design is intended as a starting point for new designs.  
 
-The user can either __Create the Design__ from scratch or __Use the Completed Design__
-
 ## Table of Contents
 
 1. [Overview](#overview)
-1. [Create the Design](https://github.com/ArrowElectronics/Agilex-5/wiki/AXE5-Eagle-GHRD-creating-the-design)
-    1. [Acquiring top-level files](https://github.com/ArrowElectronics/Agilex-5/wiki/AXE5-Eagle-GHRD-creating-the-design#acquiring-source-files)  
-    1. [Creating project framework](https://github.com/ArrowElectronics/Agilex-5/wiki/AXE5-Eagle-GHRD-create-project)
-    1. [Create display sub-system](https://github.com/ArrowElectronics/Agilex-5/wiki/AXE5-Eagle-GHRD-add-display)
-    1. [Adding other Peripherals sub-system](https://github.com/ArrowElectronics/Agilex-5/wiki/AXE5-Eagle-GHRD-adding-other-peripherals)
-    1. [Creating Processor System](https://github.com/ArrowElectronics/Agilex-5/wiki/AXE5-Eagle-GHRD-create-hps)
-    1. [Creating top-level design](https://github.com/ArrowElectronics/Agilex-5/wiki/AXE5-Eagle-GHRD-create-top-level)
-1. [Use the Completed Design](use-the-completed-design)
   
 ## Overview
 The Golden Hardware Reference Design is an important part of the GSRD and consists of the following components:
@@ -33,7 +23,7 @@ The Golden Hardware Reference Design is an important part of the GSRD and consis
 
 ## MPU Address Maps
 
-This section presents the address maps as seen from the MPU (A9) side.
+This section presents the address maps as seen from the MPU .
 
 ### Lightweight HPS-to-FPGA Address Map
 
