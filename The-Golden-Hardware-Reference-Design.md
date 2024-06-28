@@ -9,7 +9,20 @@ The Golden Hardware Reference Design (GHRD) for the AXE5-Eagle Development Platf
 1. [Overview](#overview)
 1. [Build the Golden Hardware Reference Design](#build-the-golden-hardware-reference-design)
   
+## Prerequisites
+
+   - Intel Quartus Prime Pro Edition v24.1
+
+## Release Contents
+
+### Latest Source Code Release Contents - Branches and Commit IDs
+
+| __Component__ | __Location__ | __Branch__ | __Tag/Commit ID__ |
+| --- | --- | --- | --- |
+| GHRD | [https://github.com/ArrowElectronics/ghrd-socfpga](https://github.com/ArrowElectronics/ghrd-socfpga) | master | QPDS24.1.0.115.008_REL_GHRD/7fecb6d50fd2361133c77bbe53dbc133ba1a46c9 |
+
 ## Overview
+
 The Golden Hardware Reference Design is an important part of a bootable Linux system and consists of the following components:
 
    - Hard Processor System (HPS)
