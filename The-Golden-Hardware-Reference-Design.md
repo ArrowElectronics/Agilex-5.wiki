@@ -1,6 +1,6 @@
 ## Golden Hardware Reference Design
   
-The Golden Hardware Reference Design (GHRD) for the AXE5-Eagle Development Platform provides a starter reference design. It includes a _[Platform Designer](https://www.intel.com/content/www/us/en/docs/programmable/683609/24-1/faq.html)_ reference design that maps a number of HDL based [FPGA](
+The Golden Hardware Reference Design (GHRD) for the AXE5-Eagle Development Platform provides a starter reference design. It includes a [Platform Designer](https://www.intel.com/content/www/us/en/docs/programmable/683609/24-1/faq.html) reference design that maps a number of HDL based [FPGA](
 https://www.intel.com/content/www/us/en/products/programmable/fpga/new-to-fpgas/resource-center/overview.html) peripherals to the HPS (Hard Processor System) and the ARM Cortex-76/Cortex-A55 processors. This design is intended as a starting point for new designs.  
 
 ## Table of Contents
