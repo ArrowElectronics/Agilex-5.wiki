@@ -98,9 +98,6 @@ The HPS exposes 64 interrupt inputs for the FPGA logic. The following table list
 | pd | fpga2hps_interrupt[3] | 2 push button (falling edge) |
 | axi_dmac | fpga2hps_interrupt[4] | Video DMA Controller |
 
-
-When __Creating the Design__, a full build should take between 25 to 60 minutes. 
-
 ### Build the Golden Hardware Reference Design
 
 This can be built under Windows or Linux. 
