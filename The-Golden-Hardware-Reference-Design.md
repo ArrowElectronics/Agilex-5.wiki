@@ -7,7 +7,7 @@ The Golden Hardware Reference Design (GHRD) for the AXE5-Eagle Development Platf
 1. [Prerequisites](#prerequisites)
 1. [Release Contents](#release-contents)
 1. [Overview](#overview)
-1. [Build the Golden Hardware Reference Design](#build-the-hardware-reference-design)
+1. [Build the Golden Hardware Reference Design](#build-the-golden-hardware-reference-design)
   
 ## Overview
 The Golden Hardware Reference Design is an important part of a bootable Linux system and consists of the following components:
