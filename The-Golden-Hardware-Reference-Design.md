@@ -11,38 +11,48 @@ The Golden Hardware Reference Design (GHRD) for the AXE5-Eagle Development Platf
 ## Overview
 The Golden Hardware Reference Design is an important part of a bootable Linux system and consists of the following components:
 
-> Hard Processor System (HPS)
-Dual core Arm Cortex-A76 processor
-Dual core Arm Cortex-A55 processor
-HPS Peripherals connected to Out-of-Box Experience (OOBE2) Daughter Card:
-SDMMC
-EMAC
-HPS JTAG debug
-I3C
-USB UART
-USB 3.1
-Multi-Ported FrontEnd(MPFE) for HPS External Memory Interface (EMIF)
-FPGA Peripherals connected to Lightweight HPS-to-FPGA (LWS2F) AXI Bridge and JTAG to Avalon Master Bridge
-Three user LED outputs
-Four user DIP switch inputs
-Four user push-button inputs
-System ID
-FPGA Peripherals connected to HPS-to-FPGA (S2F) AXI Bridge
+   - Hard Processor System (HPS)
+      - Dual core Arm Cortex-A76 processor
+      - Dual core Arm Cortex-A55 processor
+      - HPS Peripherals:
+         - SDMMC
+         - EMAC
+         - USB UART
+         - I2C
+         - USB 3.1 (2.0 mode)
+   - Multi-Ported FrontEnd(MPFE) for HPS External Memory Interface (EMIF)
+   - FPGA Peripherals connected to Lightweight HPS-to-FPGA (LWS2F) AXI Bridge and JTAG to Avalon Master Bridge
+      - HDMI Video output
+      - Two user push-button inputs
+      - Two user DIP switch inputs
+      - Four user I/O for RGB LED outputs
+      - JTAG UART
+      - System ID
+   - FPGA Peripherals connected to HPS-to-FPGA (S2F) AXI Bridge
+      - FPGA External Memory Interface (EMIF)
 
-   - ARM Cortex&reg;-A76 and A55 HPS
-   - HDMI Video output
-   - Two user push-button inputs
-   - Two user DIP switch inputs
-   - Four user I/O for RGB LED outputs
-   - JTAG UART
-   - System ID
-  
+The GHRD is constructed with hierarchy. There is a top level which instantiates multiple subsystems. These include the following subsystems:
+* Board
+* Clock
+* HPS
+* EMIF
+* Peripheral
+* Video
+
 
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/AXE5-Eagle%20GHRD.png" width="800" /> 
 
 ## MPU Address Maps
 
 This section presents the address maps as seen from the MPU .
+
+### HPS-to-FPGA Address Map
+
+The three FPGA windows ([HPS2FPGA](https://www.rocketboards.org/foswiki/Documentation/GHRDForAgilex5FPGAESeries065BPremiumDevelopmentKit#newtopic)) in the MPU address map provide access to 256 GB of FPGA space. First window is 1 GB from 00_4000_0000, second window is 15 GB from 04_4000_0000, third window is 240 GB from 44_0000_0000. The following table lists the offset of each peripheral from the HPS-to-FPGA bridge in the FPGA portion of the SoC.
+
+| __Periheral__ | __Address Offset__ | __Size (bytes)__ | __Attribute__ |
+| --- | --- | --- | --- |
+| FPGA EMIF | 0x0000_0000 | 1G | LPDDR4 |
 
 ### Lightweight HPS-to-FPGA Address Map
 
