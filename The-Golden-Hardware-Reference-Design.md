@@ -70,16 +70,6 @@ The memory map of system peripherals in the FPGA portion of the SoC as viewed by
 | hdmi_dmac | 0x1001_0000 | 2K | HDMI DMA Controller |
 | axi_hdmi_tx | 0x1000_0000 | 64K | HDMI Transmit IP |
 
-### Interrupt Routing
-
-The HPS exposes 64 interrupt inputs for the FPGA logic. The following table lists the interrupts from soft IP peripherals to the HPS interrupt input interface.
-
-| __Periheral__ | __Interrupt Number__ | __Attribute__ |
-| --- | --- | --- |
-| dipsw | fpga2hps_interrupt[1] | 2 DIP switch inputs (either edge) |
-| pd | fpga2hps_interrupt[3] | 2 push button (falling edge) |
-| axi_dmac | fpga2hps_interrupt[4] | Video DMA Controller |
-
 ### JTAG Master Address Map
 
 There are three JTAG master interfaces in the design, one for accessing non-secure peripherals in the FPGA fabric, and another for accessing SDRAM attached to the HPS through the FPGA-to-SDRAM Interface and another for FPGA fabric to SDRAM.
@@ -96,6 +86,17 @@ The following table lists the address of each peripheral in the FPGA portion of 
 | rgb_led3 | 0x0800_0060 | 16 | RGB LED3 output display |
 | hdmi_dmac | 0x1001_0000 | 2K | HDMI DMA Controller |
 | axi_hdmi_tx | 0x1000_0000 | 64K | HDMI Transmit IP |
+
+### Interrupt Routing
+
+The HPS exposes 64 interrupt inputs for the FPGA logic. The following table lists the interrupts from soft IP peripherals to the HPS interrupt input interface.
+
+| __Periheral__ | __Interrupt Number__ | __Attribute__ |
+| --- | --- | --- |
+| dipsw | fpga2hps_interrupt[1] | 2 DIP switch inputs (either edge) |
+| pd | fpga2hps_interrupt[3] | 2 push button (falling edge) |
+| axi_dmac | fpga2hps_interrupt[4] | Video DMA Controller |
+
 
 When __Creating the Design__, a full build should take between 25 to 60 minutes. 
 
