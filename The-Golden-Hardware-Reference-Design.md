@@ -1,6 +1,6 @@
 ## Golden Hardware Reference Design
   
-The Golden Hardware Reference Design (GHRD) for the AXE5-Eagle Development Platform provides a starter reference design. It includes a [Platform Designer](https://www.intel.com/content/www/us/en/docs/programmable/683609/24-1/faq.html) reference design that maps a number of HDL based  peripherals to the HPS (Hard Processor System) and the ARM Cortex-76/Cortex-A55 processors. This design is intended as a starting point for new designs.  
+The Golden Hardware Reference Design (GHRD) for the AXE5-Eagle Development Platform provides a starter reference design. It includes a [Platform Designer](https://www.intel.com/content/www/us/en/docs/programmable/683609/24-1/faq.html) reference design that maps several HDL-based peripherals to the HPS (Hard Processor System) and the ARM Cortex-76/Cortex-A55 processors. This design is intended as a starting point for new designs.  
 
 ## Table of Contents
 
@@ -8,6 +8,7 @@ The Golden Hardware Reference Design (GHRD) for the AXE5-Eagle Development Platf
 1. [Release Contents](#release-contents)
 1. [Overview](#overview)
 1. [Build the Golden Hardware Reference Design](#build-the-golden-hardware-reference-design)
+1. [Validate with System Console](#validate-with-system-console)
   
 ## Prerequisites
 
@@ -132,7 +133,7 @@ Compile the Quartus project
 The following file is created:
 * axe5_eagle/axe5_eagle_ghrd/output_files/axe5_eagle_top.sof
 
-## Validate the GHRD with System Console
+## Validate with System Console
 
 System Console is an FPGA debugging tool included in the Quartus Prime package.
 
