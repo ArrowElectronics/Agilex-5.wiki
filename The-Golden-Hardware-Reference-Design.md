@@ -100,12 +100,26 @@ The HPS exposes 64 interrupt inputs for the FPGA logic. The following table list
 
 When __Creating the Design__, a full build should take between 25 to 60 minutes. 
 
-The build will produce the following items:  
+### Build the Golden Hardware Reference Design
 
-| File | Description |  
-|------|-------------|
-| .sof      |	SRAM Object File - FPGA programming file, resulted from compiling the FPGA hardware project   |  
-| Handoff |	Folder containing a description of the hardware to be used by the Preloader Generator |
+This can be built under Windows or Linux. 
+
+Clone the repository. Open a shell (niosv command shell for Windows)
+
+        $ cd axe5_eagle
+        $ git clone https://github.com/ArrowElectronics/ghrd-socfpga ghrd-socfpga
+        $ cd ghrd-socfpga/axe5_eagle_ghrd
+
+Open Quartus and load the Project
+
+        $ File --> Open Project. Select axe5_eagle_top.
+
+Compile the Quartus project
+
+        $ Processing --> Start Compilation
+
+The following file is created:
+* axe5_eagle/axe5_eagle_ghrd/output_files/axe5_eagle_top.sof
 
 
 <br>  
