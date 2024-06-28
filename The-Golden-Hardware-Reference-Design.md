@@ -1,20 +1,39 @@
 ## Golden Hardware Reference Design
   
-The Golden Hardware Reference Design (GHRD) for the AXE5-Eagle Development Platform provides a starter reference design. It includes a [Platform Designer](https://www.intel.com/content/www/us/en/docs/programmable/683609/24-1/faq.html) reference design that maps a number of HDL based [FPGA](
-https://www.intel.com/content/www/us/en/products/programmable/fpga/new-to-fpgas/resource-center/overview.html) peripherals to the HPS (Hard Processor System) and the ARM Cortex-76/Cortex-A55 processors. This design is intended as a starting point for new designs.  
+The Golden Hardware Reference Design (GHRD) for the AXE5-Eagle Development Platform provides a starter reference design. It includes a [Platform Designer](https://www.intel.com/content/www/us/en/docs/programmable/683609/24-1/faq.html) reference design that maps a number of HDL based  peripherals to the HPS (Hard Processor System) and the ARM Cortex-76/Cortex-A55 processors. This design is intended as a starting point for new designs.  
 
 ## Table of Contents
 
+1. [Prerequisites](#prerequisites)
+1. [Release Contents](#release-contents)
 1. [Overview](#overview)
   
 ## Overview
-The Golden Hardware Reference Design is an important part of the GSRD and consists of the following components:
+The Golden Hardware Reference Design is an important part of a bootable Linux system and consists of the following components:
+
+> Hard Processor System (HPS)
+Dual core Arm Cortex-A76 processor
+Dual core Arm Cortex-A55 processor
+HPS Peripherals connected to Out-of-Box Experience (OOBE2) Daughter Card:
+SDMMC
+EMAC
+HPS JTAG debug
+I3C
+USB UART
+USB 3.1
+Multi-Ported FrontEnd(MPFE) for HPS External Memory Interface (EMIF)
+FPGA Peripherals connected to Lightweight HPS-to-FPGA (LWS2F) AXI Bridge and JTAG to Avalon Master Bridge
+Three user LED outputs
+Four user DIP switch inputs
+Four user push-button inputs
+System ID
+FPGA Peripherals connected to HPS-to-FPGA (S2F) AXI Bridge
 
    - ARM Cortex&reg;-A76 and A55 HPS
    - HDMI Video output
    - Two user push-button inputs
    - Two user DIP switch inputs
-   - Four user I/O for LED outputs
+   - Four user I/O for RGB LED outputs
    - JTAG UART
    - System ID
   
