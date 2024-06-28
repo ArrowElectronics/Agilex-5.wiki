@@ -132,9 +132,76 @@ Compile the Quartus project
 The following file is created:
 * axe5_eagle/axe5_eagle_ghrd/output_files/axe5_eagle_top.sof
 
+## Validate the GHRD with System Console
+
+System Console is an FPGA debugging tool included in the Quartus Prime package.
+
+This page demonstrates how to use the System Console to control the development board peripherals:
+   * Read the sys_id peripheral
+   * Turn LEDs on and off
+   * Read pushbutton and dip switch values
+   * Write/read the LPDDR4 SDRAM connected to the FPGA
+
+All the interaction happens between FPGA and System Console running on the host PC. There is no software running on HPS.
+
+## Configure the Board for the Demo
+
+The following components are required for the demo:
+
+* AXE5-Eagle (TEI0185) development board,
+* 12VDC 40W power supply
+* Arrow-USB-Blaster (TEI-0004-02) for downloading to the FPGA
+
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/yocto-linux.png" width="800" hspace="20"/><br>
+
+Depending on the kit revision, additional components may need to be obtained. Please click on [this link](https://github.com/ArrowElectronics/Agilex-5/wiki/Notes-for-AXE5-Eagle#development-kit-contents) to review.
+
+### Assemble the Hardware
+
+* Plug the Arrow-USB-Blaster (TEI0004-02) into J34 with the USB connector facing to the right.
+
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/arrow-blaster.png" width="200" hspace="20"/><br>
+
+* Connect the power supply to the AXE5-Eagle J29 barrel connector
+* Plug the AC-DC adapter into an AC outlet
+
+### Program the FPGA configuration file
+
+The FPGA JTAG chain will expose 1 or 2 endpoints when auto-detected from the programmer. Follow the appropriate instructions to program the Agilex 5 FPGA for either scenario. 
+
+Open the Quartus Programmer
+
+        $ Tools --> Programmer
+
+Detect the JTAG chain
+
+        $ Processing --> Auto Detect
+
+Option 1: One Device
+
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/prog_auto_1_jtag.png" width="400" hspace="20"/><br>
+
+Option 2: Two Devices
+
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/prog_auto_2_jtag.png" width="400" hspace="20"/><br>
+
+Select the A5EC065BB32AE4SR0 device in the topology diagram
+
+Program the device
+
+        $ Edit --> Change File. Select output_files/axe5_eagle_top.sof
+        $ Click the 'Program/Configure' check box.
+        $ Processing --> Start
+
+This will take a few seconds to complete.
 
 <br>  
-  
+
+## Reference Material
+
+For more information about System Console, refer to
+   * [Analyzing and Debugging Designs with the System Console](https://www.intel.com/content/dam/www/programmable/us/en/pdfs/literature/ug/ug_system_console.pdf).
+   * [System Console Whitepaper](https://www.intel.fr/content/dam/www/programmable/us/en/pdfs/literature/wp/wp-01170-system-console.pdf)  
 
 ***
 <br>  
