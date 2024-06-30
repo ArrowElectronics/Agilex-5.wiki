@@ -704,7 +704,7 @@ This build flow is derived from the instructions on the [Building Bootloader for
 
 Open a shell
 
-        $ mkdir axe5_eagle
+        $ mkdir -p axe5_eagle
         $ cd axe5_eagle
 
 Download and setup the the toolchain as follows:
