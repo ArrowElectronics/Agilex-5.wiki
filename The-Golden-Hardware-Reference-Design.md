@@ -160,7 +160,19 @@ Download [First Stage Boot Loader (FSBL)]() and copy it into the axe5_eagle/axe5
         $ copy u-boot-spl.ihex from the linux host to the output_files directory
         $ quartus_pfg -c axe5_eagle_top.sof  axe5_eagle_top_hps.sof -o hps_path=u-boot-spl.ihex
 
-## Configure the Board for the Demo
+## Validate with System Console
+
+System Console is an FPGA debugging tool included in the Quartus Prime package.
+
+This page demonstrates how to use the System Console to control the development board peripherals:
+   * Read the sys_id peripheral
+   * Turn LEDs on and off
+   * Read pushbutton and dip switch values
+   * Write/read the LPDDR4 SDRAM connected to the FPGA
+
+All the interaction happens between FPGA and System Console running on the host PC. There is no software running on HPS.
+
+### Configure the Board
 
 The following components are required for the demo:
 
@@ -213,17 +225,7 @@ Program the device
 
 This will take a few seconds to complete.
 
-## Validate with System Console
-
-System Console is an FPGA debugging tool included in the Quartus Prime package.
-
-This page demonstrates how to use the System Console to control the development board peripherals:
-   * Read the sys_id peripheral
-   * Turn LEDs on and off
-   * Read pushbutton and dip switch values
-   * Write/read the LPDDR4 SDRAM connected to the FPGA
-
-All the interaction happens between FPGA and System Console running on the host PC. There is no software running on HPS.
+### Open System Console
 
 <br>  
 
