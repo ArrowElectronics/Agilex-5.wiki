@@ -719,11 +719,27 @@ Download and setup the the toolchain as follows:
 
 ### Build the Golden Hardware Reference Design
 
-The build instructions are located on the [Golden Hardware Reference Design](https://github.com/ArrowElectronics/Agilex-5/wiki/The-Golden-Hardware-Reference-Design#build-the-golden-hardware-reference-design) page.
+This can be built under Windows or Linux. 
+
+Clone the repository. Open a shell (niosv command shell for Windows)
+
+        $ git clone https://github.com/ArrowElectronics/ghrd-socfpga ghrd-socfpga
+        $ cd ghrd-socfpga/axe5_eagle_ghrd
+
+Open Quartus and load the Project
+
+        $ File --> Open Project. Select axe5_eagle_top.
+
+Compile the Quartus project
+
+        $ Processing --> Start Compilation
+
+The following file is created:
+* axe5_eagle/axe5_eagle_ghrd/output_files/axe5_eagle_top.sof
 
 ### Build Arm Trusted Firmware
 
-        $ cd axe5_eagle
+        $ cd ../../axe5_eagle
         $ rm -rf arm-trusted-firmware
         $ git clone -b socfpga_agilex5-ES_RC https://github.com/ArrowElectronics/arm-trusted-firmware arm-trusted-firmware
         $ cd arm-trusted-firmware
@@ -735,7 +751,7 @@ The following file is created:
 
 ### Build u-boot
 
-        $ cd axe5_eagle 
+        $ cd ../axe5_eagle 
         $ rm -rf u-boot-socfpga 
         $ git clone -b socfpga_agilex5-ES_RC https://github.com/ArrowElectronics/u-boot-socfpga u-boot-socfpga 
         $ cd u-boot-socfpga 
@@ -753,7 +769,7 @@ The following files are created:
 
 Download and compile Linux
 
-        $ cd axe5_eagle 
+        $ cd ../axe5_eagle 
         $ rm -rf linux-socfpga
         $ git clone -b socfpga_agilex5-ES_RC https://github.com/ArrowElectronics/linux-socfpga linux-socfpga 
         $ cd linux-socfpga 
