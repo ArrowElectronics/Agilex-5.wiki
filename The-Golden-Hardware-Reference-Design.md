@@ -227,6 +227,12 @@ This will take a few seconds to complete.
 
 ### Open System Console
 
+Open System Console
+
+        $ Tools --> System Debugging Tools --> System Console
+
+
+
 <br>  
 
 ## Reference Material
