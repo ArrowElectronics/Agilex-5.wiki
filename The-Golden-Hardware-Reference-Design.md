@@ -153,33 +153,12 @@ Download [First Stage Boot Loader (FSBL)]() and copy it into the axe5_eagle/axe5
         $ cd ~/axe5_eagle/axe5_eagle_ghrd/output_files/
         $ quartus_pfg -c axe5_eagle_top.sof  axe5_eagle_top_hps.sof -o hps_path=u-boot-spl.ihex
 
-Download the sof. Use the Intel Download cable when programming the AXE5-Eagle board from a Linux environment.
-
-        $ quartus_pgm -c 1 -m jtag -o "p;axe5_eagle_top_hps.sof"
-
-
 #### Windows Environment
 
         $ open a niosv command shell
         $ cd axe5_eagle/axe5_eagle_ghrd/output_files/
         $ copy u-boot-spl.ihex from the linux host to the output_files directory
         $ quartus_pfg -c axe5_eagle_top.sof  axe5_eagle_top_hps.sof -o hps_path=u-boot-spl.ihex
-
-Download the sof. Use the Intel Download cable when programming the AXE5-Eagle board from a Linux environment.
-
-        $ quartus_pgm -c 1 -m jtag -o "p;axe5_eagle_top_hps.sof"
-
-## Validate with System Console
-
-System Console is an FPGA debugging tool included in the Quartus Prime package.
-
-This page demonstrates how to use the System Console to control the development board peripherals:
-   * Read the sys_id peripheral
-   * Turn LEDs on and off
-   * Read pushbutton and dip switch values
-   * Write/read the LPDDR4 SDRAM connected to the FPGA
-
-All the interaction happens between FPGA and System Console running on the host PC. There is no software running on HPS.
 
 ## Configure the Board for the Demo
 
@@ -204,6 +183,8 @@ Depending on the kit revision, additional components may need to be obtained. Pl
 
 ### Program the FPGA configuration file
 
+Use the Intel Download cable when programming the AXE5-Eagle board from a Linux environment.
+
 The FPGA JTAG chain will expose 1 or 2 endpoints when auto-detected from the programmer. Follow the appropriate instructions to program the Agilex 5 FPGA for either scenario. 
 
 Open the Quartus Programmer
@@ -226,11 +207,23 @@ Select the A5EC065BB32AE4SR0 device in the topology diagram
 
 Program the device
 
-        $ Edit --> Change File. Select output_files/axe5_eagle_top.sof
+        $ Edit --> Change File. Select output_files/axe5_eagle_top_hps.sof
         $ Click the 'Program/Configure' check box.
         $ Processing --> Start
 
 This will take a few seconds to complete.
+
+## Validate with System Console
+
+System Console is an FPGA debugging tool included in the Quartus Prime package.
+
+This page demonstrates how to use the System Console to control the development board peripherals:
+   * Read the sys_id peripheral
+   * Turn LEDs on and off
+   * Read pushbutton and dip switch values
+   * Write/read the LPDDR4 SDRAM connected to the FPGA
+
+All the interaction happens between FPGA and System Console running on the host PC. There is no software running on HPS.
 
 <br>  
 
