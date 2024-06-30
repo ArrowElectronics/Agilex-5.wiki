@@ -250,6 +250,8 @@ Read the Push Button PIO
 
         $ master_read_32 $fpga_only_master 0x08000010 1
 
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/dip_pb.png" width="350" hspace="20"/><br>
+
 Press FPGA_PB2 and read again
 
         $ master_read_32 $fpga_only_master 0x08000010 1
