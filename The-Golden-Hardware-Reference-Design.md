@@ -297,7 +297,7 @@ Write and read FPGA LPDDR4 memory
 ## Reference Material
 
 For more information about System Console, refer to
-   *[Introduction to System Console}(https://www.intel.com/content/www/us/en/docs/programmable/683819/21-3/introduction-to-system-console.html)
+   * [Introduction to System Console}(https://www.intel.com/content/www/us/en/docs/programmable/683819/21-3/introduction-to-system-console.html)
    * [Analyzing and Debugging Designs with the System Console](https://www.intel.com/content/dam/www/programmable/us/en/pdfs/literature/ug/ug_system_console.pdf).
    * [System Console Whitepaper](https://www.intel.fr/content/dam/www/programmable/us/en/pdfs/literature/wp/wp-01170-system-console.pdf)  
 
