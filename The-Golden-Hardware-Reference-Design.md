@@ -276,6 +276,18 @@ Turn off RGB_LED2
 
         $ master_write_32 $fpga_only_master 0x08000050 0x07
 
+Select and open the fpga_emif_only_master
+
+        $ set fpga_emif_only_master [lindex [get_service_paths master] 1]
+        $ open_service master $fpga_emif_only_master
+
+Write and read FPGA LPDDR4 memory
+
+        $ master_read_32 $fpga_emif_only_master 0x00000000 1
+
+        $ master_write_32 $fpga_emif_only_master 0x00000000 0x12345678
+
+        $ master_read_32 $fpga_emif_only_master 0x00000000 1
 <br>  
 
 ## Reference Material
