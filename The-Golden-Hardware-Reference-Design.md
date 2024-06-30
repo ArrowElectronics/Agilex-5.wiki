@@ -165,9 +165,9 @@ Download [First Stage Boot Loader (FSBL)]() and copy it into the axe5_eagle/axe5
 System Console is an FPGA debugging tool included in the Quartus Prime package.
 
 This page demonstrates how to use the System Console to control the development board peripherals:
-   * Read the sys_id peripheral
-   * Turn LEDs on and off
-   * Read pushbutton and dip switch values
+   * Read the System ID peripheral
+   * Turn RGB_LED2 on and off
+   * Read Push button and DIP switch values
    * Write/read the LPDDR4 SDRAM connected to the FPGA
 
 All the interaction happens between FPGA and System Console running on the host PC. There is no software running on HPS.
