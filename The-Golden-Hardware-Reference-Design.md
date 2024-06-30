@@ -231,7 +231,50 @@ Open System Console
 
         $ Tools --> System Debugging Tools --> System Console
 
+List all JTAG masters
 
+        $ get_service_paths master
+
+Select and open the fpga_only_master
+
+        $ set fpga_only_master [lindex [get_service_paths master] 0]
+        $ open_service master $fpga_only_master
+
+Read the System ID peripheral
+
+        $ master_read_32 $fpga_only_master 0x08000000 1
+
+Read the Push Button PIO
+
+        $ master_read_32 $fpga_only_master 0x08000010 1
+
+Press FPGA_PB2 and read again
+
+        $ master_read_32 $fpga_only_master 0x08000010 1
+
+Read the DIP Switch PIO
+
+        $ master_read_32 $fpga_only_master 0x08000020 1
+
+Change the position of FPGA_SW3 and read again
+
+        $ master_read_32 $fpga_only_master 0x08000020 1
+
+Illuminate the RGB_LED2 - red
+
+        $ master_write_32 $fpga_only_master 0x08000050 0x03
+
+Illuminate the RGB_LED2 - green
+
+        $ master_write_32 $fpga_only_master 0x08000050 0x05
+
+Illuminate the RGB_LED2 - blue
+
+        $ master_write_32 $fpga_only_master 0x08000050 0x06
+
+Turn off RGB_LED2
+
+        $ master_write_32 $fpga_only_master 0x08000050 0x07
 
 <br>  
 
