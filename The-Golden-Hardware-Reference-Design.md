@@ -231,7 +231,7 @@ Open System Console
 
         $ Tools --> System Debugging Tools --> System Console
 
-<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/system_console.png" width="400" hspace="20"/><br>
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/system_console.png" width="700" hspace="20"/><br>
 
 List all JTAG masters
 
