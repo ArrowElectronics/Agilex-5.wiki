@@ -112,13 +112,19 @@ The HPS exposes 64 interrupt inputs for the FPGA logic. The following table list
 | pd | fpga2hps_interrupt[3] | 2 push button (falling edge) |
 | axi_dmac | fpga2hps_interrupt[4] | Video DMA Controller |
 
+### Set up the Environment
+
+Open a shell
+
+        $ mkdir -p axe5_eagle
+        $ cd axe5_eagle
+
 ### Build the Golden Hardware Reference Design
 
 This can be built under Windows or Linux. 
 
 Clone the repository. Open a shell (niosv command shell for Windows)
 
-        $ cd axe5_eagle
         $ git clone https://github.com/ArrowElectronics/ghrd-socfpga ghrd-socfpga
         $ cd ghrd-socfpga/axe5_eagle_ghrd
 
@@ -132,6 +138,36 @@ Compile the Quartus project
 
 The following file is created:
 * axe5_eagle/axe5_eagle_ghrd/output_files/axe5_eagle_top.sof
+
+### Create an Integrated SOF file
+
+This section presents how to add the u-boot First Stage Boot Loader (FSBL) to the SOF file. This creates a new SOF file which can be used to configure the device through the Quartus Programmer. 
+
+#### Download a prebuilt FSBL
+
+Download [First Stage Boot Loader (FSBL)]() and copy it into the axe5_eagle/axe5_eagle_ghrd/output_files folder
+
+#### Linux Environment
+
+        $ export PATH="<path to >/intelFPGA_pro/24.1/quartus/bin:$PATH"
+        $ cd ~/axe5_eagle/axe5_eagle_ghrd/output_files/
+        $ quartus_pfg -c axe5_eagle_top.sof  axe5_eagle_top_hps.sof -o hps_path=u-boot-spl.ihex
+
+Download the sof. Use the Intel Download cable when programming the AXE5-Eagle board from a Linux environment.
+
+        $ quartus_pgm -c 1 -m jtag -o "p;axe5_eagle_top_hps.sof"
+
+
+#### Windows Environment
+
+        $ open a niosv command shell
+        $ cd axe5_eagle/axe5_eagle_ghrd/output_files/
+        $ copy u-boot-spl.ihex from the linux host to the output_files directory
+        $ quartus_pfg -c axe5_eagle_top.sof  axe5_eagle_top_hps.sof -o hps_path=u-boot-spl.ihex
+
+Download the sof. Use the Intel Download cable when programming the AXE5-Eagle board from a Linux environment.
+
+        $ quartus_pgm -c 1 -m jtag -o "p;axe5_eagle_top_hps.sof"
 
 ## Validate with System Console
 
