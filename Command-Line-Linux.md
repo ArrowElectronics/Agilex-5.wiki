@@ -741,7 +741,7 @@ Compile the Quartus project
         $ Processing --> Start Compilation
 
 The following file is created:
-* axe5_eagle/axe5_eagle_ghrd/output_files/axe5_eagle_top.sof
+* $TOP_FOLDER/ghrd-socfpga/axe5_eagle_ghrd/output_files/axe5_eagle_top.sof
 
 ### Build Arm Trusted Firmware
 
