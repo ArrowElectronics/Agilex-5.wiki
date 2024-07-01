@@ -791,6 +791,15 @@ The following files are created:
 * $TOP_FOLDER/linux-socfpga/arch/arm64/boot/Image
 * $TOP_FOLDER/linux-socfpga/arch/arm64/boot/dts/arrow/socfpga_agilex5_axe5_eagle.dtb
 
+Build kernel.itb
+
+        $ rm -rf kernel_itb && mkdir kernel_itb && cd kernel_itb
+        $ wget https://raw.githubusercontent.com/ArrowElectronics/refdes-agilex5/QPDS24.1_REL_AGILEX5_GSRD_PR/scripts/fit_kernel_agilex5.its
+        $ cp $TOP_FOLDER/linux-socfpga/arch/arm64/boot/dts/arrow/socfpga_agilex5_axe5_eagle.dtb socfpga_agilex5_axe5_eagle.dtb
+        $ cp $TOP_FOLDER/linux-socfpga/arch/arm64/boot/Image
+        $ xz --format=lzma Image
+        $ mkimage -f fit_kernel_agilex5.its kernel.itb
+
 ### Build the Yocto Rootfs
 
 Use [these instructions](https://www.rocketboards.org/foswiki/Documentation/BuildingBootloaderForAgilex5#Building_Yocto_Rootfs) on Rocketboards to build the Rootfs. This is useful if you'd like to customize packages included in the rootfs.
