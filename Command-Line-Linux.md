@@ -776,6 +776,16 @@ The following files are created:
 * $TOP_FOLDER/u-boot-socfpga/u-boot.itb
 * $TOP_FOLDER/u-boot-socfpga/spl/u-boot-spl.ihex
 
+#### Create the Boot Script
+
+U-boot will look for the boot.scr.uimg file in the devices specified by the ${boot_targets} environment variable. This script is used to launch Linux and to perform the FPGA configuration.
+
+        $ rm -rf uboot-script && mkdir uboot-script && cd uboot-script
+        $ wget https://raw.githubusercontent.com/ArrowElectronics/refdes-agilex5/QPDS24.1_REL_AGILEX5_GSRD_PR/scripts/uboot.txt
+        $ wget https://raw.githubusercontent.com/ArrowElectronics/refdes-agilex5/QPDS24.1_REL_AGILEX5_GSRD_PR/scripts/uboot_script.its
+        $ mkimage -f uboot_script.its boot.scr.uimg
+        $ cd ..
+
 ### Build the Linux kernel
 
 Download and compile Linux
@@ -791,7 +801,7 @@ The following files are created:
 * $TOP_FOLDER/linux-socfpga/arch/arm64/boot/Image
 * $TOP_FOLDER/linux-socfpga/arch/arm64/boot/dts/arrow/socfpga_agilex5_axe5_eagle.dtb
 
-Build kernel.itb
+#### Build kernel.itb
 
         $ rm -rf kernel_itb && mkdir kernel_itb && cd kernel_itb
         $ wget https://raw.githubusercontent.com/ArrowElectronics/refdes-agilex5/QPDS24.1_REL_AGILEX5_GSRD_PR/scripts/fit_kernel_agilex5.its
