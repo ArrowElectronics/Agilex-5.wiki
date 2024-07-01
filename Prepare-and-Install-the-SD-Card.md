@@ -10,7 +10,7 @@ This can be done with a Windows host.
 
 1. Insert the SD Adaptor. Use Windows Explorer to determine the drive letter
 
-1. Select the ___Image File___. Navigate to _eagle_20240229.img_
+1. Select the ___Image File___. Navigate to _sdcard.img_
 
 1. Press the ___Write___ button
 
