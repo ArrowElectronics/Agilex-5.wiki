@@ -1,26 +1,6 @@
 
 <pre>
 
-poweroff
-
-Broadcast message from root@agilex5 (ttyS0) (Fri Mar  9 16:07:32 2018):
-
-The system is going down for system halt NOW!
-root@agilex5:/sys/class/leds# [12761.258294] socfpga-dwmac 10830000.ethernet eth0: FPE workqueue stop
-[12766.766177] EXT4-fs (mmcblk0p2): re-mounted. Quota mode: none.
-[12766.844403] kvm: exiting hardware virtualization
-[12766.862584] xhci-hcd xhci-hcd.0.auto: remove, state 4
-[12766.867752] usb usb2: USB disconnect, device number 1
-[12766.873816] xhci-hcd xhci-hcd.0.auto: USB bus 2 deregistered
-[12766.879540] xhci-hcd xhci-hcd.0.auto: remove, state 1
-[12766.884622] usb usb1: USB disconnect, device number 1
-[12766.889674] usb 1-1: USB disconnect, device number 2
-[12766.894699] usb 1-1.4: USB disconnect, device number 3
-[12766.936873] usb 1-1.5: USB disconnect, device number 4
-[12766.945388] xhci-hcd xhci-hcd.0.auto: USB bus 1 deregistered
-[12766.952068] platform 11000000.usb: Removing from iommu group 1
-[12766.958586] reboot: Power down
-
 U-Boot SPL 2023.10-31850-g84c6b5dd14-dirty (Jul 01 2024 - 06:50:34 -0400)
 Reset state: Cold
 MPU           875000 kHz
