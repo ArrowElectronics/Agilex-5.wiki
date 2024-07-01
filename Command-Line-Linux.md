@@ -770,7 +770,7 @@ The following file is created:
 The following patch is required when using the QPDS24.1_REL_AGILEX5_GSRD_PR tag. This prevents a hang condition when booting.
 
         $ wget https://raw.githubusercontent.com/altera-opensource/meta-intel-fpga-refdes/QPDS24.1_REL_AGILEX5_GSRD_PR/recipes-bsp/u-boot/files/v1-0001-HSD-15015933655-ddr-altera-agilex5-Hack-dual-port-DO-NOT-MERGE.patch
-        $ patch -p1 < ../v1-0001-HSD-15015933655-ddr-altera-agilex5-Hack-dual-port-DO-NOT-MERGE.patch
+        $ patch -p1 < v1-0001-HSD-15015933655-ddr-altera-agilex5-Hack-dual-port-DO-NOT-MERGE.patch
 
 The following files are created:
 * $TOP_FOLDER/u-boot-socfpga/u-boot.itb
