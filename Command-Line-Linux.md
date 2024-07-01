@@ -831,7 +831,7 @@ Determine the device associated with the SD card on the host. Run the command be
         $ chmod +x make_sdimage_p3.py
         $ mkdir fatfs &&  cd fatfs
         $ cp $TOP_FOLDER/u-boot-socfpga/u-boot.itb .
-        $ cp $TOP_FOLDER/kernel_itb/kernel_itb .
+        $ cp $TOP_FOLDER/kernel_itb/kernel.itb .
         $ cp $TOP_FOLDER/uboot-script/boot.scr.uimg .
         $ cd ..
         $ mkdir rootfs && cd rootfs
@@ -846,17 +846,11 @@ cd ..
 
 Use dd utility to write the SD image to the SD card. Substitute the letter x with the actual drive letter discovered above.
 
-        $ sudo dd if=~/Downloads/ core-image-minimal-agilex5.rootfs-<custom-date-based number>.wic of=/dev/sdx bs=1M status=progress
+        $ sudo dd if=$TOP_FOLDER/sd_card/sdcard.img of=/dev/sdx bs=1M status=progress
 
 Flush the changes to the SD card.
 
         $ sudo sync
-
-This Yocto SD card image is intended for the Altera Agilex5 SDK. Drop the following files into the FAT partition (sdx2) to customize it for the AXE5-Eagle. 
-
-* $TOP_FOLDER/u-boot-socfpga/u-boot.itb
-* axe5_eagle/linux-socfpga/arch/arm64/boot/Image
-* axe5_eagle/linux-socfpga/arch/arm64/boot/dts/arrow/socfpga_agilex5_axe5_eagle.dtb 
 
 ### Create an Integrated SOF file
 
