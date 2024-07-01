@@ -34,7 +34,7 @@ If the Quartus programmer tool is unable to detect the Arrow USB Blaster, follow
 
 (3) Manufacturer: CUI Devices
 Part number: CFM-3010B-1130-373-22 (customized fan for AXE5-Eagle: CFM-3010B-1130-373-22-C1)
-4 wire (GND, VCC, Tach, PWM) 
+4 wire (GND, VCC, Tach, PWM) - Can be ordered separately.
 12V
 
 (4) Manufacturer: Advanced Thermal Solutions Inc. (ATS)
