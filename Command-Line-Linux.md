@@ -1,5 +1,3 @@
-# Temporarily updating to QPDS_24.1
-
 # Table of Contents
 [Quick Start Guide](#quick-start-guide)\
 [Build Instructions](#build-instructions)
