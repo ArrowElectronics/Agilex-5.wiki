@@ -807,7 +807,7 @@ The following files are created:
         $ wget https://raw.githubusercontent.com/ArrowElectronics/refdes-agilex5/QPDS24.1_REL_AGILEX5_GSRD_PR/scripts/fit_kernel_agilex5.its
         $ cp $TOP_FOLDER/linux-socfpga/arch/arm64/boot/dts/arrow/socfpga_agilex5_axe5_eagle.dtb socfpga_agilex5_axe5_eagle.dtb
         $ cp $TOP_FOLDER/linux-socfpga/arch/arm64/boot/Image Image
-        $ xz --format=lzma Image
+        $ lzma Image
         $ mkimage -f fit_kernel_agilex5.its kernel.itb
 
 ### Build the Yocto Rootfs
@@ -837,12 +837,12 @@ Determine the device associated with the SD card on the host. Run the command be
         $ mkdir rootfs && cd rootfs
         $ sudo tar xf $TOP_FOLDER/yocto/build/tmp/deploy/images/agilex5/core-image-minimal-agilex5.rootfs.tar.gz
         $ cd ..
-sudo python3 make_sdimage_p3.py -f \
--P fatfs/*,num=1,format=fat32,size=512M \
--P rootfs/*,num=2,format=ext3,size=512M \
--s 1024M \
--n sdcard.img
-cd ..
+        $ sudo python3 make_sdimage_p3.py -f \
+          -P fatfs/*,num=1,format=fat32,size=512M \
+          -P rootfs/*,num=2,format=ext3,size=512M \
+          -s 1024M \
+          -n sdcard.img
+        $ cd ..
 
 Use dd utility to write the SD image to the SD card. Substitute the letter x with the actual drive letter discovered above.
 
