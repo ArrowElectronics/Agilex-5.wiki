@@ -56,7 +56,7 @@ The MSEL2 and MSEL1 DIP switches need to be set to the ON position (left) for Bo
 
 ## Flash the FPGA configuration file
 
-* Download the FPGA jic image [axe5_eagle_top_hps.jic](https://axe5-eagle.s3.amazonaws.com/axe5_eagle_top_hps.jic)
+* Download the FPGA jic image [axe5_eagle_top_hps.jic](https://axe5-eagle.s3.amazonaws.com/QPDS24.1_REL_AGILEX5_GSRD_PR/axe5_eagle_top_hps.jic)
 * Open the Quartus Prime Pro Programmer
 * Click 'Add File' and select 'axe5_eagle_top_hps.jic'.
 * Click the 'Program/Configure' check box.
