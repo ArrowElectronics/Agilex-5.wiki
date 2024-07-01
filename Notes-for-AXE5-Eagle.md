@@ -22,7 +22,7 @@
 | Micro USB cable (Arrow Blaster) | N | Y |
 | Micro USB cable (HPS UART) | N | Y |
 | Power supply (2) | N | Y |
-| Cooling fan (3) | N | Y |
+| Cooling fan (3) | N | N |
 | Heatsink (4) | N | Y |
 | Ethernet Cable | N | N |
 | SD card (5) | N | N |
