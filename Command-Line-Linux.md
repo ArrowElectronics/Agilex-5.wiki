@@ -60,35 +60,36 @@ The MSEL2 and MSEL1 DIP switches need to be set to the ON position (left) for Bo
 
 Use the Intel Download cable when programming the AXE5-Eagle board from a Linux environment.
 
-The FPGA JTAG chain will expose 1 or 2 endpoints when auto-detected from the programmer. Follow the appropriate instructions to program the Agilex 5 FPGA for either scenario. 
+The FPGA JTAG chain will expose 1 or 2 devices when auto-detected from the programmer. Follow the appropriate instructions to program the Agilex 5 FPGA for either scenario. 
 
-Open the Quartus Programmer
+Open a shell (niosv command shell for Windows)
 
-        $ Tools --> Programmer
+Determine the number of JTAG devices
 
-Detect the JTAG chain
+        $ jtagconfig
+<pre>
+One JTAG device
+1) Arrow-USB-Blaster [ARA31601-TEI0004]
+  0364F0DD   A5E(C065BB32AR0|D065BB32AR0)
 
-        $ Processing --> Auto Detect
+Two JTAG devices
+1) Arrow-USB-Blaster [ARA31601-TEI0004]
+  4BA06477   ARM_CORESIGHT_SOC_600
+  0364F0DD   A5E(C065BB32AR0|D065BB32AR0)
+</pre>
+
 
 Option 1: One Device
 
-<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/prog_auto_1_jtag.png" width="400" hspace="20"/><br>
+        $ quartus_pgm -c 1 -m jtag -o "pvi;axe5_eagle_top_hps.jic@1"
 
 Option 2: Two Devices
 
-<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/prog_auto_2_jtag.png" width="400" hspace="20"/><br>
-
-Select the A5EC065BB32AE4SR0 device in the topology diagram
+        $ quartus_pgm -c 1 -m jtag -o "pvi;axe5_eagle_top_hps.jic@2"
 
 Program the device
 
-        $ Edit --> Change File. Select output_files/axe5_eagle_top_hps.jic
-        $ Click the 'Program/Configure' check box.
-        $ Processing --> Start
-
 This will take a few minutes to complete.
-
-<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/flash_jic.png" width="900" hspace="20"/><br>
 
 ## Connect to the target terminal
 
@@ -106,6 +107,8 @@ Press the 'NCONFIG' button to boot the demo. This will initiate the following bo
 * The Secure Device Manager (SDM) will read the jic file. This contains the FPGA image and the U-boot First Stage Boot Loader (FSBL)
 * When the FPGA is configured, the SDM will release the Arm processor cluster in the Hard Processing System (HPS) from reset.
 * The Arm processor cluster then boots U-boot and Linux from the SD card
+
+## [Boot log](https://github.com/ArrowElectronics/Agilex-5/wiki/Boot-log)
 
 ## Build Instructions
 
