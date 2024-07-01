@@ -57,15 +57,38 @@ The MSEL2 and MSEL1 DIP switches need to be set to the ON position (left) for Bo
 ## Flash the FPGA configuration file
 
 * Download the FPGA jic image [axe5_eagle_top_hps.jic](https://axe5-eagle.s3.amazonaws.com/QPDS24.1_REL_AGILEX5_GSRD_PR/axe5_eagle_top_hps.jic)
-* Open the Quartus Prime Pro Programmer
-* Click 'Add File' and select 'axe5_eagle_top_hps.jic'.
-* Click the 'Program/Configure' check box.
-* Click the 'Start' button. This will take a few minutes to complete.
-* Unplug the Arrow-USB Blaster, when programming is complete.
+
+Use the Intel Download cable when programming the AXE5-Eagle board from a Linux environment.
+
+The FPGA JTAG chain will expose 1 or 2 endpoints when auto-detected from the programmer. Follow the appropriate instructions to program the Agilex 5 FPGA for either scenario. 
+
+Open the Quartus Programmer
+
+        $ Tools --> Programmer
+
+Detect the JTAG chain
+
+        $ Processing --> Auto Detect
+
+Option 1: One Device
+
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/prog_auto_1_jtag.png" width="400" hspace="20"/><br>
+
+Option 2: Two Devices
+
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/prog_auto_2_jtag.png" width="400" hspace="20"/><br>
+
+Select the A5EC065BB32AE4SR0 device in the topology diagram
+
+Program the device
+
+        $ Edit --> Change File. Select output_files/axe5_eagle_top_hps.jic
+        $ Click the 'Program/Configure' check box.
+        $ Processing --> Start
+
+This will take a few minutes to complete.
 
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/flash_jic.png" width="900" hspace="20"/><br>
-
-
 
 ## Connect to the target terminal
 
