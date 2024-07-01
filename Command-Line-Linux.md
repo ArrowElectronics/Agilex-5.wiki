@@ -825,6 +825,27 @@ Determine the device associated with the SD card on the host. Run the command be
 
         $ cat /proc/partitions
 
+        $ cd $TOP_FOLDER
+        $ sudo rm -rf sd_card && mkdir sd_card && cd sd_card
+        $ wget https://releases.rocketboards.org/release/2020.11/gsrd/tools/make_sdimage_p3.py
+# remove mkfs.fat parameter which has some issues on Ubuntu 22.04
+        $ sed -i 's/\"\-F 32\",//g' make_sdimage_p3.py
+        $ chmod +x make_sdimage_p3.py
+        $ mkdir fatfs &&  cd fatfs
+        $ cp $TOP_FOLDER/u-boot-socfpga/u-boot.itb .
+        $ cp $TOP_FOLDER/kernel_itb/kernel_itb .
+        $ cp $TOP_FOLDER/uboot-script/boot.scr.uimg .
+        $ cd ..
+        $ mkdir rootfs && cd rootfs
+        $ sudo tar xf $TOP_FOLDER/yocto/build/tmp/deploy/images/agilex5/core-image-minimal-agilex5.rootfs.tar.gz
+        $ cd ..
+sudo python3 make_sdimage_p3.py -f \
+-P fatfs/*,num=1,format=fat32,size=512M \
+-P rootfs/*,num=2,format=ext3,size=512M \
+-s 1024M \
+-n sdcard.img
+cd ..
+
 Use dd utility to write the SD image to the SD card. Substitute the letter x with the actual drive letter discovered above.
 
         $ sudo dd if=~/Downloads/ core-image-minimal-agilex5.rootfs-<custom-date-based number>.wic of=/dev/sdx bs=1M status=progress
