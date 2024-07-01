@@ -819,8 +819,6 @@ The following file is created:
 
 ### Build the SD Card Image
 
-#### Linux Environment
-
 Determine the device associated with the SD card on the host. Run the command below before and after inserting the SD card. The new drive letter will show up as /dev/sdx/ where x represents the actual letter (a,b,c,d etc). Substitute the letter x with the actual letter in the dd commands listed below.
 
         $ cat /proc/partitions
@@ -828,7 +826,7 @@ Determine the device associated with the SD card on the host. Run the command be
         $ cd $TOP_FOLDER
         $ sudo rm -rf sd_card && mkdir sd_card && cd sd_card
         $ wget https://releases.rocketboards.org/release/2020.11/gsrd/tools/make_sdimage_p3.py
-# remove mkfs.fat parameter which has some issues on Ubuntu 22.04
+        $ # remove mkfs.fat parameter which has some issues on Ubuntu 22.04
         $ sed -i 's/\"\-F 32\",//g' make_sdimage_p3.py
         $ chmod +x make_sdimage_p3.py
         $ mkdir fatfs &&  cd fatfs
@@ -859,23 +857,6 @@ This Yocto SD card image is intended for the Altera Agilex5 SDK. Drop the follow
 * $TOP_FOLDER/u-boot-socfpga/u-boot.itb
 * axe5_eagle/linux-socfpga/arch/arm64/boot/Image
 * axe5_eagle/linux-socfpga/arch/arm64/boot/dts/arrow/socfpga_agilex5_axe5_eagle.dtb 
-
-
-#### Windows Environment
-
-Get disk imaging software [Win32diskimager](http://sourceforge.net/projects/win32diskimager)
-
-* Insert the SD Adaptor. Use Windows Explorer to determine the drive letter
-
-* Select the ___Image File___. Navigate to _core-image-minimal-agilex5.rootfs-<custom-date-based number>.wic_
-
-* Press the ___Write___ button
-
-This Yocto SD card image is intended for the Altera Agilex5 SDK. Drop the following files into the FAT partition (sdx2) to customize it for the AXE5-Eagle. 
-
-* axe5_eagle/u-boot-socfpga/u-boot.itb
-* axe5_eagle/linux-socfpga/arch/arm64/boot/Image
-* axe5_eagle/linux-socfpga/arch/arm64/boot/dts/arrow/socfpga_agilex5_axe5_eagle.dtb
 
 ### Create an Integrated SOF file
 
