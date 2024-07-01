@@ -796,7 +796,7 @@ Build kernel.itb
         $ rm -rf kernel_itb && mkdir kernel_itb && cd kernel_itb
         $ wget https://raw.githubusercontent.com/ArrowElectronics/refdes-agilex5/QPDS24.1_REL_AGILEX5_GSRD_PR/scripts/fit_kernel_agilex5.its
         $ cp $TOP_FOLDER/linux-socfpga/arch/arm64/boot/dts/arrow/socfpga_agilex5_axe5_eagle.dtb socfpga_agilex5_axe5_eagle.dtb
-        $ cp $TOP_FOLDER/linux-socfpga/arch/arm64/boot/Image
+        $ cp $TOP_FOLDER/linux-socfpga/arch/arm64/boot/Image Image
         $ xz --format=lzma Image
         $ mkimage -f fit_kernel_agilex5.its kernel.itb
 
