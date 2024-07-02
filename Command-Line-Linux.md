@@ -114,7 +114,7 @@ Press the 'NCONFIG' button to boot the demo. This will initiate the following bo
 
 This build flow is derived from the instructions on the [Building Bootloader for Agilex 5 page on RocketBoards](https://www.rocketboards.org/foswiki/Documentation/BuildingBootloaderForAgilex5) 
 
-[Release Contents](#release-contents)
+[Release Contents](#release-contents)\
 [Prerequisites](#prerequisites)\
 [Set up the Environment](#set-up-the-environment)\
 [Build the Golden Hardware Reference Design](#build-the-golden-hardware-reference-design)\
