@@ -1,8 +1,11 @@
+| __Component__ | __Location__ | __MD5SUM__ |
+| --- | --- | --- |
+| sdcard.img | https://axe5-eagle.s3.amazonaws.com/QPDS24.1_REL_AGILEX5_GSRD_PR | a0d57b57a2554e8aeb7fea536698421a |
 
 **Note : This requires a 8GB micro-SD card**
 
 ### Copy the bootable image to the SD card using a Windows host
-Download the SD card image [sdcard.img [md5sum: a0d57b57a2554e8aeb7fea536698421a]](https://axe5-eagle.s3.amazonaws.com/QPDS24.1_REL_AGILEX5_GSRD_PR/sdcard.img)
+Download the SD card image [sdcard.img](https://axe5-eagle.s3.amazonaws.com/QPDS24.1_REL_AGILEX5_GSRD_PR/sdcard.img)
 
 Get disk imaging software [Win32diskimager](http://sourceforge.net/projects/win32diskimager)
 
@@ -16,7 +19,7 @@ Press the ___Write___ button
 
 ### Copy the bootable image to the SD card using a Linux host
 
-Download the SD Card Image. md5sum: a0d57b57a2554e8aeb7fea536698421a
+Download the SD Card Image.
 
         $ wget https://axe5-eagle.s3.amazonaws.com/QPDS24.1_REL_AGILEX5_GSRD_PR/sdcard.img
 
