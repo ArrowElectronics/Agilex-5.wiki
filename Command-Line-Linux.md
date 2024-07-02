@@ -219,7 +219,7 @@ Open a shell (niosv command shell for Windows)
 
 For Linux, specify the path to the Quartus installation
 
-        $ export PATH="<path to >/intelFPGA_pro/24.1/quartus/bin:$PATH"
+        $ export PATH="<path to >/intelFPGA_pro/24.1/quartus/bin64:$PATH"
 
 Clone the repository
 
