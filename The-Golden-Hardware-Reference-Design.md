@@ -260,15 +260,15 @@ Change the position of FPGA_SW3 and read again
 
         $ master_read_32 $fpga_only_master 0x08000020 1
 
-Illuminate the RGB_LED2 - red
+Illuminate RGB_LED2 - red
 
         $ master_write_32 $fpga_only_master 0x08000050 0x03
 
-Illuminate the RGB_LED2 - green
+Illuminate RGB_LED2 - green
 
         $ master_write_32 $fpga_only_master 0x08000050 0x05
 
-Illuminate the RGB_LED2 - blue
+Illuminate RGB_LED2 - blue
 
         $ master_write_32 $fpga_only_master 0x08000050 0x06
 
