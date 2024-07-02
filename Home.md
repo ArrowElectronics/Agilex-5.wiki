@@ -1,5 +1,3 @@
-# Under Construction
-
 The Intel&reg; Agilex&reg; 5 E-Series extends Intel's Agilex family of FPGA's fortfolio to midrange FPGA applications. This new family of FPGA/SoC devices has, and is not limited to:
 
    * Dual-core 64-bit Arm Cortex-A76, and dual-core 64-bit Arm Cortex-A55 (SoC only)
