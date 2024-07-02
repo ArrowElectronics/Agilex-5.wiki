@@ -116,8 +116,8 @@ The HPS exposes 64 interrupt inputs for the FPGA logic. The following table list
 
 Open a shell
 
-        $ mkdir -p axe5_eagle
-        $ cd axe5_eagle
+        $ mkdir -p agilex_5
+        $ cd agilex_5
 
 ### Build the Golden Hardware Reference Design
 
@@ -137,7 +137,7 @@ Compile the Quartus project
         $ Processing --> Start Compilation
 
 The following file is created:
-* axe5_eagle/axe5_eagle_ghrd/output_files/axe5_eagle_top.sof
+* agilex_5/ghrd-socfpga/axe5_eagle_ghrd/output_files/axe5_eagle_top.sof
 
 ### Create an Integrated SOF file
 
@@ -145,19 +145,18 @@ This section presents how to add the u-boot First Stage Boot Loader (FSBL) to th
 
 #### Download a prebuilt FSBL
 
-Download [First Stage Boot Loader (FSBL)]() and copy it into the axe5_eagle/axe5_eagle_ghrd/output_files folder
+Download [First Stage Boot Loader (FSBL)](https://axe5-eagle.s3.amazonaws.com/QPDS24.1_REL_AGILEX5_GSRD_PR/u-boot-spl.ihex) and copy it into the agilex_5/ghrd-socfpga/axe5_eagle_ghrd/output_files folder
 
 #### Linux Environment
 
         $ export PATH="<path to >/intelFPGA_pro/24.1/quartus/bin:$PATH"
-        $ cd ~/axe5_eagle/axe5_eagle_ghrd/output_files/
+        $ cd agilex_5/ghrd-socfpga/axe5_eagle_ghrd/output_files/
         $ quartus_pfg -c axe5_eagle_top.sof  axe5_eagle_top_hps.sof -o hps_path=u-boot-spl.ihex
 
 #### Windows Environment
 
         $ open a niosv command shell
-        $ cd axe5_eagle/axe5_eagle_ghrd/output_files/
-        $ copy u-boot-spl.ihex from the linux host to the output_files directory
+        $ cd agilex_5/ghrd-socfpga/axe5_eagle_ghrd/output_files/
         $ quartus_pfg -c axe5_eagle_top.sof  axe5_eagle_top_hps.sof -o hps_path=u-boot-spl.ihex
 
 ## Validate with System Console
