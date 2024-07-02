@@ -14,7 +14,7 @@ Press the ___Write___ button
 
 <img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/win32diskimager.jpg" hspace="40"/>
 
-### Copy the bootable image to the SD card using a Windows host
+### Copy the bootable image to the SD card using a Linux host
 
 Download the SD Card Image. md5sum: a0d57b57a2554e8aeb7fea536698421a
 
