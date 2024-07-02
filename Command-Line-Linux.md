@@ -114,6 +114,7 @@ Press the 'NCONFIG' button to boot the demo. This will initiate the following bo
 
 This build flow is derived from the instructions on the [Building Bootloader for Agilex 5 page on RocketBoards](https://www.rocketboards.org/foswiki/Documentation/BuildingBootloaderForAgilex5) 
 
+[Release Contents](#release-contents)
 [Prerequisites](#prerequisites)\
 [Set up the Environment](#set-up-the-environment)\
 [Build the Golden Hardware Reference Design](#build-the-golden-hardware-reference-design)\
@@ -125,6 +126,17 @@ This build flow is derived from the instructions on the [Building Bootloader for
 [Create an Integrated SOF file](#create-an-integrated-sof-file)\
 [Create an Integrated JIC file](#create-an-integrated-jic-file)\
 [Downloading via JTAG](#downloading-via-jtag)
+
+### Release Contents
+
+#### Latest Source Code Release Contents - Branches and Commit IDs
+
+| __Component__ | __Location__ | __Branch__ | __Tag/Commit ID__ |
+| --- | --- | --- | --- |
+| GHRD | [https://github.com/ArrowElectronics/ghrd-socfpga](https://github.com/ArrowElectronics/ghrd-socfpga) | master | QPDS24.1.0.115.008_REL_GHRD/7fecb6d50fd2361133c77bbe53dbc133ba1a46c9 |
+| Linux | [https://github.com/ArrowElectronics/linux-socfpga](https://github.com/ArrowElectronics/linux-socfpga) | socfpga-6.1.68-lts | [QPDS24.1_REL_AGILEX5_GSRD_PR](https://github.com/ArrowElectronics/linux-socfpga/releases/tag/QPDS24.1_REL_AGILEX5_GSRD_PR)/cb53958674af4994209a5c80ae2920ee01e64eb2 |
+| U-Boot | [https://github.com/ArrowElectronics/u-boot-socfpga](https://github.com/ArrowElectronics/u-boot-socfpga) | socfpga_v2023.10 | [QPDS24.1_REL_AGILEX5_GSRD_PR](https://github.com/ArrowElectronics/linux-socfpga/releases/tag/QPDS24.1_REL_AGILEX5_GSRD_PR)/84c6b5dd141471ccedaa116a681dedd443151282 |
+| Arm Trusted Firmware | [https://github.com/ArrowElectronics/arm-trusted-firmware](https://github.com/ArrowElectronics/arm-trusted-firmware) | socfpga_v2.10.0 | [QPDS24.1_REL_AGILEX5_GSRD_PR](https://github.com/ArrowElectronics/linux-socfpga/releases/tag/QPDS24.1_REL_AGILEX5_GSRD_PR)/6020e807b8ca52d46124a88b797497e1eb919ee2 |
 
 ### Prerequisites
 
