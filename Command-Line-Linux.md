@@ -125,6 +125,38 @@ The address of the PIO, accessible from the HPS, is
 0x2800 0050
 </pre>
 
+Physical addresses in hardware can be directly read or written from Linux user space using devmem.
+
+Illuminate RGB_LED2 - red
+
+        $ devmem2 0x28000050 w 0x03
+
+Illuminate RGB_LED2 - green
+
+        $ devmem2 0x28000050 w 0x05
+
+Illuminate RGB_LED2 - blue
+
+        $ devmem2 0x28000050 w 0x06
+
+Turn off RGB_LED2
+
+        $ devmem2 0x28000050 w 0x07
+
+RGB_LED2 has been added as a LED device in Linux. This was done with the following [lines of code in the Device Tree]( https://github.com/ArrowElectronics/linux-socfpga/blob/socfpga-6.1.68-lts/arch/arm64/boot/dts/arrow/socfpga_agilex5_axe5_eagle.dts#L69)
+
+View the LEDs as devices
+
+        $ ls /sys/class/leds
+
+Illuminate RGB_LED2 - red
+
+        $ echo 1 > /sys/class/leds/fpga_led2_red/brightness
+
+Turn off RGB_LED2
+
+        $ echo 0 > /sys/class/leds/fpga_led2_red/brightness
+
 ## Build Instructions
 
 This build flow is derived from the instructions on the [Building Bootloader for Agilex 5 page on RocketBoards](https://www.rocketboards.org/foswiki/Documentation/BuildingBootloaderForAgilex5) 
