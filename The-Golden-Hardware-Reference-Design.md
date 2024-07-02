@@ -114,16 +114,22 @@ The HPS exposes 64 interrupt inputs for the FPGA logic. The following table list
 
 ### Set up the Environment
 
-Open a shell
+Open a shell (Nios V Command Shell for Windows)
 
-        $ mkdir -p agilex_5
+For Linux only, specify a path to the Quartus installation
+
+        $ export PATH="<path to >/intelFPGA_pro/24.1/quartus/bin64:$PATH"
+
+Create a project directory
+
+        $ mkdir agilex_5
         $ cd agilex_5
 
 ### Build the Golden Hardware Reference Design
 
 This can be built under Windows or Linux. 
 
-Clone the repository. Open a shell (niosv command shell for Windows)
+Clone the repository.
 
         $ git clone https://github.com/ArrowElectronics/ghrd-socfpga ghrd-socfpga
         $ cd ghrd-socfpga/axe5_eagle_ghrd
@@ -147,15 +153,6 @@ This section presents how to add the u-boot First Stage Boot Loader (FSBL) to th
 
 Download [First Stage Boot Loader (FSBL)](https://axe5-eagle.s3.amazonaws.com/QPDS24.1_REL_AGILEX5_GSRD_PR/u-boot-spl.ihex) and copy it into the agilex_5/ghrd-socfpga/axe5_eagle_ghrd/output_files folder
 
-#### Linux Environment
-
-        $ export PATH="<path to >/intelFPGA_pro/24.1/quartus/bin:$PATH"
-        $ cd agilex_5/ghrd-socfpga/axe5_eagle_ghrd/output_files/
-        $ quartus_pfg -c axe5_eagle_top.sof  axe5_eagle_top_hps.sof -o hps_path=u-boot-spl.ihex
-
-#### Windows Environment
-
-        $ open a niosv command shell
         $ cd agilex_5/ghrd-socfpga/axe5_eagle_ghrd/output_files/
         $ quartus_pfg -c axe5_eagle_top.sof  axe5_eagle_top_hps.sof -o hps_path=u-boot-spl.ihex
 
