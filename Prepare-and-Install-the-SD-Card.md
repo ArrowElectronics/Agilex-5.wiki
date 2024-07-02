@@ -24,7 +24,7 @@ Insert the SD Adaptor. Use Windows Explorer to determine the drive letter
 
 Determine the device associated with the SD card on the host. Run the command below before and after inserting the SD card. The new drive letter will show up as /dev/sdx/ where x represents the actual letter (a,b,c,d etc). Substitute the letter x with the actual letter in the dd commands listed below.
 
-    $ cat /proc/partitions
+        $ cat /proc/partitions
 
 Use dd utility to write the SD image to the SD card. Substitute the letter x with the actual drive letter discovered above.
 
