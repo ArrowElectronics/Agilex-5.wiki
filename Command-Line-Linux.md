@@ -123,7 +123,8 @@ This build flow is derived from the instructions on the [Building Bootloader for
 [Build the Yocto Rootfs](#build-the-yocto-rootfs)\
 [Build the SD Card Image](#build-the-sd-card-image)\
 [Create an Integrated SOF file](#create-an-integrated-sof-file)\
-[Create an Integrated JIC file](#create-an-integrated-jic-file)
+[Create an Integrated JIC file](#create-an-integrated-jic-file)\
+[Downloading via JTAG](#downloading-via-jtag)
 
 ### Prerequisites
 
@@ -325,7 +326,7 @@ Generate the sof
         $ copy u-boot-spl.ihex from linux host to the output_files directory
         $ quartus_pfg -c axe5_eagle_top.sof axe5_eagle_top_hps.jic -o device=MT25QU02G -o flash_loader=A5ED065BB32AE5SR0 -o hps_path=u-boot-spl.ihex -o mode=ASX4
 
-#### Downloading via JTAG
+### Downloading via JTAG
 
 The Agilex 5 device has two JTAG device IDs for the ARM SoC and FPGA respectively. The Secure Device Manager will determine whether to expose one or both. 
 
