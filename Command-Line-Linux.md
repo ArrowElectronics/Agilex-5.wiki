@@ -62,7 +62,7 @@ Use the Intel Download cable when programming the AXE5-Eagle board from a Linux 
 
 The FPGA JTAG chain will expose 1 or 2 devices when auto-detected from the programmer. Follow the appropriate instructions to program the Agilex 5 FPGA for either scenario. 
 
-Open a shell (niosv command shell for Windows)
+Open a shell (Nios V Command Shell for Windows)
 
 Determine the number of JTAG devices
 
@@ -293,25 +293,16 @@ This section presents how to add the FSBL to the SOF file which is the output of
 
 #### Linux Environment
 
-        $ export PATH="<path to >/intelFPGA_pro/24.1/quartus/bin:$PATH"
+        $ export PATH="<path to >/intelFPGA_pro/24.1/quartus/bin64:$PATH"
         $ cd $TOP_FOLDER/ghrd-socfpga/axe5_eagle_ghrd/output_files/
         $ quartus_pfg -c axe5_eagle_top.sof  axe5_eagle_top_hps.sof -o hps_path=$TOP_FOLDER/u-boot-socfpga/spl/u-boot-spl.ihex
 
-Download the sof. Use the Intel Download cable when programming the AXE5-Eagle board from a Linux environment.
-
-        $ quartus_pgm -c 1 -m jtag -o "p;axe5_eagle_top_hps.sof"
-
-
 #### Windows Environment
 
-        $ open a niosv command shell
+        $ open a Nios V Command Shell
         $ cd <path to>/ghrd-socfpga/axe5_eagle_ghrd/output_files/
         $ copy u-boot-spl.ihex from the linux host to the output_files directory
         $ quartus_pfg -c axe5_eagle_top.sof  axe5_eagle_top_hps.sof -o hps_path=u-boot-spl.ihex
-
-Download the sof
-
-        $ quartus_pgm -c 1 -m jtag -o "p;axe5_eagle_top_hps.sof"
 
 ### Create an Integrated JIC file
 
@@ -321,26 +312,49 @@ This section shows how to take the integrated sof file and create a jic file tha
 
 Generate the jic
 
-        $ export PATH="<path to >/intelFPGA_pro/24.1/quartus/bin:$PATH"        
+        $ export PATH="<path to >/intelFPGA_pro/24.1/quartus/bin64:$PATH"        
         $ cd $TOP_FOLDER/ghrd-socfpga/axe5_eagle_ghrd/output_files/
         $ quartus_pfg -c axe5_eagle_top.sof axe5_eagle_top_hps.jic -o device=MT25QU02G -o flash_loader=A5ED065BB32AE5SR0 -o hps_path=$TOP_FOLDER/ghrd-socfpga/u-boot-socfpga/spl/u-boot-spl.ihex -o mode=ASX4
-
-Flash the QSPI. Use the Intel Download cable when programming the AXE5-Eagle board from a Linux environment.
-
-        $ quartus_pgm -c 1 -m jtag -o "pvi;axe5_eagle_top_hps.jic"
 
 #### Windows Environment
 
 Generate the sof
 
-        $ open a niosv command shell
+        $ open a Nios V Command Shell
         $ cd <path to>/ghrd-socfpga/axe5_eagle_ghrd/output_files/
         $ copy u-boot-spl.ihex from linux host to the output_files directory
         $ quartus_pfg -c axe5_eagle_top.sof axe5_eagle_top_hps.jic -o device=MT25QU02G -o flash_loader=A5ED065BB32AE5SR0 -o hps_path=u-boot-spl.ihex -o mode=ASX4
 
+#### Downloading via JTAG
+
+The Agilex 5 device has two JTAG device IDs for the ARM SoC and FPGA respectively. The Secure Device Manager will determine whether to expose one or both. 
+
+Determine the number of JTAG devices.
+
+        $ jtagconfig
+
+<pre>
+Two devices:
+
+1) Arrow-USB-Blaster [ARA31601-TEI0004]
+  4BA06477   ARM_CORESIGHT_SOC_600
+  0364F0DD   A5E(C065BB32AR0|D065BB32AR0)
+
+One device:
+
+1) Arrow-USB-Blaster [ARA31601-TEI0004]
+  0364F0DD   A5E(C065BB32AR0|D065BB32AR0)
+
+Substitute @n below with @1 for one device and @2 for two devices.
+</pre>
+
+Download the sof. Use the Intel Download cable when programming the AXE5-Eagle board from a Linux environment.
+
+        $ quartus_pgm -c 1 -m jtag -o "p;axe5_eagle_top_hps.sof@n"
+
 Flash the QSPI
 
-        $ quartus_pgm -c 1 -m jtag -o "pvi;axe5_eagle_top_hps.jic"
+        $ quartus_pgm -c 1 -m jtag -o "pvi;axe5_eagle_top_hps.jic@n"
 
 
 
