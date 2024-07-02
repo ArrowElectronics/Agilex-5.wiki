@@ -16,7 +16,7 @@ Press the ___Write___ button
 
 ### Copy the bootable image to the SD card using a Windows host
 
-Download the SD Card Image. sdcard.img md5sum: a0d57b57a2554e8aeb7fea536698421a
+Download the SD Card Image. md5sum: a0d57b57a2554e8aeb7fea536698421a
 
         $ wget https://axe5-eagle.s3.amazonaws.com/QPDS24.1_REL_AGILEX5_GSRD_PR/sdcard.img
 
