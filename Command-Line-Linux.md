@@ -155,7 +155,13 @@ Download and setup the the toolchain as follows:
 
 This can be built under Windows or Linux. 
 
-Clone the repository. Open a shell (niosv command shell for Windows)
+Open a shell (niosv command shell for Windows)
+
+For Linux, specify the path to the Quartus installation
+
+        $ export PATH="<path to >/intelFPGA_pro/24.1/quartus/bin:$PATH"
+
+Clone the repository
 
         $ cd $TOP_FOLDER
         $ git clone -b QPDS24.1.0.115.008_REL_GHRD https://github.com/ArrowElectronics/ghrd-socfpga ghrd-socfpga
@@ -288,8 +294,8 @@ This section presents how to add the FSBL to the SOF file which is the output of
 #### Linux Environment
 
         $ export PATH="<path to >/intelFPGA_pro/24.1/quartus/bin:$PATH"
-        $ cd ~/axe5_eagle/axe5_eagle_ghrd/output_files/
-        $ quartus_pfg -c axe5_eagle_top.sof  axe5_eagle_top_hps.sof -o hps_path=~/axe5_eagle/u-boot-socfpga/spl/u-boot-spl.ihex
+        $ cd $TOP_FOLDER/ghrd-socfpga/axe5_eagle_ghrd/output_files/
+        $ quartus_pfg -c axe5_eagle_top.sof  axe5_eagle_top_hps.sof -o hps_path=$TOP_FOLDER/u-boot-socfpga/spl/u-boot-spl.ihex
 
 Download the sof. Use the Intel Download cable when programming the AXE5-Eagle board from a Linux environment.
 
@@ -299,7 +305,7 @@ Download the sof. Use the Intel Download cable when programming the AXE5-Eagle b
 #### Windows Environment
 
         $ open a niosv command shell
-        $ cd axe5_eagle/axe5_eagle_ghrd/output_files/
+        $ cd <path to>/ghrd-socfpga/axe5_eagle_ghrd/output_files/
         $ copy u-boot-spl.ihex from the linux host to the output_files directory
         $ quartus_pfg -c axe5_eagle_top.sof  axe5_eagle_top_hps.sof -o hps_path=u-boot-spl.ihex
 
@@ -316,8 +322,8 @@ This section shows how to take the integrated sof file and create a jic file tha
 Generate the jic
 
         $ export PATH="<path to >/intelFPGA_pro/24.1/quartus/bin:$PATH"        
-        $ cd ~/axe5_eagle/axe5_eagle_ghrd/output_files/
-        $ quartus_pfg -c axe5_eagle_top.sof axe5_eagle_top_hps.jic -o device=MT25QU02G -o flash_loader=A5ED065BB32AE5SR0 -o hps_path=~/axe5_eagle/u-boot-socfpga/spl/u-boot-spl.ihex -o mode=ASX4
+        $ cd $TOP_FOLDER/ghrd-socfpga/axe5_eagle_ghrd/output_files/
+        $ quartus_pfg -c axe5_eagle_top.sof axe5_eagle_top_hps.jic -o device=MT25QU02G -o flash_loader=A5ED065BB32AE5SR0 -o hps_path=$TOP_FOLDER/ghrd-socfpga/u-boot-socfpga/spl/u-boot-spl.ihex -o mode=ASX4
 
 Flash the QSPI. Use the Intel Download cable when programming the AXE5-Eagle board from a Linux environment.
 
@@ -328,8 +334,8 @@ Flash the QSPI. Use the Intel Download cable when programming the AXE5-Eagle boa
 Generate the sof
 
         $ open a niosv command shell
-        $ cd axe5_eagle/axe5_eagle_ghrd/output_files/
-        $ copy u-boot-spl.ihex from linux to the output_files directory
+        $ cd <path to>/ghrd-socfpga/axe5_eagle_ghrd/output_files/
+        $ copy u-boot-spl.ihex from linux host to the output_files directory
         $ quartus_pfg -c axe5_eagle_top.sof axe5_eagle_top_hps.jic -o device=MT25QU02G -o flash_loader=A5ED065BB32AE5SR0 -o hps_path=u-boot-spl.ihex -o mode=ASX4
 
 Flash the QSPI
