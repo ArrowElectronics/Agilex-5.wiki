@@ -1,7 +1,3 @@
-| __Component__ | __Location__ | __MD5SUM__ |
-| --- | --- | --- |
-| sdcard.img | https://axe5-eagle.s3.amazonaws.com/QPDS24.1_REL_AGILEX5_GSRD_PR | a0d57b57a2554e8aeb7fea536698421a |
-
 **Note : This requires a 8GB micro-SD card**
 
 ### Copy the bootable image to the SD card using a Windows host
@@ -36,6 +32,11 @@ Use dd utility to write the SD image to the SD card. Substitute the letter x wit
 Flush the changes to the SD card.
 
         $ sudo sync
+<br><br>
+
+| __Component__ | __Location__ | __MD5SUM__ |
+| --- | --- | --- |
+| sdcard.img | https://axe5-eagle.s3.amazonaws.com/QPDS24.1_REL_AGILEX5_GSRD_PR/sdcard.img | a0d57b57a2554e8aeb7fea536698421a |
 
 <br><br>
 
