@@ -16,6 +16,7 @@ To run the Yocto Linux Command-Line demo, follow the steps below:
 1. [Flash the FPGA configuration file](#flash-the-fpga-configuration-file). 
 1. [Connect to the HPS target terminal](#connect-to-the-target-terminal).
 1. [Boot log](https://github.com/ArrowElectronics/Agilex-5/wiki/Boot-log)
+1. [Access FPGA PIO from Linux](access-fpga-pio-from-linux)
 
 
 ## Configure the Board for the Demo
@@ -109,6 +110,20 @@ Press the 'NCONFIG' button to boot the demo. This will initiate the following bo
 * The Arm processor cluster then boots U-boot and Linux from the SD card
 
 ## [Boot log](https://github.com/ArrowElectronics/Agilex-5/wiki/Boot-log)
+
+## Access FPGA PIO from Linux
+
+RGB_LED2 is connected to a PIO peripheral in the FPGA. This is mapped via the HPS2FPGA Lightweight Bridge (LW HPS2FPGA) to the HPS.
+
+<pre>
+The address of the PIO, accessible from the HPS, is 
+
+0x2000 0000       LW HPS2FPGA Bridge address 
++
+0x0800 0050       PIO offset address in the FPGA
+-----------
+0x2800 0050
+</pre>
 
 ## Build Instructions
 
