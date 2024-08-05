@@ -289,7 +289,7 @@ U-boot will look for the boot.scr.uimg file in the devices specified by the ${bo
         $ cd ..
 
 The following file is created:
-* $TOP_FOLDER/u-boot-socfpga/boot.cr.uimg
+* $TOP_FOLDER/uboot-script/boot.scr.uimg
 
 ### Build the Linux kernel
 
