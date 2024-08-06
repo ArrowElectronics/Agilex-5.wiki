@@ -315,6 +315,9 @@ The following files are created:
         $ lzma Image
         $ mkimage -f fit_kernel_agilex5.its kernel.itb
 
+The following file is created:
+* $TOP_FOLDER/inux-socfpga/kernel.itb
+
 ### Build the Yocto Rootfs
 
 Use [these instructions](https://www.rocketboards.org/foswiki/Documentation/BuildingBootloaderForAgilex5#Building_Yocto_Rootfs) on Rocketboards to build the Rootfs. This is useful if you'd like to customize packages included in the rootfs.
