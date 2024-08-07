@@ -250,7 +250,6 @@ The following file is created:
         $ git clone -b QPDS24.1_REL_AGILEX5_GSRD_PR https://github.com/ArrowElectronics/arm-trusted-firmware arm-trusted-firmware
         $ cd arm-trusted-firmware
         $ make -j 48 PLAT=agilex5 bl31 
-        $ cd ..
 
 The following file is created:
 * $TOP_FOLDER/arm-trusted-firmware/build/agilex5/release/bl31.bin (used for u-boot.itb generation)
