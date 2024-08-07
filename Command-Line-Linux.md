@@ -204,7 +204,7 @@ Download and setup the the toolchain as follows:
 
         $ cd $TOP_FOLDER
         $ wget https://developer.arm.com/-/media/Files/downloads/gnu/11.2-2022.02/binrel\
-        $ /gcc-arm-11.2-2022.02-x86_64-aarch64-none-linux-gnu.tar.xz
+        /gcc-arm-11.2-2022.02-x86_64-aarch64-none-linux-gnu.tar.xz
         $ tar xf gcc-arm-11.2-2022.02-x86_64-aarch64-none-linux-gnu.tar.xz
         $ rm -f gcc-arm-11.2-2022.02-x86_64-aarch64-none-linux-gnu.tar.xz
         $ export PATH=`pwd`/gcc-arm-11.2-2022.02-x86_64-aarch64-none-linux-gnu/bin:$PATH
