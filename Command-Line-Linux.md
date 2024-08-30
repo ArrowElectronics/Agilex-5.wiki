@@ -108,6 +108,7 @@ Press the 'NCONFIG' button to boot the demo. This will initiate the following bo
 * The Secure Device Manager (SDM) will read the jic file. This contains the FPGA image and the U-boot First Stage Boot Loader (FSBL)
 * When the FPGA is configured, the SDM will release the Arm processor cluster in the Hard Processing System (HPS) from reset.
 * The Arm processor cluster then boots U-boot and Linux from the SD card
+* The Linux password is root
 
 ## [Boot log](https://github.com/ArrowElectronics/Agilex-5/wiki/Boot-log)
 
