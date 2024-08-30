@@ -1,3 +1,5 @@
+https://github.com/ArrowElectronics/Agilex-5/wiki/AXE5%E2%80%90Eagle-unboxing
+
 The AXE5-Eagle development board is shipped with a default power-on "Blinky LED" demonstration. Follow the instructions listed below to view the demonstration.
 
 ## Configure the Board
