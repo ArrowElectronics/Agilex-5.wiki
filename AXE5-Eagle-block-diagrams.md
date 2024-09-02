@@ -11,7 +11,7 @@ The AXE5-Eagle board contains an SoC FPGA device and many peripheral devices.
 
 <br><br>
 
-<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/common/dot_1.png" width="30" valign="middle" />  [Intel Agilex 5 E SoC]
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/common/dot_1.png" width="30" valign="middle" />  [Intel Agilex 5 E_series SoC]
 
 The initial release of boards will have the Engineering Silicon SoC with a density of 656KLE. When the Production 434KLE device comes out, the board will be shipped with an A5ED043BB32AE4S SoC FPGA.
   - HPS:
