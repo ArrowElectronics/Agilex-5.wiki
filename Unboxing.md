@@ -1,4 +1,16 @@
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/unboxing.png" width="800" valign="middle" />
+
+<br><br>
+
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/common/dot_1.png" width="30" valign="middle" />  AXE5-Eagle Board   
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/common/dot_2.png" width="30" valign="middle" />  Passive Heatsink with clip   
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/common/dot_3.png" width="30" valign="middle" />  2x Micro-USB Cables   
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/common/dot_4.png" width="30" valign="middle" />  AC to 12VDC Power Adapter   
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/common/dot_5.png" width="30" valign="middle" />  CRUVI mounting screws   
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/common/dot_6.png" width="30" valign="middle" />  TEI0004 Arrow Blaster   
+
 [Watch the unboxing Video](https://github.com/ArrowElectronics/Agilex-5/wiki/AXE5%E2%80%90Eagle-unboxing)
+
 
 The AXE5-Eagle development board is shipped with a default power-on "Blinky LED" demonstration. Follow the instructions listed below to view the demonstration.
 
