@@ -1,3 +1,5 @@
+The AXE5-Eagle Development Kit comes with shown components in the box.
+
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/unboxing.png" width="800" valign="middle" />
 
 <br><br>
