@@ -1,1 +1,1 @@
-[Download CloudLabs Arrow Agilex 5 Workshop Source material Q24.2](s3://axe5-eagle/Workshops/Agilex_5_Workshops_CL_Q242_20240911.zip)
+[Download CloudLabs Arrow Agilex 5 Workshop Source material Q24.2](https://axe5-eagle.s3://axe5-eagle/Workshops/Agilex_5_Workshops_CL_Q242_20240911.zip)
