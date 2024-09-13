@@ -4,7 +4,7 @@ Click on the link below to download the Workshop source material.
 
 Click on the link below to download the Ubuntu 22.04 LTs Virtual Machine
 
-[Download the Ubuntu 22.04 LTs Virtual Machine](https://axe5-eagle.s3.amazonaws.com/Workshops/Ubuntu_2204_LTS.zip)
+[Download the Ubuntu 22.04 LTs Virtual Machine](https://axe5-eagle.s3.amazonaws.com/Workshops/Ubuntu_2204_LTS_20240913.zip)
 
 Click on the link below to download the Linux lab cut-and-paste guide
 
