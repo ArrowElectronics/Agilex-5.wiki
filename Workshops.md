@@ -8,4 +8,4 @@ Click on the link below to download the Ubuntu 22.04 LTs Virtual Machine
 
 Click on the link below to download the Linux lab cut-and-paste guide
 
-[Download the Linux lab cut-and-paste guide](https://github.com/ArrowElectronics/Agilex-5/blob/main/images/copy_and_paste_guide)
+[Download the Linux lab copy_and_paste guide](https://github.com/ArrowElectronics/Agilex-5/blob/main/images/copy_and_paste_guide)
