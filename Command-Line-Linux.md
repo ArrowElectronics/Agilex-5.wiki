@@ -382,15 +382,11 @@ This section shows how to take the integrated sof file and create a jic file tha
 
 #### Linux Environment
 
-Generate the jic
-
         $ export PATH="<path to >/intelFPGA_pro/24.1/quartus/bin64:$PATH"        
         $ cd $TOP_FOLDER/ghrd-socfpga/axe5_eagle_ghrd/output_files/
         $ quartus_pfg -c axe5_eagle_top.sof axe5_eagle_top_hps.jic -o device=MT25QU02G -o flash_loader=A5ED065BB32AE5SR0 -o hps_path=$TOP_FOLDER/u-boot-socfpga/spl/u-boot-spl.ihex -o mode=ASX4
 
 #### Windows Environment
-
-Generate the sof
 
         $ open a Nios V Command Shell
         $ cd <path to>/ghrd-socfpga/axe5_eagle_ghrd/output_files/
