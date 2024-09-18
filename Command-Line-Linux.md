@@ -190,7 +190,7 @@ This build flow is derived from the instructions on the [Building Bootloader for
 
 * Host machine running Linux (for Quartus, ATF, U-Boot, Linux & Yocto). Ubuntu 22.04 was used, but other versions may work too. For Quartus only, optionally, a Host Machine running Windows.
 * Internet connection to download the tools and clone the repositories from github. If you are behind a firewall you will need your system administrator to enable you to get to the git trees.
-* Quartus Prime Pro version 24.1
+* Quartus Prime Pro version 24.2
 
 ### Set up the Environment
 
@@ -224,7 +224,7 @@ For Linux, specify the path to the Quartus installation
 Clone the repository
 
         $ cd $TOP_FOLDER
-        $ git clone -b QPDS24.1.0.115.008_REL_GHRD https://github.com/ArrowElectronics/ghrd-socfpga ghrd-socfpga
+        $ git clone -b QPDS24.2.0.40_REL_GHRD https://github.com/ArrowElectronics/ghrd-socfpga ghrd-socfpga
         $ cd ghrd-socfpga/axe5_eagle_ghrd
 
 Open Quartus and load the Project
@@ -233,9 +233,9 @@ Open Quartus and load the Project
 
 Correct the path to the External Memory Interface preset file
 
-        $ Open agilex_5/ghrd-socfpga/axe5_eagle_ghrd/ip/emif_subsystem/emif_subsystem_emif_ph2_0.ip in a text editor. Navigate to line 2577. Modify the path to the emif.qprs memory preset file.
+        $ Open agilex_5/ghrd-socfpga/axe5_eagle_ghrd/ip/emif_subsystem/emif_subsystem_emif_ph2_0.ip in a text editor. Navigate to line 2659. Modify the path to the emif.qprs memory preset file.
 
-        $ Open agilex_5/ghrd-socfpga/axe5_eagle_ghrd/ip/hps_system/hps_system_emif_hps_ph2_1.ip in a text editor. Navigate to line 2553. Modify the path to the emif.qprs memory preset file.
+        $ Open agilex_5/ghrd-socfpga/axe5_eagle_ghrd/ip/hps_system/hps_system_emif_hps_ph2_1.ip in a text editor. Navigate to line 2634. Modify the path to the emif.qprs memory preset file.
 
 Compile the Quartus project
 
