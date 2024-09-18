@@ -118,7 +118,7 @@ Open a shell (Nios V Command Shell for Windows)
 
 For Linux only, specify a path to the Quartus installation
 
-        $ export PATH="<path to >/intelFPGA_pro/24.1/quartus/bin64:$PATH"
+        $ export PATH="<path to >/intelFPGA_pro/24.2/quartus/bin64:$PATH"
 
 Create a project directory
 
