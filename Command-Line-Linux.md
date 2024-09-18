@@ -416,11 +416,11 @@ One device:
 Substitute @n below with @1 for one device and @2 for two devices.
 </pre>
 
-Download the sof. Use the Intel Download cable when programming the AXE5-Eagle board from a Linux environment.
+Download the sof. 
 
         $ quartus_pgm -c 1 -m jtag -o "p;axe5_eagle_top_hps.sof@n"
 
-Flash the QSPI
+Flash the QSPI. Use the Intel Download cable when programming the AXE5-Eagle board from a Linux environment.
 
         $ quartus_pgm -c 1 -m jtag -o "pvi;axe5_eagle_top_hps.jic@n"
 
