@@ -20,7 +20,7 @@ The Golden Hardware Reference Design (GHRD) for the AXE5-Eagle Development Platf
 
 | __Component__ | __Location__ | __Branch__ | __Tag/Commit ID__ |
 | --- | --- | --- | --- |
-| GHRD | [https://github.com/ArrowElectronics/ghrd-socfpga](https://github.com/ArrowElectronics/ghrd-socfpga) | master | QPDS24.1.0.115.008_REL_GHRD/7fecb6d50fd2361133c77bbe53dbc133ba1a46c9 |
+| GHRD | [https://github.com/ArrowElectronics/ghrd-socfpga](https://github.com/ArrowElectronics/ghrd-socfpga) | master | [QPDS24.2.0.40_REL_GHRD](https://github.com/ArrowElectronics/ghrd-socfpga/releases/tag/QPDS24.2.0.40_REL_GHRD)/fcd06f71f3cbbceb077abb61db6bf91d994251cb |
 
 ## Overview
 
