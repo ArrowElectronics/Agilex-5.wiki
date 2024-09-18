@@ -12,7 +12,7 @@ The Golden Hardware Reference Design (GHRD) for the AXE5-Eagle Development Platf
   
 ## Prerequisites
 
-   - Intel Quartus Prime Pro Edition v24.1
+   - Intel Quartus Prime Pro Edition v24.2
 
 ## Release Contents
 
