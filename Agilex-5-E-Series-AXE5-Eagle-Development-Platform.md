@@ -26,7 +26,7 @@ This Arrow Electronics full-featured development kit uses the latest Intel&reg; 
 
 Arrow’s Devkit enables customers to evaluate the features of the Agilex&reg; 5 E and speed up their development. With the FMC and CRUVI LS/HS connectors, various adapter boards can be connected, to add more peripherals.
 
-<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/AXE5-Eagle Angle w logos 4.png" width="800" hspace="30" />
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/AXE5-Eagle_3 Angle with logos.png" width="800" hspace="30" />
 
 Completed reference designs are provided with a Quick Start guide, and instructions on how to rebuild the design. Complete bootable SD card images are also provided for each reference design.
 
