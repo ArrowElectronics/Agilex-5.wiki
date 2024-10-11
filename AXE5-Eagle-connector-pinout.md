@@ -80,8 +80,8 @@ ___Note:___ The LA00-LA33 pins are connected to an HSIO bank on the Agilex-5. Th
 | C15 | CK20 | LA10_N | 1.2/1.3V | | D15 | CL17| LA09_N | 1.2/1.3V |
 | C16 | | GND | | | D16 | | GND | |
 | C17 | | GND | | | D17 | BF57 | LA13_P | 1.2/1.3V |
-| C18 | BF57 | LA14_P | 1.2/1.3V | | D18 | BF53 | LA13_N | 1.2/1.3V |
-| C19 | BF53 | LA14_N | 1.2/1.3V | | D19 | | GND | |
+| C18 | BE46 | LA14_P | 1.2/1.3V | | D18 | BF53 | LA13_N | 1.2/1.3V |
+| C19 | BF46 | LA14_N | 1.2/1.3V | | D19 | | GND | |
 | C20 | | GND | | | D20 | BF68 | LA17_P | 1.2/1.3V |
 | C21 | | GND | | | D21 | BE68 | LA17_N | 1.2/1.3V |
 | C22 | BK38 | LA18_P | 1.2/1.3V | | D22 | | GND | |
