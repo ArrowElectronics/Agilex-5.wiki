@@ -82,14 +82,14 @@ ___Note:___ The LA00-LA33 pins are connected to an HSIO bank on the Agilex-5. Th
 | C17 | | GND | | | D17 | BF57 | LA13_P | 1.2/1.3V |
 | C18 | BE46 | LA14_P | 1.2/1.3V | | D18 | BF53 | LA13_N | 1.2/1.3V |
 | C19 | BF46 | LA14_N | 1.2/1.3V | | D19 | | GND | |
-| C20 | | GND | | | D20 | BF68 | LA17_P | 1.2/1.3V |
-| C21 | | GND | | | D21 | BE68 | LA17_N | 1.2/1.3V |
-| C22 | BK38 | LA18_P | 1.2/1.3V | | D22 | | GND | |
-| C23 | BM38 | LA18_N | 1.2/1.3V | | D23 | BR52| LA23_P | 1.2/1.3V |
-| C24 | | GND | | | D24 | BU52 | LA23_N | 1.2/1.3V |
+| C20 | | GND | | | D20 | BR41 | LA17_P | 1.2/1.3V |
+| C21 | | GND | | | D21 | BU41 | LA17_N | 1.2/1.3V |
+| C22 | BK49 | LA18_P | 1.2/1.3V | | D22 | | GND | |
+| C23 | BM49 | LA18_N | 1.2/1.3V | | D23 | BW49| LA23_P | 1.2/1.3V |
+| C24 | | GND | | | D24 | CA49 | LA23_N | 1.2/1.3V |
 | C25 | | GND | | | D25	 | | GND | |
-| C26 | CH41 | LA27_P | 1.2/1.3V | | D26 | CC41 | LA26_P | 1.2/1.3V |
-| C27 | CF41 | LA27_N | 1.2/1.3V | | D27 | CA41 | LA26_N | 1.2/1.3V |
+| C26 | CC52| LA27_P | 1.2/1.3V | | D26 | BM52| LA26_P | 1.2/1.3V |
+| C27 | CA52| LA27_N | 1.2/1.3V | | D27 | BP52| LA26_N | 1.2/1.3V |
 | C28 | | GND | | | D28 | | GND | |
 | C29 | | GND | | | D29 | | FMC_TCK | |
 | C30 | | FMC_SCL | 3.3V | | D30 | | FMC_TDI | |
@@ -166,27 +166,27 @@ ___Note:___ The LA00-LA33 pins are connected to an HSIO bank on the Agilex-5. Th
 | G15 | BH38 | LA12_P | 1.2/1.3V | | H15 | | GND | |
 | G16 | BH41 | LA12_N | 1.2/1.3V | | H16 | CL23 | LA11_P | 1.2/1.3V |
 | G17 | | GND | | | H17 | CK26 | LA11_N | 1.2/1.3V |
-| G18 | BE64 | LA16_P | 1.2/1.3V | | H18 | | GND | |
-| G19 | BF64 | LA16_N | 1.2/1.3V | | H19 | BE61 | LA15_P | 1.2/1.3V |
-| G20 | | GND | | | H20 | BE57 | LA15_N | 1.2/1.3V |
-| G21 | BR38 | LA20_P | 1.2/1.3V | | H21 | | GND | |
-| G22 | BU38 | LA20_N | 1.2/1.3V | | H22 | CA38 | LA19_P | 1.2/1.3V |
-| G23 | | GND | | | H23 | BW38 | LA19_N | 1.2/1.3V |
-| G24 | BW49| LA22_P | 1.2/1.3V | | H24 | | GND | |
-| G25 | CA49 | LA22_N | 1.2/1.3V | | H25 | BR41 | LA21_P | 1.2/1.3V |
-| G26 | | GND | | | H26 | BU41 | LA21_N | 1.2/1.3V |
-| G27 | CH38 | LA25_P | 1.2/1.3V | | H27 | | GND | |
-| G28 | CF38 | LA25_N | 1.2/1.3V | | H28 | BR49 | LA24_P | 1.2/1.3V |
-| G29 | | GND | | | H29 | BU49 | LA24_N | 1.2/1.3V |
-| G30 | CC52 | LA29_P | 1.2/1.3V | | H30 | | GND | |
-| G31 | CA52 | LA29_N | 1.2/1.3V | | H31 | BP41| LA28_P | 1.2/1.3V |
+| G18 | BF50 | LA16_P | 1.2/1.3V | | H18 | | GND | |
+| G19 | BE50 | LA16_N | 1.2/1.3V | | H19 | BE64 | LA15_P | 1.2/1.3V |
+| G20 | | GND | | | H20 | BF64 | LA15_N | 1.2/1.3V |
+| G21 | CA38 | LA20_P | 1.2/1.3V | | H21 | | GND | |
+| G22 | BW38 | LA20_N | 1.2/1.3V | | H22 | CK73| LA19_P | 1.2/1.3V |
+| G23 | | GND | | | H23 | CL73| LA19_N | 1.2/1.3V |
+| G24 | CF49| LA22_P | 1.2/1.3V | | H24 | | GND | |
+| G25 | CH49 | LA22_N | 1.2/1.3V | | H25 | BR38 | LA21_P | 1.2/1.3V |
+| G26 | | GND | | | H26 | BU38 | LA21_N | 1.2/1.3V |
+| G27 | CL51 | LA25_P | 1.2/1.3V | | H27 | | GND | |
+| G28 | CK54 | LA25_N | 1.2/1.3V | | H28 | CF52 | LA24_P | 1.2/1.3V |
+| G29 | | GND | | | H29 | CH52 | LA24_N | 1.2/1.3V |
+| G30 | CK33| LA29_P | 1.2/1.3V | | H30 | | GND | |
+| G31 | CL30| LA29_N | 1.2/1.3V | | H31 | BP41| LA28_P | 1.2/1.3V |
 | G32 | | GND | || H32 | BM41| LA28_N | 1.2/1.3V |
-| G33 | CK30 | LA31_P | 1.2/1.3V | | H33 | | GND | |
-| G34 | CL26| LA31_N | 1.2/1.3V | | H34 | CF52| LA30_P | 1.2/1.3V |
-| G35 | | GND | | | H35 | CH52 | LA30_N | 1.2/1.3V |
-| G36 | CK35 | LA33_P | 1.2/1.3V | | H36 | | GND | |
-| G37 | CL35 | LA33_N | 1.2/1.3V | | H37 | CK33 | LA32_P | 1.2/1.3V |
-| G38 | | GND | | | H38 | CL30 | LA32_N | 1.2/1.3V |
+| G33 | CK39 | LA31_P | 1.2/1.3V | | H33 | | GND | |
+| G34 | CL39| LA31_N | 1.2/1.3V | | H34 | CK35| LA30_P | 1.2/1.3V |
+| G35 | | GND | | | H35 | CL35| LA30_N | 1.2/1.3V |
+| G36 | CL42| LA33_P | 1.2/1.3V | | H36 | | GND | |
+| G37 | CK45| LA33_N | 1.2/1.3V | | H37 | CK48| LA32_P | 1.2/1.3V |
+| G38 | | GND | | | H38 | CL45| LA32_N | 1.2/1.3V |
 | G39 | | VADJ | | | H39 | | GND |
 | G40 | | GND | | | H40 | | VADJ |
 
