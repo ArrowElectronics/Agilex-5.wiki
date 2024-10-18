@@ -17,7 +17,7 @@ ___Note:___ The LA00-LA33 pins are connected to an HSIO bank on the Agilex-5. Th
 
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/FMC_VADJ_DIP.png" width="300" hspace="10" />
 
-| FMC+ Pin | FPGA Ball |Signal Name | Voltage | | FMC+ Pin | FPGA Ball | Signal Name | Voltage |
+| FMC+ Pin | FPGA Ball |Signal Name | VCCIO| | FMC+ Pin | FPGA Ball | Signal Name | VCCIO|
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | A1 | | GND | | | B1 | | CLK_DIR |
 | A2 | GTSR4B_RX_CH1P (BD1) | DP1_M2C_P | 1.0V | | B2 | | GND | |
@@ -61,7 +61,7 @@ ___Note:___ The LA00-LA33 pins are connected to an HSIO bank on the Agilex-5. Th
 | A40 | | GND | | | B40 | | 3P3V| 3.3V |
 
 
-| FMC+ Pin | FPGA Ball |Signal Name | Voltage | | FMC+ Pin | FPGA Ball | Signal Name | Voltage |
+| FMC+ Pin | FPGA Ball |Signal Name | VCCIO| | FMC+ Pin | FPGA Ball | Signal Name | VCCIO|
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | C1 | | GND | | | D1 | PG_GROUP3 (3.3V rail) | PG_C2M |
 | C2 | GTSR4B_TX_CH0P (BE7) | DP0_C2M_P | 1.0V | | D2 | | GND | |
@@ -104,7 +104,7 @@ ___Note:___ The LA00-LA33 pins are connected to an HSIO bank on the Agilex-5. Th
 | C39 | | 3P3V | 3.3V | | D39 | | GND | |
 | C40 | | GND | | | D40 | | 3P3V | 3.3V | |
 
-| FMC+ Pin | FPGA Ball |Signal Name | Voltage | | FMC+ Pin | FPGA Ball | Signal Name | Voltage |
+| FMC+ Pin | FPGA Ball |Signal Name | VCCIO| | FMC+ Pin | FPGA Ball | Signal Name | VCCIO|
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | E1 | | GND | | | F1 | | PG_M2C | |
 | E2 | | | | | F2 | | GND | |
@@ -147,7 +147,7 @@ ___Note:___ The LA00-LA33 pins are connected to an HSIO bank on the Agilex-5. Th
 | E39 | | VADJ | | | F39 | | GND | |
 | E40 | | GND | | | F40 | | VADJ | |
 
-| FMC+ Pin | FPGA Ball |Signal Name | Voltage | | FMC+ Pin | FPGA Ball | Signal Name | Voltage |
+| FMC+ Pin | FPGA Ball |Signal Name | VCCIO| | FMC+ Pin | FPGA Ball | Signal Name | VCCIO|
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | G1 | | GND | | | H1 | | VREF_A_M2C | |
 | G2 | REFCLK_GTSR4C_RX_P (AT16) | FMC_CK1_M2C_P | 1.0V | | H2 | | PRSNT_M2C_L | |
@@ -235,7 +235,7 @@ ___Note:___ The LA00-LA33 pins are connected to an HSIO bank on the Agilex-5. Th
 
 
 
-| FMC+ Pin | FPGA Ball |Signal Name | Voltage | | FMC+ Pin | FPGA Ball | Signal Name | Voltage |
+| FMC+ Pin | FPGA Ball |Signal Name | VCCIO| | FMC+ Pin | FPGA Ball | Signal Name | VCCIO|
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | L1 | | RES1 | | | M1 | | GND | |
 | L2 | | GND | | | M2 | | | |
