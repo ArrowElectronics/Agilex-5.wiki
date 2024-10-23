@@ -365,7 +365,7 @@ This section presents how to add the FSBL to the SOF file which is the output of
 
 #### Linux Environment
 
-        $ export PATH="<path to >/intelFPGA_pro/24.2/quartus/bin64:$PATH"
+        $ export PATH="<path to >/intelFPGA_pro/24.1/quartus/bin64:$PATH"
         $ cd $TOP_FOLDER/ghrd-socfpga/axe5_eagle_ghrd/output_files/
         $ quartus_pfg -c axe5_eagle_top.sof  axe5_eagle_top_hps.sof -o hps_path=$TOP_FOLDER/u-boot-socfpga/spl/u-boot-spl.ihex
 
