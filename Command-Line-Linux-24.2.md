@@ -112,7 +112,7 @@ Press the 'NCONFIG' button to boot the demo. This will initiate the following bo
 * The Arm processor cluster then boots U-boot and Linux from the SD card
 * The Linux password is root
 
-## [Boot log](https://github.com/ArrowElectronics/Agilex-5/wiki/Boot-log)
+## [Boot log](https://github.com/ArrowElectronics/Agilex-5/wiki/Boot-log-24-2)
 
 ## Access FPGA PIO from Linux
 
