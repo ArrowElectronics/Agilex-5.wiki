@@ -185,8 +185,8 @@ This build flow is derived from the instructions on the [Building Bootloader for
 | --- | --- | --- | --- |
 | GHRD | [https://github.com/ArrowElectronics/ghrd-socfpga](https://github.com/ArrowElectronics/ghrd-socfpga) | master | [QPDS24.2.0.40_REL_GHRD](https://github.com/ArrowElectronics/ghrd-socfpga/releases/tag/QPDS24.2.0.40_REL_GHRD)/fcd06f71f3cbbceb077abb61db6bf91d994251cb |
 | Linux | [https://github.com/ArrowElectronics/linux-socfpga](https://github.com/ArrowElectronics/linux-socfpga) | socfpga-6.6.22-lts | [QPDS24.2_REL_AGILEX5_GSRD_PR](https://github.com/ArrowElectronics/linux-socfpga/releases/tag/QPDS24.2_REL_AGILEX5_GSRD_PR)/2521d41313cf2bf37931c07c35abaa1f3f39601a |
-| U-Boot | [https://github.com/ArrowElectronics/u-boot-socfpga](https://github.com/ArrowElectronics/u-boot-socfpga) | socfpga_v2024.01 | [QPDS24.2_REL_AGILEX5_GSRD_PR](https://github.com/ArrowElectronics/u-boot-socfpga/releases/tag/QPDS24.2_REL_GSRD_PR)/226c95959fb46533a2f1296b27cf647c5876854a |
-| Arm Trusted Firmware | [https://github.com/ArrowElectronics/arm-trusted-firmware](https://github.com/ArrowElectronics/arm-trusted-firmware) | socfpga_v2.10.1 | [QPDS24.2_REL_AGILEX5_GSRD_PR](https://github.com/ArrowElectronics/arm-trusted-firmware/releases/tag/QPDS24.2_REL_GSRD_PR)/4837356693ede42b849ed72f1864cc9c76c53a46 |
+| U-Boot | [https://github.com/ArrowElectronics/u-boot-socfpga](https://github.com/ArrowElectronics/u-boot-socfpga) | socfpga_v2024.01 | [QPDS24.2_REL_AGILEX5_GSRD_PR](https://github.com/ArrowElectronics/u-boot-socfpga/releases/tag/QPDS24.2_REL_AGILEX5_GSRD_PR)/226c95959fb46533a2f1296b27cf647c5876854a |
+| Arm Trusted Firmware | [https://github.com/ArrowElectronics/arm-trusted-firmware](https://github.com/ArrowElectronics/arm-trusted-firmware) | socfpga_v2.10.1 | [QPDS24.2_REL_AGILEX5_GSRD_PR](https://github.com/ArrowElectronics/arm-trusted-firmware/releases/tag/QPDS24.2_REL_AGILEX5_GSRD_PR)/4837356693ede42b849ed72f1864cc9c76c53a46 |
 
 ### Prerequisites
 
