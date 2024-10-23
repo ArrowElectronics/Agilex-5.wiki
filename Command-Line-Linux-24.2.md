@@ -263,7 +263,7 @@ The following file is created:
         $ rm -rf u-boot-socfpga 
         $ git clone -b QPDS24.2_REL_AGILEX5_GSRD_PR https://github.com/ArrowElectronics/u-boot-socfpga u-boot-socfpga 
         $ cd u-boot-socfpga 
-        $ make mrproper 
+        $ make clean && make mrproper 
         $ make socfpga_agilex5_axe5_eagle_defconfig
         $ # use custom configuration file to merge with the default configuration obtained in .config file. 
         $ ./scripts/kconfig/merge_config.sh -O . -m .config config-fragment
