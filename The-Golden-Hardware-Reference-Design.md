@@ -157,10 +157,10 @@ This section presents how to add the u-boot First Stage Boot Loader (FSBL) to th
 
 #### Download a prebuilt FSBL
 
-Download [First Stage Boot Loader (FSBL)](https://axe5-eagle.s3.amazonaws.com/QPDS24.2_REL_AGILEX5_GSRD_PR/u-boot-spl.ihex) and copy it into the agilex_5/ghrd-socfpga/axe5_eagle_ghrd/output_files folder
+Download [First Stage Boot Loader (FSBL)](https://axe5-eagle.s3.us-east-1.amazonaws.com/QPDS24.2_REL_AGILEX5_GSRD_PR/u-boot-spl-dtb.hex) and copy it into the agilex_5/ghrd-socfpga/axe5_eagle_ghrd/output_files folder
 
         $ cd agilex_5/ghrd-socfpga/axe5_eagle_ghrd/output_files/
-        $ quartus_pfg -c axe5_eagle_top.sof  axe5_eagle_top_hps.sof -o hps_path=u-boot-spl.ihex
+        $ quartus_pfg -c axe5_eagle_top.sof  axe5_eagle_top_hps.sof -o hps_path=u-boot-spl-dtb.hex
 
 ## Validate with System Console
 
