@@ -1,8 +1,8 @@
-Click on the link below to download the Workshop source material.
+Click on the link below to download the Workshop Installation manual.
 
 [Download Arrow Agilex 5 Workshop Installation Guide Q24.2](https://axe5-eagle.s3.amazonaws.com/Workshops/Installation_Manual_Q242_20241002.pdf)
 
-Click on the link below to download the Workshop Installation manual.
+Click on the link below to download the Workshop source material.
 
 [Download Arrow Agilex 5 Workshop Source material Q24.2](https://axe5-eagle.s3.amazonaws.com/Workshops/Agilex5_Workshops_242_20241020.zip)
 
