@@ -1,3 +1,5 @@
+# Under construction
+
 # Table of Contents
 [Quick Start Guide](#quick-start-guide)\
 [Build Instructions](#build-instructions)
@@ -248,7 +250,7 @@ The following file is created:
 
         $ cd $TOP_FOLDER
         $ rm -rf arm-trusted-firmware
-        $ git clone -b QPDS24.1_REL_AGILEX5_GSRD_PR https://github.com/ArrowElectronics/arm-trusted-firmware arm-trusted-firmware
+        $ git clone -b QPDS24.2_REL_AGILEX5_GSRD_PR https://github.com/ArrowElectronics/arm-trusted-firmware arm-trusted-firmware
         $ cd arm-trusted-firmware
         $ make -j 48 PLAT=agilex5 bl31 
 
@@ -259,22 +261,16 @@ The following file is created:
 
         $ cd $TOP_FOLDER 
         $ rm -rf u-boot-socfpga 
-        $ git clone -b QPDS24.1_REL_AGILEX5_GSRD_PR https://github.com/ArrowElectronics/u-boot-socfpga u-boot-socfpga 
+        $ git clone -b QPDS24.2_REL_AGILEX5_GSRD_PR https://github.com/ArrowElectronics/u-boot-socfpga u-boot-socfpga 
         $ cd u-boot-socfpga 
         $ make mrproper 
         $ make socfpga_agilex5_axe5_eagle_defconfig
         $ ln -s ../arm-trusted-firmware/build/agilex5/release/bl31.bin 
-        $ make -j 48 
-        $ aarch64-none-linux-gnu-objcopy  -I binary -O ihex --change-addresses 0x0 spl/u-boot-spl-dtb.bin spl/u-boot-spl.ihex  
-
-The following patch is required when using the QPDS24.1_REL_AGILEX5_GSRD_PR tag. This prevents a hang condition when booting.
-
-        $ wget https://raw.githubusercontent.com/altera-opensource/meta-intel-fpga-refdes/QPDS24.1_REL_AGILEX5_GSRD_PR/recipes-bsp/u-boot/files/v1-0001-HSD-15015933655-ddr-altera-agilex5-Hack-dual-port-DO-NOT-MERGE.patch
-        $ patch -p1 < v1-0001-HSD-15015933655-ddr-altera-agilex5-Hack-dual-port-DO-NOT-MERGE.patch
+        $ make -j 64 
 
 The following files are created:
 * $TOP_FOLDER/u-boot-socfpga/u-boot.itb
-* $TOP_FOLDER/u-boot-socfpga/spl/u-boot-spl.ihex
+* $TOP_FOLDER/u-boot-socfpga/spl/u-boot-spl-dtb.hex
 
 #### Create the Boot Script
 
@@ -282,8 +278,8 @@ U-boot will look for the boot.scr.uimg file in the devices specified by the ${bo
 
         $ cd $TOP_FOLDER
         $ rm -rf uboot-script && mkdir uboot-script && cd uboot-script
-        $ wget https://raw.githubusercontent.com/ArrowElectronics/refdes-agilex5/QPDS24.1_REL_AGILEX5_GSRD_PR/scripts/uboot.txt
-        $ wget https://raw.githubusercontent.com/ArrowElectronics/refdes-agilex5/QPDS24.1_REL_AGILEX5_GSRD_PR/scripts/uboot_script.its
+        $ wget https://raw.githubusercontent.com/ArrowElectronics/refdes-agilex5/QPDS24.2_REL_AGILEX5_GSRD_PR/scripts/uboot.txt
+        $ wget https://raw.githubusercontent.com/ArrowElectronics/refdes-agilex5/QPDS24.2_REL_AGILEX5_GSRD_PR/scripts/uboot_script.its
         $ mkimage -f uboot_script.its boot.scr.uimg
 
 The following file is created:
@@ -295,10 +291,10 @@ Download and compile Linux
 
         $ cd $TOP_FOLDER 
         $ rm -rf linux-socfpga
-        $ git clone -b QPDS24.1_REL_AGILEX5_GSRD_PR https://github.com/ArrowElectronics/linux-socfpga linux-socfpga 
+        $ git clone -b QPDS24.2_REL_AGILEX5_GSRD_PR https://github.com/ArrowElectronics/linux-socfpga linux-socfpga 
         $ cd linux-socfpga 
         $ make socfpga_agilex5_axe5_eagle_defconfig 
-        $ make -j 48 Image && make arrow/socfpga_agilex5_axe5_eagle.dtb 
+        $ make -j 64 Image && make arrow/socfpga_agilex5_axe5_eagle.dtb 
 
 The following files are created:
 * $TOP_FOLDER/linux-socfpga/arch/arm64/boot/Image
@@ -308,7 +304,7 @@ The following files are created:
 
         $ cd $TOP_FOLDER
         $ rm -rf kernel_itb && mkdir kernel_itb && cd kernel_itb
-        $ wget https://raw.githubusercontent.com/ArrowElectronics/refdes-agilex5/QPDS24.1_REL_AGILEX5_GSRD_PR/scripts/fit_kernel_agilex5.its
+        $ wget https://raw.githubusercontent.com/ArrowElectronics/refdes-agilex5/QPDS24.2_REL_AGILEX5_GSRD_PR/scripts/fit_kernel_agilex5.its
         $ cp $TOP_FOLDER/linux-socfpga/arch/arm64/boot/dts/arrow/socfpga_agilex5_axe5_eagle.dtb socfpga_agilex5_axe5_eagle.dtb
         $ cp $TOP_FOLDER/linux-socfpga/arch/arm64/boot/Image Image
         $ lzma Image
@@ -367,14 +363,14 @@ This section presents how to add the FSBL to the SOF file which is the output of
 
         $ export PATH="<path to >/intelFPGA_pro/24.2/quartus/bin64:$PATH"
         $ cd $TOP_FOLDER/ghrd-socfpga/axe5_eagle_ghrd/output_files/
-        $ quartus_pfg -c axe5_eagle_top.sof  axe5_eagle_top_hps.sof -o hps_path=$TOP_FOLDER/u-boot-socfpga/spl/u-boot-spl.ihex
+        $ quartus_pfg -c axe5_eagle_top.sof  axe5_eagle_top_hps.sof -o hps_path=$TOP_FOLDER/u-boot-socfpga/spl/u-boot-spl-dtb.hex
 
 #### Windows Environment
 
         $ open a Nios V Command Shell
         $ cd <path to>/ghrd-socfpga/axe5_eagle_ghrd/output_files/
         $ copy u-boot-spl.ihex from the linux host to the output_files directory
-        $ quartus_pfg -c axe5_eagle_top.sof  axe5_eagle_top_hps.sof -o hps_path=u-boot-spl.ihex
+        $ quartus_pfg -c axe5_eagle_top.sof  axe5_eagle_top_hps.sof -o hps_path=u-boot-spl-dtb.hex
 
 ### Create an Integrated JIC file
 
@@ -384,14 +380,14 @@ This section shows how to take the integrated sof file and create a jic file tha
 
         $ export PATH="<path to >/intelFPGA_pro/24.1/quartus/bin64:$PATH"        
         $ cd $TOP_FOLDER/ghrd-socfpga/axe5_eagle_ghrd/output_files/
-        $ quartus_pfg -c axe5_eagle_top.sof axe5_eagle_top_hps.jic -o device=MT25QU02G -o flash_loader=A5ED065BB32AE5SR0 -o hps_path=$TOP_FOLDER/u-boot-socfpga/spl/u-boot-spl.ihex -o mode=ASX4
+        $ quartus_pfg -c axe5_eagle_top.sof axe5_eagle_top_hps.jic -o device=MT25QU02G -o flash_loader=A5ED065BB32AE5SR0 -o hps_path=$TOP_FOLDER/u-boot-socfpga/spl/u-boot-spl-dtb.hex -o mode=ASX4
 
 #### Windows Environment
 
         $ open a Nios V Command Shell
         $ cd <path to>/ghrd-socfpga/axe5_eagle_ghrd/output_files/
         $ copy u-boot-spl.ihex from linux host to the output_files directory
-        $ quartus_pfg -c axe5_eagle_top.sof axe5_eagle_top_hps.jic -o device=MT25QU02G -o flash_loader=A5ED065BB32AE5SR0 -o hps_path=u-boot-spl.ihex -o mode=ASX4
+        $ quartus_pfg -c axe5_eagle_top.sof axe5_eagle_top_hps.jic -o device=MT25QU02G -o flash_loader=A5ED065BB32AE5SR0 -o hps_path=u-boot-spl-dtb.hex -o mode=ASX4
 
 ### Downloading via JTAG
 
