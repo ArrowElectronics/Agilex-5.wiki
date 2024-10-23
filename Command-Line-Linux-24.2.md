@@ -146,7 +146,7 @@ Turn off RGB_LED2
 
         $ devmem2 0x28000050 w 0x07
 
-RGB_LED2 has been added as a LED device in Linux. This was done with the following [lines of code in the Device Tree]( https://github.com/ArrowElectronics/linux-socfpga/blob/socfpga-6.1.68-lts/arch/arm64/boot/dts/arrow/socfpga_agilex5_axe5_eagle.dts#L69)
+RGB_LED2 has been added as a LED device in Linux. This was done with the following [lines of code in the Device Tree]( https://github.com/ArrowElectronics/linux-socfpga/blob/socfpga-6.6.22-lts/arch/arm64/boot/dts/arrow/socfpga_agilex5_axe5_eagle.dts#L69)
 
 View the LEDs as devices
 
