@@ -185,7 +185,7 @@ This build flow is derived from the instructions on the [Building Bootloader for
 | --- | --- | --- | --- |
 | GHRD | [https://github.com/ArrowElectronics/ghrd-socfpga](https://github.com/ArrowElectronics/ghrd-socfpga) | master | [QPDS24.2.0.40_REL_GHRD](https://github.com/ArrowElectronics/ghrd-socfpga/releases/tag/QPDS24.2.0.40_REL_GHRD)/fcd06f71f3cbbceb077abb61db6bf91d994251cb |
 | Linux | [https://github.com/ArrowElectronics/linux-socfpga](https://github.com/ArrowElectronics/linux-socfpga) | socfpga-6.1.68-lts | [QPDS24.1_REL_AGILEX5_GSRD_PR](https://github.com/ArrowElectronics/linux-socfpga/releases/tag/QPDS24.1_REL_AGILEX5_GSRD_PR)/cb53958674af4994209a5c80ae2920ee01e64eb2 |
-| U-Boot | [https://github.com/ArrowElectronics/u-boot-socfpga](https://github.com/ArrowElectronics/u-boot-socfpga) | socfpga_v2023.10 | [QPDS24.1_REL_AGILEX5_GSRD_PR](https://github.com/ArrowElectronics/u-boot-socfpga/releases/tag/QPDS24.1_REL_AGILEX5_GSRD_PR)/84c6b5dd141471ccedaa116a681dedd443151282 |
+| U-Boot | [https://github.com/ArrowElectronics/u-boot-socfpga](https://github.com/ArrowElectronics/u-boot-socfpga) | socfpga_v2024.01 | [QPDS24.2_REL_AGILEX5_GSRD_PR](https://github.com/ArrowElectronics/u-boot-socfpga/releases/tag/QPDS24.2_REL_AGILEX5_GSRD_PR)/226c95959fb46533a2f1296b27cf647c5876854a |
 | Arm Trusted Firmware | [https://github.com/ArrowElectronics/arm-trusted-firmware](https://github.com/ArrowElectronics/arm-trusted-firmware) | socfpga_v2.10.1 | [QPDS24.2_REL_AGILEX5_GSRD_PR](https://github.com/ArrowElectronics/arm-trusted-firmware/releases/tag/QPDS24.2_REL_GSRD_PR)/4837356693ede42b849ed72f1864cc9c76c53a46 |
 
 ### Prerequisites
@@ -265,6 +265,8 @@ The following file is created:
         $ cd u-boot-socfpga 
         $ make mrproper 
         $ make socfpga_agilex5_axe5_eagle_defconfig
+        $ # use custom configuration file to merge with the default configuration obtained in .config file. 
+        $ ./scripts/kconfig/merge_config.sh -O . -m .config config-fragment
         $ ln -s ../arm-trusted-firmware/build/agilex5/release/bl31.bin 
         $ make -j 64 
 
