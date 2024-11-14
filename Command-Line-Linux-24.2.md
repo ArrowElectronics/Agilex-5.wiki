@@ -293,7 +293,7 @@ Download and compile Linux
 
         $ cd $TOP_FOLDER 
         $ rm -rf linux-socfpga
-        $ git clone -b QPDS24.2_REL_AGILEX5_GSRD_PR_A0 https://github.com/ArrowElectronics/linux-socfpga linux-socfpga 
+        $ git clone -b QPDS24.2_REL_AGILEX5_GSRD_PR_A1 https://github.com/ArrowElectronics/linux-socfpga linux-socfpga 
         $ cd linux-socfpga 
         $ make socfpga_agilex5_axe5_eagle_defconfig 
         $ make -j 64 Image && make arrow/socfpga_agilex5_axe5_eagle.dtb 
