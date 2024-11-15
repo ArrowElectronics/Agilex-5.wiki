@@ -72,9 +72,8 @@ The AXE5000 is an SoC board, based on Intel&reg; Agilex&reg; 5 E-Series SoC FPGA
 
 The following platforms are ready to be used in their existing state and do not require additional development effort
 
-* [First Agilex 5 Reference Design](https://github.com/ArrowElectronics/Agilex-5/wiki/First-Agilex5-Reference-Design)
-* [Golden Hardware Reference Design (GHRD)](https://github.com/ArrowElectronics/Agilex-5/wiki/The-Golden-Hardware-Reference-Design)
-* [Command-line Linux](https://github.com/ArrowElectronics/Agilex-5/wiki/Command-Line-Linux)
+* [First Agilex 5 Reference Design](https://github.com/ArrowElectronics/Agilex-5/wiki/First-Agilex5-Reference-Design-AXE5000)
+* [First Nios V Reference Design](https://github.com/ArrowElectronics/Agilex-5/wiki/First-Nios-V-Reference-Design-AXE5000)
 
 
 <!--
@@ -89,8 +88,8 @@ SJK Tutorial
 
 ## Developer Documentation
 
-* [AXE5-Eagle User Guide](https://github.com/ArrowElectronics/Agilex-5/wiki/AXE5-Eagle-User-Guide)
-* [Board Block Diagrams](https://github.com/ArrowElectronics/Agilex-5/wiki/AXE5-Eagle-block-diagrams)
+* [AXE5-Eagle User Guide](https://github.com/ArrowElectronics/Agilex-5/wiki/AXE5-AXE5000-User-Guide)
+* [Board Block Diagrams](https://github.com/ArrowElectronics/Agilex-5/wiki/AXE5-AXE5000-block-diagrams)
 * [Board Schematics](https://github.com/ArrowElectronics/Agilex-5/wiki/TEI00185-schematics)
 * [Board Assembly Diagram](https://github.com/ArrowElectronics/Agilex-5/wiki/TEI00185-assembly)
 * [Board Bill of Materials](https://github.com/ArrowElectronics/Agilex-5/wiki/TEI00185-bill-of-materials)
@@ -111,7 +110,7 @@ All rights in intellectual property owned or licensed by Seller or Supplier are 
 
 ***
 
-**[Return - Table of Contents](https://github.com/ArrowElectronics/Agilex-5/wiki/Agilex-5-E-Series-AXE5-Eagle-Development-Platform#table-of-contents)**  
-**[Return - AXE5-Eagle Platform](#arrow-axe5-eagle-development-platform-featuring-the-intel-agilex-5-e-series)**  
+**[Return - Table of Contents](https://github.com/ArrowElectronics/Agilex-5/wiki/Agilex-5-E-Series-AXE5-AXE5000-Development-Platform#table-of-contents)**  
+**[Return - AXE5-Eagle Platform](#arrow-axe5-AXE5000-development-platform-featuring-the-intel-agilex-5-e-series)**  
 
   
