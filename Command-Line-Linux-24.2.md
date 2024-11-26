@@ -307,7 +307,6 @@ The following files are created:
         $ wget https://raw.githubusercontent.com/ArrowElectronics/refdes-agilex5/QPDS24.2_REL_AGILEX5_GSRD_PR/scripts/fit_kernel_agilex5.its
         $ cp $TOP_FOLDER/linux-socfpga/arch/arm64/boot/dts/arrow/socfpga_agilex5_axe5_eagle.dtb socfpga_agilex5_axe5_eagle.dtb
         $ cp $TOP_FOLDER/linux-socfpga/arch/arm64/boot/Image Image
-        $ lzma Image
         $ mkimage -f fit_kernel_agilex5.its kernel.itb
 
 The following file is created:
