@@ -8,12 +8,12 @@
 1. [Getting Started](https://github.com/ArrowElectronics/Agilex-5/wiki/Getting-Started)
 1. [Unboxing](https://github.com/ArrowElectronics/Agilex-5/wiki/Unboxing)
 1. [Reference Designs](#reference-designs)
+1. [Demonstrations](#demonstrations)
 1. [Documentation](#developer-documentation)
 1. [Notes](https://github.com/ArrowElectronics/Agilex-5/wiki/Notes-for-AXE5-Eagle)
 1. [Terms of Use](#terms-of-use)
 
 <!--
-1. [Demos](#demos)
 1. [Tutorials](https://github.com/ArrowElectronics/Agilex-5/wiki/tutorials)
 1. [Workshops](https://github.com/ArrowElectronics/Agilex-5/wiki/Workshops)
 -->
@@ -75,6 +75,14 @@ The following platforms are ready to be used in their existing state and do not 
 * [First Agilex 5 Reference Design](https://github.com/ArrowElectronics/Agilex-5/wiki/First-Agilex5-Reference-Design)
 * [Golden Hardware Reference Design (GHRD)](https://github.com/ArrowElectronics/Agilex-5/wiki/The-Golden-Hardware-Reference-Design)
 * [Command-line Linux](https://github.com/ArrowElectronics/Agilex-5/wiki/Command-Line-Linux)
+
+## Demonstrations
+
+The demonstrations designs listed below have been developed by Arrow and our partners to highlight the capabilities and features of the Agilex 5 family of FPGAs.
+
+<!--
+*[MLE Placeholder]((https://github.com/ArrowElectronics/Agilex-5/wiki/The-Golden-Hardware-Reference-Design)
+-->
 
 
 <!--
