@@ -80,7 +80,7 @@ The following platforms are ready to be used in their existing state and do not 
 
 The demonstration designs listed below have been developed by Arrow and our partners to highlight the capabilities and features of the Agilex 5 family of FPGAs.
 
-* [MLE](https://github.com/ArrowElectronics/Agilex-5/wiki/MLE)
+* [MLE SmartNIC](https://github.com/ArrowElectronics/Agilex-5/wiki/MLE_SmartNIC)
 
 
 
