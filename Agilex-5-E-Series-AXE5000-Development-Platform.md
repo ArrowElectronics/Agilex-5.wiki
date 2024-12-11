@@ -35,7 +35,6 @@ The AXE5000 is an FPGA board, based on Altera&trade; Agilex&reg; 5 E-Series FPGA
 - Temperature: Extended (Tj = 0 °C to 100 °C)
 #### __Memory/Storage__
 - 128 Mb HyperRAM 2.1 x8 pSRAM
-- 1 GB LPDDR4 SDRAM for FPGA Fabric
 - 256 Mb QSPI for configuration via the SDM
 #### __On Board__
 - USB Blaster III
