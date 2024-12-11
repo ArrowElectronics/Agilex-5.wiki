@@ -1,4 +1,4 @@
-# Arrow AXE5000 Development Platform featuring the [Altera Agilex&reg; 5 E-Series](https://www.intel.com/content/www/us/en/products/details/fpga/agilex/5.html)
+# Arrow AXE5000 Development Platform featuring the [Altera&trade; Agilex&reg; 5 E-Series](https://www.intel.com/content/www/us/en/products/details/fpga/agilex/5.html)
 
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/read_getting_started.png" width="500"  />
 
@@ -6,7 +6,6 @@
 1. [Overview](#overview)
 1. [Introduction](#introduction) 
 1. [Getting Started](https://github.com/ArrowElectronics/Agilex-5/wiki/Getting-Started-AXE5000)
-1. [Unboxing](https://github.com/ArrowElectronics/Agilex-5/wiki/Unboxing-AXE5000)
 1. [Reference Designs](#reference-designs)
 1. [Documentation](#developer-documentation)
 1. [Notes](https://github.com/ArrowElectronics/Agilex-5/wiki/Notes-for-AXE5000)
@@ -16,51 +15,43 @@
 
 # Overview
 
-This Arrow Electronics full-featured development kit uses the latest Intel&reg; Agilex&reg; 5 E-series SoC FPGA.
+This Arrow Electronics full-featured development kit uses the latest Altera&trade; Agilex&reg; 5 E-series FPGA.
 
-Arrow’s Devkit enables customers to evaluate the features of the Agilex&reg; 5 E and speed up their development. With the FMC and CRUVI LS/HS connectors, various adapter boards can be connected, to add more peripherals.
+Arrow’s Devkit enables customers to evaluate the features of the Agilex&reg; 5 E and speed up their development. With the CRUVI HS and Arduino MKR connectors, various adapter boards can be connected, to add more peripherals.
 
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/AXE5000/AXE5000.png" width="600" hspace="30" />
 
-Completed reference designs are provided with a Quick Start guide, and instructions on how to rebuild the design. Complete bootable SD card images are also provided for each reference design.
+Completed reference designs are provided with a Quick Start guide, and instructions on how to rebuild the design.
 
 ## Introduction
-The AXE5000 is an SoC board, based on Intel&reg; Agilex&reg; 5 E-Series SoC FPGA.
+The AXE5000 is an FPGA board, based on Altera&trade; Agilex&reg; 5 E-Series FPGA (no HPS).
 
 ### Key Features
 
-#### __SoC FPGA__
-- Intel&reg; Agilex&reg; 5 E-Series SoC FPGA (A5ED065BB32AE4S)
-- Package: BGA 1596-pin 32mm x 32mm (B32A)
-- Speed Grade: 4
+#### __FPGA__
+- Altera&trade; Agilex&reg; 5 E-Series FPGA (A5EC0608BM16AE6S)
+- Package: MBGA 896-pin 16mm x 16mm 0.5mm pitch (M16A)
+- Speed Grade: 6
 - Temperature: Extended (Tj = 0 °C to 100 °C)
 #### __Memory/Storage__
-- 1 GB LPDDR4 SDRAM for HPS
+- 128 Mb HyperRAM 2.1 x8 pSRAM
 - 1 GB LPDDR4 SDRAM for FPGA Fabric
-- 2 Gb QSPI for configuration via the SDM
-- microSD Card cage connected to the HPS
+- 256 Mb QSPI for configuration via the SDM
 #### __On Board__
-- EEPROM
-- 2x Temperature Sensors
-- LED's & Buttons
+- USB Blaster III
+- 3-axis Accelerometer
+- 2x RGB LED's
+- 1x LED
+- 2x DIP Switches
+- 2x Buttons
+
 #### __Interfaces__
-- FMC+ Connector
-- 2x CRUVI HS Connector
-- 2x CRUVI LS Connector
-- JTAG 
-- UART via JTAG header (for FPGA)
-- UART via micro USB B Connector (for HPS)
-- 4-port USB HUB supporting 2.0 or 3.1 devices
-- 2x 1Gb Ethernet via RJ45 Connector
-- microSD connector
-- HDMI output
-- 2x 10Gb SFP+ cages
-- RGB LEDs
-- Push-Buttons
-- DIP Switches
+- 1x CRUVI HS Connector
+- 1x Arduino MKR Connector
+- UART via USB Blaster Connector
 
 #### __Power__
-- 12 V Input supply voltage
+- 5 V Input supply voltage via USB-C COnnector
 
 ## Reference Designs
 
@@ -70,23 +61,14 @@ The following platforms are ready to be used in their existing state and do not 
 * [First Nios V Reference Design](https://github.com/ArrowElectronics/Agilex-5/wiki/First-Nios-V-Reference-Design-AXE5000)
 
 
-<!--
-* [Desktop Linux](https://github.com/ArrowElectronics/Agilex-5/wiki/AXE5-Eagle-Desktop-Quick-Start-Guide)
-* [MIPI Camera with HDMI Display](https://github.com/ArrowElectronics/Agilex-5/wiki/AXE5-Eagle-MIPI-Quick-Start-Guide)
--->
-
-<!--
-SJK Tutorial
-* [Golden Hardware Reference Design (GHRD)](https://github.com/ArrowElectronics/Agilex-5/wiki/Golden-Hardware-Reference-Design)
--->
 
 ## Developer Documentation
 
 * [AXE5-Eagle User Guide](https://github.com/ArrowElectronics/Agilex-5/wiki/AXE5-AXE5000-User-Guide)
 * [Board Block Diagrams](https://github.com/ArrowElectronics/Agilex-5/wiki/AXE5-AXE5000-block-diagrams)
-* [Board Schematics](https://github.com/ArrowElectronics/Agilex-5/wiki/TEI00185-schematics)
-* [Board Assembly Diagram](https://github.com/ArrowElectronics/Agilex-5/wiki/TEI00185-assembly)
-* [Board Bill of Materials](https://github.com/ArrowElectronics/Agilex-5/wiki/TEI00185-bill-of-materials)
+* [Board Schematics](https://github.com/ArrowElectronics/Agilex-5/blob/main/images/AXE5000/SCH-TEI0181-01-MDE-2-A.PDF)
+* [Board Assembly Diagram](https://github.com/ArrowElectronics/Agilex-5/blob/main/images/AXE5000/AD-TEI0181-01-MDE-2-A.PDF)
+* [Board Bill of Materials](https://github.com/ArrowElectronics/Agilex-5/blob/main/images/AXE5000/BOM-TEI0181-01-MDE-2-A.csv)
 <!-- * [Connector Pinouts](https://github.com/ArrowElectronics/Agilex-5/wiki/AXE5-Eagle-connector-pinout)-->
 * [Agilex&reg; 5 E-Series Resources](https://github.com/ArrowElectronics/Agilex-5/wiki/Resources)
 
