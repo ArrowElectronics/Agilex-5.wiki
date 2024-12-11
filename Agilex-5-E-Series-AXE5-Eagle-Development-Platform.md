@@ -76,11 +76,12 @@ The following platforms are ready to be used in their existing state and do not 
 * [Golden Hardware Reference Design (GHRD)](https://github.com/ArrowElectronics/Agilex-5/wiki/The-Golden-Hardware-Reference-Design)
 * [Command-line Linux](https://github.com/ArrowElectronics/Agilex-5/wiki/Command-Line-Linux)
 
+<!--
 ## Demonstrations
 
 The demonstration designs listed below have been developed by Arrow and our partners to highlight the capabilities and features of the Agilex 5 family of FPGAs.
 
-<!--
+
 * [MLE SmartNIC](https://github.com/ArrowElectronics/Agilex-5/wiki/MLE_SmartNIC)
 -->
 
