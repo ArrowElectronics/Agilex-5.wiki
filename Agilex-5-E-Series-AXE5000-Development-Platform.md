@@ -12,12 +12,6 @@
 1. [Notes](https://github.com/ArrowElectronics/Agilex-5/wiki/Notes-for-AXE5000)
 1. [Terms of Use](#terms-of-use)
 
-<!--
-1. [Demos](#demos)
-1. [Tutorials](https://github.com/ArrowElectronics/Agilex-5/wiki/tutorials)
-1. [Workshops](https://github.com/ArrowElectronics/Agilex-5/wiki/Workshops)
--->
-
 
 
 # Overview
