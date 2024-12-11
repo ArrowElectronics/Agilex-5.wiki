@@ -50,7 +50,7 @@ The AXE5000 is an FPGA board, based on Altera&trade; Agilex&reg; 5 E-Series FPGA
 - UART via USB Blaster Connector
 
 #### __Power__
-- 5 V Input supply voltage via USB-C COnnector
+- 5 V Input supply voltage via USB-C Connector
 
 ## Reference Designs
 
