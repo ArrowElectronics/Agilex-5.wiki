@@ -184,9 +184,9 @@ This build flow is derived from the instructions on the [Building Bootloader for
 | __Component__ | __Location__ | __Branch__ | __Tag/Commit ID__ |
 | --- | --- | --- | --- |
 | GHRD | [https://github.com/ArrowElectronics/ghrd-socfpga](https://github.com/ArrowElectronics/ghrd-socfpga) | master | [QPDS24.3_REL_GSRD_PR](https://github.com/ArrowElectronics/ghrd-socfpga/releases/tag/QPDS24.3_REL_GSRD_PR)/151a26be0aea93bb23064fea064b0b2f8843d201 |
-| Linux | [https://github.com/ArrowElectronics/linux-socfpga](https://github.com/ArrowElectronics/linux-socfpga) | socfpga-6.6.37-lts | [QPDS24.3_REL_GSRD_PR](https://github.com/ArrowElectronics/linux-socfpga/releases/tag/QPDS24.3_REL_GSRD_PR)/2521d41313cf2bf37931c07c35abaa1f3f39601a |
-| U-Boot | [https://github.com/ArrowElectronics/u-boot-socfpga](https://github.com/ArrowElectronics/u-boot-socfpga) | socfpga_v2024.04 | [QPDS24.3_REL_GSRD_PR](https://github.com/ArrowElectronics/u-boot-socfpga/releases/tag/QPDS24.3_REL_GSRD_PR)/226c95959fb46533a2f1296b27cf647c5876854a |
-| Arm Trusted Firmware | [https://github.com/ArrowElectronics/arm-trusted-firmware](https://github.com/ArrowElectronics/arm-trusted-firmware) | socfpga_v2.11.0 | [QPDS24.3_REL_GSRD_PR](https://github.com/ArrowElectronics/arm-trusted-firmware/releases/tag/QPDS24.3_REL_GSRD_PR)/4837356693ede42b849ed72f1864cc9c76c53a46 |
+| Linux | [https://github.com/ArrowElectronics/linux-socfpga](https://github.com/ArrowElectronics/linux-socfpga) | socfpga-6.6.37-lts | [QPDS24.3_REL_GSRD_PR](https://github.com/ArrowElectronics/linux-socfpga/releases/tag/QPDS24.3_REL_GSRD_PR)/e98c5f87520c8ceb08d7a98a69957db06c7ff79d |
+| U-Boot | [https://github.com/ArrowElectronics/u-boot-socfpga](https://github.com/ArrowElectronics/u-boot-socfpga) | socfpga_v2024.04 | [QPDS24.3_REL_GSRD_PR](https://github.com/ArrowElectronics/u-boot-socfpga/releases/tag/QPDS24.3_REL_GSRD_PR)/dc428c375177c186c47b8eee7f90629921f0e577 |
+| Arm Trusted Firmware | [https://github.com/ArrowElectronics/arm-trusted-firmware](https://github.com/ArrowElectronics/arm-trusted-firmware) | socfpga_v2.11.0 | [QPDS24.3_REL_GSRD_PR](https://github.com/ArrowElectronics/arm-trusted-firmware/releases/tag/QPDS24.3_REL_GSRD_PR)/9aee18305b73651b74301483510c29fef9ce23ce |
 
 ### Prerequisites
 
@@ -226,7 +226,7 @@ For Linux, specify the path to the Quartus installation
 Clone the repository
 
         $ cd $TOP_FOLDER
-        $ git clone -b QPDS24.3.0.212_REL_GHRD https://github.com/ArrowElectronics/ghrd-socfpga ghrd-socfpga
+        $ git clone -b QPDS24.3_REL_GSRD_PR https://github.com/ArrowElectronics/ghrd-socfpga ghrd-socfpga
         $ cd ghrd-socfpga/axe5_eagle_ghrd
 
 Open Quartus and load the Project
@@ -244,7 +244,7 @@ The following file is created:
 
         $ cd $TOP_FOLDER
         $ rm -rf arm-trusted-firmware
-        $ git clone -b QPDS24.3_REL_AGILEX5_GSRD_PR https://github.com/ArrowElectronics/arm-trusted-firmware arm-trusted-firmware
+        $ git clone -b QPDS24.3_REL_GSRD_PR https://github.com/ArrowElectronics/arm-trusted-firmware arm-trusted-firmware
         $ cd arm-trusted-firmware
         $ make -j 48 PLAT=agilex5 bl31 
 
@@ -255,7 +255,7 @@ The following file is created:
 
         $ cd $TOP_FOLDER 
         $ rm -rf u-boot-socfpga 
-        $ git clone -b QPDS24.3_REL_AGILEX5_GSRD_PR https://github.com/ArrowElectronics/u-boot-socfpga u-boot-socfpga 
+        $ git clone -b QPDS24.3_REL_GSRD_PR https://github.com/ArrowElectronics/u-boot-socfpga u-boot-socfpga 
         $ cd u-boot-socfpga 
         $ make clean && make mrproper 
         $ make socfpga_agilex5_axe5_eagle_defconfig
@@ -287,7 +287,7 @@ Download and compile Linux
 
         $ cd $TOP_FOLDER 
         $ rm -rf linux-socfpga
-        $ git clone -b QPDS24.3_REL_AGILEX5_GSRD_PR https://github.com/ArrowElectronics/linux-socfpga linux-socfpga 
+        $ git clone -b QPDS24.3_REL_GSRD_PR https://github.com/ArrowElectronics/linux-socfpga linux-socfpga 
         $ cd linux-socfpga 
         $ make socfpga_agilex5_axe5_eagle_defconfig 
         $ make -j 64 Image && make arrow/socfpga_agilex5_axe5_eagle.dtb 
