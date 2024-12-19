@@ -274,8 +274,8 @@ U-boot will look for the boot.scr.uimg file in the devices specified by the ${bo
 
         $ cd $TOP_FOLDER
         $ rm -rf uboot-script && mkdir uboot-script && cd uboot-script
-        $ wget https://raw.githubusercontent.com/ArrowElectronics/refdes-agilex5/QPDS24.3_REL_AGILEX5_GSRD_PR/scripts/uboot.txt
-        $ wget https://raw.githubusercontent.com/ArrowElectronics/refdes-agilex5/QPDS24.3_REL_AGILEX5_GSRD_PR/scripts/uboot_script.its
+        $ wget https://raw.githubusercontent.com/ArrowElectronics/refdes-agilex5/QPDS24.2_REL_AGILEX5_GSRD_PR/scripts/uboot.txt
+        $ wget https://raw.githubusercontent.com/ArrowElectronics/refdes-agilex5/QPDS24.2_REL_AGILEX5_GSRD_PR/scripts/uboot_script.its
         $ mkimage -f uboot_script.its boot.scr.uimg
 
 The following file is created:
@@ -300,7 +300,7 @@ The following files are created:
 
         $ cd $TOP_FOLDER
         $ rm -rf kernel_itb && mkdir kernel_itb && cd kernel_itb
-        $ wget https://raw.githubusercontent.com/ArrowElectronics/refdes-agilex5/QPDS24.3_REL_AGILEX5_GSRD_PR/scripts/fit_kernel_agilex5.its
+        $ wget https://raw.githubusercontent.com/ArrowElectronics/refdes-agilex5/QPDS24.2_REL_AGILEX5_GSRD_PR/scripts/fit_kernel_agilex5.its
         $ cp $TOP_FOLDER/linux-socfpga/arch/arm64/boot/dts/arrow/socfpga_agilex5_axe5_eagle.dtb socfpga_agilex5_axe5_eagle.dtb
         $ cp $TOP_FOLDER/linux-socfpga/arch/arm64/boot/Image Image
         $ mkimage -f fit_kernel_agilex5.its kernel.itb
