@@ -340,6 +340,7 @@ Determine the device associated with the SD card on the host. Run the command be
           -P rootfs/*,num=2,format=ext3,size=512M \
           -s 1024M \
           -n sdcard.img
+        $ sudo chmod 777 sdcard.img
         $ cd ..
 
 Use dd utility to write the SD image to the SD card. Substitute the letter x with the actual drive letter discovered above.
