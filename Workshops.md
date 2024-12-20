@@ -4,7 +4,7 @@ Click on the link below to download the Workshop Installation manual.
 
 Click on the link below to download the Workshop source material.
 
-[Download Arrow Agilex 5 Workshop Source material Q24.2](https://axe5-eagle.s3.us-east-1.amazonaws.com/Workshops/Agilex5_Workshops_242_20241211.zip)
+[Download Arrow Agilex 5 Workshop Source material Q24.2](https://axe5-eagle.s3.us-east-1.amazonaws.com/Workshops/Agilex5_Workshops_242_20241110.zip)
 
 Click on the link below to download the Ubuntu 22.04 LTs Virtual Machine
 
