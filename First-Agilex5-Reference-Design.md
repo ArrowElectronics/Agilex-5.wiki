@@ -19,7 +19,6 @@ Additionally, the FPGA_PB2 and FPGA_PB3 push-buttons are tied directly to the Gr
 Open a shell (niosv command shell for Windows)
 
         $ mkdir axe5_eagle
-        $ cd axe5_eagle
 
 ### Build the Reference Design
 
