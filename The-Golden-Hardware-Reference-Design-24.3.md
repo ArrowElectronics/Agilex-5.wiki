@@ -12,7 +12,7 @@ The Golden Hardware Reference Design (GHRD) for the AXE5-Eagle Development Platf
   
 ## Prerequisites
 
-   - Intel Quartus Prime Pro Edition v24.2
+   - Intel Quartus Prime Pro Edition v24.3
 
 ## Release Contents
 
@@ -20,7 +20,7 @@ The Golden Hardware Reference Design (GHRD) for the AXE5-Eagle Development Platf
 
 | __Component__ | __Location__ | __Branch__ | __Tag/Commit ID__ |
 | --- | --- | --- | --- |
-| GHRD | [https://github.com/ArrowElectronics/ghrd-socfpga](https://github.com/ArrowElectronics/ghrd-socfpga) | master | [QPDS24.2.0.40_REL_GHRD](https://github.com/ArrowElectronics/ghrd-socfpga/releases/tag/QPDS24.2.0.40_REL_GHRD)/fcd06f71f3cbbceb077abb61db6bf91d994251cb |
+| GHRD | [https://github.com/ArrowElectronics/ghrd-socfpga](https://github.com/ArrowElectronics/ghrd-socfpga) | master | [QPDS24.3_REL_GSRD_PR](https://github.com/ArrowElectronics/ghrd-socfpga/releases/tag/QPDS24.3_REL_GSRD_PR)/3d4c1b7ef5fd1ad0ebfe02e35b40a1d1febc5418 |
 
 ## Overview
 
@@ -118,7 +118,7 @@ Open a shell (Nios V Command Shell for Windows)
 
 For Linux only, specify a path to the Quartus installation
 
-        $ export PATH="<path to >/intelFPGA_pro/24.2/quartus/bin64:$PATH"
+        $ export PATH="<path to >/intelFPGA_pro/24.3/quartus/bin64:$PATH"
 
 Create a project directory
 
@@ -157,7 +157,7 @@ This section presents how to add the u-boot First Stage Boot Loader (FSBL) to th
 
 #### Download a prebuilt FSBL
 
-Download [First Stage Boot Loader (FSBL)](https://axe5-eagle.s3.us-east-1.amazonaws.com/QPDS24.2_REL_AGILEX5_GSRD_PR/u-boot-spl-dtb.hex) and copy it into the agilex_5/ghrd-socfpga/axe5_eagle_ghrd/output_files folder
+Download [First Stage Boot Loader (FSBL)](https://axe5-eagle.s3.us-east-1.amazonaws.com/QPDS24.3_REL_AGILEX5_GSRD_PR/u-boot-spl-dtb.hex) and copy it into the agilex_5/ghrd-socfpga/axe5_eagle_ghrd/output_files folder
 
         $ cd agilex_5/ghrd-socfpga/axe5_eagle_ghrd/output_files/
         $ quartus_pfg -c axe5_eagle_top.sof  axe5_eagle_top_hps.sof -o hps_path=u-boot-spl-dtb.hex
