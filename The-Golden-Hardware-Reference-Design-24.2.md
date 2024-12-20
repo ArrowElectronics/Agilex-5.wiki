@@ -131,7 +131,7 @@ This can be built under Windows or Linux.
 
 Clone the repository.
 
-        $ git clone https://github.com/ArrowElectronics/ghrd-socfpga ghrd-socfpga
+        $ git clone -b QPDS24.2.0.40_REL_GHRD https://github.com/ArrowElectronics/ghrd-socfpga ghrd-socfpga
         $ cd ghrd-socfpga/axe5_eagle_ghrd
 
 Open Quartus and load the Project
