@@ -8,6 +8,15 @@ This reference design implements a Nios V/m Microcontroller. The Nios® V/m Micr
 
 For more information on the suite of Nios V processor, click on the [Nios V processor landing page](https://www.intel.com/content/www/us/en/products/details/fpga/intellectual-property/processors-peripherals/niosv.html).
 
+## Block Diagram
+
+The reference design includes
+
+* Nios V/g Microcontroller
+* Onchip RAM
+* JTAG UART
+* System ID peripheral
+
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/AXE5000/first_niosv_refdes.png" width="900" hspace="20"/><br>
 
 ### Prerequisites
