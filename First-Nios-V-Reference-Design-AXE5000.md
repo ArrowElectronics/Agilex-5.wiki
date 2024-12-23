@@ -5,7 +5,7 @@
 This reference design uses only FPGA fabric resources. A differential 25MHz clock drives a PLL. The PLL generates a 2 MHz output clock from the 25 MHz input clock. This is used to clock a 24-bit binary counter. The three most significant bits of the counter are connected to the red, green, and blue LEDs of the RGB_LED. The LED will cycle through eight colors, with RED being the longest since it is connected to the most significant bit of the counter.
 If you press the USER_BTN push button, the design will be held in reset and the LED colors will stop changing. Changing the position of DIP_SW[0] will reverse the direction of the colors since the count is down instead of up.
 
-<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/AXE5000/block_diagram_axe5000v1.png" width="900" hspace="20"/><br>
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/AXE5000/first_niosv_refdes.png" width="900" hspace="20"/><br>
 
 ### Prerequisites
 
