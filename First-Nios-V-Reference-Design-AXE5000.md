@@ -4,7 +4,7 @@
 
 This reference design implements a Nios V/m Microcontroller. The Nios® V/m Microcontroller is a soft core processor developed by Intel based on the RISC-V instruction set. A complete portfolio of Niov V processors is available, ranging from the Nios V/c Compact Microcontroller to the Nios V/g General Purpose Processor.
 
-<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/AXE5000/nios_v_portfolio.png" width="550" hspace="20"/><br>
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/AXE5000/nios_v_portfolio.png" width="850" hspace="20"/><br>
 
 For more information on the suite of Nios V processor, click on the [Nios V processor landing page](https://www.intel.com/content/www/us/en/products/details/fpga/intellectual-property/processors-peripherals/niosv.html).
 
@@ -17,7 +17,7 @@ The reference design includes
 * JTAG UART
 * System ID peripheral
 
-<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/AXE5000/first_niosv_refdes.png" width="900" hspace="20"/><br>
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/AXE5000/first_niosv_refdes.png" width="700" hspace="20"/><br>
 
 ### Prerequisites
 
