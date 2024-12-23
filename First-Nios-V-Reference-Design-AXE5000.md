@@ -2,9 +2,9 @@
 
 ## Introduction
 
-This reference design implements a Nios V/g General Purpose soft core processor. The Nios® V/m processor is a microcontroller core developed by Intel based on the RISC-V instruction set. A complete portfolio of Niov V processors is available, ranging from the Nios V/c Compact Microcontroller to the Nios V/g General Purpose Processor.
+This reference design implements a Nios V/m Microcontroller. The Nios® V/m Microcontroller is a soft core processor developed by Intel based on the RISC-V instruction set. A complete portfolio of Niov V processors is available, ranging from the Nios V/c Compact Microcontroller to the Nios V/g General Purpose Processor.
 
-<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/AXE5000/nios_v_portfolio.png" width="900" hspace="20"/><br>
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/AXE5000/nios_v_portfolio.png" width="850" hspace="20"/><br>
 
 For more information on the suite of Nios V processor, click on the link below.
 
