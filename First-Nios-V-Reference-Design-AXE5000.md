@@ -17,7 +17,7 @@ The reference design includes
 * JTAG UART
 * System ID peripheral
 
-<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/AXE5000/first_niosv_refdes.png" width="700" hspace="20"/><br>
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/AXE5000/first_niosv_refdes.png" width="500" hspace="20"/><br>
 
 ### Prerequisites
 
