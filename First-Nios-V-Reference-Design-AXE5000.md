@@ -64,26 +64,19 @@ The following file is created:
 
 The following components are required for the demo:
 
-* AXE5-Eagle (TEI0185) development board,
-* 12VDC 40W power supply
-* Arrow-USB-Blaster (TEI-0004-02) for downloading to the FPGA
+* AXE5000 (TEI0181) development board,
+* 1??W power supply
+* USB Cable
 
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/yocto-linux.png" width="800" hspace="20"/><br>
 
-Depending on the kit revision, additional components may need to be obtained. Please click on [this link](https://github.com/ArrowElectronics/Agilex-5/wiki/Notes-for-AXE5-Eagle#development-kit-contents) to review.
-
 ### Assemble the Hardware
 
-* Plug the Arrow-USB-Blaster (TEI0004-02) into J34 with the USB connector facing to the right.
+* Plug the USB Cable into J?? into the USB connector.
 
-<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/AXE5000/first_niosv_refdes.png" width="200" hspace="20"/><br>
-
-* Connect the power supply to the AXE5-Eagle J29 barrel connector
-* Plug the AC-DC adapter into an AC outlet
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/arrow-blaster.png" width="200" hspace="20"/><br>
 
 ## Program the FPGA configuration file
-
-The FPGA JTAG chain will expose 1 or 2 endpoints when Auto Detected from the programmer. Follow the appropriate instructions to program the Agilex 5 FPGA for either scenario. 
 
 Open the Quartus Programmer
 
@@ -93,15 +86,9 @@ Detect the JTAG chain
 
         $ Processing --> Auto Detect
 
-Option 1: One Device
-
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/prog_auto_1_jtag.png" width="400" hspace="20"/><br>
 
-Option 2: Two Devices
-
-<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/prog_auto_2_jtag.png" width="400" hspace="20"/><br>
-
-Select the A5EC065BB32AE4SR0 device in the topology diagram
+Select the A5EC008BM16AE device in the topology diagram
 
 Program the device
 
@@ -114,7 +101,7 @@ This will take a few seconds to complete.
 
 ## Run the demo
 
-RGB_LED0 will begin cycling through Red --> Green --> Blue when the sof file has been downloaded. Press the FPGA_PB2 button to illuminate RGB_LED1 in green and the FPGA_PB3 button to illuminate RGB_LED1 in blue. 
+The RGB_LED will begin cycling through Red --> Green --> Blue after downloading the sof file. Press the USER_BTN button to reset the logic and move the DIP_SW[0] position to reverse the count direction. 
 
 
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/FPGA_PB2_PB3.png" width="250" hspace="20"/><br>
