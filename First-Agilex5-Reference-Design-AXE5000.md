@@ -51,26 +51,19 @@ The following file is created:
 
 The following components are required for the demo:
 
-* AXE5-Eagle (TEI0185) development board,
-* 12VDC 40W power supply
-* Arrow-USB-Blaster (TEI-0004-02) for downloading to the FPGA
+* AXE5000 (TEI0181) development board,
+* 1??W power supply
+* USB Cable
 
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/yocto-linux.png" width="800" hspace="20"/><br>
 
-Depending on the kit revision, additional components may need to be obtained. Please click on [this link](https://github.com/ArrowElectronics/Agilex-5/wiki/Notes-for-AXE5-Eagle#development-kit-contents) to review.
-
 ### Assemble the Hardware
 
-* Plug the Arrow-USB-Blaster (TEI0004-02) into J34 with the USB connector facing to the right.
+* Plug the USB Cable into J?? into the USB connector.
 
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/arrow-blaster.png" width="200" hspace="20"/><br>
 
-* Connect the power supply to the AXE5-Eagle J29 barrel connector
-* Plug the AC-DC adapter into an AC outlet
-
 ## Program the FPGA configuration file
-
-The FPGA JTAG chain will expose 1 or 2 endpoints when Auto Detected from the programmer. Follow the appropriate instructions to program the Agilex 5 FPGA for either scenario. 
 
 Open the Quartus Programmer
 
@@ -95,7 +88,7 @@ This will take a few seconds to complete.
 
 ## Run the demo
 
-The RGB_LED will begin cycling through Red --> Green --> Blue when the sof file has been downloaded. Press the USER_BTN button to reset the logic and move the DIP_SW[0] position to reverse the count direction. 
+The RGB_LED will begin cycling through Red --> Green --> Blue after downloading the sof file. Press the USER_BTN button to reset the logic and move the DIP_SW[0] position to reverse the count direction. 
 
 
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/FPGA_PB2_PB3.png" width="250" hspace="20"/><br>
