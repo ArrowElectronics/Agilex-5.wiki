@@ -36,7 +36,7 @@ Open a shell (niosv command shell for Windows)
         $ mkdir axe5000
         $ cd axe5000
 
-### Build the Reference Design
+### Build the Quartus Reference Design
 
 This can be built under Windows or Linux. 
 
