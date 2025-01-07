@@ -67,16 +67,15 @@ The following file is created:
 The following components are required for the demo:
 
 * AXE5000 (TEI0181) development board,
-* 1??W power supply
-* USB Cable
+* USB C Cable
 
-<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/yocto-linux.png" width="800" hspace="20"/><br>
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/AXE5000/axe5000_board.png" width="850" hspace="20"/><br>
 
 ### Assemble the Hardware
 
 * Plug the USB Cable into J?? into the USB connector.
 
-<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/arrow-blaster.png" width="200" hspace="20"/><br>
+
 
 ## Program the FPGA configuration file
 
