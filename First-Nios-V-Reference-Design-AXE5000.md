@@ -99,9 +99,23 @@ Program the device
 This will take a few seconds to complete.
 
 
-## Run the demo
+## Run the Nios V software
 
-The RGB_LED will begin cycling through Red --> Green --> Blue after downloading the sof file. Press the USER_BTN button to reset the logic and move the DIP_SW[0] position to reverse the count direction. 
+### Launch the Nios V command shell
 
+        $ Windows search --> Nios V.
+
+### Navigate to the project directory
+
+        $ cd "axe5000/refdes-agilex5/axe5000/first_niosv_refdes"  
+
+### Download the Nios V ELF file
+
+         $ niosv-download -g -r -c 1 software/app/build/Debug/app.elf
+
+### Open a JTAG UART terminal
+
+         $ juart-terminal
 
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/FPGA_PB2_PB3.png" width="250" hspace="20"/><br>
+ 
