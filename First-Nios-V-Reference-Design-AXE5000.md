@@ -69,13 +69,11 @@ The following components are required for the demo:
 * AXE5000 (TEI0181) development board,
 * USB C Cable
 
-<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/axe5000_board.png" width="850" hspace="20"/><br>
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/axe5000_board.png" width="600" hspace="20"/><br>
 
 ### Assemble the Hardware
 
-* Plug the USB Cable into J?? into the USB connector.
-
-
+* Plug the USB Cable into J9, the USB C connector.
 
 ## Program the FPGA configuration file
 
