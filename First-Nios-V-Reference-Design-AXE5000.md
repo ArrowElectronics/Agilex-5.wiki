@@ -119,5 +119,5 @@ This will take a few seconds to complete.
 
          $ juart-terminal
 
-<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/FPGA_PB2_PB3.png" width="250" hspace="20"/><br>
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/AXE5000/niosv_hello_world.png" width="850" hspace="20"/><br>
  
