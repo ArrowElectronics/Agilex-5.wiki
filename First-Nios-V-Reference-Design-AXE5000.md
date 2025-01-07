@@ -25,6 +25,8 @@ The reference design includes
 * Host machine running Linux or Windows.
 * Internet connection to download the tools and clone the repositories from github. If you are behind a firewall you will need your system administrator to enable you to get to the git trees.
 * Quartus Prime Pro version 24.3
+* Ashling RiscFree IDE for Intel FPGAs 24.3
+
 
 
 ### Set up the Environment
