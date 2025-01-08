@@ -7,7 +7,7 @@ The AXE5-Eagle board contains an SoC FPGA device and many peripheral devices.
 <br><br>
 
 ## Top Board View Place Holder
-<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/AXE5000/AXE5000.png" width="600" hspace="30"/>
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/AXE5000/AXE5000.png" width="400" hspace="30"/>
 
 <br><br>
 
