@@ -39,15 +39,7 @@ The boards has the A5EC008BM16AE6S Agilex-5 FPGA.
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/AXE5000/dot_14.png" width="30" valign="middle" />  [Arduino Maker connector]   
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/AXE5000/dot_15.png" width="30" valign="middle" />  [Skyworks 25MHz oscillator]   
 
-The boards has the A5EC008BM16AE6S Agilex-5 FPGA.   
-    - 85,1965 Logic Elements (LE)   
-    - 229 (4.47Mb) M20K Memory   
-    - 1780(1.09Mb) MLAB Memory   
-    - 23218x19 Multipliers   
-    - 40 HVIO (1.8V - 3.3V) I/O pins   
-    - 192 HSIO (1.05V - 1.3V) I/O pins   
-    - 14 MIPI D-PHY channels (only 4 MIPI D-PHY channels implemented)   
-    - 2nd generation Intel Hyperflex Core architecture   
+
 
 
 
