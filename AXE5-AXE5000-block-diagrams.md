@@ -1,6 +1,9 @@
-# AXE5-Eagle Block Diagram
+# AXE5000 Block Diagram
 
-The AXE5-Eagle board contains an SoC FPGA device and many peripheral devices. 
+The AXE5000 Starter Kit is based on the Altera Agilex-5 E-series 85KLE FPGA. It has a HyperRAM memory which can be used for user data storage, or storing NIOS-V execution code. The Agilex™ 5 device with the memory allows this kit to be used various applications including camera and vision applications. Configuration of the Agilex™ 5 FPGA is done via a 256 Mbit flash, which has additional free space for further data storage. Two RGB LEDs, a 3-axis accelerometer sensor. Due to the low power consumption of the Agilex™ 5 E-series, the AXE5000 can be powered via USB, or via an additional 5V power supply.
+Arrow’s AXE5000 Starter Kit enables customers to evaluate the features of Intel Agilex™ 5 E-series and speed up development. With the CRUVI HS connector and Arduino MKR standard pads, various adapter boards can be connected to this kit to further create other applications. The board features the new Altera UB3 programmer and debugger for the FPGA. 
+
+The board is 25mm x71mm.
 
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/AXE5000/AXE5000%20Block%20Diagram.png" width="600" hspace="30"/>
 
@@ -18,14 +21,13 @@ The boards has the A5EC008BM16AE6S Agilex-5 FPGA.
     - 85,1965 Logic Elements (LE)   
     - 229 (4.47Mb) M20K Memory   
     - 1780(1.09Mb) MLAB Memory   
-    - 23218x19 Multipliers   
+    - 232 18x19 Multipliers   
     - 40 HVIO (1.8V - 3.3V) I/O pins   
-    - 192 HSIO (1.05V - 1.3V) I/O pins   
-    - 14 MIPI D-PHY channels (only 4 MIPI D-PHY channels implemented)   
-    - 2nd generation Intel Hyperflex Core architecture   
+    - LVDS pairs at 1.25 Mbps   
+    - Secure Device Manager   
 
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/AXE5000/dot_2.png" width="25" valign="middle" />  Altera UB3 USB Blaster   
-<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/AXE5000/dot_3.png" width="25" valign="middle" />  [3D Accelerometer](https://estore.st.com/en/lis3dhtr-cpn.html)   
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/AXE5000/dot_3.png" width="25" valign="middle" />  [3-axis Accelerometer](https://estore.st.com/en/lis3dhtr-cpn.html)   
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/AXE5000/dot_4.png" width="25" valign="middle" />  Winbond [hyperRAM](https://www.winbond.com/hq/support/documentation/downloadV2022.jsp?__locale=en&xmlPath=/support/resources/.content/item/DA00-W957D8NWS_1.html&level=1)   
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/AXE5000/dot_5.png" width="25" valign="middle" />  [Micron QSPI](https://www.micron.com/products/storage/nor-flash/serial-nor/part-catalog/part-detail/mt25qu256aba8e12-0aat)   
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/AXE5000/dot_6.png" width="25" valign="middle" />  mini-DIP switches   
@@ -36,7 +38,7 @@ The boards has the A5EC008BM16AE6S Agilex-5 FPGA.
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/AXE5000/dot_11.png" width="25" valign="middle" />  USB2.0 Type C connector   
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/AXE5000/dot_12.png" width="25" valign="middle" />  Samtec [CRUVI-HS connector](https://www.samtec.com/products/ss4-30-3.50-l-d-k-tr)   
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/AXE5000/dot_13.png" width="25" valign="middle" />  [TDK uPOL power modules](https://product.tdk.com/en/search/power/switching-power/micro-pol/info?part_no=FS1606-0600-AL)   
-<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/AXE5000/dot_14.png" width="25" valign="middle" />  Arduino Maker header   
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/AXE5000/dot_14.png" width="25" valign="middle" />  Arduino MKR standard pads   
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/AXE5000/dot_15.png" width="25" valign="middle" />  Skyworks [25MHz oscillator](https://www.skyworksinc.com/en/Products/Timing/General-Purpose-Oscillators-XO/Si510)   
 
 
