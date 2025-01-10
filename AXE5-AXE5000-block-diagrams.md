@@ -11,6 +11,8 @@ The AXE5-Eagle board contains an SoC FPGA device and many peripheral devices.
 
 <br><br>
 
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/AXE5000/AXE5000-Numbered.png" width="300" hspace="30"/>
+
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/common/dot_1.png" width="30" valign="middle" />  [Intel Agilex 5 E-Series SoC]
 
 The boards has the A5EC008BM16AE6S Agilex-5 FPGA.   
