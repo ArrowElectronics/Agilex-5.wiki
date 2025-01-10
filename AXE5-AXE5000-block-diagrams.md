@@ -46,8 +46,6 @@ The boards has the A5EC008BM16AE6S Agilex-5 FPGA.
 <br>
 
 ***
-**[Return - AXE5-Eagle Development Platform](https://github.com/ArrowElectronics/Agilex-5/wiki/Agilex-5-E-Series-AXE5000-Development-Platform)**  
+**[Return - AXE5000 Development Platform](https://github.com/ArrowElectronics/Agilex-5/wiki/Agilex-5-E-Series-AXE5000-Development-Platform)**  
 **[Return - Developer Resources Page](https://github.com/ArrowElectronics/Agilex-5/wiki/Agilex-5-E-Series-AXE5000-Development-Platform-Development-Platform#developer-starter-guides)**
-
-[Intel Agilex 5 E-Series SoC]: <https://www.intel.com/content/www/us/en/products/docs/programmable/agilex-5-e-series-fpga.html>
 
