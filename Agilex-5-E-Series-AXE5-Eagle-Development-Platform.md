@@ -8,6 +8,7 @@
 1. [Getting Started](https://github.com/ArrowElectronics/Agilex-5/wiki/Getting-Started)
 1. [Unboxing](https://github.com/ArrowElectronics/Agilex-5/wiki/Unboxing)
 1. [Reference Designs](#reference-designs)
+1. [Workshops](https://github.com/ArrowElectronics/Agilex-5/wiki/Workshops)
 1. [Demonstrations](#demonstrations)
 1. [Partner Solutions](https://github.com/ArrowElectronics/Agilex-5/wiki/Partner-Solutions)
 1. [Documentation](#developer-documentation)
@@ -16,7 +17,6 @@
 
 <!--
 1. [Tutorials](https://github.com/ArrowElectronics/Agilex-5/wiki/tutorials)
-1. [Workshops](https://github.com/ArrowElectronics/Agilex-5/wiki/Workshops)
 -->
 
 
