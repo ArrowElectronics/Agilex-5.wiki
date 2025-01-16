@@ -21,5 +21,5 @@ Coming soon
 
 # Solution Partners:
 -	Everspin – The MRAM Company
-MRAM memory connected via CRUVI HS to Altera FPGAs. See [link](https://nam04.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.everspin.com%2Fpersyst-xspi-industrial-iot-and-embedded-systems&data=05%7C02%7Cskravatsky%40arrow.com%7C4b13cfd7c49d4fc379e108dd363820ad%7C0beb0c359cbb4feb99e5589e415c7944%7C1%7C0%7C638726336882591900%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=%2BNiB%2F4EhXRChw%2BDerpqnDnd5nwGn260160el7%2Fx8vik%3D&reserved=0) for available boards/solutions. 
-                [PERSYST xSPI for Industrial IoT and Embedded Systems | Everspin](https://nam04.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.everspin.com%2Fpersyst-xspi-industrial-iot-and-embedded-systems&data=05%7C02%7Cskravatsky%40arrow.com%7C4b13cfd7c49d4fc379e108dd363820ad%7C0beb0c359cbb4feb99e5589e415c7944%7C1%7C0%7C638726336882602225%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=LGUCOFpW9srHDX1PHE7ZLyMFmzDRdHJYQJMh4oLEDmg%3D&reserved=0)
+MRAM memory connected via CRUVI HS to Altera FPGAs. See the link below for available boards/solutions. 
+                [PERSYST xSPI for Industrial IoT and Embedded Systems | Everspin](https://www.everspin.com/persyst-xspi-industrial-iot-and-embedded-systems)
