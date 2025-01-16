@@ -10,7 +10,7 @@
 -	Samtec – Highspeed connectors
 [www.samtec.com](https://www.samtec.com)
 -	APX – Power supplies
-[https://apxonline.com/](https://apxonline.com)
+[https://apxonline.com/](https://apxonline.com/)
 -	Trenz Electronic
 [https://www.trenz-electronic.de/](https://www.trenz-electronic.de)
 
