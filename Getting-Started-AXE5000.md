@@ -1,6 +1,6 @@
 Upon receipt of a new AXE5000
 
-1. Review the [Development Kit Contents](https://github.com/ArrowElectronics/Agilex-5/wiki/Notes-for-AXE5-Eagle#development-kit-contents) list to determine which additional equipment is required to utilize this platform.
+1. Review the [Development Kit Contents](https://github.com/ArrowElectronics/Agilex-5/wiki/Notes-for-AXE5000#development-kit-contents) list to determine which additional equipment is required to utilize this platform.
 1. Visit the [Unboxing](https://github.com/ArrowElectronics/Agilex-5/wiki/Unboxing) page for an initial power on experience.
 1. Visit the [Developer Documentation](https://github.com/ArrowElectronics/Agilex-5/wiki/Agilex-5-E-Series-AXE5-Eagle-Development-Platform#developer-documentation) page.
 1. Install the [Arrow Blaster device drivers.](https://wiki.trenz-electronic.de/display/PD/Arrow+USB+Programmer#ArrowUSBProgrammer-InstallingInstructionofthenewestversion)
