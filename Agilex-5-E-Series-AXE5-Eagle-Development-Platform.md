@@ -82,7 +82,7 @@ The following platforms are ready to be used in their existing state and do not 
 
 The demonstration designs listed below have been developed by Arrow and our partners to highlight the capabilities and features of the Agilex 5 family of FPGAs.
 
-
+* [4K Camera](https://github.com/ArrowElectronics/Agilex-5/wiki/4K_Camera)
 * [MLE SmartNIC](https://github.com/ArrowElectronics/Agilex-5/wiki/MLE_SmartNIC)
 -->
 
