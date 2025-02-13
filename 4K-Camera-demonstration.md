@@ -59,7 +59,7 @@ The MSEL2 and MSEL1 DIP switches need to be set to the ON position (left) for Bo
 
 ### Completed Assembly
 
-<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/completed_assembly.jpg" width="200" hspace="20"/><br>
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/axe5-eagle 4k camera demo.jpg" width="200" hspace="20"/><br>
 
 ## Flash the FPGA configuration file
 
