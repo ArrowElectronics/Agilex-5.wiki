@@ -57,6 +57,10 @@ The MSEL2 and MSEL1 DIP switches need to be set to the ON position (left) for Bo
 * Connect the power supply to the AXE5-Eagle J29 barrel connector
 * Plug the AC-DC adapter into an AC outlet
 
+### Completed Assembly
+
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/completed_assembly.jpg" width="200" hspace="20"/><br>
+
 ## Flash the FPGA configuration file
 
 * Download the FPGA jic image [axe5_eagle_top_hps.jic](https://axe5-eagle.s3.us-east-1.amazonaws.com/QPDS24.2_REL_AGILEX5_REFDES/axe5_eagle_top_hps.jic)
