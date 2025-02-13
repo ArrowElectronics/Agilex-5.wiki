@@ -1,7 +1,7 @@
 **Note : This requires a 8GB micro-SD card**
 
 ### Copy the bootable image to the SD card using a Windows host
-Download the SD card image [sdcard.img](https://axe5-eagle.s3.us-east-1.amazonaws.com/QPDS24.3_REL_AGILEX5_GSRD_PR/sdcard.img)
+Download the SD card image [sdcard.img](https://axe5-eagle.s3.us-east-1.amazonaws.com/QPDS24.2_REL_AGILEX5_REFDES/sd_card.img)
 
 Get disk imaging software [Win32diskimager](http://sourceforge.net/projects/win32diskimager)
 
