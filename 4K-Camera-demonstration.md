@@ -17,8 +17,8 @@ To run the Yocto Linux Command-Line demo, follow the steps below:
 1. [Configure the Board for the Demo](#configure-the-board-for-the-demo)
 1. [Flash the FPGA configuration file](#flash-the-fpga-configuration-file). 
 1. [Connect to the HPS target terminal](#connect-to-the-target-terminal).
-1. [Boot log](https://github.com/ArrowElectronics/Agilex-5/wiki/Boot-log-24-3)
-1. [Access FPGA PIO from Linux](#access-fpga-pio-from-linux)
+1. [Run the demo](https://github.com/ArrowElectronics/Agilex-5/wiki/#run-the-demo)
+1. [Graphical User Interface](#graphical-user-interface)
 
 
 ## Configure the Board for the Demo
@@ -116,6 +116,6 @@ With the board set up, the HPS Arm processor will start up and boot into an embe
 
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/boot_terminal_2.png" width="600" hspace="20"/><br>
 
-## Graphical User Interface (GUI)
+## Graphical User Interface
 
 The 4K Camera Demo Design software application has a web-server GUI that is used to demonstrate the features of the design. From a PC connected to the same LAN as the development board, open a web browser and enter the IP address of the board into the address bar.
