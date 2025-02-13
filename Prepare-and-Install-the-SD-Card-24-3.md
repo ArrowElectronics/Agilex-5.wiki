@@ -17,7 +17,7 @@ Press the ___Write___ button
 
 Download the SD Card Image.
 
-        $ wget https://axe5-eagle.s3.amazonaws.com/QPDS24.3_REL_AGILEX5_GSRD_PR/sdcard.img
+        $ wget https://axe5-eagle.s3.us-east-1.amazonaws.com/QPDS24.2_REL_AGILEX5_REFDES/sd_card.img
 
 Insert the SD Adaptor. Use Windows Explorer to determine the drive letter
 
@@ -36,7 +36,7 @@ Flush the changes to the SD card.
 
 | __Component__ | __Location__ | __MD5SUM__ |
 | --- | --- | --- |
-| sdcard.img | https://axe5-eagle.s3.us-east-1.amazonaws.com/QPDS24.3_REL_AGILEX5_GSRD_PR/sdcard.img | 7c8fefd3de7c9b60e996df359d5e2bd4 |
+| sdcard.img | https://axe5-eagle.s3.us-east-1.amazonaws.com/QPDS24.2_REL_AGILEX5_REFDES/sdcard.img | 092394d447067e6850c0df0ce4fd7f8b |
 
 <br><br>
 
