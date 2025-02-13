@@ -108,10 +108,14 @@ Press the 'NCONFIG' button to boot the demo. This will initiate the following bo
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/nconfig_button.png" width="300" hspace="20"/><br>
 
 With the board set up, the HPS Arm processor will start up and boot into an embedded Linux OS. Observe the terminal output and wait for the startup sequence to complete to the Linux prompt.
-Hardware and Software Setup
+
 * At the prompt, type "root," then press enter.
 * Next, type "ifconfig" and press enter. This will obtain the device IP address (inet address of eth0), which you will use to connect to the web server running in the FPGA.
 * To start the application, type "./VvpIspDemo", then press 'enter'.
 * Enter the IP address in a web browser on a device on the same local network to run the application GUI.
 
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/boot_terminal_2.png" width="600" hspace="20"/><br>
+
+## Graphical User Interface (GUI)
+
+The 4K Camera Demo Design software application has a web-server GUI that is used to demonstrate the features of the design. From a PC connected to the same LAN as the development board, open a web browser and enter the IP address of the board into the address bar.
