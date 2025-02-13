@@ -25,11 +25,13 @@ To run the Yocto Linux Command-Line demo, follow the steps below:
 
 The following components are required for the demo:
 
-* AXE5-Eagle (TEI0185) development board,
-* 12VDC 40W power supply
-* Arrow-USB-Blaster (TEI-0004-02) for downloading to the FPGA
-* 2 x micro-USB Cable (one for the Arrow Blaster, one for the HPS UART)
+* [AXE5-Eagle (TEI0185) development kit,](https://www.arrow.com/en/products/axe5-eagle-es/trenz-electronic-gmbh)
 * 8GB SD card
+* Ethernet cable
+* [Bitec DP FMC card](https://bitec-dsp.com/product/fmc-displayport-daughter-card-revision-8/)
+* [Raspberry Pi High Quality Camera](https://www.raspberrypi.com/products/raspberry-pi-high-quality-camera/)
+* [Ultra Wide-Angle Lens](https://thepihut.com/products/ultra-wide-angle-c-mount-lens-for-raspberry-pi-hq-camera-3-2mm-focal-length)
+* [CRUVI ST4 to MIPI FFC Adapter](https://shop.trenz-electronic.de/en/CR00300-01-Camera-Adapter)
 
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/yocto-linux.png" width="800" hspace="20"/><br>
 
@@ -59,7 +61,7 @@ The MSEL2 and MSEL1 DIP switches need to be set to the ON position (left) for Bo
 
 ### Completed Assembly
 
-<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/axe5-eagle 4k camera demo.jpg" width="200" hspace="20"/><br>
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/axe5-eagle 4k camera demo.jpg" width="1000" hspace="20"/><br>
 
 ## Flash the FPGA configuration file
 
