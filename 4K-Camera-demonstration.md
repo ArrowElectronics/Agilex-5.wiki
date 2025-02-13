@@ -17,7 +17,7 @@ To run the Yocto Linux Command-Line demo, follow the steps below:
 1. [Configure the Board for the Demo](#configure-the-board-for-the-demo)
 1. [Flash the FPGA configuration file](#flash-the-fpga-configuration-file). 
 1. [Connect to the HPS target terminal](#connect-to-the-target-terminal).
-1. [Run the demo](https://github.com/ArrowElectronics/Agilex-5/wiki/#run-the-demo)
+1. [Run the demo](#run-the-demo)
 1. [Graphical User Interface](#graphical-user-interface)
 
 
