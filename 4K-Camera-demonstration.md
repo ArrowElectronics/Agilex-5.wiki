@@ -1,10 +1,40 @@
 
 
-## Introduction
+# Introduction
+
+The 4K Camera Agilex 5 FPGA E-Series 065B Arrow Eagle Board Demo Design showcases a practical glass-to-glass camera solution. The exclusive support for industry-standard Mobile Industry Processor Interface (MIPI) D-PHY and MIPI CSI-2 interface on Agilex 5 FPGAs provides a powerful tool for camera product development. Supporting up to 2.5Gbps per lane and up to 8x lanes per MIPI interface enables seamless data reception from a 4K image sensor to the FPGA fabric for further processing. The MIPI CSI-2 IP converts pixel data to an AXI4-Streaming output, enabling connectivity to other IP cores within Intel's Video and Vision Processing (VVP) Suite.
+This demo design includes an Image Signal Processing (ISP) subsystem incorporating many standard cameras processing IP cores such that raw sensor image data can be processed into RGB video. The ISP enables auto white balance and exposure correction by continuously collecting and analyzing runtime statistical data using the embedded Hard Processor System. This solution also includes adaptive local tone mapping for handling wide dynamic range scenes, 1DLUT and 3DLUT IPs for color transformations and HDR conversion, and a high-performance Warp IP core for geometric distortion correction. 4Kp30 streaming video is output via Altera DisplayPort IP.
+
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/4k_camera_block_diagram.png" width="800" hspace="20"/><br>
+
+## Features
+
+Selectable Input
+* MIPI D-PHY connectivity to Raspberry Pi High-Quality Camera (12.3 megapixels Sony IMX477 Sensor) with MIPI CSI-2 interface
+* Internal TPG supporting SMPTE Colorbars, Solid Colors, and moving Zone Plate patterns
+* 4Kp30 12bit Bayer
+* AXI4-Streaming interface
+
+ISP Pipeline (12bit Bayer)
+* Clipper
+* Image Signal Processing, including Black Level and White Balance Correction, Demosaic, Defective Pixel Correction, Adaptive Noise Reduction, Vignetter Correction, and Statistics.
+
+Video Pipeline (10bit RGB)
+* Sharpening
+* Warp IP
+* Tone Mapping Operator IP
+* 3D LUT IP
+* 1D LUT IP (12bit)
+
+Output
+* 4Kp30 10b DisplayPort
+
+Runtime Processing
+* Quad-core ARM Cortex CPU
 
 
 
-## Quick Start Guide
+# Quick Start Guide
 
 This _Quick Start Guide_ describes the hardware and software setup needed to run the _4K Camera demo_.
 
