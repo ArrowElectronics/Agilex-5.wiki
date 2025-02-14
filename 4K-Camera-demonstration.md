@@ -1,4 +1,6 @@
-
+# Table of Contents
+1. [Introduction](#introduction) 
+1. [Quick Start Guide](#quick-start-guide)
 
 # Introduction
 
@@ -59,8 +61,10 @@ The following components are required for the demo:
 * 8GB SD card
 * Ethernet cable
 * [Bitec DP FMC card](https://bitec-dsp.com/product/fmc-displayport-daughter-card-revision-8/)
-* [Raspberry Pi High Quality Camera](https://www.raspberrypi.com/products/raspberry-pi-high-quality-camera/)
-* [Ultra Wide-Angle Lens](https://thepihut.com/products/ultra-wide-angle-c-mount-lens-for-raspberry-pi-hq-camera-3-2mm-focal-length)
+* [Raspberry Pi High Quality Camera](https://www.amazon.com/dp/B09YHN5DBY?ref_=ppx_hzsearch_conn_dt_b_fed_asin_title_3)
+* [Ultra Wide-Angle Lens](https://www.amazon.com/Arducam-Degree-Raspberry-Camera-Length/dp/B08GLYR572)
+* [15 pin to 22 pin flat MIPI cable](https://thepihut.com/products/camera-adapter-cable-for-raspberry-pi-5)
+* [Tripod](https://thepihut.com/products/small-tripod-for-raspberry-pi-hq-camera)
 * [CRUVI ST4 to MIPI FFC Adapter](https://shop.trenz-electronic.de/en/CR00300-01-Camera-Adapter)
 
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/yocto-linux.png" width="800" hspace="20"/><br>
