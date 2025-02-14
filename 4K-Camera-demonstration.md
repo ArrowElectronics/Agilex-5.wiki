@@ -43,6 +43,7 @@ The following components are required for the demo:
 * 8GB SD card
 * Ethernet cable
 * [Bitec DP FMC card](https://bitec-dsp.com/product/fmc-displayport-daughter-card-revision-8/)
+* [DisplayPort 2.0 (or HDMI with converter dongle) video sink](https://www.amazon.com/dp/B01M6WK3KU?ref_=ppx_hzsearch_conn_dt_b_fed_asin_title_1&th=1)
 * [Raspberry Pi High Quality Camera](https://www.amazon.com/dp/B09YHN5DBY?ref_=ppx_hzsearch_conn_dt_b_fed_asin_title_3)
 * [Ultra Wide-Angle Lens](https://www.amazon.com/Arducam-Degree-Raspberry-Camera-Length/dp/B08GLYR572)
 * [15 pin to 22 pin flat MIPI cable](https://thepihut.com/products/camera-adapter-cable-for-raspberry-pi-5)
