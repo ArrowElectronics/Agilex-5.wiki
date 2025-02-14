@@ -1,5 +1,6 @@
 # Table of Contents
 1. [Introduction](#introduction) 
+1. [Hardware Requirements](#hardware-requirements)
 1. [Quick Start Guide](#quick-start-guide)
 
 # Introduction
@@ -34,7 +35,19 @@ Output
 Runtime Processing
 * Quad-core ARM Cortex CPU
 
+## Hardware Requirements
 
+The following components are required for the demo:
+
+* [AXE5-Eagle (TEI0185) development kit,](https://www.arrow.com/en/products/axe5-eagle-es/trenz-electronic-gmbh)
+* 8GB SD card
+* Ethernet cable
+* [Bitec DP FMC card](https://bitec-dsp.com/product/fmc-displayport-daughter-card-revision-8/)
+* [Raspberry Pi High Quality Camera](https://www.amazon.com/dp/B09YHN5DBY?ref_=ppx_hzsearch_conn_dt_b_fed_asin_title_3)
+* [Ultra Wide-Angle Lens](https://www.amazon.com/Arducam-Degree-Raspberry-Camera-Length/dp/B08GLYR572)
+* [15 pin to 22 pin flat MIPI cable](https://thepihut.com/products/camera-adapter-cable-for-raspberry-pi-5)
+* [Tripod](https://thepihut.com/products/small-tripod-for-raspberry-pi-hq-camera)
+* [CRUVI ST4 to MIPI FFC Adapter](https://shop.trenz-electronic.de/en/CR00300-01-Camera-Adapter)
 
 # Quick Start Guide
 
@@ -55,17 +68,7 @@ To run the Yocto Linux Command-Line demo, follow the steps below:
 
 ## Configure the Board for the Demo
 
-The following components are required for the demo:
 
-* [AXE5-Eagle (TEI0185) development kit,](https://www.arrow.com/en/products/axe5-eagle-es/trenz-electronic-gmbh)
-* 8GB SD card
-* Ethernet cable
-* [Bitec DP FMC card](https://bitec-dsp.com/product/fmc-displayport-daughter-card-revision-8/)
-* [Raspberry Pi High Quality Camera](https://www.amazon.com/dp/B09YHN5DBY?ref_=ppx_hzsearch_conn_dt_b_fed_asin_title_3)
-* [Ultra Wide-Angle Lens](https://www.amazon.com/Arducam-Degree-Raspberry-Camera-Length/dp/B08GLYR572)
-* [15 pin to 22 pin flat MIPI cable](https://thepihut.com/products/camera-adapter-cable-for-raspberry-pi-5)
-* [Tripod](https://thepihut.com/products/small-tripod-for-raspberry-pi-hq-camera)
-* [CRUVI ST4 to MIPI FFC Adapter](https://shop.trenz-electronic.de/en/CR00300-01-Camera-Adapter)
 
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/yocto-linux.png" width="800" hspace="20"/><br>
 
