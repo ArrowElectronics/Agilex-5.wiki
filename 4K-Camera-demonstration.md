@@ -35,7 +35,7 @@ Output
 Runtime Processing
 * Quad-core ARM Cortex CPU
 
-## Hardware Requirements
+# Hardware Requirements
 
 The following components are required for the demo:
 
@@ -43,7 +43,9 @@ The following components are required for the demo:
 * 8GB SD card
 * Ethernet cable
 * [Bitec DP FMC card](https://bitec-dsp.com/product/fmc-displayport-daughter-card-revision-8/)
-* [DisplayPort 2.0 (or HDMI with converter dongle) video sink](https://www.amazon.com/dp/B01M6WK3KU?ref_=ppx_hzsearch_conn_dt_b_fed_asin_title_1&th=1)
+* Video Sink (3840x2160 resolution up to 30 fps with 10b RGB support)
+* * DisplayPort 2.0 **or**
+* * [HDMI with converter dongle](https://www.amazon.com/dp/B01M6WK3KU?ref_=ppx_hzsearch_conn_dt_b_fed_asin_title_1&th=1)
 * [Raspberry Pi High Quality Camera](https://www.amazon.com/dp/B09YHN5DBY?ref_=ppx_hzsearch_conn_dt_b_fed_asin_title_3)
 * [Ultra Wide-Angle Lens](https://www.amazon.com/Arducam-Degree-Raspberry-Camera-Length/dp/B08GLYR572)
 * [15 pin to 22 pin flat MIPI cable](https://thepihut.com/products/camera-adapter-cable-for-raspberry-pi-5)
@@ -54,10 +56,7 @@ The following components are required for the demo:
 
 This _Quick Start Guide_ describes the hardware and software setup needed to run the _4K Camera demo_.
 
-
-In this demo configuration, the Agilex&reg; 5 E boots a Yocto Linux Distribution which uses a terminal emulator to communicate with the user.
-
-To run the Yocto Linux Command-Line demo, follow the steps below:
+To run the 4K Camera demo, follow the steps below:
 1. Install the Quartus Prime Pro Programmer
 1. [Prepare and install the SD Card](https://github.com/ArrowElectronics/Agilex-5/wiki/Prepare-and-Install-the-SD-Card-(4K-Camera-24-2)).
 1. [Configure the Board for the Demo](#configure-the-board-for-the-demo)
