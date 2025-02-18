@@ -61,7 +61,7 @@ To run the 4K Camera demo, follow the steps below:
 
 ## [Install the Quartus Prime Pro Programmer](https://cdrdv2.intel.com/v1/dl/getContent/845621/845637?filename=QuartusProProgrammerSetup-24.3.1.102-windows.exe)
 
-## [Prepare and install the SD Card](https://github.com/ArrowElectronics/Agilex-5/wiki/Prepare-and-Install-the-SD-Card-(4K-Camera-24-2)).
+## [Prepare the SD Card](https://github.com/ArrowElectronics/Agilex-5/wiki/Prepare-and-Install-the-SD-Card-(4K-Camera-24-2)).
 
 ## Assemble the Camera subsystem
 
