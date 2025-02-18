@@ -4,7 +4,7 @@
 1. [Introduction](#introduction) 
 1. [Hardware Requirements](#hardware-requirements)
 1. [Demo setup](#demo-setup)
-1. [Quick Start Guide](#quick-start-guide)
+1. [Run the Demo](#run-the-demo)
 
 # Introduction
 
@@ -55,22 +55,11 @@ The following components are required for the demo:
 * [Tripod](https://thepihut.com/products/small-tripod-for-raspberry-pi-hq-camera)
 * [CRUVI ST4 to MIPI FFC Adapter](https://shop.trenz-electronic.de/en/CR00300-01-Camera-Adapter)
 
-# Quick Start Guide
-
-This _Quick Start Guide_ describes the hardware and software setup needed to run the _4K Camera demo_.
-
-
-1. Install the Quartus Prime Pro Programmer
-1. 
-1. [](#configure-the-board-for-the-demo)
-1. [Flash the FPGA configuration file](#flash-the-fpga-configuration-file). 
-1. [Connect to the HPS target terminal](#connect-to-the-target-terminal).
-1. [Run the demo](#run-the-demo)
-1. [Graphical User Interface](#graphical-user-interface)
+# Demo setup
 
 To run the 4K Camera demo, follow the steps below:
 
-# Demo setup
+## [Install the Quartus Prime Pro Programmer](https://cdrdv2.intel.com/v1/dl/getContent/845621/845637?filename=QuartusProProgrammerSetup-24.3.1.102-windows.exe)
 
 ## [Prepare and install the SD Card](https://github.com/ArrowElectronics/Agilex-5/wiki/Prepare-and-Install-the-SD-Card-(4K-Camera-24-2)).
 
