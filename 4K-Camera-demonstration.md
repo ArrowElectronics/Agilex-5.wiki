@@ -65,6 +65,18 @@ To run the 4K Camera demo, follow the steps below:
 
 ## Assemble the Camera subsystem
 
+The picture below shows the required components
+
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/camera_assembly.png" width="800" hspace="20"/><br>
+
+### Connect the cable to the camera
+
+The camera has an FPC connector which mates to the narrow end of the cable. Both the FPC connector and the cable have conductors on only one side. To make the connection, make sure that the FPC connector has its black tab lifted up on both ends. Insert the narrow end of the cable, with the conductors facing the white side of the connector, the push the tabs down into the connector body.
+
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/connect_ribbon_cable.png" width="800" hspace="20"/><br>
+
+
+
 ## Configure the Board for the Demo
 
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/yocto-linux.png" width="800" hspace="20"/><br>
