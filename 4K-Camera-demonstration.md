@@ -78,9 +78,13 @@ To run the 4K Camera demo, follow the steps below:
 
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/yocto-linux.png" width="800" hspace="20"/><br>
 
+### Install the Heat Sink and Fan
+
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/heat_sink.png" width="800" hspace="20"/><br>
+
 ### Configure the MSEL DIP Switches
 
-The MSEL2 and MSEL1 DIP switches need to be set to the ON position (left) for Boot from QSPI configuration.
+The MSEL2 and MSEL1 DIP switches must be set to the ON position (left) for Boot from QSPI configuration.
 
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/msel_for_qspi_boot.png" width="200" hspace="20"/><br>
 
@@ -106,11 +110,11 @@ The MSEL2 and MSEL1 DIP switches need to be set to the ON position (left) for Bo
 
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/aeth_hps.png" width="200" hspace="20"/><br>
 
-* Plug a DP cable to the DP FMC adaptor card (if using a DP video sink)
+* Connect a DisplayPort cable from the DP FMC adaptor card to a DisplayPort video sink
 
 **OR**
 
-* Plug the DP to HDMI adaptor into the DP FMC adaptor card. Then connect an HDMI cable from the adaptor to an HDMI video sink.
+* Insert the DP to HDMI adaptor into the DP FMC adaptor card. Then connect an HDMI cable from the adapter to an HDMI video sink.
 
 ### Insert the CRUVI adapter
 
