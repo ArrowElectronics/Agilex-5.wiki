@@ -1,6 +1,7 @@
 # Table of Contents
 1. [Introduction](#introduction) 
 1. [Hardware Requirements](#hardware-requirements)
+1. [Demo setup](#demo-setup)
 1. [Quick Start Guide](#quick-start-guide)
 
 # Introduction
@@ -56,23 +57,27 @@ The following components are required for the demo:
 
 This _Quick Start Guide_ describes the hardware and software setup needed to run the _4K Camera demo_.
 
-To run the 4K Camera demo, follow the steps below:
+
 1. Install the Quartus Prime Pro Programmer
-1. [Prepare and install the SD Card](https://github.com/ArrowElectronics/Agilex-5/wiki/Prepare-and-Install-the-SD-Card-(4K-Camera-24-2)).
-1. [Configure the Board for the Demo](#configure-the-board-for-the-demo)
+1. 
+1. [](#configure-the-board-for-the-demo)
 1. [Flash the FPGA configuration file](#flash-the-fpga-configuration-file). 
 1. [Connect to the HPS target terminal](#connect-to-the-target-terminal).
 1. [Run the demo](#run-the-demo)
 1. [Graphical User Interface](#graphical-user-interface)
 
+To run the 4K Camera demo, follow the steps below:
+
+# Demo setup
+
+## [Prepare and install the SD Card](https://github.com/ArrowElectronics/Agilex-5/wiki/Prepare-and-Install-the-SD-Card-(4K-Camera-24-2)).
 
 ## Configure the Board for the Demo
 
 
 
-<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/yocto-linux.png" width="800" hspace="20"/><br>
 
-Depending on the kit revision, additional components may need to be obtained. Please click on [this link](https://github.com/ArrowElectronics/Agilex-5/wiki/Notes-for-AXE5-Eagle#development-kit-contents) to review.
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/yocto-linux.png" width="800" hspace="20"/><br>
 
 ### Configure the MSEL DIP Switches
 
@@ -80,10 +85,17 @@ The MSEL2 and MSEL1 DIP switches need to be set to the ON position (left) for Bo
 
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/msel_for_qspi_boot.png" width="200" hspace="20"/><br>
 
-### Assemble the Hardware
 * Insert the SD card in the J24 cage, on the right hand of the board.
 
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/sdcard_j24.png" width="200" hspace="20"/><br>
+
+### Insert the SD card
+
+* Insert the SD card in the J24 cage, on the right hand of the board.
+
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/sdcard_j24.png" width="200" hspace="20"/><br>
+
+### Assemble the cables
 
 * Attach the micro-USB cable to UART (J5) connector
  
@@ -92,6 +104,12 @@ The MSEL2 and MSEL1 DIP switches need to be set to the ON position (left) for Bo
 * Plug the Arrow-USB-Blaster (TEI0004-02) into J34 with the USB connector facing to the right.
 
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/arrow-blaster.png" width="200" hspace="20"/><br>
+ETH_HPS
+* Attach the Ethernet cable to J? (ETH_HPS). Attach the other end of the cable to a Network device with ethernet connection (with DHCP server)
+
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/aeth_hps.png" width="200" hspace="20"/><br>
+
+### Connect the Power Supply
 
 * Connect the power supply to the AXE5-Eagle J29 barrel connector
 * Plug the AC-DC adapter into an AC outlet
