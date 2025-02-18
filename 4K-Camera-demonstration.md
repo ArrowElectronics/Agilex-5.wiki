@@ -72,10 +72,9 @@ To run the 4K Camera demo, follow the steps below:
 
 ## [Prepare and install the SD Card](https://github.com/ArrowElectronics/Agilex-5/wiki/Prepare-and-Install-the-SD-Card-(4K-Camera-24-2)).
 
+## Assemble the Camera subsystem
+
 ## Configure the Board for the Demo
-
-
-
 
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/yocto-linux.png" width="800" hspace="20"/><br>
 
@@ -85,15 +84,13 @@ The MSEL2 and MSEL1 DIP switches need to be set to the ON position (left) for Bo
 
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/msel_for_qspi_boot.png" width="200" hspace="20"/><br>
 
-* Insert the SD card in the J24 cage, on the right hand of the board.
-
-<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/sdcard_j24.png" width="200" hspace="20"/><br>
-
 ### Insert the SD card
 
 * Insert the SD card in the J24 cage, on the right hand of the board.
 
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/sdcard_j24.png" width="200" hspace="20"/><br>
+
+### Plug in the DisplayPort FMC card
 
 ### Assemble the cables
 
@@ -104,10 +101,19 @@ The MSEL2 and MSEL1 DIP switches need to be set to the ON position (left) for Bo
 * Plug the Arrow-USB-Blaster (TEI0004-02) into J34 with the USB connector facing to the right.
 
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/arrow-blaster.png" width="200" hspace="20"/><br>
-ETH_HPS
+
 * Attach the Ethernet cable to J? (ETH_HPS). Attach the other end of the cable to a Network device with ethernet connection (with DHCP server)
 
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/aeth_hps.png" width="200" hspace="20"/><br>
+
+* Plug a DP cable to the DP FMC adaptor card (if using a DP video sink)
+
+**OR**
+
+* Plug the DP to HDMI adaptor into the DP FMC adaptor card. Then connect an HDMI cable from the adaptor to an HDMI video sink.
+
+### Insert the CRUVI adapter
+
 
 ### Connect the Power Supply
 
