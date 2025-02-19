@@ -75,15 +75,21 @@ The camera has an FPC connector which mates to the narrow end of the cable. Both
 
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/connect_ribbon_cable.png" width="800" hspace="20"/><br>
 
-
-
-## Configure the Board for the Demo
+## Configure the Board
 
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/yocto-linux.png" width="800" hspace="20"/><br>
 
 ### Install the Heat Sink and Fan
 
-<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/heat_sink.png" width="800" hspace="20"/><br>
+The AXE5-Eagle Development kit contains the following components:
+
+* Heat sink
+* Fan
+* Clip
+
+Slide the clip over the fins of the heat sink, preferably in the center. Use the screws provides to attach the fan to the heat sink. Clean the surface of the FPGA. Remove the plastic film from the underside of the heat sink. This exposes an adhesive surface. Carefully place the heat sink assembly over the surface of the FPGA, centering it. Attach both sides of the clip to the underside of the heat sink  ??? on the board. This will require some effort. Plug the fan connector into the header on the board (J13).
+
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/heat_sink.png" width="500" hspace="20"/><br>
 
 ### Configure the MSEL DIP Switches
 
@@ -129,12 +135,17 @@ Lift both ends of the black tabs on the FPC connector as you did on the camera. 
 
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/connect_ribbon_cable2.png" width="900" hspace="20"/><br>
 
+Attach the camera to the tripod. Thread the wide-angle lens into the camera body.
+
+
 ### Connect the Power Supply
 
 * Connect the power supply to the AXE5-Eagle J29 barrel connector
 * Plug the AC-DC adapter into an AC outlet
 
 ### Completed Assembly
+
+The completed demo setup is shown below.
 
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/axe5-eagle 4k camera demo.jpg" width="1000" hspace="20"/><br>
 
