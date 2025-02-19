@@ -123,12 +123,11 @@ The MSEL2 and MSEL1 DIP switches must be set to the ON position (left) for Boot 
 
 Connect the cable to the Eagle board. This step is accomplished via the CR00300 CRUVI adapter. Insert the CRUVI adapter CR00300 into the C_HSX connector on the Eagle board.
 
-<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/insert_cruvi.png width="400" hspace="20"/><br>
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/insert_cruvi.png" width="300" hspace="20"/><br>
 
-Lift up both ends of the black tabs on the FPC connector as you did on the camera. Insert the cable with the visible conductor side facing the edge of the adapter. Push the black tabs in, all the way.
+Lift both ends of the black tabs on the FPC connector as you did on the camera. Insert the cable with the visible conductor side facing the edge of the adapter. Push the black tabs in, all the way.
 
-<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/connect_ribbon_cable2.png width="400" hspace="20"/><br>
-
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/connect_ribbon_cable2.png" width="900" hspace="20"/><br>
 
 ### Connect the Power Supply
 
