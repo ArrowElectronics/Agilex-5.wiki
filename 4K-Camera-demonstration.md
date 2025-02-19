@@ -5,6 +5,7 @@
 1. [Hardware Requirements](#hardware-requirements)
 1. [Demo setup](#demo-setup)
 1. [Run the Demo](#run-the-demo)
+1. [User Guide](#user-guide)
 
 # Introduction
 
@@ -196,7 +197,7 @@ This will take a few minutes to complete.
 * Select __115200__ baud
 * __[Select the appropriate target COM port](https://superuser.com/questions/1059447/how-to-check-com-ports-in-windows-10)__
 
-## Run the demo
+# Run the demo
 
 Press the 'NCONFIG' button to boot the demo. This will initiate the following boot process.
 
@@ -214,3 +215,5 @@ With the board set up, the HPS Arm processor will start up and boot into an embe
 ## Graphical User Interface
 
 The 4K Camera Demo Design software application has a web-server GUI that is used to demonstrate the features of the design. From a PC connected to the same LAN as the development board, open a web browser and enter the IP address of the board into the address bar.
+
+# User Guide
