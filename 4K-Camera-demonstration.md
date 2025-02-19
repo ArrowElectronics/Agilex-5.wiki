@@ -75,6 +75,12 @@ The camera has an FPC connector which mates to the narrow end of the cable. Both
 
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/connect_ribbon_cable.png" width="600" hspace="20"/><br>
 
+### Assemble the lens and tripod
+
+Attach the camera to the tripod. Thread the wide-angle lens into the camera body.
+
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/tripod_lens.png" width="300" hspace="20"/><br>
+
 ## Configure the Board
 
 ### Install the Heat Sink and Fan
@@ -103,27 +109,27 @@ The MSEL2 and MSEL1 DIP switches must be set to the ON position (left) for Boot 
 
 ### Plug in the DisplayPort FMC card
 
-<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/dp_fmc.png" width="200" hspace="20"/><br>
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/fmc_dp.png" width="400" hspace="20"/><br>
 
 ### Assemble the cables
 
 * Attach the micro-USB cable to UART (J5) connector
  
- <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/uart_j5.png" width="200" hspace="20"/><br>
+ <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/uart_j5.png" width="400" hspace="20"/><br>
 
 * Plug the Arrow-USB-Blaster (TEI0004-02) into J34 with the USB connector facing to the right.
 
-<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/arrow-blaster.png" width="200" hspace="20"/><br>
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/arrow-blaster.png" width="300" hspace="20"/><br>
 
-* Attach the Ethernet cable to J? (ETH_HPS). Attach the other end of the cable to a Network device with ethernet connection (with DHCP server)
+* Attach the Ethernet cable to J4 (ETH_HPS). Attach the other end of the cable to a Network device with ethernet connection (with DHCP server)
 
-<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/aeth_hps.png" width="200" hspace="20"/><br>
-
-* Connect a DisplayPort cable from the DP FMC adaptor card to a DisplayPort video sink
+* Connect a DisplayPort cable from the DP FMC adapter card to a DisplayPort video sink
 
 **OR**
 
 * Insert the DP to HDMI adaptor into the DP FMC adaptor card. Then connect an HDMI cable from the adapter to an HDMI video sink.
+
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/dp_adapter.png" width="400" hspace="20"/><br>
 
 ### Add the Camera Assembly
 
@@ -134,9 +140,6 @@ Connect the cable to the Eagle board. This step is accomplished via the CR00300 
 Lift both ends of the black tabs on the FPC connector as you did on the camera. Insert the cable with the visible conductor side facing the edge of the adapter. Push the black tabs in, all the way.
 
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/connect_ribbon_cable2.png" width="900" hspace="20"/><br>
-
-Attach the camera to the tripod. Thread the wide-angle lens into the camera body.
-
 
 ### Connect the Power Supply
 
