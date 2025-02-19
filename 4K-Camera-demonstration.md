@@ -73,7 +73,7 @@ The picture below shows the required components
 
 The camera has an FPC connector which mates to the narrow end of the cable. Both the FPC connector and the cable have conductors on only one side. To make the connection, make sure that the FPC connector has its black tab lifted up on both ends. Insert the narrow end of the cable, with the conductors facing the white side of the connector, the push the tabs down into the connector body.
 
-<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/connect_ribbon_cable.png" width="800" hspace="20"/><br>
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/connect_ribbon_cable.png" width="600" hspace="20"/><br>
 
 ## Configure the Board
 
@@ -89,7 +89,7 @@ The AXE5-Eagle Development kit contains the following components:
 
 Slide the clip over the fins of the heat sink, preferably in the center. Use the screws provides to attach the fan to the heat sink. Clean the surface of the FPGA. Remove the plastic film from the underside of the heat sink. This exposes an adhesive surface. Carefully place the heat sink assembly over the surface of the FPGA, centering it. Attach both sides of the clip to the underside of the heat sink  ??? on the board. This will require some effort. Plug the fan connector into the header on the board (J13).
 
-<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/heat_sink.png" width="500" hspace="20"/><br>
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/heat_sink.png" width="300" hspace="20"/><br>
 
 ### Configure the MSEL DIP Switches
 
@@ -147,7 +147,7 @@ Attach the camera to the tripod. Thread the wide-angle lens into the camera body
 
 The completed demo setup is shown below.
 
-<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/axe5-eagle 4k camera demo.jpg" width="1000" hspace="20"/><br>
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/completed_assembly.png" width="1000" hspace="20"/><br>
 
 ## Flash the FPGA configuration file
 
