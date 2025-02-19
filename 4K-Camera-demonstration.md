@@ -77,8 +77,6 @@ The camera has an FPC connector which mates to the narrow end of the cable. Both
 
 ## Configure the Board
 
-<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/yocto-linux.png" width="800" hspace="20"/><br>
-
 ### Install the Heat Sink and Fan
 
 The AXE5-Eagle Development kit contains the following components:
@@ -95,7 +93,7 @@ Slide the clip over the fins of the heat sink, preferably in the center. Use the
 
 The MSEL2 and MSEL1 DIP switches must be set to the ON position (left) for Boot from QSPI configuration.
 
-<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/msel_for_qspi_boot.png" width="200" hspace="20"/><br>
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/msel_for_qspi_boot.png" width="400" hspace="20"/><br>
 
 ### Insert the SD card
 
@@ -104,6 +102,8 @@ The MSEL2 and MSEL1 DIP switches must be set to the ON position (left) for Boot 
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/sdcard_j24.png" width="200" hspace="20"/><br>
 
 ### Plug in the DisplayPort FMC card
+
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/dp_fmc.png" width="200" hspace="20"/><br>
 
 ### Assemble the cables
 
