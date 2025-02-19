@@ -92,7 +92,7 @@ The AXE5-Eagle Development kit contains the following components:
 * Fan
 * Clip
 
-Slide the clip over the fins of the heat sink, preferably in the center. Use the screws provides to attach the fan to the heat sink. Clean the surface of the FPGA. Remove the plastic film from the underside of the heat sink. This exposes an adhesive surface. Carefully place the heat sink assembly over the surface of the FPGA, centering it. Attach both sides of the clip to the underside of the heat sink  ??? on the board. This will require some effort. Plug the fan connector into the header on the board (J13).
+Clean the surface of the FPGA. Remove the plastic film from the underside of the heat sink. This exposes an adhesive surface. Carefully place the heat sink assembly over the surface of the FPGA, centering it. Slide the clip over the fins of the heat sink, in the center. Attach both sides of the clip to the underside of the heat sink  ??? on the board. This will require some effort.  Use the screws provides to attach the fan to the heat sink.  Plug the fan connector into the header on the board (J13).
 
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/heat_sink.png" width="300" hspace="20"/><br>
 
