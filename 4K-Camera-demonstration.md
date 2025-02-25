@@ -232,6 +232,6 @@ The Warp function on the Output Config section provides rotation, zoom and keyst
 
 # User Guide
 
-The [User Guide] provides detailed information about the Camera design and the Vision and Video Processing (VVP) suite. 
+The [User Guide] provides detailed information about the Camera design and the Video and Vision Processing (VVP) suite. 
 
 [User Guide]: <https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/User_Guide_4K_Camera_Demo_ArrowEagle_3.2.pdf>
