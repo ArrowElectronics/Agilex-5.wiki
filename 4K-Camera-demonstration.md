@@ -220,12 +220,18 @@ The 4K Camera Demo Design software application has a web-server GUI that is used
 
 ### Setup the Camera Profile
 
-Download the [camera profile](https://axe5-eagle.s3.us-east-1.amazonaws.com/QPDS24.2_REL_AGILEX5_REFDES/arrow_eagle.json). Click on the settings icon and select Settings --> Presets --> Import. Navigate to the camera profile and click Open.
+Download the [camera profile](https://axe5-eagle.s3.us-east-1.amazonaws.com/QPDS24.2_REL_AGILEX5_REFDES/arrow_eagle.json) and save it. Click on the settings icon and select Settings --> Presets --> Import. Navigate to the camera profile and click Open.
 
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/4k_profile_input_select.png" width="400" hspace="20"/><br>
 
+### Modify Camera settings
+
+The Clipper function in the Input Config section can be utilized to focus on select Regions of Interest in the Image. 
+
+The Warp function on the Output Config section provides rotation, zoom and keystone features.
+
 # User Guide
 
-Click on the link to access the [User Guide].
+The [User Guide] provides detailed information about the Camera design and the Vision and Video Processing (VVP) suite. 
 
 [User Guide]: <https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/User_Guide_4K_Camera_Demo_ArrowEagle_3.2.pdf>
