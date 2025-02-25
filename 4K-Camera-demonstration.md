@@ -217,3 +217,7 @@ With the board set up, the HPS Arm processor will start up and boot into an embe
 The 4K Camera Demo Design software application has a web-server GUI that is used to demonstrate the features of the design. From a PC connected to the same LAN as the development board, open a web browser and enter the IP address of the board into the address bar.
 
 # User Guide
+
+Click on the link to access the [User Guide].
+
+[User Guide]: <https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/User_Guide_4K_Camera_Demo_ArrowEagle_3.2.pdf>
