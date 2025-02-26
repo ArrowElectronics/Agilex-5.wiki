@@ -1,5 +1,3 @@
-# Under construction
-
 # Table of Contents
 1. [Introduction](#introduction) 
 1. [Hardware Requirements](#hardware-requirements)
