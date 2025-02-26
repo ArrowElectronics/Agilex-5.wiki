@@ -8,6 +8,7 @@
 1. [Getting Started](https://github.com/ArrowElectronics/Agilex-5/wiki/Getting-Started)
 1. [Unboxing](https://github.com/ArrowElectronics/Agilex-5/wiki/Unboxing)
 1. [Reference Designs](#reference-designs)
+1. [Demonstrations](#demonstrations)
 1. [Workshops](https://github.com/ArrowElectronics/Agilex-5/wiki/Workshops)
 1. [Partner Solutions](https://github.com/ArrowElectronics/Agilex-5/wiki/Partner-Solutions)
 1. [Documentation](#developer-documentation)
@@ -16,7 +17,6 @@
 
 <!--
 1. [Tutorials](https://github.com/ArrowElectronics/Agilex-5/wiki/tutorials)
-1. [Demonstrations](#demonstrations)
 -->
 
 
@@ -77,19 +77,19 @@ The following platforms are ready to be used in their existing state and do not 
 * [Golden Hardware Reference Design (GHRD)](https://github.com/ArrowElectronics/Agilex-5/wiki/The-Golden-Hardware-Reference-Design)
 * [Command-line Linux](https://github.com/ArrowElectronics/Agilex-5/wiki/Command-Line-Linux)
 
-<!--
+
 ## Demonstrations
 
 The demonstration designs listed below have been developed by Arrow and our partners to highlight the capabilities and features of the Agilex 5 family of FPGAs.
 
-* [4K Camera](https://github.com/ArrowElectronics/Agilex-5/wiki/4K_Camera)
-* [MLE SmartNIC](https://github.com/ArrowElectronics/Agilex-5/wiki/MLE_SmartNIC)
--->
+* [4K Camera](https://github.com/ArrowElectronics/Agilex-5/wiki/4K-Camera-demonstration)
+
 
 
 <!--
 * [Desktop Linux](https://github.com/ArrowElectronics/Agilex-5/wiki/AXE5-Eagle-Desktop-Quick-Start-Guide)
 * [MIPI Camera with HDMI Display](https://github.com/ArrowElectronics/Agilex-5/wiki/AXE5-Eagle-MIPI-Quick-Start-Guide)
+* [MLE SmartNIC](https://github.com/ArrowElectronics/Agilex-5/wiki/MLE_SmartNIC)
 -->
 
 <!--
