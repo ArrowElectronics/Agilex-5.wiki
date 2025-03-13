@@ -39,6 +39,7 @@ Part number: CFM-3010B-1130-373-22 (customized fan for AXE5-Eagle: CFM-3010B-113
 
 
 (4) Manufacturer: Advanced Thermal Solutions Inc. (ATS)
+
 Part number: ATS-61325W-C2-R0
 MaxiGrip clip mounting
 
