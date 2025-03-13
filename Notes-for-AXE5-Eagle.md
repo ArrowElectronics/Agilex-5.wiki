@@ -33,6 +33,7 @@ If the Quartus programmer tool is unable to detect the Arrow USB Blaster, follow
 (2) 12V, 40W, 2.5mm barrel. 
 
 (3) Manufacturer: Same Sky
+
 Part number: CFM-3010B-1130-373-22 (customized fan for AXE5-Eagle: CFM-3010B-1130-373-22-C1)
 4 wire (GND, VCC, Tach, PWM) 12V - Can be ordered separately.
 
