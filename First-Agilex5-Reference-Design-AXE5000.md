@@ -86,4 +86,4 @@ This will take a few seconds to complete.
 
 The RGB_LED will begin cycling through Red --> Green --> Blue after downloading the sof file. Press the USER_BTN button to reset the logic and move the DIP_SW[0] position to reverse the count direction. 
 
-<img src="https://github.com/ArrowElectronics/Agilex-5/blob/AXE5000/images/axe5000.png" width="600" hspace="20"/><br>
+<img src="https://github.com/ArrowElectronics/Agilex-5/images/AXE5000/AXE5000.png" width="600" hspace="20"/><br>
