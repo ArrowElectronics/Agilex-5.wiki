@@ -31,7 +31,7 @@ The AXE5000 is an FPGA board, based on Altera&trade; Agilex&reg; 5 E-Series FPGA
 ### Key Features
 
 #### __FPGA__
-- Altera&trade; Agilex&reg; 5 E-Series FPGA (A5EC0608BM16AE6S)
+- Altera&trade; Agilex&reg; 5 E-Series FPGA (A5EC008BM16AE6S)
 - Package: MBGA 896-pin 16mm x 16mm 0.5mm pitch (M16A)
 - Speed Grade: 6
 - Temperature: Extended (Tj = 0 °C to 100 °C)
