@@ -24,8 +24,8 @@ The reference design includes
 * Review [Getting Started](https://github.com/ArrowElectronics/Agilex-5/wiki/Getting-Started-AXE5000)
 * Host machine running Linux or Windows.
 * Internet connection to download the tools and clone the repositories from github. If you are behind a firewall you will need your system administrator to enable you to get to the git trees.
-* Quartus Prime Pro version 24.3
-* Ashling RiscFree IDE for Intel FPGAs 24.3
+* Quartus Prime Pro version 25.1
+* Ashling RiscFree IDE for Intel FPGAs 25.1
 
 
 
@@ -43,7 +43,7 @@ This can be built under Windows or Linux.
 Clone the repository. Open a shell (niosv command shell for Windows)
 
         $ cd axe5000
-        $ git clone -b QPDS24.3_QPDS_REL_PR https://github.com/ArrowElectronics/refdes-agilex5 refdes-agilex5
+        $ git clone -b QPDS25.1_QPDS_REL_PR https://github.com/ArrowElectronics/refdes-agilex5 refdes-agilex5
         $ cd refdes-agilex5/axe5000/first_niosv_refdes
 
 Open Quartus and load the Project located in the folder shown above
