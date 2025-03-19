@@ -118,3 +118,9 @@ This will take a few seconds to complete.
 
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/AXE5000/niosv_hello_world.png" width="850" hspace="20"/><br>
  
+<br>  
+
+***
+
+**[Return - Table of Contents](https://github.com/ArrowElectronics/Agilex-5/wiki/Agilex-5-E-Series-AXE5000-Development-Platform#table-of-contents)**  
+**[Return - AXE5000 Platform](#arrow-axe5000-development-platform-featuring-the-intel-agilex-5-e-series)**  
