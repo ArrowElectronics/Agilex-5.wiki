@@ -233,3 +233,12 @@ The Warp function on the Output Config section provides rotation, zoom and keyst
 The [User Guide] provides detailed information about the Camera design and the Video and Vision Processing (VVP) suite. 
 
 [User Guide]: <https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/User_Guide_4K_Camera_Demo_ArrowEagle_3.2.pdf>
+
+<br>
+
+***
+
+**[Return - Reference Designs](https://github.com/ArrowElectronics/Agilex-5/wiki/Agilex-5-E-Series-AXE5-Eagle-Development-Platform#reference-designs)**   
+**[Return - Table of Contents](https://github.com/ArrowElectronics/Agilex-5/wiki/Agilex-5-E-Series-AXE5-Eagle-Development-Platform#table-of-contents)**  
+**[Return - AXE5-Eagle Platform](#arrow-axe5-eagle-development-platform-featuring-the-intel-agilex-5-e-series)**  
+
