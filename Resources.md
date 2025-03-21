@@ -1,3 +1,7 @@
 
-[Agilex-5 E-Series Home](https://www.intel.com/content/www/us/en/products/details/fpga/agilex/5.html)   
-[Agilex-5 E-Series Documentation](https://www.intel.com/content/www/us/en/products/details/fpga/agilex/5/docs.html)
+[Agilex-5 Home](https://www.intel.com/content/www/us/en/products/details/fpga/agilex/5.html)   
+[Agilex-5 Documentation](https://www.intel.com/content/www/us/en/products/details/fpga/agilex/5/docs.html)   
+[Agilex-5 Pin Connection Guide](https://www.intel.com/content/www/us/en/docs/programmable/813266/current/pin-connection-guidelines-fpgas-and-socs.html)   
+[Agilex-5 Schematics Review Worksheet](https://www.intel.com/content/www/us/en/content-details/826415/agilex-5-device-schematic-review-worksheet-d-series-and-e-series.html)  
+[Agilex-5 Design Guidelines](https://www.intel.com/content/www/us/en/docs/programmable/813741/24-3-1/introduction-to-device-design-guidelines.html)   
+[Agilex-5 Pinout Spreadsheets](https://www.intel.com/content/www/us/en/products/details/fpga/agilex/5/docs.html?q=agilex-5%20pinout&s=Relevancy)   
