@@ -1,4 +1,4 @@
-# Arrow AXE5-Eagle Development Platform featuring the [Altera&reg; Agilex&reg; 5 E-Series](https://www.intel.com/content/www/us/en/products/details/fpga/agilex/5.html)
+# Arrow AXE5-Eagle Development Platform featuring the [Altera&trade; Agilex&trade; 5 E-Series](https://www.intel.com/content/www/us/en/products/details/fpga/agilex/5.html)
 
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/read_getting_started.png" width="500"  />
 
@@ -23,21 +23,21 @@
 
 # Overview
 
-This Arrow Electronics full-featured development kit uses the latest Intel&reg; Agilex&reg; 5 E-series SoC FPGA.
+This Arrow Electronics full-featured development kit uses the latest Altera&trade; Agilex&trade; 5 E-series SoC FPGA.
 
-Arrow’s Devkit enables customers to evaluate the features of the Agilex&reg; 5 E and speed up their development. With the FMC and CRUVI LS/HS connectors, various adapter boards can be connected, to add more peripherals.
+Arrow’s Devkit enables customers to evaluate the features of the Agilex&trade; 5 E and speed up their development. With the FMC and CRUVI LS/HS connectors, various adapter boards can be connected, to add more peripherals.
 
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/AXE5-Eagle_3 Angle with logos.png" width="800" hspace="30" />
 
 Completed reference designs are provided with a Quick Start guide, and instructions on how to rebuild the design. Complete bootable SD card images are also provided for each reference design.
 
 ## Introduction
-The AXE5-Eagle is an SoC board, based on Intel&reg; Agilex&reg; 5 E-Series SoC FPGA.
+The AXE5-Eagle is an SoC board, based on Altera&trade; Agilex&trade; 5 E-Series SoC FPGA.
 
 ### Key Features
 
 #### __SoC FPGA__
-- Intel&reg; Agilex&reg; 5 E-Series SoC FPGA (A5ED065BB32AE4S)
+- Altera&trade; Agilex&trade; 5 E-Series SoC FPGA (A5ED065BB32AE4S)
 - Package: BGA 1596-pin 32mm x 32mm (B32A)
 - Speed Grade: 4
 - Temperature: Extended (Tj = 0 °C to 100 °C)
@@ -105,7 +105,7 @@ SJK Tutorial
 * [Board Assembly Diagram](https://github.com/ArrowElectronics/Agilex-5/wiki/TEI00185-assembly)
 * [Board Bill of Materials](https://github.com/ArrowElectronics/Agilex-5/wiki/TEI00185-bill-of-materials)
 <!-- * [Connector Pinouts](https://github.com/ArrowElectronics/Agilex-5/wiki/AXE5-Eagle-connector-pinout)-->
-* [Agilex&reg; 5 E-Series Resources](https://github.com/ArrowElectronics/Agilex-5/wiki/Resources)
+* [Agilex&trade; 5 E-Series Resources](https://github.com/ArrowElectronics/Agilex-5/wiki/Resources)
 
 
 <br><br>
