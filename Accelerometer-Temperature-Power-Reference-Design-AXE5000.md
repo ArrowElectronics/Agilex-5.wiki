@@ -2,7 +2,18 @@
 
 ## Introduction
 
-This reference design implements a Nios&trade; V/m Microcontroller. The Nios V/m Microcontroller is a soft core processor developed by Altera based on the RISC-V instruction set.
+This reference design demonstrates a few features of the Agilex-5 and the AXE5000 evaluation board. It software running on the NIOS-V processor, implements 2 demos. When switching between demos, push-button S2 needs to be pressed.
+
+Demo #1: DIP Switch #2 is OFF.
+* Uses the LIS3DH 3-axis accelerometer, mounted on the AXE5000, to read the x, y, and z axes values
+* Use a PWM to illuminate the R, G, and B colors of an RGB LED proportionate to the values read
+* When the board is inactive for about 5 seconds, the RGB LED goes into flashing a specific pattern
+* When the board is being moved, the RGB LED displays the 3 colors corresponding to the tilt data
+
+Demo #2: DIP Switch #2 is ON.
+* Requires a terminal emulator to display data sent over a UART at 115200 baud rate
+* The FPGA temperature sensors (4 regions) are read via the SDM and displayed
+* The FS1606-0600 power module Vin, Vout, and Iout feeding the FPGA core voltage (0.75V) are read via I2C and displayed
 
 ## Block Diagram
 
@@ -25,7 +36,7 @@ The reference design includes
 * Host machine running Linux or Windows.
 * Internet connection to download the tools and clone the repositories from github. If you are behind a firewall you will need your system administrator to enable you to get to the git trees.
 * Quartus Prime Pro version 25.1 (with NIOS-V license)
-* Ashling RiscFree IDE for Intel FPGAs 25.1
+* Ashling RiscFree IDE for Intel FPGAs 25.1, if modifying software
 
 ### Set up the Environment
 
@@ -95,26 +106,16 @@ Select the A5EC008BM16AE device in the topology diagram
 
 This will take a few seconds to complete.
 
+The .hex code running on the NIOS-V is already incorporated into the .sof file.
 
-## Run the Nios V software
 
-### Launch the Nios V command shell
-
-        $ Windows search --> Nios V 25.1.
-
-### Navigate to the project directory
-
-        $ cd "axe5000/refdes-agilex5/axe5000/axe5000_demo_refdes"  
-
-### Download the Nios V ELF file
-
-         $ niosv-download -g -r -c 1 software/demo_app/build/Debug/demo_app.elf
-
-### Open a terminal
+### Open a terminal (for Demo #2 only)
 
          $ Open Tera-Term or equivalent terminal program
          $ set its baud rate to 115200
          $ Press S2 button to refresh measurements
+
+Each time S2 is pressed, the readings are refreshed.
 
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/AXE5000/Demo_Accel/accel-temp-power.png" width="400" hspace="20"/><br>
  
