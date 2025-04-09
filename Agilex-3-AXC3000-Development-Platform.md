@@ -7,7 +7,7 @@
 # Table of Contents
 1. [Overview](#overview)
 1. [Introduction](#introduction) 
-1. [Getting Started](https://github.com/ArrowElectronics/Agilex-3/wiki/Getting-Started-AXC3000)
+1. [Getting Started](https://github.com/ArrowElectronics/Agilex-5/wiki/Getting-Started-AXC3000)
 1. [Reference Designs](#reference-designs)
 1. [Documentation](#developer-documentation)
 1. [Notes](https://github.com/ArrowElectronics/Agilex-3/wiki/Notes-for-AXC3000)
