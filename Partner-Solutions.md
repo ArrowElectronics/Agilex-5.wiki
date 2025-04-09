@@ -11,15 +11,13 @@
 [https://www.skyworksinc.com/](https://www.skyworksinc.com)
 -	Samtec – Highspeed connectors
 [www.samtec.com](https://www.samtec.com)
--	TDK
-[TDK](https://github.com/ArrowElectronics/Agilex-5/wiki/TDK)
+-	[TDK](https://github.com/ArrowElectronics/Agilex-5/wiki/TDK)
 -	Trenz Electronic
 [https://www.trenz-electronic.de/](https://www.trenz-electronic.de)
 
 
 # IP/software Partners:
--	Missing Link Electronics
-[MLE](https://github.com/ArrowElectronics/Agilex-5/wiki/MLE)
+-	[Missing Link Electronics](https://github.com/ArrowElectronics/Agilex-5/wiki/MLE)
 
 # Design Partners
 -	SynoGate
