@@ -51,7 +51,6 @@ This can be built under Windows or Linux.
 
 Clone the repository. Open a shell (niosv command shell for Windows)
 
-        $ cd axc3000
         $ git clone -b QPDS25.1_QPDS_REL_PR https://github.com/ArrowElectronics/refdes-agilex3 refdes-agilex3
         $ cd refdes-agilex3/axc3000/axc3000_demo_refdes
 
