@@ -2,7 +2,7 @@
 
 ## Introduction
 
-This reference design demonstrates a few features of the Agilex-5 and the AXC3000 evaluation board. It software running on the NIOS-V processor, implements 2 demos. When switching between demos, push-button S2 needs to be pressed. A red LED is always blinking to indicate the sign of life.
+This reference design demonstrates a few features of the Agilex-3 and the AXC3000 evaluation board. It software running on the NIOS-V processor, implements 2 demos. When switching between demos, push-button S2 needs to be pressed. A red LED is always blinking to indicate the sign of life.
 
 Demo #1: DIP Switch #2 is OFF.
 * Uses the LIS3DH 3-axis accelerometer, mounted on the AXE5000, to read the x, y, and z axes values
