@@ -27,8 +27,8 @@ This can be built under Windows or Linux.
 
 Clone the repository. Open a shell (niosv command shell for Windows)
 
-        $ git clone -b QPDS25.1_QPDS_REL_PR https://github.com/ArrowElectronics/refdes-agilex5 refdes-agilex5
-        $ cd refdes-agilex5/axc3000/first_agilex5_refdes
+        $ git clone -b QPDS25.1_QPDS_REL_PR https://github.com/ArrowElectronics/refdes-agilex3 refdes-agilex3
+        $ cd refdes-agilex3/axc3000/first_agilex3_refdes
 
 Open Quartus and load the Project located in the folder shown above
 
@@ -44,7 +44,7 @@ Compile the Quartus project
         $ Processing --> Start Compilation
 
 The following file is created:
-* axc3000/refdes-agilex5/axc3000/first_agilex5_refdes/output_files/axc3000_top.sof
+* axc3000/refdes-agilex3/axc3000/first_agilex3_refdes/output_files/axc3000_top.sof
 
 ## Configure the Board for the Demo
 
@@ -71,7 +71,7 @@ Detect the JTAG chain
 
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/prog_auto_1_jtag.png" width="400" hspace="20"/><br>
 
-Select the A5EC008BM16AE device in the topology diagram
+Select the A3C008BM16AE device in the topology diagram
 
 Program the device
 
