@@ -69,7 +69,7 @@ Compile the Quartus project
         $ Processing --> Start Compilation
 
 The following file is created:
-* axc3000/refdes-agilex5/axc3000/axc3000_demo_refdes/Qpro/axc3000_demo_refdes.sof
+* axc3000/refdes-agilex3/axc3000/axc3000_demo_refdes/Qpro/axc3000_demo_refdes.sof
 
 ## Configure the Board for the Demo
 
@@ -78,7 +78,7 @@ The following components are required for the demo:
 * AXC3000 (TEI0181) development board,
 * USB C Cable
 
-<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/AXC3000/AXC3000.png" width="400" hspace="20"/><br>
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/AXE5000/AXE5000.png" width="400" hspace="20"/><br>
 
 ### Assemble the Hardware
 
