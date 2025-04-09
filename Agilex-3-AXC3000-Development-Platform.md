@@ -10,7 +10,7 @@
 1. [Getting Started](https://github.com/ArrowElectronics/Agilex-5/wiki/Getting-Started-AXC3000)
 1. [Reference Designs](#reference-designs)
 1. [Documentation](#developer-documentation)
-1. [Notes](https://github.com/ArrowElectronics/Agilex-3/wiki/Notes-for-AXC3000)
+1. [Notes](https://github.com/ArrowElectronics/Agilex-5/wiki/Notes-for-AXC3000)
 1. [Terms of Use](#terms-of-use)
 
 
