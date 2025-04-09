@@ -42,8 +42,8 @@ The reference design includes
 
 Open a shell (niosv command shell for Windows)
 
-        $ mkdir axc3000
-        $ cd axc3000
+        $ mkdir agilex_3
+        $ cd agilex_3
 
 ### Build the Quartus Reference Design
 
@@ -69,7 +69,7 @@ Compile the Quartus project
         $ Processing --> Start Compilation
 
 The following file is created:
-* axc3000/refdes-agilex3/axc3000/axc3000_demo_refdes/Qpro/axc3000_demo_refdes.sof
+* agilex_3/refdes-agilex3/axc3000/axc3000_demo_refdes/Qpro/axc3000_demo_refdes.sof
 
 ## Configure the Board for the Demo
 
