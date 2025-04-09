@@ -1,1 +1,1 @@
--	[uPOL Power Solutions](https://github.com/ArrowElectronics/Agilex-5/blob/main/images/AXE5000/Altera%20-%20TDK%20uPOL%20power%20-April%202025%20-%20rev0.1.pdf)
+-	[uPOL Power Modules](https://github.com/ArrowElectronics/Agilex-5/blob/main/images/AXE5000/Altera%20-%20TDK%20uPOL%20power%20-April%202025%20-%20rev0.1.pdf)
