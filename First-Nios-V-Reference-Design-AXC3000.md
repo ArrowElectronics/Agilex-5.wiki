@@ -60,7 +60,7 @@ Compile the Quartus project
         $ Processing --> Start Compilation
 
 The following file is created:
-* axc3000/refdes-agilex5/axc3000/first_niosv_refdes/output_files/axc3000_top.sof
+* axc3000/refdes-agilex3/axc3000/first_niosv_refdes/output_files/axc3000_top.sof
 
 ## Configure the Board for the Demo
 
