@@ -18,8 +18,8 @@ If you press the USER_BTN push button, the design will be held in reset and the 
 
 Open a shell (niosv command shell for Windows)
 
-        $ mkdir axe5000
-        $ cd axe5000
+        $ mkdir agilex_5
+        $ cd agilex_5
 
 ### Build the Reference Design
 
@@ -44,7 +44,7 @@ Compile the Quartus project
         $ Processing --> Start Compilation
 
 The following file is created:
-* axe5000/refdes-agilex5/axe5000/first_agilex5_refdes/output_files/axe5000_top.sof
+* agilex_5/refdes-agilex5/axe5000/first_agilex5_refdes/output_files/axe5000_top.sof
 
 ## Configure the Board for the Demo
 
