@@ -42,8 +42,8 @@ The reference design includes
 
 Open a shell (niosv command shell for Windows)
 
-        $ mkdir axe5000
-        $ cd axe5000
+        $ mkdir agilex_5
+        $ cd agilex_5
 
 ### Build the Quartus Reference Design
 
@@ -69,7 +69,7 @@ Compile the Quartus project
         $ Processing --> Start Compilation
 
 The following file is created:
-* axe5000/refdes-agilex5/axe5000/axe5000_demo_refdes/Qpro/axe5000_demo_refdes.sof
+* agilex_5/refdes-agilex5/axe5000/axe5000_demo_refdes/Qpro/axe5000_demo_refdes.sof
 
 ## Configure the Board for the Demo
 
