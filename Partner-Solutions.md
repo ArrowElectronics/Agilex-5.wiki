@@ -16,7 +16,8 @@
 
 
 # IP/software Partners:
-Coming soon
+-	Missing Link Electronics
+[MLE](https://github.com/ArrowElectronics/Agilex-5/wiki/MLE)
 
 <!--
 # Solution Partners:
