@@ -122,4 +122,4 @@ This will take a few seconds to complete.
 
 ***
 
-**[Return - Table of Contents](https://github.com/ArrowElectronics/Agilex-5/wiki/Agilex-3-Series-AXC3000-Development-Platform#table-of-contents)**  
+**[Return - Table of Contents](https://github.com/ArrowElectronics/Agilex-5/wiki/Agilex-3-AXC3000-Development-Platform#table-of-contents)**  
