@@ -1,1 +1,1 @@
--	[MLE SmartNIC](https://github.com/ArrowElectronics/Agilex-5/blob/main/images/AXE5000/MLE%20Robo_TSN%20flyer.pdf)
+-	[Agilex 5E SmartNIC](https://github.com/ArrowElectronics/Agilex-5/blob/main/images/AXE5000/MLE%20Robo_TSN%20flyer.pdf)
