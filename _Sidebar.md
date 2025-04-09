@@ -2,7 +2,7 @@
 
 [AXE5000 Development Platform](https://github.com/ArrowElectronics/Agilex-5/wiki/Agilex-5-E-Series-AXE5000-Development-Platform)
 
-[AXC3000 Development Platform](https://github.com/ArrowElectronics/Agilex-5/wiki/Agilex-3-Series-AXC3000-Development-Platform)
+[AXC3000 Development Platform](https://github.com/ArrowElectronics/Agilex-5/wiki/Agilex-3-AXC3000-Development-Platform)
 <!--
 -->
 
