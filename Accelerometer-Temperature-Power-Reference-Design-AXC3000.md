@@ -123,5 +123,5 @@ Each time S2 is pressed, the readings are refreshed.
 
 ***
 
-**[Return - Table of Contents](https://github.com/ArrowElectronics/Agilex-5/wiki/Agilex-5-E-Series-AXC3000-Development-Platform#table-of-contents)**  
+**[Return - Table of Contents](https://github.com/ArrowElectronics/Agilex-5/wiki/Agilex-3-AXC3000-Development-Platform#table-of-contents)**  
 
