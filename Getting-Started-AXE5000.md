@@ -7,8 +7,7 @@ Upon receipt of a new AXE5000
 1. Windows only. Install git. 
     1. Open a PowerShell. 
     1. winget install --id Git.Git -e --source winget
-
-1. Download [Quartus Prime Pro 25.1](https://www.intel.com/content/www/us/en/software-kit/819138/intel-quartus-prime-pro-edition-design-software-version-24-1-b115-for-windows.html) to build the FPGA reference designs. Login to My Intel to get download access to version 24.1.
+1. Download [Quartus Prime Pro](https://www.intel.com/content/www/us/en/collections/products/fpga/software/downloads.html) to build the FPGA reference designs. Login to My Intel.
 1. Download a free license for Agilex 5 from the [Intel Self Service Licensing Center](https://licensing.intel.com/psg/s/?language=en_US)
 
 Please note that there is a **persistent menu** available on the top right hand side of all wiki pages
