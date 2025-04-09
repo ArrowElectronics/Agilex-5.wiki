@@ -5,7 +5,7 @@
 This reference design demonstrates a few features of the Agilex-3 and the AXC3000 evaluation board. It software running on the NIOS-V processor, implements 2 demos. When switching between demos, push-button S2 needs to be pressed. A red LED is always blinking to indicate the sign of life.
 
 Demo #1: DIP Switch #2 is OFF.
-* Uses the LIS3DH 3-axis accelerometer, mounted on the AXE5000, to read the x, y, and z axes values
+* Uses the LIS3DH 3-axis accelerometer, mounted on the AXC3000, to read the x, y, and z axes values
 * Use a PWM to illuminate the R, G, and B colors of an RGB LED proportionate to the values read
 * When the board is inactive for about 5 seconds, the RGB LED goes into flashing a specific pattern
 * When the board is being moved, the RGB LED displays the 3 colors corresponding to the tilt data
