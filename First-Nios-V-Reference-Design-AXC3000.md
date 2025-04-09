@@ -106,7 +106,7 @@ This will take a few seconds to complete.
 
 ### Navigate to the project directory
 
-        $ cd "axc3000/refdes-agilex5/axc3000/first_niosv_refdes"  
+        $ cd "axc3000/refdes-agilex3/axc3000/first_niosv_refdes"  
 
 ### Download the Nios V ELF file
 
