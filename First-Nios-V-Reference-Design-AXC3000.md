@@ -52,7 +52,7 @@ Open Quartus and load the Project located in the folder shown above
 
 Add pin assignments
 
-        $ View --> Tcl Console
+        $ View --> Console
         $ In the Tcl Console window type 'source sources/axc3000_pin_assignment.tcl' and press Enter
 
 Compile the Quartus project
