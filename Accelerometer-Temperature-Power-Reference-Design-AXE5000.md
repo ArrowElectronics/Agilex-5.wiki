@@ -68,7 +68,7 @@ Compile the Quartus project
         $ Processing --> Start Compilation
 
 The following file is created:
-* agilex_5/refdes-agilex5/axe5000/accel_temp_refdes/aaxe5000.sof
+* agilex_5/refdes-agilex5/axe5000/accel_temp_refdes/axe5000.sof
 
 ## Configure the Board for the Demo
 
@@ -99,7 +99,7 @@ Select the A5EC008BM16AE device in the topology diagram
 
 ### Program the device
 
-        $ Edit --> Change File. Select Qpro/axe5000_demo_refdes.sof
+        $ Edit --> Change File. Select Qpro/axe5000_top.sof
         $ Click the 'Program/Configure' check box.
         $ Processing --> Start
 
