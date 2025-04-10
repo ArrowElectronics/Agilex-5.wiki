@@ -4,7 +4,7 @@
 
 This reference design demonstrates a few features of the Agilex-5 and the AXE5000 evaluation board. It software running on the NIOS-V processor, implements 2 demos. When switching between demos, push-button S2 needs to be pressed. A red LED is always blinking to indicate the sign of life.
 
-<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/AXE5000/block_diagram_axe5000v1.png" width="900" hspace="20"/><br>
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/axe5000_assembly.png" width="600" hspace="20"/><br>
 
 Demo #1: DIP Switch #2 is OFF.
 * Uses the LIS3DH 3-axis accelerometer, mounted on the AXE5000, to read the x, y, and z axes values
