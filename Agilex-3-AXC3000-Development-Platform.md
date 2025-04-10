@@ -17,7 +17,7 @@
 
 # Overview
 
-This Arrow Electronics full-featured development kit uses the latest Altera&trade; Agilex&reg; 3 FPGA.
+This Arrow Electronics full-featured development kit uses the latest Altera&trade; Agilex&reg; 3 C-series FPGA.
 
 Arrow’s Devkit enables customers to evaluate the features of the Agilex&reg; 3 and speed up their development. With the CRUVI HS and Arduino MKR connectors, various adapter boards can be connected, to add more peripherals.
 
@@ -26,12 +26,12 @@ Arrow’s Devkit enables customers to evaluate the features of the Agilex&reg; 3
 Completed reference designs are provided with a Quick Start guide, and instructions on how to rebuild the design.
 
 ## Introduction
-The AXC3000 is an FPGA board, based on Altera&trade; Agilex&reg; 3 FPGA (no HPS).
+The AXC3000 is an FPGA board, based on Altera&trade; Agilex&reg; 3 C-series FPGA (no HPS).
 
 ### Key Features
 
 #### __FPGA__
-- Altera&trade; Agilex&reg; 3 FPGA (A3CY100BM16AE7S)
+- Altera&trade; Agilex&reg; 3 C-series FPGA (A3CY100BM16AE7S)
 - Package: MBGA 896-pin 16mm x 16mm 0.5mm pitch (M16A)
 - Speed Grade: 6
 - Temperature: Extended (Tj = 0 °C to 100 °C)
