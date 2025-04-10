@@ -52,23 +52,23 @@ This can be built under Windows or Linux.
 Clone the repository. Open a shell (niosv command shell for Windows)
 
         $ git clone -b QPDS25.1_QPDS_REL_PR https://github.com/ArrowElectronics/refdes-agilex5 refdes-agilex5
-        $ cd refdes-agilex5/axe5000/axe5000_demo_refdes
+        $ cd refdes-agilex5/axe5000/accel_temp_refdes
 
 Open Quartus and load the Project located in the folder shown above
 
-        $ File --> Open Project. Select Qpro/axe5000_demo_refdes.qpf
+        $ File --> Open Project. Select axe5000_top.qpf
 
 Add pin assignments
 
         $ View --> Tcl Console
-        $ In the Tcl Console window type 'source ../sources/AXE5000_pin_assignment.tcl' and press Enter
+        $ In the Tcl Console window type 'source sources/axe5000_pin_assignment.tcl' and press Enter
 
 Compile the Quartus project
 
         $ Processing --> Start Compilation
 
 The following file is created:
-* agilex_5/refdes-agilex5/axe5000/axe5000_demo_refdes/Qpro/axe5000_demo_refdes.sof
+* agilex_5/refdes-agilex5/axe5000/accel_temp_refdes/accel_temp_refdes.sof
 
 ## Configure the Board for the Demo
 
