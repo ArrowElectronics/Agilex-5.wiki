@@ -9,7 +9,7 @@ If you press the USER_BTN push button, the design will be held in reset and the 
 
 ### Prerequisites
 
-* Review [Getting Started](https://github.com/ArrowElectronics/Agilex-5/wiki/Getting-Started-AXE3000)
+* Review [Getting Started](https://github.com/ArrowElectronics/Agilex-5/wiki/Getting-Started-AXC3000)
 * Host machine running Linux or Windows.
 * Internet connection to download the tools and clone the repositories from github. If you are behind a firewall you will need your system administrator to enable you to get to the git trees.
 * Quartus Prime Pro version 25.1
