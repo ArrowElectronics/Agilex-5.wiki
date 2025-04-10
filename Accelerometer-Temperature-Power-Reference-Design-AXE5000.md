@@ -68,7 +68,7 @@ Compile the Quartus project
         $ Processing --> Start Compilation
 
 The following file is created:
-* agilex_5/refdes-agilex5/axe5000/accel_temp_refdes/accel_temp_refdes.sof
+* agilex_5/refdes-agilex5/axe5000/accel_temp_refdes/aaxe5000.sof
 
 ## Configure the Board for the Demo
 
