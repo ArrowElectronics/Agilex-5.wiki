@@ -95,7 +95,7 @@ Open the Quartus Programmer
 
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/prog_auto_1_jtag.png" width="400" hspace="20"/><br>
 
-Select the A5EC008BM16AE device in the topology diagram
+Select the A3CY100BM16AE7S device in the topology diagram
 
 ### Program the device
 
