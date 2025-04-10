@@ -99,7 +99,7 @@ Select the A5EC008BM16AE device in the topology diagram
 
 ### Program the device
 
-        $ Edit --> Change File. Select Qpro/axe5000_top.sof
+        $ Edit --> Change File. Select axe5000_top.sof
         $ Click the 'Program/Configure' check box.
         $ Processing --> Start
 
