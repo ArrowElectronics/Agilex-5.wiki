@@ -95,7 +95,7 @@ Open the Quartus Programmer
 
         $ Processing --> Auto Detect
 
-<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/prog_auto_1_jtag.png" width="400" hspace="20"/><br>
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/prog_auto_2_jtag.png" width="400" hspace="20"/><br>
 
 Select the A5EC008BM16AE device in the topology diagram
 
