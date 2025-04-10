@@ -5,7 +5,7 @@ Arrow’s AXC3000 Starter Kit enables customers to evaluate the features of Inte
 
 The board is 25mm x71mm.
 
-<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/AXE5000/AXE5000%20Block%20Diagram.png" width="600" hspace="30"/>
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/AXC3000/AXC3000_BD.png" width="600" hspace="30"/>
 
 <br><br>
 
@@ -16,11 +16,11 @@ The board is 25mm x71mm.
 
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/AXE5000/AXE5000-Numbered.png" width="300" hspace="30"/>
 
-<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/AXE5000/dot_1.png" width="25" valign="middle" />  [Altera Agilex 5 E-Series FPGA](https://www.intel.com/content/www/us/en/products/details/fpga/agilex/5/e-series.html)   
-The boards has the A5EC008BM16AE6S Agilex-5 FPGA with these major features:   
-  - 85,1965 Logic Elements (LE)   
-  - 229 (4.47Mb) M20K Memory   
-  - 232 18x19 Multipliers   
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/AXE5000/dot_1.png" width="25" valign="middle" />  [Altera Agilex 3 FPGA](https://www.intel.com/content/www/us/en/products/details/fpga/agilex/5/e-series.html)   
+The boards has the A3CYBM16AE7S Agilex-3 FPGA with these major features:   
+  - 100,300 Logic Elements (LE)   
+  - 262(5.12Mb) M20K Memory   
+  - 276 18x19 Multipliers   
   - 40 HVIO (1.8V - 3.3V) I/O pins   
   - LVDS pairs at 1.25 Mbps   
   - Secure Device Manager   
@@ -39,9 +39,6 @@ The boards has the A5EC008BM16AE6S Agilex-5 FPGA with these major features:
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/AXE5000/dot_13.png" width="25" valign="middle" />  TDK [uPOL power modules](https://product.tdk.com/en/search/power/switching-power/micro-pol/info?part_no=FS1606-0600-AL)   
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/AXE5000/dot_14.png" width="25" valign="middle" />  Arduino MKR standard pads   
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/AXE5000/dot_15.png" width="25" valign="middle" />  Skyworks [25MHz oscillator](https://www.skyworksinc.com/en/Products/Timing/General-Purpose-Oscillators-XO/Si510)   
-
-
-
 
 
 <br>
