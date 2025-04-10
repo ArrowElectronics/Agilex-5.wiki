@@ -6,7 +6,7 @@ This reference design demonstrates a few features of the Agilex-5 and the AXE500
 
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/axe5000_assembly.png" width="600" hspace="20"/><br>
 
-Demo #1: DIP Switch #2 is OFF.
+Demo #1: DIPSW[0] Switch #2 is OFF.
 * Uses the LIS3DH 3-axis accelerometer, mounted on the AXE5000, to read the x, y, and z axes values
 * Use a PWM to illuminate the R, G, and B colors of an RGB LED proportionate to the values read
 * When the board is inactive for about 5 seconds, the RGB LED goes into flashing a specific pattern
