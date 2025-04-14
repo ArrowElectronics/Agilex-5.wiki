@@ -76,7 +76,9 @@ The following platforms are ready to be used in their existing state and do not 
 * [First Agilex 5 Reference Design](https://github.com/ArrowElectronics/Agilex-5/wiki/First-Agilex5-Reference-Design)
 * [Golden Hardware Reference Design (GHRD)](https://github.com/ArrowElectronics/Agilex-5/wiki/The-Golden-Hardware-Reference-Design)
 * [Command-line Linux](https://github.com/ArrowElectronics/Agilex-5/wiki/Command-Line-Linux)
-
+<!--
+* [Programming Heatsink Fan Controller](https://github.com/ArrowElectronics/Agilex-5/wiki/Programming-heatsink-fan-controller)
+-->
 
 ## Demonstrations
 
