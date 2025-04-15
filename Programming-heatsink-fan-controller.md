@@ -51,3 +51,7 @@ The other commands interact with the Agilex-5 SDM to display device's JTAG ID, C
 
 [MAX31760]: <https://www.analog.com/en/products/max31760.html>
 [project SOF]: <https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/axe5_eagle_voltage_temp.sof>
+
+**[Return - Reference Designs](https://github.com/ArrowElectronics/Agilex-5/wiki/Agilex-5-E-Series-AXE5-Eagle-Development-Platform#reference-designs)**   
+**[Return - Table of Contents](https://github.com/ArrowElectronics/Agilex-5/wiki/Agilex-5-E-Series-AXE5-Eagle-Development-Platform#table-of-contents)**  
+**[Return - AXE5000 Platform](#arrow-axe5-eagle-development-platform-featuring-the-intel-agilex-5-e-series)**  
