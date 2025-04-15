@@ -6,6 +6,8 @@ The AXE5-Eagle board has a [MAX31760] Fan Controller used to sense a remote temp
 
 The Quartus project uses a NIOS&reg;-V soft CPU along with a few peripherals, as seen in the figure below:
 
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/voltage_power_bd.png" width="300" hspace="40" />
+
 
 <br>
 
