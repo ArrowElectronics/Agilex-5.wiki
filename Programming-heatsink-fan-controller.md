@@ -50,4 +50,4 @@ The other commands interact with the Agilex-5 SDM to display device's JTAG ID, C
 <br>
 
 [MAX31760]: <https://www.analog.com/en/products/max31760.html>
-[project SOF]: <https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/axe5_eagle_voltage_temp.sof download >
+[project SOF]: <https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/axe5_eagle_voltage_temp.zip download >
