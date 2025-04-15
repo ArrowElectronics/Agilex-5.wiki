@@ -1,5 +1,7 @@
 # Programming Heatsink Fan Controller
 
+The AXE5-Eagle board is shipped with a passive heatsink and a 4-wire fan as optional components to add on top of the FPGA. Should you choose to use them, this reference design helps you tone down the fan noise by programming its controller to be temperature sensitive.
+
 The AXE5-Eagle board has a [MAX31760] Fan Controller used to sense a remote temperature sensing diode inside the Agilex-5 and control a 4-wire fan based on the temperature measured. The MAX31760 is highly programmable and provides many features. The AXE5-Eagle board is shipped with the MAX31760 having the default fan PWM duty cycle of 100% for all temperature measurements. In order to reduce the fan noise, the user may choose to configure the controller for other PWM settings. This reference design shows you how it can be done and saved in the controller's NVM.
 
 ## Design Project
