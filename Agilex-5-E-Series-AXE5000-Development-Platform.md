@@ -17,21 +17,21 @@
 
 # Overview
 
-This Arrow Electronics full-featured development kit uses the latest Altera&trade; Agilex&reg; 5 E-series FPGA.
+This Arrow Electronics full-featured development kit uses the latest Altera&reg; Agilex&trade; 5 E-series FPGA.
 
-Arrow’s Devkit enables customers to evaluate the features of the Agilex&reg; 5 E and speed up their development. With the CRUVI HS and Arduino MKR connectors, various adapter boards can be connected, to add more peripherals.
+Arrow’s Devkit enables customers to evaluate the features of the Agilex&trade; 5 E and speed up their development. With the CRUVI HS and Arduino MKR connectors, various adapter boards can be connected, to add more peripherals.
 
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/AXE5000/TEI0181-01_0.jpg" width="600" hspace="30" />
 
 Completed reference designs are provided with a Quick Start guide, and instructions on how to rebuild the design.
 
 ## Introduction
-The AXE5000 is an FPGA board, based on Altera&trade; Agilex&reg; 5 E-Series FPGA (no HPS).
+The AXE5000 is an FPGA board, based on Altera&reg; Agilex&trade; 5 E-Series FPGA (no HPS).
 
 ### Key Features
 
 #### __FPGA__
-- Altera&trade; Agilex&reg; 5 E-Series FPGA (A5EC008BM16AE6S)
+- Altera&reg; Agilex&trade; 5 E-Series FPGA (A5EC008BM16AE6S)
 - Package: MBGA 896-pin 16mm x 16mm 0.5mm pitch (M16A)
 - Speed Grade: 6
 - Temperature: Extended (Tj = 0 °C to 100 °C)
