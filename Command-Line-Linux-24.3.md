@@ -385,7 +385,7 @@ This section shows how to take the integrated sof file and create a jic file tha
 
 ### Downloading via JTAG
 
-The Agilex&reg; 5 device has two JTAG device IDs for the ARM SoC and FPGA respectively. The Secure Device Manager will determine whether to expose one or both. 
+The Agilex&trade; 5 device has two JTAG device IDs for the ARM SoC and FPGA respectively. The Secure Device Manager will determine whether to expose one or both. 
 
 Determine the number of JTAG devices.
 
