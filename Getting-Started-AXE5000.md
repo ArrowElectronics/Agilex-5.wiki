@@ -14,3 +14,10 @@ Please note that there is a **persistent menu** available on the top right hand 
 1. Click on **Agilex 5 E-Series AXE5000 Development Platform** to return to the home page.
 1. Click on **Purchase Platform Boards** to reach the product page on arrow.com
 1. Click on **Contact Us** to request support
+
+<br>
+
+***
+
+**[Return - Table of Contents](https://github.com/ArrowElectronics/Agilex-5/wiki/Agilex-5-E-Series-AXE5000-Development-Platform#table-of-contents)**  
+
