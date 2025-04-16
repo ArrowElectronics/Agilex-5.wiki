@@ -193,7 +193,7 @@ Depending on the kit revision, additional components may need to be obtained. Pl
 
 Use the Intel Download cable when programming the AXE5-Eagle board from a Linux environment.
 
-The FPGA JTAG chain will expose 1 or 2 endpoints when auto-detected from the programmer. Follow the appropriate instructions to program the Agilex 5 FPGA for either scenario. 
+The FPGA JTAG chain will expose 1 or 2 endpoints when auto-detected from the programmer. Follow the appropriate instructions to program the Agilex&trade; 5 FPGA for either scenario. 
 
 Open the Quartus Programmer
 
