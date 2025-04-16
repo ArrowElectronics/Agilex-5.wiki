@@ -46,7 +46,7 @@ The "D" command displays the Fan PWM duty cycle and the RPM it is running at.
 
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/voltage_power_fan.png" width="400" hspace="40" />
 
-The other commands interact with the Agilex-5 SDM to display device's JTAG ID, Chip ID, on-die temperature sensors, and voltage rails entering the FPGA.
+The other commands interact with the Agilex&reg; 5 SDM to display device's JTAG ID, Chip ID, on-die temperature sensors, and voltage rails entering the FPGA.
 
 
 <br>
