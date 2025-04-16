@@ -72,7 +72,7 @@ The following platforms are ready to be used in their existing state and do not 
 * [Board Assembly Diagram](https://github.com/ArrowElectronics/Agilex-5/blob/main/images/AXE5000/AD-TEI0181-01-MDE-2-A.PDF)
 * [Board Bill of Materials](https://github.com/ArrowElectronics/Agilex-5/blob/main/images/AXE5000/BOM-TEI0181-01-MDE-2-A.csv)
 <!-- * [Connector Pinouts](https://github.com/ArrowElectronics/Agilex-5/wiki/AXE5-Eagle-connector-pinout)-->
-* [Agilex&reg; 5 E-Series Resources](https://github.com/ArrowElectronics/Agilex-5/wiki/Resources)
+* [Agilex&trade; 5 E-Series Resources](https://github.com/ArrowElectronics/Agilex-5/wiki/Resources)
 
 
 <br><br>
