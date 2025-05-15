@@ -376,7 +376,7 @@ Determine the device associated with the SD card on the host. Run the command be
         $ sed -i 's/\"\-F 32\",//g' make_sdimage_p3.py
         $ chmod +x make_sdimage_p3.py
         $ mkdir fatfs &&  cd fatfs
-        $ cp $TOP_FOLDER/ghrd-socfpga/axe5_eagle_ghrd/output_files/ghrd.core.rbf
+        $ cp $TOP_FOLDER/ghrd-socfpga/axe5_eagle_ghrd/output_files/ghrd.core.rbf .
         $ cp $TOP_FOLDER/u-boot-socfpga/u-boot.itb .
         $ cp $TOP_FOLDER/linux-socfpga/arch/arm64/boot/Image .
         $ cp $TOP_FOLDER/linux-socfpga/arch/arm64/boot/dts/arrow/socfpga_agilex5_axe5_eagle.dtb .
