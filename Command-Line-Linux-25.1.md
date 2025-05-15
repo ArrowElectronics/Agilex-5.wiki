@@ -125,7 +125,7 @@ Press the 'NCONFIG' button to boot the demo. This will initiate the following bo
 
 ## [Boot log](https://github.com/ArrowElectronics/Agilex-5/wiki/Boot-log-25-1)
 
-## Access FPA and HPS Bridges
+## Access FPGA and HPS Bridges
 
 ## Access FPGA PIO from Linux
 
