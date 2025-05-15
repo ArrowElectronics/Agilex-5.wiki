@@ -127,6 +127,53 @@ Press the 'NCONFIG' button to boot the demo. This will initiate the following bo
 
 ## Access FPGA and HPS Bridges
 
+### FPGA to HPS Bridge
+
+Reboot the linux system
+
+Halt at the u-boot prompt
+
+Reload the FPGA core image
+
+        $ load mmc 0:1 ${loadaddr} ghrd.core.rbf;
+        $ fpga load 0 ${loadaddr} ${filesize};
+        $ bridge enable;
+
+#### Open System Console
+
+Open System Console
+
+        $ Tools --> System Debugging Tools --> System Console
+
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/system_console.png" width="700" hspace="20"/><br>
+
+List all JTAG masters
+
+        $ get_service_paths master
+
+Select and open the fpga_only_master
+
+        $ set f2h_master [lindex [get_service_paths master] 2]
+        $ open_service master $f2h_master
+
+#### FPGA master reads HPS DRAM data via F2H bridge
+
+Write a test pattern from u-boot
+
+        $ mtest 0x84000000 0x84000100 0x12345600 1
+
+Flush the data cache into DRAM
+
+        $ dcache flush
+
+Verify the data from HPS
+
+        $ md.l 0x84000000 0x40
+
+Verify the data from the FPGA. In System Console do the following
+
+        $ master_read_32 $f2h_master 0x84000000 0x040
+
 ## Access FPGA PIO from Linux
 
 RGB_LED2 is connected to a PIO peripheral in the FPGA. This is mapped via the HPS2FPGA Lightweight Bridge (LW HPS2FPGA) to the HPS.
