@@ -132,6 +132,7 @@ Press the 'NCONFIG' button to boot the demo. This will initiate the following bo
 Reboot the linux system. Halt at the u-boot prompt
 
 Reload the FPGA core image
+
         $ load mmc 0:1 ${loadaddr} ghrd.core.rbf;
         $ fpga load 0 ${loadaddr} ${filesize};
         $ bridge enable;
@@ -154,26 +155,33 @@ Select and open the fpga_only_master
 #### FPGA master reads HPS DRAM data via F2H bridge
 
 Write a test pattern (u-boot)
+
         $ mtest 0x84000000 0x84000100 0x12345600 1
 
 Flush the data cache into DRAM (u-boot)
+
         $ dcache flush
 
 Verify the data from HPS (u-boot)
+
         $ md.l 0x84000000 0x40
 
 Verify the data from the FPGA (System Console)
+
         $ master_read_32 $f2h_master 0x84000000 0x040
 
 #### FPGA master writes to HPS DRAM data via F2H bridge
 
 Flush the data cache into DRAM (u-boot)
+
         $ dcache flush
 
-Write data from the FPGA to HPS DRAM (System Console)
+Write data from the FPGA to HPS DRAM (System Console
+)
         $ master_write_32 $f2h_master 0x84000000 0x98765432
 
 Verify the data from HPS (u-boot)
+
         $ md.l 0x84000000 1
 
 ### FPGA to HPS Bridge
