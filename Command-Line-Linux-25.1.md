@@ -4,11 +4,13 @@
 [Build Instructions](#build-instructions)
 
 ## Release Notes
+1. Changed boot operation from FPGA first to HPS first.
 1. HPS EMAC2 enabled. Uncomment eth1 adaptor section in /etc/network/interface and reboot to utilize.
 1. U-boot build flow modified. 
-    1. 
+    1. defconfig - uses standard socfpga_agilex5_defconfig file plus custom config fragment for customization.
+    1. config fragment defines custom bootcommand for the Eagle board.
+    1. boot script flow removed.
 
-"Create the Boot Script" flow removed. Bootar (removed
 
 ## Quick Start Guide
 
@@ -273,10 +275,10 @@ The following file is created:
         $ sed -i 's/PLATFORM_CPPFLAGS += -D__ARM__/PLATFORM_CPPFLAGS += -D__ARM__ -gdwarf-4/g' arch/arm/config.mk
 
         only boot from SD, do not try QSPI and NAND
-        $ sed -i 's/u-boot,spl-boot-order.*/u-boot\,spl-boot-order = \&mmc;/g' arch/arm/dts/socfpga_agilex5_socdk-u-boot.dtsi
+        $ sed -i 's/u-boot,spl-boot-order.*/u-boot\,spl-boot-order = \&mmc;/g' arch/arm/dts/socfpga_agilex5_axe5_eagle-u-boot.dtsi
 
         disable NAND in the device tree
-        $ sed -i '/&nand {/!b;n;c\\tstatus = "disabled";' arch/arm/dts/socfpga_agilex5_socdk-u-boot.dtsi
+        $ sed -i '/&nand {/!b;n;c\\tstatus = "disabled";' arch/arm/dts/socfpga_agilex5_axe5_eagle-u-boot.dtsi
 
         link to atf
         $ ln -s ../arm-trusted-firmware/build/agilex5/release/bl31.bin
