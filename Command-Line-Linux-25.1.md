@@ -10,7 +10,10 @@
     1. defconfig - uses standard socfpga_agilex5_defconfig file plus custom config fragment for customization.
     1. config fragment defines custom bootcommand for the Eagle board.
     1. boot script flow removed.
-
+1. Linux build flow modified. 
+    1. defconfig - uses standard defconfig file plus custom config fragment for customization.
+    1. config fragment defines custom bootcommand for the Eagle board.
+    1. kernel.itb flow removed.
 
 ## Quick Start Guide
 
@@ -288,7 +291,7 @@ The following file is created:
         $ make socfpga_agilex5_defconfig 
 
         use created custom configuration file to merge with the default configuration obtained in .config file. 
-        $ ./scripts/kconfig/merge_config.sh -O . -m .config config-fragment
+        $ ./scripts/kconfig/merge_config.sh -O . -m .config config-fragment-eagle
         $ make -j 64
 
 The following files are created:
@@ -303,7 +306,12 @@ Download and compile Linux
         $ rm -rf linux-socfpga
         $ git clone -b QPDS25.1_REL_GSRD_PR https://github.com/ArrowElectronics/linux-socfpga linux-socfpga 
         $ cd linux-socfpga 
-        $ make socfpga_agilex5_axe5_eagle_defconfig 
+        $ make defconfig 
+
+        use created custom configuration file to merge with the default configuration obtained in .config file.
+        ./scripts/kconfig/merge_config.sh -O ./ ./.config ./config-fragment-eagle
+
+        make oldconfig
         $ make -j 64 Image && make arrow/socfpga_agilex5_axe5_eagle.dtb 
 
 The following files are created:
