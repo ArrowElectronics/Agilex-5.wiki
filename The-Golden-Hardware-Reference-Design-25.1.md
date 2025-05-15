@@ -138,6 +138,11 @@ Open Quartus and load the Project
 
         $ File --> Open Project. Select axe5_eagle_top.
 
+Add pin assignments
+
+        $ View --> Console
+        $ In the Tcl Console window type 'source sources/axe5_eagle_pin_assignment.tcl' and press Enter
+
 Compile the Quartus project
 
         $ Processing --> Start Compilation
