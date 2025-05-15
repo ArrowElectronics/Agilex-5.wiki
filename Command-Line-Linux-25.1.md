@@ -1,6 +1,7 @@
 # Table of Contents
 [Quick Start Guide](#quick-start-guide)\
 [Build Instructions](#build-instructions)
+[Release Notes](#release-notes)
 
 ## Quick Start Guide
 
@@ -266,19 +267,6 @@ The following files are created:
 * $TOP_FOLDER/u-boot-socfpga/u-boot.itb
 * $TOP_FOLDER/u-boot-socfpga/spl/u-boot-spl-dtb.hex
 
-#### Create the Boot Script
-
-U-boot will look for the boot.scr.uimg file in the devices specified by the ${boot_targets} environment variable. This script is used to launch Linux and to perform the FPGA configuration.
-
-        $ cd $TOP_FOLDER
-        $ rm -rf uboot-script && mkdir uboot-script && cd uboot-script
-        $ wget https://raw.githubusercontent.com/ArrowElectronics/refdes-agilex5/QPDS24.2_REL_AGILEX5_GSRD_PR/scripts/uboot.txt
-        $ wget https://raw.githubusercontent.com/ArrowElectronics/refdes-agilex5/QPDS24.2_REL_AGILEX5_GSRD_PR/scripts/uboot_script.its
-        $ mkimage -f uboot_script.its boot.scr.uimg
-
-The following file is created:
-* $TOP_FOLDER/uboot-script/boot.scr.uimg
-
 ### Build the Linux kernel
 
 Download and compile Linux
@@ -294,60 +282,12 @@ The following files are created:
 * $TOP_FOLDER/linux-socfpga/arch/arm64/boot/Image
 * $TOP_FOLDER/linux-socfpga/arch/arm64/boot/dts/arrow/socfpga_agilex5_axe5_eagle.dtb
 
-#### Build kernel.itb
-
-        $ cd $TOP_FOLDER
-        $ rm -rf kernel_itb && mkdir kernel_itb && cd kernel_itb
-        $ wget https://raw.githubusercontent.com/ArrowElectronics/refdes-agilex5/QPDS24.2_REL_AGILEX5_GSRD_PR/scripts/fit_kernel_agilex5.its
-        $ cp $TOP_FOLDER/linux-socfpga/arch/arm64/boot/dts/arrow/socfpga_agilex5_axe5_eagle.dtb socfpga_agilex5_axe5_eagle.dtb
-        $ cp $TOP_FOLDER/linux-socfpga/arch/arm64/boot/Image Image
-        $ mkimage -f fit_kernel_agilex5.its kernel.itb
-
-The following file is created:
-* $TOP_FOLDER/inux-socfpga/kernel.itb
-
 ### Build the Yocto Rootfs
 
 Use [these instructions](https://www.rocketboards.org/foswiki/Documentation/BuildingBootloaderForAgilex5#Building_Yocto_Rootfs) on Rocketboards to build the Rootfs. This is useful if you'd like to customize packages included in the rootfs.
 
 The following file is created:
 * $TOP_FOLDER/yocto/build/tmp/deploy/images/agilex5/core-image-minimal-agilex5.rootfs.tar.gz
-
-### Build the SD Card Image
-
-Determine the device associated with the SD card on the host. Run the command below before and after inserting the SD card. The new drive letter will show up as /dev/sdx/ where x represents the actual letter (a,b,c,d etc). Substitute the letter x with the actual letter in the dd commands listed below.
-
-        $ cat /proc/partitions
-
-        $ cd $TOP_FOLDER
-        $ sudo rm -rf sd_card && mkdir sd_card && cd sd_card
-        $ wget https://releases.rocketboards.org/release/2020.11/gsrd/tools/make_sdimage_p3.py
-        $ # remove mkfs.fat parameter which has some issues on Ubuntu 22.04
-        $ sed -i 's/\"\-F 32\",//g' make_sdimage_p3.py
-        $ chmod +x make_sdimage_p3.py
-        $ mkdir fatfs &&  cd fatfs
-        $ cp $TOP_FOLDER/u-boot-socfpga/u-boot.itb .
-        $ cp $TOP_FOLDER/kernel_itb/kernel.itb .
-        $ cp $TOP_FOLDER/uboot-script/boot.scr.uimg .
-        $ cd ..
-        $ mkdir rootfs && cd rootfs
-        $ sudo tar xf $TOP_FOLDER/yocto/build/tmp/deploy/images/agilex5/core-image-minimal-agilex5.rootfs.tar.gz
-        $ cd ..
-        $ sudo python3 make_sdimage_p3.py -f \
-          -P fatfs/*,num=1,format=fat32,size=512M \
-          -P rootfs/*,num=2,format=ext3,size=512M \
-          -s 1024M \
-          -n sdcard.img
-        $ sudo chmod 777 sdcard.img
-        $ cd ..
-
-Use dd utility to write the SD image to the SD card. Substitute the letter x with the actual drive letter discovered above.
-
-        $ sudo dd if=$TOP_FOLDER/sd_card/sdcard.img of=/dev/sdx bs=1M status=progress
-
-Flush the changes to the SD card.
-
-        $ sudo sync
 
 ### Create an Integrated SOF file
 
@@ -413,6 +353,47 @@ Download the sof.
 Flash the QSPI. Use the Intel Download cable when programming the AXE5-Eagle board from a Linux environment.
 
         $ quartus_pgm -c 1 -m jtag -o "pvi;axe5_eagle_top_hps.jic@n"
+
+### Build the SD Card Image
+
+Determine the device associated with the SD card on the host. Run the command below before and after inserting the SD card. The new drive letter will show up as /dev/sdx/ where x represents the actual letter (a,b,c,d etc). Substitute the letter x with the actual letter in the dd commands listed below.
+
+        $ cat /proc/partitions
+
+        $ cd $TOP_FOLDER
+        $ sudo rm -rf sd_card && mkdir sd_card && cd sd_card
+        $ wget https://releases.rocketboards.org/release/2020.11/gsrd/tools/make_sdimage_p3.py
+        $ # remove mkfs.fat parameter which has some issues on Ubuntu 22.04
+        $ sed -i 's/\"\-F 32\",//g' make_sdimage_p3.py
+        $ chmod +x make_sdimage_p3.py
+        $ mkdir fatfs &&  cd fatfs
+        $ cp $TOP_FOLDER/ghrd-socfpga/axe5_eagle_ghrd/output_files/ghrd.core.rbf
+        $ cp $TOP_FOLDER/u-boot-socfpga/u-boot.itb .
+        $ cp $TOP_FOLDER/linux-socfpga/arch/arm64/boot/Image .
+        $ cp $TOP_FOLDER/linux-socfpga/arch/arm64/boot/dts/arrow/socfpga_agilex5_axe5_eagle.dtb .
+        $ cd ..
+        $ mkdir rootfs && cd rootfs
+        $ sudo tar xf $TOP_FOLDER/yocto/build/tmp/deploy/images/agilex5/core-image-minimal-agilex5.rootfs.tar.gz
+        $ cd ..
+        $ sudo python3 make_sdimage_p3.py -f \
+          -P fatfs/*,num=1,format=fat32,size=512M \
+          -P rootfs/*,num=2,format=ext3,size=512M \
+          -s 1024M \
+          -n sdcard.img
+        $ sudo chmod 777 sdcard.img
+        $ cd ..
+
+Use dd utility to write the SD image to the SD card. Substitute the letter x with the actual drive letter discovered above.
+
+        $ sudo dd if=$TOP_FOLDER/sd_card/sdcard.img of=/dev/sdx bs=1M status=progress
+
+Flush the changes to the SD card.
+
+        $ sudo sync
+
+
+
+## Release Notes
 
 
 
