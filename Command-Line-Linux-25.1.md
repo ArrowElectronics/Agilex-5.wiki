@@ -319,14 +319,18 @@ This section shows how to take the integrated sof file and create a jic file tha
 
         $ export PATH="<path to >/intelFPGA_pro/25.1/quartus/bin64:$PATH"        
         $ cd $TOP_FOLDER/ghrd-socfpga/axe5_eagle_ghrd/output_files/
-        $ quartus_pfg -c axe5_eagle_top.sof axe5_eagle_top_hps.jic -o device=MT25QU02G -o flash_loader=A5ED065BB32AE5SR0 -o hps_path=$TOP_FOLDER/u-boot-socfpga/spl/u-boot-spl-dtb.hex -o mode=ASX4
+        $ quartus_pfg -c axe5_eagle_top.sof axe5_eagle_top.jic -o device=MT25QU02G -o flash_loader=A5ED065BB32AE5SR0 -o hps_path=$TOP_FOLDER/u-boot-socfpga/spl/u-boot-spl-dtb.hex -o mode=ASX4
 
 #### Windows Environment
 
         $ open a Nios V Command Shell
         $ cd <path to>/ghrd-socfpga/axe5_eagle_ghrd/output_files/
         $ copy u-boot-spl.ihex from linux host to the output_files directory
-        $ quartus_pfg -c axe5_eagle_top.sof axe5_eagle_top_hps.jic -o device=MT25QU02G -o flash_loader=A5ED065BB32AE5SR0 -o hps_path=u-boot-spl-dtb.hex -o mode=ASX4
+        $ quartus_pfg -c axe5_eagle_top.sof axe5_eagle_top.jic -o device=MT25QU02G -o flash_loader=A5ED065BB32AE5SR0 -o hps_path=u-boot-spl-dtb.hex -o mode=ASX4
+
+The following files are created:
+* $TOP_FOLDER/ghrd-socfpga/axe5_eagle_ghrd/output_files/axe5_eagle_top.hps.jic
+* $TOP_FOLDER/ghrd-socfpga/axe5_eagle_ghrd/output_files/axe5_eagle_top.hps.rbf (rename it to ghrd.core.rbf)
 
 ### Downloading via JTAG
 
@@ -357,7 +361,7 @@ Download the sof.
 
 Flash the QSPI. Use the Intel Download cable when programming the AXE5-Eagle board from a Linux environment.
 
-        $ quartus_pgm -c 1 -m jtag -o "pvi;axe5_eagle_top_hps.jic@n"
+        $ quartus_pgm -c 1 -m jtag -o "pvi;axe5_eagle_top.hps.jic@n"
 
 ### Build the SD Card Image
 
