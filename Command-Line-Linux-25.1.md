@@ -1,7 +1,14 @@
 # Table of Contents
+[Release Notes](#release-notes)\
 [Quick Start Guide](#quick-start-guide)\
-[Build Instructions](#build-instructions)\
-[Release Notes](#release-notes)
+[Build Instructions](#build-instructions)
+
+## Release Notes
+1. HPS EMAC2 enabled. Uncomment eth1 adaptor section in /etc/network/interface and reboot to utilize.
+1. U-boot build flow modified. 
+    1. 
+
+"Create the Boot Script" flow removed. Bootar (removed
 
 ## Quick Start Guide
 
@@ -260,13 +267,27 @@ The following file is created:
         $ cd $TOP_FOLDER 
         $ rm -rf u-boot-socfpga 
         $ git clone -b QPDS25.1_REL_GSRD_PR https://github.com/ArrowElectronics/u-boot-socfpga u-boot-socfpga 
-        $ cd u-boot-socfpga 
-        $ make clean && make mrproper 
-        $ make socfpga_agilex5_axe5_eagle_defconfig
-        $ # use custom configuration file to merge with the default configuration obtained in .config file. 
+        $ cd u-boot-socfpga
+
+        enable dwarf4 debug info, for compatibility with arm ds
+        $ sed -i 's/PLATFORM_CPPFLAGS += -D__ARM__/PLATFORM_CPPFLAGS += -D__ARM__ -gdwarf-4/g' arch/arm/config.mk
+
+        only boot from SD, do not try QSPI and NAND
+        $ sed -i 's/u-boot,spl-boot-order.*/u-boot\,spl-boot-order = \&mmc;/g' arch/arm/dts/socfpga_agilex5_socdk-u-boot.dtsi
+
+        disable NAND in the device tree
+        $ sed -i '/&nand {/!b;n;c\\tstatus = "disabled";' arch/arm/dts/socfpga_agilex5_socdk-u-boot.dtsi
+
+        link to atf
+        $ ln -s ../arm-trusted-firmware/build/agilex5/release/bl31.bin
+
+        build U-Boot
+        $ make clean && make mrproper
+        $ make socfpga_agilex5_defconfig 
+
+        use created custom configuration file to merge with the default configuration obtained in .config file. 
         $ ./scripts/kconfig/merge_config.sh -O . -m .config config-fragment
-        $ ln -s ../arm-trusted-firmware/build/agilex5/release/bl31.bin 
-        $ make -j 64 
+        $ make -j 64
 
 The following files are created:
 * $TOP_FOLDER/u-boot-socfpga/u-boot.itb
@@ -402,7 +423,7 @@ Flush the changes to the SD card.
 
 
 
-## Release Notes
+
 
 
 
