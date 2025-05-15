@@ -129,9 +129,7 @@ Press the 'NCONFIG' button to boot the demo. This will initiate the following bo
 
 ### FPGA to HPS Bridge
 
-Reboot the linux system
-
-Halt at the u-boot prompt
+Reboot the linux system. Halt at the u-boot prompt
 
 Reload the FPGA core image
 
@@ -140,8 +138,6 @@ Reload the FPGA core image
         $ bridge enable;
 
 #### Open System Console
-
-Open System Console
 
         $ Tools --> System Debugging Tools --> System Console
 
