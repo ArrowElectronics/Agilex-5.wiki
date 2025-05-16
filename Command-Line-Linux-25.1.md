@@ -5,7 +5,7 @@
 
 ## Release Notes
 1. Quick Start
-    1. Added Bridge section
+    1. Added "Access FPGA and HPS Bridges" section
 1. Build 
     1. Changed boot operation from FPGA first to HPS first.
 1. HPS EMAC2 enabled. Uncomment eth1 adaptor section in /etc/network/interface and reboot to utilize.
