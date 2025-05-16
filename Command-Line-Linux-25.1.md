@@ -125,6 +125,22 @@ Press the 'NCONFIG' button to boot the demo. This will initiate the following bo
 
 ## [Boot log](https://github.com/ArrowElectronics/Agilex-5/wiki/Boot-log-25-1)
 
+## Access FPGA PIO from Linux
+
+RGB_LED2 is connected to a PIO peripheral in the FPGA. This is mapped via the HPS2FPGA Lightweight Bridge (LW HPS2FPGA) to the HPS.RGB_LED2 has been added as an LED device in Linux. This was done with the following [lines of code in the Device Tree]( https://github.com/ArrowElectronics/linux-socfpga/blob/socfpga-6.6.22-lts/arch/arm64/boot/dts/arrow/socfpga_agilex5_axe5_eagle.dts#L69)
+
+View the LEDs as devices
+
+        $ ls /sys/class/leds
+
+Illuminate RGB_LED2 - red
+
+        $ echo 1 > /sys/class/leds/fpga_led2_red/brightness
+
+Turn off RGB_LED2
+
+        $ echo 0 > /sys/class/leds/fpga_led2_red/brightness
+
 ## Access FPGA and HPS Bridges
 
 Reboot the linux system. Halt at the u-boot prompt
