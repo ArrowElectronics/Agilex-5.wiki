@@ -179,7 +179,7 @@ Select and open the fpga_master
 
         $ open_service master $f2h_f2s_master
 
-#### FPGA master reads data from HPS DRAM F2H/F2S bridge
+#### FPGA master reads data from HPS DRAM via F2H/F2S bridge
 
 Write a test pattern (u-boot)
 
@@ -213,7 +213,7 @@ Verify the data from HPS (u-boot)
 
 ### Lightweight HPS to FPGA (LWH2F) Bridge
 
-FPGA peripherals are connected to a local JTAG master and to an LWH2F bridge for HPS master access.
+FPGA peripherals are connected to a local JTAG master and an LWH2F bridge for HPS master access.
 
 RGB_LED2 is connected to a PIO peripheral in the FPGA. This is mapped to the HPS via the LWH2F Bridge. The LWH2F bridge has a base address of 0x2000 0000 within the HPS memory map. Its span is defined in Platform Designer. The PIO has a local address of 0x0800 0050.
 
@@ -231,6 +231,8 @@ Select and open the fpga_master
 
         select node 0 for access to the FPGA Only JTAG master
         $ set fpga_only_master [lindex [get_service_paths master] 0]
+
+        $ open_service master $fpga_only_master 
 
 #### HPS master writes data to FPGA PIO via LWH2F bridge
 
@@ -254,55 +256,40 @@ Turn off RGB_LED2
 
         $ mw.l 0x28000050 0x07 (u-boot)
 
+### HPS to FPGA (H2F) Bridge
 
+A FPGA External Memory Interface (EMIF) is connected to a local JTAG EMIF master and an H2F bridge for HPS master access. This is mapped to the HPS via the LWH2F Bridge. The H2F bridge has a base address of 0x4000 0000 within the HPS memory map. Its span is defined in Platform Designer. The EMIF has a local address of 0x0000 0000. A one-gigabyte LPDDR4 device is connected to the EMIF controller in the FPGA.
 
+Select and open the fpga_emif_only_master
 
+        select node 1 for access to the FPGA Only JTAG master
+        $ set fpga_emif_only_master [lindex [get_service_paths master] 1]
 
-## Access FPGA PIO from Linux
+        $ open_service master $fpga_emif_only_master
 
-RGB_LED2 is connected to a PIO peripheral in the FPGA. This is mapped via the HPS2FPGA Lightweight Bridge (LW HPS2FPGA) to the HPS.
+#### FPGA master reads data from FPGA DRAM via local FPGA EMIF master
 
-<pre>
-The address of the PIO, accessible from the HPS, is 
+Write a test pattern (u-boot)
 
-0x2000 0000       LW HPS2FPGA Bridge address 
-+
-0x0800 0050       PIO offset address in the FPGA
------------
-0x2800 0050
-</pre>
+        $ mtest 0x40000000 0x40000100 0x12345600 1
 
-Physical addresses in hardware can be directly read or written from Linux user space using devmem.
+Verify the data from HPS (u-boot)
 
-Illuminate RGB_LED2 - red
+        $ md.l 0x40000000 0x40
 
-        $ devmem2 0x28000050 w 0x03
+Verify the data from the FPGA (System Console)
 
-Illuminate RGB_LED2 - green
+        $ master_read_32 $fpga_emif_only_master 0x00000000 0x040
 
-        $ devmem2 0x28000050 w 0x05
+#### FPGA master writes data to FPGA DRAM via local FPGA EMIF master
 
-Illuminate RGB_LED2 - blue
+Write data from the FPGA DRAM (System Console)
 
-        $ devmem2 0x28000050 w 0x06
+        $ master_write_32 $fpga_emif_only_master 0x00000000 0x98765432
 
-Turn off RGB_LED2
+Verify the data from HPS (u-boot)
 
-        $ devmem2 0x28000050 w 0x07
-
-RGB_LED2 has been added as a LED device in Linux. This was done with the following [lines of code in the Device Tree]( https://github.com/ArrowElectronics/linux-socfpga/blob/socfpga-6.6.22-lts/arch/arm64/boot/dts/arrow/socfpga_agilex5_axe5_eagle.dts#L69)
-
-View the LEDs as devices
-
-        $ ls /sys/class/leds
-
-Illuminate RGB_LED2 - red
-
-        $ echo 1 > /sys/class/leds/fpga_led2_red/brightness
-
-Turn off RGB_LED2
-
-        $ echo 0 > /sys/class/leds/fpga_led2_red/brightness
+        $ md.l 0x40000000 1
 
 ## Build Instructions
 
