@@ -73,7 +73,7 @@ The MSEL2 and MSEL1 DIP switches need to be set to the ON position (left) for Bo
 
 ## Flash the FPGA configuration file
 
-* Download the FPGA jic image [axe5_eagle_top_hps.jic](https://axe5-eagle.s3.amazonaws.com/QPDS25.1_REL_AGILEX5_GSRD_PR/axe5_eagle_top_hps.jic)
+* Download the FPGA jic image [axe5_eagle_top.hps.jic](https://axe5-eagle.s3.amazonaws.com/QPDS25.1_REL_AGILEX5_GSRD_PR/axe5_eagle_top.hps.jic)
 
 Use the Intel Download cable when programming the AXE5-Eagle board from a Linux environment.
 
@@ -98,11 +98,11 @@ Two JTAG devices
 
 Option 1: One Device
 
-        $ quartus_pgm -c 1 -m jtag -o "pvi;axe5_eagle_top_hps.jic@1"
+        $ quartus_pgm -c 1 -m jtag -o "pvi;axe5_eagle_top.hps.jic@1"
 
 Option 2: Two Devices
 
-        $ quartus_pgm -c 1 -m jtag -o "pvi;axe5_eagle_top_hps.jic@2"
+        $ quartus_pgm -c 1 -m jtag -o "pvi;axe5_eagle_top.hps.jic@2"
 
 Program the device
 
