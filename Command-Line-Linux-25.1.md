@@ -12,7 +12,6 @@
     1. boot script flow removed.
 1. Linux build flow modified. 
     1. defconfig - uses standard defconfig file plus custom config fragment for customization.
-    1. config fragment defines custom bootcommand for the Eagle board.
     1. kernel.itb flow removed.
 
 ## Quick Start Guide
@@ -29,6 +28,7 @@ To run the Yocto Linux Command-Line demo, follow the steps below:
 1. [Flash the FPGA configuration file](#flash-the-fpga-configuration-file). 
 1. [Connect to the HPS target terminal](#connect-to-the-target-terminal).
 1. [Boot log](https://github.com/ArrowElectronics/Agilex-5/wiki/Boot-log-25-1)
+1. [Access FPGA PIO from Linux](access-fpga-pio-from-linux)
 1. [Access FPGA and HPS Bridges](#access-fpga-and-hps-bridges)
 
 
@@ -165,16 +165,16 @@ List all JTAG masters
 
         $ get_service_paths master
 
-### FPGA to HPS Bridge / FPGA to HPS SDRAM Bridge
+### FPGA to HPS (F2H) Bridge / FPGA to HPS (F2SDRAM) SDRAM Bridge
 
 Select and open the fpga_master
 
-        select node 1 for f2s bridge transfers
+        select node 2 for f2h bridge transfers
         $ set f2h_f2s_master [lindex [get_service_paths master] 2]
 
         **OR**
 
-        select node 2 for f2h bridge transfers
+        select node 3 for f2s bridge transfers
         $ set f2h_f2s_master [lindex [get_service_paths master] 3]
 
         $ open_service master $f2h_f2s_master
@@ -211,7 +211,52 @@ Verify the data from HPS (u-boot)
 
         $ md.l 0x84000000 1
 
-### FPGA to HPS Bridge
+### Lightweight HPS to FPGA (LWH2F) Bridge
+
+FPGA peripherals are connected to a local JTAG master and to an LWH2F bridge for HPS master access.
+
+RGB_LED2 is connected to a PIO peripheral in the FPGA. This is mapped to the HPS via the LWH2F Bridge. The LWH2F bridge has a base address of 0x2000 0000 within the HPS memory map. Its span is defined in Platform Designer. The PIO has a local address of 0x0800 0050.
+
+<pre>
+The address of the PIO, accessible from the HPS, is 
+
+0x2000 0000       LWH2F Bridge address 
++
+0x0800 0050       PIO offset address in the FPGA
+-----------
+0x2800 0050
+</pre>
+
+Select and open the fpga_master
+
+        select node 0 for access to the FPGA Only JTAG master
+        $ set fpga_only_master [lindex [get_service_paths master] 0]
+
+#### HPS master writes data to FPGA PIO via LWH2F bridge
+
+Turn on RGB_LED2 - red
+
+        $ mw.l 0x28000050 0x03 (u-boot)
+
+Turn on RGB_LED2 - green
+
+        $ mw.l 0x28000050 0x05 (u-boot)
+
+Turn on RGB_LED2 - blue
+
+        $ mw.l 0x28000050 0x06 (u-boot)
+
+Verify the data from the FPGA (System Console)
+
+        $ master_read_32 $fpga_only_master 0x08000050 1
+
+Turn off RGB_LED2
+
+        $ mw.l 0x28000050 0x07 (u-boot)
+
+
+
+
 
 ## Access FPGA PIO from Linux
 
