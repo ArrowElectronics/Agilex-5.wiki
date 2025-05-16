@@ -28,7 +28,7 @@ To run the Yocto Linux Command-Line demo, follow the steps below:
 1. [Flash the FPGA configuration file](#flash-the-fpga-configuration-file). 
 1. [Connect to the HPS target terminal](#connect-to-the-target-terminal).
 1. [Boot log](https://github.com/ArrowElectronics/Agilex-5/wiki/Boot-log-25-1)
-1. [Access FPGA PIO from Linux](access-fpga-pio-from-linux)
+1. [Access FPGA PIO from Linux](#access-fpga-pio-from-linux)
 1. [Access FPGA and HPS Bridges](#access-fpga-and-hps-bridges)
 
 
