@@ -176,8 +176,8 @@ Flush the data cache into DRAM (u-boot)
 
         $ dcache flush
 
-Write data from the FPGA to HPS DRAM (System Console
-)
+Write data from the FPGA to HPS DRAM (System Console)
+
         $ master_write_32 $f2h_master 0x84000000 0x98765432
 
 Verify the data from HPS (u-boot)
