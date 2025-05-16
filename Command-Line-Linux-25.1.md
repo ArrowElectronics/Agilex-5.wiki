@@ -127,8 +127,6 @@ Press the 'NCONFIG' button to boot the demo. This will initiate the following bo
 
 ## Access FPGA and HPS Bridges
 
-### FPGA to HPS Bridge
-
 Reboot the linux system. Halt at the u-boot prompt
 
 Reload the FPGA core image
@@ -147,12 +145,21 @@ List all JTAG masters
 
         $ get_service_paths master
 
-Select and open the fpga_only_master
+### FPGA to HPS Bridge / FPGA to HPS SDRAM Bridge
 
-        $ set f2h_master [lindex [get_service_paths master] 2]
-        $ open_service master $f2h_master
+Select and open the fpga_master
 
-#### FPGA master reads HPS DRAM data via F2H bridge
+        select node 1 for f2s bridge transfers
+        $ set f2h_f2s_master [lindex [get_service_paths master] 2]
+
+        **OR**
+
+        select node 2 for f2h bridge transfers
+        $ set f2h_f2s_master [lindex [get_service_paths master] 3]
+
+        $ open_service master $f2h_f2s_master
+
+#### FPGA master reads data from HPS DRAM F2H/F2S bridge
 
 Write a test pattern (u-boot)
 
@@ -168,9 +175,9 @@ Verify the data from HPS (u-boot)
 
 Verify the data from the FPGA (System Console)
 
-        $ master_read_32 $f2h_master 0x84000000 0x040
+        $ master_read_32 $f2h_f2s_master 0x84000000 0x040
 
-#### FPGA master writes to HPS DRAM data via F2H bridge
+#### FPGA master writes data to HPS DRAM via F2H/F2S bridge
 
 Flush the data cache into DRAM (u-boot)
 
@@ -178,7 +185,7 @@ Flush the data cache into DRAM (u-boot)
 
 Write data from the FPGA to HPS DRAM (System Console)
 
-        $ master_write_32 $f2h_master 0x84000000 0x98765432
+        $ master_write_32 $f2h_f2s_master 0x84000000 0x98765432
 
 Verify the data from HPS (u-boot)
 
