@@ -4,7 +4,10 @@
 [Build Instructions](#build-instructions)
 
 ## Release Notes
-1. Changed boot operation from FPGA first to HPS first.
+1. Quick Start
+    1. Added Bridge section
+1. Build 
+    1. Changed boot operation from FPGA first to HPS first.
 1. HPS EMAC2 enabled. Uncomment eth1 adaptor section in /etc/network/interface and reboot to utilize.
 1. U-boot build flow modified. 
     1. defconfig - uses standard socfpga_agilex5_defconfig file plus custom config fragment for customization.
