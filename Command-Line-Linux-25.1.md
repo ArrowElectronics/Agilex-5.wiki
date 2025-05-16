@@ -137,6 +137,10 @@ Reload the FPGA core image
 
 #### Open System Console
 
+Open Quartus and load the compiled Project
+
+        $ File --> Open Project. Select axe5_eagle_top.
+
         $ Tools --> System Debugging Tools --> System Console
 
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/system_console.png" width="700" hspace="20"/><br>
