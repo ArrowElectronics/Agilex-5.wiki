@@ -105,7 +105,7 @@ SJK Tutorial
 * [Board Schematics](https://github.com/ArrowElectronics/Agilex-5/wiki/TEI00185-schematics)
 * [Board Assembly Diagram](https://github.com/ArrowElectronics/Agilex-5/wiki/TEI00185-assembly)
 * [Board Bill of Materials](https://github.com/ArrowElectronics/Agilex-5/wiki/TEI00185-bill-of-materials)
-<!-- * [Connector Pinouts](https://github.com/ArrowElectronics/Agilex-5/wiki/AXE5-Eagle-connector-pinout)-->
+* [Connector Pinouts](https://github.com/ArrowElectronics/Agilex-5/wiki/AXE5-Eagle-connector-pinout)
 * [Agilex&trade; 5 E-Series Resources](https://github.com/ArrowElectronics/Agilex-5/wiki/Resources)
 
 
