@@ -17,6 +17,8 @@ ___Note:___ The LA00-LA33 pins are connected to an HSIO bank on the Agilex-5. Th
 
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/FMC_VADJ_DIP.png" width="300" hspace="10" />
 
+<!--
+
 | FMC+ Pin | FPGA Ball |Signal Name | VCCIO| | FMC+ Pin | FPGA Ball | Signal Name | VCCIO|
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | A1 | | GND | | | B1 | | CLK_DIR |
@@ -321,6 +323,7 @@ ___Note:___ The LA00-LA33 pins are connected to an HSIO bank on the Agilex-5. Th
 | Z39 | | GND | | Y39 | | |
 | Z40 | | 3P3V| | Y40 | | GND |
 
+-->
 <br>
 
 ## SFP+ Connector
