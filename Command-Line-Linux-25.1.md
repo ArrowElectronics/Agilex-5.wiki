@@ -1,7 +1,7 @@
 # Table of Contents
 [Release Notes](#release-notes)\
 [Quick Start Guide](#quick-start-guide)\
-[Build Instructions](#build-instructions)
+[Build Instructions](#build-instructions)\
 [Configure the FPGA with a Device Tree Overlay](configure-the-fpga-with-a-device-tree-overlay)
 
 ## Release Notes
