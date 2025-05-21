@@ -17,6 +17,7 @@
 1. Linux build flow modified. 
     1. defconfig - uses standard defconfig file plus custom config fragment for customization.
     1. kernel.itb flow removed.
+1. Added "Configure the FPGA with a Device Tree Overlay" section
 
 ## Quick Start Guide
 
