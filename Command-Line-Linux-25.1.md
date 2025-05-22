@@ -443,7 +443,19 @@ The following files are created:
 * $TOP_FOLDER/linux-socfpga/arch/arm64/boot/Image
 * $TOP_FOLDER/linux-socfpga/arch/arm64/boot/dts/arrow/socfpga_agilex5_axe5_eagle.dtb
 
-### Build the Yocto Rootfs
+### Download or build the Yocto Rootfs
+
+#### Download the Rootfs
+
+The rootfs has been built and can be downloaded from the links below. Download both files and place them in the following folder
+
+* $TOP_FOLDER/yocto/build/tmp/deploy/images/agilex5/
+
+[core-image-minimal-agilex5.rootfs-20240513114121.tar.gz](https://axe5-eagle.s3.us-east-1.amazonaws.com/Workshops/core-image-minimal-agilex5.rootfs-20240513114121.tar.gz)
+
+[core-image-minimal-agilex5.rootfs.tar.gz](https://axe5-eagle.s3.us-east-1.amazonaws.com/Workshops/core-image-minimal-agilex5.rootfs.tar.gz)
+
+#### Build the Rootfs
 
 Use [these instructions](https://www.rocketboards.org/foswiki/Documentation/BuildingBootloaderForAgilex5#Building_Yocto_Rootfs) on Rocketboards to build the Rootfs. This is useful if you'd like to customize packages included in the rootfs.
 
