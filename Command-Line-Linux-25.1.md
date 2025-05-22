@@ -1,23 +1,8 @@
 # Table of Contents
-[Release Notes](#release-notes)\
 [Quick Start Guide](#quick-start-guide)\
 [Build Instructions](#build-instructions)\
-[Configure the FPGA with a Device Tree Overlay](#configure-the-fpga-with-a-device-tree-overlay)
-
-## Release Notes
-1. Quick Start
-    1. Added "Access FPGA and HPS Bridges" section
-1. Build 
-    1. Changed boot operation from FPGA first to HPS first.
-1. HPS EMAC2 enabled. To enable in linux, edit /etc/network/interface and reboot to utilize.
-1. U-boot build flow modified. 
-    1. defconfig - uses standard socfpga_agilex5_defconfig file plus custom config fragment for customization.
-    1. config fragment defines custom bootcommand for the Eagle board.
-    1. boot script flow removed.
-1. Linux build flow modified. 
-    1. defconfig - uses standard defconfig file plus custom config fragment for customization.
-    1. kernel.itb flow removed.
-1. Added "Configure the FPGA with a Device Tree Overlay" section
+[Configure the FPGA with a Device Tree Overlay](#configure-the-fpga-with-a-device-tree-overlay)\
+[Release Notes](#release-notes)\
 
 ## Quick Start Guide
 
@@ -35,7 +20,6 @@ To run the Yocto Linux Command-Line demo, follow the steps below:
 1. [Boot log](https://github.com/ArrowElectronics/Agilex-5/wiki/Boot-log-25-1)
 1. [Access FPGA PIO from Linux](#access-fpga-pio-from-linux)
 1. [Access FPGA and HPS Bridges](#access-fpga-and-hps-bridges)
-
 
 ## Configure the Board for the Demo
 
@@ -637,6 +621,21 @@ Flush the changes to the SD card.
 
         access the system id peripheral
         $ devmem2 0x28000000 w
+
+## Release Notes
+1. Quick Start
+    1. Added "Access FPGA and HPS Bridges" section
+1. Build 
+    1. Changed boot operation from FPGA first to HPS first.
+1. HPS EMAC2 enabled. To enable in linux, edit /etc/network/interface and reboot to utilize.
+1. U-boot build flow modified. 
+    1. defconfig - uses standard socfpga_agilex5_defconfig file plus custom config fragment for customization.
+    1. config fragment defines custom bootcommand for the Eagle board.
+    1. boot script flow removed.
+1. Linux build flow modified. 
+    1. defconfig - uses standard defconfig file plus custom config fragment for customization.
+    1. kernel.itb flow removed.
+1. Added "Configure the FPGA with a Device Tree Overlay" section
 
 
 
