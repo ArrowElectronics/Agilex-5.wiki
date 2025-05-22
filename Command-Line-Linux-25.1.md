@@ -586,7 +586,6 @@ Flush the changes to the SD card.
         $ sed -i '/&gmac0 {/,/}/{s/status = "okay"/status = "disabled"/}' arch/arm64/boot/dts/arrow/socfpga_agilex5_axe5_eagle.dts
 
         modify the defconfig to support overlays
-
         $ make defconfig 
 
         use created custom configuration file to merge with the default configuration obtained in .config file.
@@ -594,7 +593,7 @@ Flush the changes to the SD card.
 
         $ make -j 64 Image && make arrow/socfpga_agilex5_axe5_eagle.dtb && make arrow/overlay.dtb
 
-        create the /lib/firmware directory on the linux partition
+        create the /lib/firmware directory on the linux partition of the SD card
 
 ### Update the SD card
 
