@@ -602,24 +602,6 @@ Flush the changes to the SD card.
         $ sed -i '/&gmac0 {/,/}/{s/status = "okay"/status = "disabled"/}' arch/arm64/boot/dts/arrow/socfpga_agilex5_axe5_eagle.dts
 
         modify the defconfig to support overlays
-        $ cat << EOF > config-fragment-eagle-overlay
-# enable altera pio functionality
-CONFIG_GPIO_ALTERA=y
-# enable system id peripheral
-CONFIG_ALTERA_SYSID=y
-# TSN phy support
-CONFIG_ADIN_PHY=y
-CONFIG_ADIN1100_PHY=y
-# support overlay functionality
-CONFIG_OF_RESOLVE=y
-CONFIG_OF_OVERLAY=y
-CONFIG_OF_CONFIGFS=y
-CONFIG_FPGA_MGR_STRATIX10_SOC=y
-CONFIG_FPGA_BRIDGE=y
-CONFIG_FPGA_REGION=y
-CONFIG_OF_FPGA_REGION=y
-CONFIG_OVERLAY_FS=y
-EOF
 
         $ make defconfig 
 
