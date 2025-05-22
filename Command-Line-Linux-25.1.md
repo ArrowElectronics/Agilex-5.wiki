@@ -572,16 +572,89 @@ Flush the changes to the SD card.
 
 ### Modify u-boot
 
-Modify the BOOTCOMMAND. Do not load the FPGA Image. Remove any commands to FPGA peripherals.
-
         $ cd $TOP_FOLDER/u-boot-socfpga
+
+        comment out default bootcommand
         $ sed -i 's|CONFIG_BOOTCOMMAND=|# &|' config-fragment-eagle
+
+        add new bootcommand. no reference to fpga peripherals
         $ echo 'CONFIG_BOOTCOMMAND="mmc rescan; mw.l 10d13224 14; mw.l 10d13228 14; mw.l 10d1323c 14; mw.l 10d13234 14; mw.l 10d13248 14;
           mw.l 10d1324C 14; mw.l 0x10D11028 0x01027fb0 1; mw.l 0x10c03304 0x410 1; mw.l 0x10c03300 0x00000410; mw.l 0x10c03300 0x00000000;
           mw.l 0x10c03300 0x00000410; fatload mmc 0:1 82000000 Image;fatload mmc 0:1 86000000 socfpga_agilex5_axe5_eagle.dtb;
           setenv bootargs console=ttyS0,115200 root=\${mmcroot} rw rootwait;booti 0x82000000 - 0x86000000"' >> config-fragment-eagle
 
+        build U-Boot
+        $ make clean && make mrproper
+        $ make socfpga_agilex5_defconfig 
 
+        use created custom configuration file to merge with the default configuration obtained in .config file. 
+        $ ./scripts/kconfig/merge_config.sh -O . -m .config config-fragment-eagle
+        $ make -j 64
+
+### Modify linux
+
+        $ cd $TOP_FOLDER/linux-socfpga
+
+        omit the ghrd devicetree
+        $ sed -i 's|#include "socfpga_agilex_ghrd.dtsi"|// &|' arch/arm64/boot/dts/arrow/socfpga_agilex5_axe5_eagle.dts
+
+        disable the emac routed through the fpga
+        $ sed -i '/&gmac0 {/,/}/{s/status = "okay"/status = "disabled"/}' arch/arm64/boot/dts/arrow/socfpga_agilex5_axe5_eagle.dts
+
+        modify the defconfig to support overlays
+        $ cat << EOF > config-fragment-eagle-overlay
+# enable altera pio functionality
+CONFIG_GPIO_ALTERA=y
+# enable system id peripheral
+CONFIG_ALTERA_SYSID=y
+# TSN phy support
+CONFIG_ADIN_PHY=y
+CONFIG_ADIN1100_PHY=y
+# support overlay functionality
+CONFIG_OF_RESOLVE=y
+CONFIG_OF_OVERLAY=y
+CONFIG_OF_CONFIGFS=y
+CONFIG_FPGA_MGR_STRATIX10_SOC=y
+CONFIG_FPGA_BRIDGE=y
+CONFIG_FPGA_REGION=y
+CONFIG_OF_FPGA_REGION=y
+CONFIG_OVERLAY_FS=y
+EOF
+
+        $ make defconfig 
+
+        use created custom configuration file to merge with the default configuration obtained in .config file.
+        $ ./scripts/kconfig/merge_config.sh -O ./ ./.config ./config-fragment-eagle-overlay
+
+        $ make -j 64 Image && make arrow/socfpga_agilex5_axe5_eagle.dtb && make arrow/overlay.dtb
+
+        create the /lib/firmware directory on the linux partition
+
+### Update the SD card
+
+        copy the following files to the /lib/firmware directory on the linux partition of the SD card
+        $ ghrd.core.rbf
+        $ overlay.dtb
+
+        copy the updated linux files to the FAT partition of the SD card
+        $ Image
+        $ sopcfpga_agilex5_axe5_eagle.dtb
+        $ overlay.dtb
+
+### Boot Linux and execute the overlay
+
+        load the overlay
+        $ mkdir /sys/kernel/config/device-tree/overlays/0
+        $ cd /lib/firmware/
+        $ echo overlay.dtb > /sys/kernel/config/device-tree/overlays/0/path
+
+### Access the FPGA peripherals
+
+        access the fpga led
+        $ devmem2 0x28000030 w 0x06
+
+        access the system id peripheral
+        $ devmem2 0x28000000 w
 
 
 
