@@ -414,9 +414,12 @@ Download and compile Linux
         $ cd $TOP_FOLDER 
         $ rm -rf linux-socfpga
         $ git clone -b QPDS25.1_REL_GSRD_PR https://github.com/ArrowElectronics/linux-socfpga linux-socfpga 
-        $ cd linux-socfpga 
-        $ make defconfig 
+        $ cd linux-socfpga
 
+        add arrow dts folder as Makefile option 
+        $ sed -i '$ a subdir-y += arrow' arch/arm64/boot/dts/Makefile
+
+        $ make defconfig 
         use created custom configuration file to merge with the default configuration obtained in .config file.
         ./scripts/kconfig/merge_config.sh -O ./ ./.config ./config-fragment-eagle
 
