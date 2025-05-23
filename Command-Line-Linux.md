@@ -4,4 +4,4 @@
 
 [24.3 revision](https://github.com/ArrowElectronics/Agilex-5/wiki/Command-Line-Linux-24.3)
 
-[25.1 revision](https://github.com/ArrowElectronics/Agilex-5/wiki/Command-Line-Linux-25.1)
+[25.1 revision - under construction](https://github.com/ArrowElectronics/Agilex-5/wiki/Command-Line-Linux-25.1)
