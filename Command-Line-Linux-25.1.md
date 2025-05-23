@@ -601,6 +601,9 @@ Flush the changes to the SD card.
         $ ghrd.core.rbf
         $ overlay.dtb
 
+        copy the updated u-boot file to the FAT partition of the SD card
+        $ u-boot.itb
+
         copy the updated linux files to the FAT partition of the SD card
         $ Image
         $ sopcfpga_agilex5_axe5_eagle.dtb
