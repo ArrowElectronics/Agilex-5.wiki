@@ -5,7 +5,7 @@
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/read_getting_started.png" width="400"  />
 
 # Table of Contents
-<!-- 1. [Safety Caution](https://github.com/ArrowElectronics/Agilex-5/wiki/AXE5000-Safety) -->   
+1. [Safety Caution](https://github.com/ArrowElectronics/Agilex-5/wiki/AXE5000-Safety)   
 1. [Overview](#overview)
 1. [Introduction](#introduction) 
 1. [Getting Started](https://github.com/ArrowElectronics/Agilex-5/wiki/Getting-Started-AXE5000)
