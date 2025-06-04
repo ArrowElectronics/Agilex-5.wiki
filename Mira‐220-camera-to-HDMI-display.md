@@ -119,4 +119,7 @@ Using a terminal emulator such as TeraTerm at 19200 baud, via the COMx port on t
 
 ***
 
+**[Return - Table of Contents](https://github.com/ArrowElectronics/Agilex-5/wiki/Agilex-5-E-Series-AXE5-Eagle-Development-Platform#table-of-contents)**  
+**[Return - AXE5-Eagle Platform](#arrow-axe5-eagle-development-platform-featuring-the-intel-agilex-5-e-series)**  
+
 [Video and Vision Processing (VVP) Suite]: <https://www.intel.com/content/www/us/en/products/details/fpga/intellectual-property/dsp/video-vision-processing-suite.html>
