@@ -9,7 +9,7 @@ It is recommended to hold the board by its edges or the USB connector.
 
 ***
 
-**[AXE5000 Platform](#arrow-axe5000-development-platform-featuring-the-intel-agilex-5-e-series)**  
+**[AXE5000 Platform](https://github.com/ArrowElectronics/Agilex-5/wiki/Agilex-5-E-Series-AXE5000-Development-Platform)**  
 
 
 
