@@ -1,4 +1,4 @@
-The Intel&reg; Agilex&reg; 5 E-Series extends Intel's Agilex family of FPGA's fortfolio to midrange FPGA applications. This new family of FPGA/SoC devices has, and is not limited to:
+The Altera&reg; Agilex&reg; 5 E-Series extends Altera's Agilex family of FPGA's fortfolio to midrange FPGA applications. This new family of FPGA/SoC devices has, and is not limited to:
 
    * Dual-core 64-bit Arm Cortex-A76, and dual-core 64-bit Arm Cortex-A55 (SoC only)
    * Intel 7 process, on monolithic die
@@ -28,8 +28,8 @@ Arrow Electronics developed various workshops using the Intel&reg; Agilex&reg; 5
 <br>
 
 ## Development Platforms
-* Arrow [AXE5-Eagle Development Platform] featuring the Intel Agilex&reg; 5 E-Series
-* Arrow [AXE5000 Development Platform] featuring the Intel Agilex&reg; 5 E-Series
+* Arrow [AXE5-Eagle Development Platform] featuring the Altera Agilex&reg; 5 E-Series
+* Arrow [AXE5000 Development Platform] featuring the Altera Agilex&reg; 5 E-Series
 
 
   
