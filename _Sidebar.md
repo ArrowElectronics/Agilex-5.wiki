@@ -5,5 +5,5 @@
 -->
 
 [Purchase Platform Boards](https://github.com/ArrowElectronics/Agilex-5/wiki/Purchase-Platform-Boards)
-[Purchase Platform Boards](https://www.arrow.com/en/products/axe5-eagle-es/trenz-electronic-gmbh)  
+  
 [Contact Us](mailto:fpga_support@arrow.com)
