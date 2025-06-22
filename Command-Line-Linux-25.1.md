@@ -304,7 +304,7 @@ This build flow is derived from the instructions on the [Building Bootloader for
 | __Component__ | __Location__ | __Branch__ | __Tag/Commit ID__ |
 | --- | --- | --- | --- |
 | GHRD | [https://github.com/ArrowElectronics/ghrd-socfpga](https://github.com/ArrowElectronics/ghrd-socfpga) | master | [QPDS25.1_REL_GSRD_PR](https://github.com/ArrowElectronics/ghrd-socfpga/releases/tag/QPDS25.1_REL_GSRD_PR)/d7f20d009cbe3c136f0d7c5058aec52f41742ece |
-| Linux | [https://github.com/ArrowElectronics/linux-socfpga](https://github.com/ArrowElectronics/linux-socfpga) | socfpga-6.12.11-lts | [QPDS25.1_REL_GSRD_PR](https://github.com/ArrowElectronics/linux-socfpga/releases/tag/QPDS25.1_REL_GSRD_PR)/78d104a9006e0bc025bc99c2abd515f4448ed3be |
+| Linux | [https://github.com/ArrowElectronics/linux-socfpga](https://github.com/ArrowElectronics/linux-socfpga) | socfpga-6.12.11-lts | [QPDS25.1_REL_GSRD_PR](https://github.com/ArrowElectronics/linux-socfpga/releases/tag/QPDS25.1_REL_GSRD_PR)/b57126d05dcb9abaa5854ae8a866c6499b87d750 |
 | U-Boot | [https://github.com/ArrowElectronics/u-boot-socfpga](https://github.com/ArrowElectronics/u-boot-socfpga) | socfpga_v2025.01 | [QPDS25.1_REL_GSRD_PR](https://github.com/ArrowElectronics/u-boot-socfpga/releases/tag/QPDS25.1_REL_GSRD_PR)/8f306de87f592181b3cb55c8e224309b6c6ec001 |
 | Arm Trusted Firmware | [https://github.com/ArrowElectronics/arm-trusted-firmware](https://github.com/ArrowElectronics/arm-trusted-firmware) | socfpga_v2.12.0 | [QPDS25.1_REL_GSRD_PR](https://github.com/ArrowElectronics/arm-trusted-firmware/releases/tag/QPDS25.1_REL_GSRD_PR)/58e71a6f67a332c9e3cecf7fdaab80fbc3d40238 |
 
