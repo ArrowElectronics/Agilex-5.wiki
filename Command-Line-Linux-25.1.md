@@ -200,6 +200,10 @@ Verify the data from HPS (u-boot)
 
         $ md.l 0x84000000 1
 
+Close the jtag master (System Console)
+
+        $ close_service master $f2h_f2s_master
+
 ### Lightweight HPS to FPGA (LWH2F) Bridge
 
 FPGA peripherals are connected to a local JTAG master and an LWH2F bridge for HPS master access.
@@ -272,7 +276,7 @@ Verify the data from the FPGA (System Console)
 
 #### FPGA master writes data to FPGA DRAM via local FPGA EMIF master
 
-Write data from the FPGA DRAM (System Console)
+Write data to the FPGA DRAM (System Console)
 
         $ master_write_32 $fpga_emif_only_master 0x00000000 0x98765432
 
