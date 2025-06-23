@@ -299,8 +299,6 @@ This build flow is derived from the instructions on the [Building Bootloader for
 [Create an Integrated SOF file](#create-an-integrated-sof-file)\
 [Create an Integrated JIC file](#create-an-integrated-jic-file)\
 [Build the SD Card Image](#build-the-sd-card-image)\
-[Create an Integrated SOF file](#create-an-integrated-sof-file)\
-[Create an Integrated JIC file](#create-an-integrated-jic-file)\
 [Downloading via JTAG](#downloading-via-jtag)
 
 ### Release Contents
