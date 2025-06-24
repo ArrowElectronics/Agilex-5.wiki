@@ -1,3 +1,7 @@
+Click on the link below to download the Workshop Installation manual.
+
+[Download Arrow Agilex 5 Workshop Installation Guide Q25.1](https://axe5-eagle.s3.us-east-1.amazonaws.com/Workshops/25.1/Installation_Manual_Q251_20250624.pdf)
+
 Click on the link below to download the Ubuntu 22.04 LTs Virtual Machine
 
 [Download the Ubuntu 22.04 LTS Virtual Machine](https://axe5-eagle.s3.amazonaws.com/Workshops/Ubuntu_22_04_LTS_20241006.zip)
