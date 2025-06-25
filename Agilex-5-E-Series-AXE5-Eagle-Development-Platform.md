@@ -77,7 +77,7 @@ The following platforms are ready to be used in their existing state and do not 
 * [Golden Hardware Reference Design (GHRD)](https://github.com/ArrowElectronics/Agilex-5/wiki/The-Golden-Hardware-Reference-Design)
 * [Command-line Linux](https://github.com/ArrowElectronics/Agilex-5/wiki/Command-Line-Linux)
 * [Programming Heatsink Fan Controller](https://github.com/ArrowElectronics/Agilex-5/wiki/Programming-heatsink-fan-controller)
-* [MIPI camera -> HDMI](https://github.com/ArrowElectronics/Agilex-5/wiki/Mira%E2%80%90220-camera-to-HDMI-display) -->
+* [MIPI camera -> HDMI](https://github.com/ArrowElectronics/Agilex-5/wiki/Mira%E2%80%90220-camera-to-HDMI-display)
 
 
 ## Demonstrations
