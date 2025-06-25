@@ -17,28 +17,28 @@ There are a few IP blocks from the Altera&reg; [Video and Vision Processing (VVP
 
 Open a shell (niosv command shell for Windows)
 
-        $ mkdir axe5_eagle
+        $ mkdir agilex_5
+        $ cd agilex_5
 
-### Build the Reference Design
+### Build the Quartus Reference Design
 
 This can be built under Windows or Linux. 
 
 Clone the repository. Open a shell (niosv command shell for Windows)
 
-        $ cd axe5_eagle
-        $ git clone https://github.com/ArrowElectronics/refdes-agilex5.git
+        $ git -b QPDS25.1_QPDS_REL_PR https://github.com/ArrowElectronics/refdes-agilex5 refdes-agilex5
         $ cd refdes-agilex5/axe5_eagle/mipi_hdmi_mira220
 
 Open Quartus and load the Project located in the folder shown above
 
-        $ File --> Open Project. Select Qpro/axe5_eagle_mipi_hdmi.qpf
+        $ File --> Open Project. Select axe5_eagle_mipi_hdmi.qpf
 
 Compile the Quartus project
 
         $ Processing --> Start Compilation
 
 The following file is created:
-* axe5_eagle/refdes-agilex5/axe5_eagle/mipi_hdmi_mira220/Qpro/axe5_eagle_mipi_hdmi.sof
+* axe5_eagle/refdes-agilex5/axe5_eagle/mipi_hdmi_mira220/axe5_eagle_mipi_hdmi.sof
 
 ## Configure the Board for the Demo
 
