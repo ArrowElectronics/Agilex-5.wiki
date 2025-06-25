@@ -26,7 +26,7 @@ This can be built under Windows or Linux.
 
 Clone the repository. Open a shell (niosv command shell for Windows)
 
-        $ git -b QPDS25.1_REL_GSRD_PR https://github.com/ArrowElectronics/refdes-agilex5 refdes-agilex5
+        $ git clone -b QPDS25.1_REL_GSRD_PR https://github.com/ArrowElectronics/refdes-agilex5 refdes-agilex5
         $ cd refdes-agilex5/axe5_eagle/mipi_hdmi_mira220
 
 Open Quartus and load the Project located in the folder shown above
