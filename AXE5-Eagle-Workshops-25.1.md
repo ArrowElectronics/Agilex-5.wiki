@@ -4,7 +4,7 @@ Click on the link below to download the Workshop Installation manual.
 
 Click on the link below to download the Ubuntu 22.04 LTs Virtual Machine
 
-[Download the Ubuntu 22.04 LTS Virtual Machine](https://axe5-eagle.s3.amazonaws.com/Workshops/Ubuntu_22_04_LTS_20241006.zip)
+[Download the Ubuntu 22.04 LTS Virtual Machine](https://axe5-eagle.s3.us-east-1.amazonaws.com/Workshops/25.1/Ubuntu_2204_LTS_25_1_20250624.zip)
 
 Click on the link below to download the Workshop source material.
 
