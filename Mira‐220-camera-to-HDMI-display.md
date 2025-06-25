@@ -33,6 +33,11 @@ Open Quartus and load the Project located in the folder shown above
 
         $ File --> Open Project. Select axe5_eagle_mipi_hdmi.qpf
 
+Add pin assignments
+
+        $ View --> Console
+        $ In the Tcl Console window type 'source sources/axe5000_pin_assignment.tcl' and press Enter
+
 Compile the Quartus project
 
         $ Processing --> Start Compilation
