@@ -5,3 +5,5 @@ Click on the link below to download the Workshop Installation manual.
 Click on the link below to download the Workshop source material.
 
 [Download Lab 1: Introduction to FPGA First Design Lab](https://axe5000.s3.us-east-1.amazonaws.com/Workshops/25.1/Lab_1_Introduction_to_FPGA_First_Design_Lab.zip)
+
+[Download Lab 2: Introduction to FPGA Simple Nios Lab](https://axe5000.s3.us-east-1.amazonaws.com/Workshops/25.1/Lab_2_Introduction_to_FPGA_Simple_Nios_Lab.zip)
