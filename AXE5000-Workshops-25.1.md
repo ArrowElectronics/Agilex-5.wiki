@@ -9,3 +9,6 @@ Click on the link below to download the Workshop source material.
 [Download Lab 2: Introduction to FPGA Simple Nios Lab](https://axe5000.s3.us-east-1.amazonaws.com/Workshops/25.1/Lab_2_Introduction_to_FPGA_Simple_Nios_Lab.zip)
 
 [Download Lab 3: SignalTap Lab](https://axe5000.s3.us-east-1.amazonaws.com/Workshops/25.1/Lab_3_SignalTap.zip)
+
+[Download Lab 4: Timing Closure Lab](https://axe5000.s3.us-east-1.amazonaws.com/Workshops/25.1/Lab_4_Timing_Closure.zip)
+https://axe5000.s3.us-east-1.amazonaws.com/Workshops/25.1/Lab_4_Timing_Closure.zip
