@@ -118,7 +118,7 @@ The .hex code running on the NIOS-V is already incorporated into the .sof file.
 
 Each time S2 is pressed, the readings are refreshed.
 
-<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/AXE5000/Demo_Accel/accel-temp-power1.png" width="400" hspace="20"/><br>
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/AXE5000/Demo_Accel/accel-temp-power.png" width="400" hspace="20"/><br>
  
 <br>  
 
