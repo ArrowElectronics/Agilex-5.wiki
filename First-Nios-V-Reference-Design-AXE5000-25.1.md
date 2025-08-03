@@ -116,6 +116,10 @@ This will take a few seconds to complete.
          $ juart-terminal
 
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/AXE5000/niosv_hello_world_agilex5.png" width="850" hspace="20"/><br>
+
+## Build the Software project
+
+Use the steps detailed in chapter 5 of the [Lab Guide for Lab 2](https://axe5000.s3.us-east-1.amazonaws.com/Workshops/25.1/Lab_2_Introduction_to_FPGA_Simple_Nios_Lab.zip) to build and/or debug the software project. The source code for this project is provided in the software/app directory. Section 5.3.1 does not need to be implemented. 
  
 <br>  
 
