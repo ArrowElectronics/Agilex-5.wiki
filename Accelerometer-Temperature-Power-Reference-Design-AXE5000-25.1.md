@@ -119,6 +119,16 @@ The .hex code running on the NIOS-V is already incorporated into the .sof file.
 Each time S2 is pressed, the readings are refreshed.
 
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/AXE5000/Demo_Accel/accel-temp-power2.png" width="400" hspace="20"/><br>
+
+## Build the Software project
+
+Use the steps detailed in chapter 5 of the [Lab Guide for Lab 2](https://axe5000.s3.us-east-1.amazonaws.com/Workshops/25.1/Lab_2_Introduction_to_FPGA_Simple_Nios_Lab.zip) to build and/or debug the software project. The source code for this project is provided in the software/app directory. Section 5.3.1 does not need to be implemented. 
+
+In section 5.3.2.2 use the following command to create the software project.
+
+        niosv-app --bsp_dir=software/bsp --app_dir=software/app -s=software/app/axe5000_demo_refdes.c
+
+A [script file](https://github.com/ArrowElectronics/refdes-agilex5/blob/main/axe5000/accel_temp_refdes/scripts/scripts.txt) has been provided with useful commands
  
 <br>  
 
