@@ -29,6 +29,7 @@ Arrow Electronics developed various workshops using the Intel&reg; Agilex&reg; 5
 
 ## Development Platforms
 * Arrow [AXE5-Eagle Development Platform] featuring the Altera Agilex&reg; 5 E-Series
+* Arrow [AXE5-Falcon Development Platform] featuring the Altera Agilex&reg; 5 E-Series
 * Arrow [AXE5000 Development Platform] featuring the Altera Agilex&reg; 5 E-Series
 
 
@@ -39,5 +40,6 @@ Arrow Electronics developed various workshops using the Intel&reg; Agilex&reg; 5
 
 
 [AXE5-Eagle Development Platform]: <https://github.com/ArrowElectronics/Agilex-5/wiki/Agilex-5-E-Series-AXE5-Eagle-Development-Platform>
+[AXE5-Falcon Development Platform]: <https://github.com/ArrowElectronics/Agilex-5/wiki/Agilex-5-E-Series-AXE5-Falcon-Development-Platform>
 [AXE5000 Development Platform]: <https://github.com/ArrowElectronics/Agilex-5/wiki/Agilex-5-E-Series-AXE5000-Development-Platform>
   
