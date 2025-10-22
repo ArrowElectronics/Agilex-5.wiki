@@ -51,7 +51,7 @@ MaxiGrip clip mounting
 
 The current status of the development kit is listed below.
 
-| FPGA Features | Validated Hardware Support | AXE5-Eagle-ES0 | 
+| FPGA Features | Validated Hardware Support | AXE5-Eagle-ES0/AXE5-Eagle-ES | 
 | --- | --- | --- | 
 | Configuration | JTAG, ASx4 | Y |
 | Configuration | CvP | N |
@@ -60,11 +60,11 @@ The current status of the development kit is listed below.
 | Transceivers | 1x10G PMA-Direct | Y |
 | SFPA *** | EHIP 10G | Y |
 | SFPB *** | EHIP 10G | Y |
-| MIPI | MIPI D-PHY  | In progress |
+| MIPI | MIPI D-PHY  | Y |
 | FMC ** | Loopback mode  | Y |
-| CRUVI HS | Loopback mode  | Y |
-| CRUVI LS | Loopback mode  | Y |
-| HDMI | FPGA  | In progress |
+| CRUVI HS | CRUVI adapter  | Y |
+| CRUVI LS | CRUVI adapter  | Y |
+| HDMI | FPGA  | Y |
 
 <br>
 
@@ -78,26 +78,25 @@ The current status of the development kit is listed below.
 
 <br>
 
-| HPS Features | Validated Hardware Support | AXE5-Eagle-ES0 |
+| HPS Features | Validated Hardware Support | AXE5-Eagle-ES0 / AXE5-Eagle-ES |
 | --- | --- | --- | 
 | HPS EMIF | LPDDR4 x 32 | Y |
 | HPS UART | U-Boot, Linux | Y |
 | HPS SD | U-Boot, Linux | Y |
 | HPS I2C0, I2C1 | U-Boot, Linux | Y |
 | HPS I3C | Linux | N |
-| HPS EMAC0 | Linux | N ** |
+| HPS EMAC0 | Linux | Y ** |
 | HPS EMAC2 | Linux | Y |
-| HPS USB 3.1 | U-Boot, Linux | Y (2.0 mode only) *** |
+| HPS USB 3.1 | U-Boot, Linux | Y |
 | HPS USB 2.0 | U-Boot, Linux | N |
 | HPS LWH2F | U-Boot | Y |
 | HPS H2F | U-Boot | Y |
-| HPS F2S | U-Boot | Y (w/adapter 64-bit only) |
-| HPS F2A | | N |
+| HPS F2S | U-Boot | Y |
+| HPS F2H | | Y |
 
 <br>
-**  HPS EMAC0 functionality not available with AXE5-Eagle-ES0 release. It will be available with the AXE5-Eagle-ES release.
+**  HPS EMAC0 functionality available at 10M/100M bit rates.
 
-*** USB 3.1 SuperSpeed functionality is not available with AXE5-Eagle-ES0 and AXE5-Eagle-ES releases. It will be available with the AXE5-Eagle release.
 
 
 
