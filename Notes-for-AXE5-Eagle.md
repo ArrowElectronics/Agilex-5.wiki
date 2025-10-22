@@ -56,7 +56,7 @@ The current status of the development kit is listed below.
 | Configuration | JTAG, ASx4 | Y |
 | Configuration | CvP | N |
 | FPGA EMIF | LPDDR4 x 32 | Y |
-| PCIe | 3.0 EP | In progress |
+| PCIe | 3.0 EP | Requires HW redesign **** |
 | Transceivers | 1x10G PMA-Direct | Y |
 | SFPA *** | EHIP 10G | Y |
 | SFPB *** | EHIP 10G | Y |
@@ -73,6 +73,8 @@ The current status of the development kit is listed below.
 **FMC Mezzanine cards plugged into the Eagle board FMC connector must be FMC compliant.**
 
 *** SFPA & SFPB are driven by transceivers located in FPGA bank 1C. Only one 10G Ethernet Hard IP (EHIP) is available in bank 1. Use soft 10G EHIP IP to drive the second SFP.
+
+**** The current cascading of the power supplies does not support reliable PCIe functionality. This will be resolved with the Production revision Eagle board
 
 <br>
 
