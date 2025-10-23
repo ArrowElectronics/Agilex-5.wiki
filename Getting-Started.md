@@ -1,4 +1,4 @@
-## ### **Please note that PCIe is not currently supported. Please refer to the Notes section for more details.**
+## **Please note that PCIe is not currently supported. Please refer to the Notes section for more details.**
 
 Upon receipt of a new AXE5-Eagle-ES0 or AXE5-Eagle-ES board
 
