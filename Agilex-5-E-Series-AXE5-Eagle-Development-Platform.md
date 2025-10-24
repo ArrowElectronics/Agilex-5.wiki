@@ -12,6 +12,7 @@
 1. [Workshops](https://github.com/ArrowElectronics/Agilex-5/wiki/Workshops)
 1. [Partner Solutions](https://github.com/ArrowElectronics/Agilex-5/wiki/Partner-Solutions)
 1. [Documentation](#developer-documentation)
+1. [USB Blaster III](https://github.com/ArrowElectronics/Agilex-5/wiki/USB-Blaster-III)
 1. [Notes](https://github.com/ArrowElectronics/Agilex-5/wiki/Notes-for-AXE5-Eagle)
 1. [Terms of Use](#terms-of-use)
 
