@@ -37,9 +37,9 @@ Program the device
 
         $ DEVICES --> Program
 
-Unplug the UB3 and plug it in again
-
 ## Verify
+
+Unplug the UB3 and plug it in again.
 
 Open the Device manager
 
