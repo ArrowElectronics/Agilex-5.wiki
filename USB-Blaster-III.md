@@ -8,7 +8,7 @@ The Eagle board is shipped with an Arrow-Blaster. It uses the same FTDI device a
 
 ## Download and install FTProg
 
-FTProg is a utility provided by FTDI that facilitates the reflashing of FTDI devices. [Download the FTProg utility here.](https://ftdichip.com/utilities/#ft_prog). Note the Microsoft .NET requirements.
+FTProg is a utility provided by FTDI that facilitates the reflashing of FTDI devices. [Download the FTProg utility here](https://ftdichip.com/utilities/#ft_prog). Note the Microsoft .NET requirements.
 
 ## Download the template
 
