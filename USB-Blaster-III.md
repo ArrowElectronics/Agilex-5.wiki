@@ -12,7 +12,7 @@ FTProg is a utility provided by FTDI that facilitates the reflashing of FTDI dev
 
 ## Download the template
 
-Download the template [here](https://github.com/ArrowElectronics/Agilex-5/blob/main/images/UB3_6022.xml)
+Download the template [here](https://axe5-eagle.s3.us-east-1.amazonaws.com/UB3_6022.xml)
 
 ## Reflash the FTDI device
 
