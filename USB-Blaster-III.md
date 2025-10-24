@@ -14,6 +14,8 @@ FTProg is a utility provided by FTDI that facilitates the reflashing of FTDI dev
 
 Download the template [here](https://axe5-eagle.s3.us-east-1.amazonaws.com/UB3_6022.xml)
 
+The document text will be displayed in the browser. Right-click and Save as.
+
 ## Reflash the FTDI device
 
 Use a micro USB cable to connect the Arrow-Blaster to your PC.
