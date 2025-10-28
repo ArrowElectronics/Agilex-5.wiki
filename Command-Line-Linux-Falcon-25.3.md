@@ -25,10 +25,9 @@ To run the Yocto Linux Command-Line demo, follow the steps below:
 
 The following components are required for the demo:
 
-* AXE5-Falcon (TEI0185) development board,
+* AXE5-Falcon (TEI0183) development board,
 * 12VDC 40W power supply
-* Arrow-USB-Blaster (TEI-0004-02) for downloading to the FPGA
-* 2 x micro-USB Cable (one for the Arrow Blaster, one for the HPS UART)
+* USB Cable (for the USB Blaster III and the HPS UART)
 * 8GB SD card
 
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/yocto-linux.png" width="800" hspace="20"/><br>
@@ -307,16 +306,16 @@ This build flow is derived from the instructions on the [Building Bootloader for
 
 | __Component__ | __Location__ | __Branch__ | __Tag/Commit ID__ |
 | --- | --- | --- | --- |
-| GHRD | [https://github.com/ArrowElectronics/ghrd-socfpga](https://github.com/ArrowElectronics/ghrd-socfpga) | master | [QPDS25.1_REL_GSRD_PR](https://github.com/ArrowElectronics/ghrd-socfpga/releases/tag/QPDS25.1_REL_GSRD_PR)/d7f20d009cbe3c136f0d7c5058aec52f41742ece |
-| Linux | [https://github.com/ArrowElectronics/linux-socfpga](https://github.com/ArrowElectronics/linux-socfpga) | socfpga-6.12.11-lts | [QPDS25.1_REL_GSRD_PR](https://github.com/ArrowElectronics/linux-socfpga/releases/tag/QPDS25.1_REL_GSRD_PR)/b57126d05dcb9abaa5854ae8a866c6499b87d750 |
-| U-Boot | [https://github.com/ArrowElectronics/u-boot-socfpga](https://github.com/ArrowElectronics/u-boot-socfpga) | socfpga_v2025.01 | [QPDS25.1_REL_GSRD_PR](https://github.com/ArrowElectronics/u-boot-socfpga/releases/tag/QPDS25.1_REL_GSRD_PR)/8f306de87f592181b3cb55c8e224309b6c6ec001 |
-| Arm Trusted Firmware | [https://github.com/ArrowElectronics/arm-trusted-firmware](https://github.com/ArrowElectronics/arm-trusted-firmware) | socfpga_v2.12.0 | [QPDS25.1_REL_GSRD_PR](https://github.com/ArrowElectronics/arm-trusted-firmware/releases/tag/QPDS25.1_REL_GSRD_PR)/58e71a6f67a332c9e3cecf7fdaab80fbc3d40238 |
+| GHRD | [https://github.com/ArrowElectronics/ghrd-socfpga](https://github.com/ArrowElectronics/ghrd-socfpga) | master | [QPDS25.3_REL_GSRD_PR](https://github.com/ArrowElectronics/ghrd-socfpga/releases/tag/QPDS25.3_REL_GSRD_PR)/d7f20d009cbe3c136f0d7c5058aec52f41742ece |
+| Linux | [https://github.com/ArrowElectronics/linux-socfpga](https://github.com/ArrowElectronics/linux-socfpga) | socfpga-6.12.11-lts | [QPDS25.1_REL_GSRD_PR](https://github.com/ArrowElectronics/linux-socfpga/releases/tag/QPDS25.3_REL_GSRD_PR)/b57126d05dcb9abaa5854ae8a866c6499b87d750 |
+| U-Boot | [https://github.com/ArrowElectronics/u-boot-socfpga](https://github.com/ArrowElectronics/u-boot-socfpga) | socfpga_v2025.01 | [QPDS25.1_REL_GSRD_PR](https://github.com/ArrowElectronics/u-boot-socfpga/releases/tag/QPDS25.3_REL_GSRD_PR)/8f306de87f592181b3cb55c8e224309b6c6ec001 |
+| Arm Trusted Firmware | [https://github.com/ArrowElectronics/arm-trusted-firmware](https://github.com/ArrowElectronics/arm-trusted-firmware) | socfpga_v2.12.0 | [QPDS25.3_REL_GSRD_PR](https://github.com/ArrowElectronics/arm-trusted-firmware/releases/tag/QPDS25.3_REL_GSRD_PR)/58e71a6f67a332c9e3cecf7fdaab80fbc3d40238 |
 
 ### Prerequisites
 
 * Host machine running Linux (for Quartus, ATF, U-Boot, Linux & Yocto). Ubuntu 22.04 was used, but other versions may work too. For Quartus only, optionally, a Host Machine running Windows.
 * Internet connection to download the tools and clone the repositories from github. If you are behind a firewall you will need your system administrator to enable you to get to the git trees.
-* Quartus Prime Pro version 25.1
+* Quartus Prime Pro version 25.3
 
 ### Set up the Environment
 
@@ -345,35 +344,35 @@ Open a shell (niosv command shell for Windows)
 
 For Linux, specify the path to the Quartus installation
 
-        $ export PATH="<path to >/intelFPGA_pro/25.1/quartus/bin64:$PATH"
+        $ export PATH="<path to >/intelFPGA_pro/25.3/quartus/bin64:$PATH"
 
 Clone the repository
 
         $ cd $TOP_FOLDER
         $ git clone -b QPDS25.1_REL_GSRD_PR https://github.com/ArrowElectronics/ghrd-socfpga ghrd-socfpga
-        $ cd ghrd-socfpga/axe5_Falcon_ghrd
+        $ cd ghrd-socfpga/axe5_falcon_ghrd
 
 Open Quartus and load the Project
 
-        $ File --> Open Project. Select axe5_Falcon_top.
+        $ File --> Open Project. Select axe5_falcon_top.
 
 Add pin assignments
 
         $ View --> Console
-        $ In the Tcl Console window type 'source sources/axe5_Falcon_pin_assignment.tcl' and press Enter
+        $ In the Tcl Console window type 'source sources/axe5_falcon_pin_assignment.tcl' and press Enter
 
 Compile the Quartus project
 
         $ Processing --> Start Compilation
 
 The following file is created:
-* $TOP_FOLDER/ghrd-socfpga/axe5_Falcon_ghrd/output_files/axe5_Falcon_top.sof
+* $TOP_FOLDER/ghrd-socfpga/axe5_Falcon_ghrd/output_files/axe5_falcon_top.sof
 
 ### Build Arm Trusted Firmware
 
         $ cd $TOP_FOLDER
         $ rm -rf arm-trusted-firmware
-        $ git clone -b QPDS25.1_REL_GSRD_PR https://github.com/ArrowElectronics/arm-trusted-firmware arm-trusted-firmware
+        $ git clone -b QPDS25.3_REL_GSRD_PR https://github.com/ArrowElectronics/arm-trusted-firmware arm-trusted-firmware
         $ cd arm-trusted-firmware
         $ make -j 48 PLAT=agilex5 bl31 
 
@@ -384,17 +383,17 @@ The following file is created:
 
         $ cd $TOP_FOLDER 
         $ rm -rf u-boot-socfpga 
-        $ git clone -b QPDS25.1_REL_GSRD_PR https://github.com/ArrowElectronics/u-boot-socfpga u-boot-socfpga 
+        $ git clone -b QPDS25.3_REL_GSRD_PR https://github.com/ArrowElectronics/u-boot-socfpga u-boot-socfpga 
         $ cd u-boot-socfpga
 
         enable dwarf4 debug info, for compatibility with arm ds
         $ sed -i 's/PLATFORM_CPPFLAGS += -D__ARM__/PLATFORM_CPPFLAGS += -D__ARM__ -gdwarf-4/g' arch/arm/config.mk
 
         only boot from SD, do not try QSPI and NAND
-        $ sed -i 's/u-boot,spl-boot-order.*/u-boot\,spl-boot-order = \&mmc;/g' arch/arm/dts/socfpga_agilex5_axe5_Falcon-u-boot.dtsi
+        $ sed -i 's/u-boot,spl-boot-order.*/u-boot\,spl-boot-order = \&mmc;/g' arch/arm/dts/socfpga_agilex5_axe5_falcon-u-boot.dtsi
 
         disable NAND in the device tree
-        $ sed -i '/&nand {/!b;n;c\\tstatus = "disabled";' arch/arm/dts/socfpga_agilex5_axe5_Falcon-u-boot.dtsi
+        $ sed -i '/&nand {/!b;n;c\\tstatus = "disabled";' arch/arm/dts/socfpga_agilex5_axe5_falcon-u-boot.dtsi
 
         link to atf
         $ ln -s ../arm-trusted-firmware/build/agilex5/release/bl31.bin
@@ -417,7 +416,7 @@ Download and compile Linux
 
         $ cd $TOP_FOLDER 
         $ rm -rf linux-socfpga
-        $ git clone -b QPDS25.1_REL_GSRD_PR https://github.com/ArrowElectronics/linux-socfpga linux-socfpga 
+        $ git clone -b QPDS25.3_REL_GSRD_PR https://github.com/ArrowElectronics/linux-socfpga linux-socfpga 
         $ cd linux-socfpga
 
         add arrow dts folder as Makefile option 
@@ -425,14 +424,14 @@ Download and compile Linux
 
         $ make defconfig 
         use created custom configuration file to merge with the default configuration obtained in .config file.
-        ./scripts/kconfig/merge_config.sh -O ./ ./.config ./config-fragment-Falcon
+        ./scripts/kconfig/merge_config.sh -O ./ ./.config ./config-fragment-falcon
 
         make oldconfig
-        $ make -j 64 Image && make arrow/socfpga_agilex5_axe5_Falcon.dtb 
+        $ make -j 64 Image && make arrow/socfpga_agilex5_axe5_falcon.dtb 
 
 The following files are created:
 * $TOP_FOLDER/linux-socfpga/arch/arm64/boot/Image
-* $TOP_FOLDER/linux-socfpga/arch/arm64/boot/dts/arrow/socfpga_agilex5_axe5_Falcon.dtb
+* $TOP_FOLDER/linux-socfpga/arch/arm64/boot/dts/arrow/socfpga_agilex5_axe5_falcon.dtb
 
 ### Download or build the Yocto Rootfs
 
@@ -442,9 +441,9 @@ The rootfs has been built and can be downloaded from the links below. Download b
 
 * $TOP_FOLDER/yocto/build/tmp/deploy/images/agilex5/
 
-[core-image-minimal-agilex5.rootfs-20240513114121.tar.gz](https://axe5-Falcon.s3.us-east-1.amazonaws.com/Workshops/core-image-minimal-agilex5.rootfs-20240513114121.tar.gz)
+[core-image-minimal-agilex5.rootfs-20240513114121.tar.gz](https://axe5-falcon.s3.us-east-1.amazonaws.com/Workshops/core-image-minimal-agilex5.rootfs-20240513114121.tar.gz)
 
-[core-image-minimal-agilex5.rootfs.tar.gz](https://axe5-Falcon.s3.us-east-1.amazonaws.com/Workshops/core-image-minimal-agilex5.rootfs.tar.gz)
+[core-image-minimal-agilex5.rootfs.tar.gz](https://axe5-falcon.s3.us-east-1.amazonaws.com/Workshops/core-image-minimal-agilex5.rootfs.tar.gz)
 
 #### Build the Rootfs
 
@@ -459,16 +458,16 @@ This section presents how to add the FSBL to the SOF file which is the output of
 
 #### Linux Environment
 
-        $ export PATH="<path to >/intelFPGA_pro/25.1/quartus/bin:$PATH"
-        $ cd $TOP_FOLDER/ghrd-socfpga/axe5_Falcon_ghrd/output_files/
-        $ quartus_pfg -c axe5_Falcon_top.sof  axe5_Falcon_top_hps.sof -o hps_path=$TOP_FOLDER/u-boot-socfpga/spl/u-boot-spl-dtb.hex
+        $ export PATH="<path to >/intelFPGA_pro/25.3/quartus/bin:$PATH"
+        $ cd $TOP_FOLDER/ghrd-socfpga/axe5_falcon_ghrd/output_files/
+        $ quartus_pfg -c axe5_Falcon_top.sof  axe5_falcon_top_hps.sof -o hps_path=$TOP_FOLDER/u-boot-socfpga/spl/u-boot-spl-dtb.hex
 
 #### Windows Environment
 
         $ open a Nios V Command Shell
-        $ cd <path to>/ghrd-socfpga/axe5_Falcon_ghrd/output_files/
+        $ cd <path to>/ghrd-socfpga/axe5_falcon_ghrd/output_files/
         $ copy u-boot-spl.ihex from the linux host to the output_files directory
-        $ quartus_pfg -c axe5_Falcon_top.sof  axe5_Falcon_top_hps.sof -o hps_path=u-boot-spl-dtb.hex
+        $ quartus_pfg -c axe5_falcon_top.sof  axe5_Falcon_top_hps.sof -o hps_path=u-boot-spl-dtb.hex
 
 ### Create an Integrated JIC file
 
@@ -476,20 +475,20 @@ This section shows how to take the integrated sof file and create a jic file tha
 
 #### Linux Environment
 
-        $ export PATH="<path to >/intelFPGA_pro/25.1/quartus/bin64:$PATH"        
-        $ cd $TOP_FOLDER/ghrd-socfpga/axe5_Falcon_ghrd/output_files/
-        $ quartus_pfg -c axe5_Falcon_top.sof axe5_Falcon_top.jic -o hps=on -o device=MT25QU02G -o flash_loader=A5ED065BB32AE5SR0 -o hps_path=$TOP_FOLDER/u-boot-socfpga/spl/u-boot-spl-dtb.hex -o mode=ASX4
+        $ export PATH="<path to >/intelFPGA_pro/25.3/quartus/bin64:$PATH"        
+        $ cd $TOP_FOLDER/ghrd-socfpga/axe5_falcon_ghrd/output_files/
+        $ quartus_pfg -c axe5_Falcon_top.sof axe5_falcon_top.jic -o hps=on -o device=MT25QU02G -o flash_loader=A5ED065BB32AE5SR0 -o hps_path=$TOP_FOLDER/u-boot-socfpga/spl/u-boot-spl-dtb.hex -o mode=ASX4
 
 #### Windows Environment
 
         $ open a Nios V Command Shell
-        $ cd <path to>/ghrd-socfpga/axe5_Falcon_ghrd/output_files/
+        $ cd <path to>/ghrd-socfpga/axe5_falcon_ghrd/output_files/
         $ copy u-boot-spl.ihex from linux host to the output_files directory
         $ quartus_pfg -c axe5_Falcon_top.sof axe5_Falcon_top.jic -o hps=on -o device=MT25QU02G -o flash_loader=A5ED065BB32AE5SR0 -o hps_path=u-boot-spl-dtb.hex -o mode=ASX4
 
 The following files are created:
-* $TOP_FOLDER/ghrd-socfpga/axe5_Falcon_ghrd/output_files/axe5_Falcon_top.hps.jic
-* $TOP_FOLDER/ghrd-socfpga/axe5_Falcon_ghrd/output_files/axe5_Falcon_top.core.rbf (rename it to ghrd.core.rbf)
+* $TOP_FOLDER/ghrd-socfpga/axe5_Falcon_ghrd/output_files/axe5_falcon_top.hps.jic
+* $TOP_FOLDER/ghrd-socfpga/axe5_Falcon_ghrd/output_files/axe5_falcon_top.core.rbf (rename it to ghrd.core.rbf)
 
 ### Downloading via JTAG
 
@@ -516,11 +515,11 @@ Substitute @n below with @1 for one device and @2 for two devices.
 
 Download the sof. 
 
-        $ quartus_pgm -c 1 -m jtag -o "p;axe5_Falcon_top_hps.sof@n"
+        $ quartus_pgm -c 1 -m jtag -o "p;axe5_falcon_top_hps.sof@n"
 
 Flash the QSPI. Use the Intel Download cable when programming the AXE5-Falcon board from a Linux environment.
 
-        $ quartus_pgm -c 1 -m jtag -o "pvi;axe5_Falcon_top.hps.jic@n"
+        $ quartus_pgm -c 1 -m jtag -o "pvi;axe5_falcon_top.hps.jic@n"
 
 ### Build the SD Card Image
 
@@ -535,10 +534,10 @@ Determine the device associated with the SD card on the host. Run the command be
         $ sed -i 's/\"\-F 32\",//g' make_sdimage_p3.py
         $ chmod +x make_sdimage_p3.py
         $ mkdir fatfs &&  cd fatfs
-        $ cp $TOP_FOLDER/ghrd-socfpga/axe5_Falcon_ghrd/output_files/ghrd.core.rbf .
+        $ cp $TOP_FOLDER/ghrd-socfpga/axe5_falcon_ghrd/output_files/ghrd.core.rbf .
         $ cp $TOP_FOLDER/u-boot-socfpga/u-boot.itb .
         $ cp $TOP_FOLDER/linux-socfpga/arch/arm64/boot/Image .
-        $ cp $TOP_FOLDER/linux-socfpga/arch/arm64/boot/dts/arrow/socfpga_agilex5_axe5_Falcon.dtb .
+        $ cp $TOP_FOLDER/linux-socfpga/arch/arm64/boot/dts/arrow/socfpga_agilex5_axe5_falcon.dtb .
         $ cd ..
         $ mkdir rootfs && cd rootfs
         $ sudo tar xf $TOP_FOLDER/yocto/build/tmp/deploy/images/agilex5/core-image-minimal-agilex5.rootfs.tar.gz
@@ -566,20 +565,20 @@ Flush the changes to the SD card.
         $ cd $TOP_FOLDER/u-boot-socfpga
 
         comment out default bootcommand
-        $ sed -i 's|CONFIG_BOOTCOMMAND=|# &|' config-fragment-Falcon
+        $ sed -i 's|CONFIG_BOOTCOMMAND=|# &|' config-fragment-falcon
 
         add new bootcommand. no reference to fpga peripherals
         $ echo 'CONFIG_BOOTCOMMAND="mmc rescan; mw.l 10d13224 14; mw.l 10d13228 14; mw.l 10d1323c 14; mw.l 10d13234 14; mw.l 10d13248 14;
           mw.l 10d1324C 14; mw.l 0x10D11028 0x01027fb0 1; mw.l 0x10c03304 0x410 1; mw.l 0x10c03300 0x00000410; mw.l 0x10c03300 0x00000000;
-          mw.l 0x10c03300 0x00000410; fatload mmc 0:1 82000000 Image;fatload mmc 0:1 86000000 socfpga_agilex5_axe5_Falcon.dtb;
-          setenv bootargs console=ttyS0,115200 root=\${mmcroot} rw rootwait;booti 0x82000000 - 0x86000000"' >> config-fragment-Falcon
+          mw.l 0x10c03300 0x00000410; fatload mmc 0:1 82000000 Image;fatload mmc 0:1 86000000 socfpga_agilex5_axe5_falcon.dtb;
+          setenv bootargs console=ttyS0,115200 root=\${mmcroot} rw rootwait;booti 0x82000000 - 0x86000000"' >> config-fragment-falcon
 
         build U-Boot
         $ make clean && make mrproper
         $ make socfpga_agilex5_defconfig 
 
         use created custom configuration file to merge with the default configuration obtained in .config file. 
-        $ ./scripts/kconfig/merge_config.sh -O . -m .config config-fragment-Falcon
+        $ ./scripts/kconfig/merge_config.sh -O . -m .config config-fragment-falcon
         $ make -j 64
 
 ### Modify linux
@@ -587,18 +586,18 @@ Flush the changes to the SD card.
         $ cd $TOP_FOLDER/linux-socfpga
 
         omit the ghrd devicetree
-        $ sed -i 's|#include "socfpga_agilex_ghrd.dtsi"|// &|' arch/arm64/boot/dts/arrow/socfpga_agilex5_axe5_Falcon.dts
+        $ sed -i 's|#include "socfpga_agilex_ghrd.dtsi"|// &|' arch/arm64/boot/dts/arrow/socfpga_agilex5_axe5_falcon.dts
 
         disable the emac routed through the fpga
-        $ sed -i '/&gmac0 {/,/}/{s/status = "okay"/status = "disabled"/}' arch/arm64/boot/dts/arrow/socfpga_agilex5_axe5_Falcon.dts
+        $ sed -i '/&gmac0 {/,/}/{s/status = "okay"/status = "disabled"/}' arch/arm64/boot/dts/arrow/socfpga_agilex5_axe5_falcon.dts
 
         modify the defconfig to support overlays
         $ make defconfig 
 
         use created custom configuration file to merge with the default configuration obtained in .config file.
-        $ ./scripts/kconfig/merge_config.sh -O ./ ./.config ./config-fragment-Falcon-overlay
+        $ ./scripts/kconfig/merge_config.sh -O ./ ./.config ./config-fragment-falcon-overlay
 
-        $ make -j 64 Image && make arrow/socfpga_agilex5_axe5_Falcon.dtb && make arrow/overlay.dtb
+        $ make -j 64 Image && make arrow/socfpga_agilex5_axe5_falcon.dtb && make arrow/overlay.dtb
 
         create the /lib/firmware directory on the linux partition of the SD card
 
@@ -613,7 +612,7 @@ Flush the changes to the SD card.
 
         copy the updated linux files to the FAT partition of the SD card
         $ Image
-        $ sopcfpga_agilex5_axe5_Falcon.dtb
+        $ sopcfpga_agilex5_axe5_falcon.dtb
         $ overlay.dtb
 
 ### Boot Linux and execute the overlay
