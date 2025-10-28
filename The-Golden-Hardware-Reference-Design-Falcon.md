@@ -1,0 +1,1 @@
+[25.3 revision](https://github.com/ArrowElectronics/Agilex-5/wiki/The-Golden-Hardware-Reference-Design-Falcon-25.3)

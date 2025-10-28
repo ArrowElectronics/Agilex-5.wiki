@@ -1,0 +1,128 @@
+
+
+## Introduction
+
+This reference design implements a Nios V/m Microcontroller. The Nios® V/m Microcontroller is a soft core processor developed by Intel based on the RISC-V instruction set. A complete portfolio of Niov V processors is available, ranging from the Nios V/c Compact Microcontroller to the Nios V/g General Purpose Processor.
+
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/Falcon/niosv_m_bd.png" width="850" hspace="20"/><br>
+
+For more information on the suite of Nios V processor, click on the [Nios V processor landing page](https://www.intel.com/content/www/us/en/products/details/fpga/intellectual-property/processors-peripherals/niosv.html).
+
+## Block Diagram
+
+The reference design includes
+
+* Nios V/m Microcontroller
+* Onchip RAM
+* JTAG UART
+* System ID peripheral
+
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/Falcon/first_niosv_refdes.png" width="500" hspace="20"/><br>
+
+### Prerequisites
+
+* Review [Getting Started](https://github.com/ArrowElectronics/Agilex-5/wiki/Getting-Started-Falcon)
+* Host machine running Linux or Windows.
+* Internet connection to download the tools and clone the repositories from github. If you are behind a firewall you will need your system administrator to enable you to get to the git trees.
+* Quartus Prime Pro version 25.1
+* Ashling RiscFree IDE for Intel FPGAs 25.1
+
+
+
+### Set up the Environment
+
+Open a shell (niosv command shell for Windows)
+
+        $ mkdir agilex_5
+        $ cd agilex_5
+
+### Build the Quartus Reference Design
+
+This can be built under Windows or Linux. 
+
+Clone the repository. Open a shell (niosv command shell for Windows)
+
+        $ git clone -b QPDS25.1_REL_GSRD_PR https://github.com/ArrowElectronics/refdes-agilex5 refdes-agilex5
+        $ cd refdes-agilex5/Falcon/first_niosv_refdes
+
+Open Quartus and load the Project located in the folder shown above
+
+        $ File --> Open Project. Select Falcon_top.qpf
+
+Add pin assignments
+
+        $ View --> Tcl Console
+        $ In the Tcl Console window type 'source sources/Falcon_pin_assignment.tcl' and press Enter
+
+Compile the Quartus project
+
+        $ Processing --> Start Compilation
+
+The following file is created:
+* agilex_5/refdes-agilex5/Falcon/first_niosv_refdes/output_files/Falcon_top.sof
+
+## Configure the Board for the Demo
+
+The following components are required for the demo:
+
+* Falcon (TEI0181) development board,
+* USB C Cable
+
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/Falcon/Falcon.png" width="600" hspace="20"/><br>
+
+### Assemble the Hardware
+
+* Plug the USB Cable into J9, the USB C connector.
+
+## Program the FPGA configuration file
+
+Open the Quartus Programmer
+
+        $ Tools --> Programmer
+
+Detect the JTAG chain
+
+        $ Processing --> Auto Detect
+
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/prog_auto_2_jtag.png" width="400" hspace="20"/><br>
+
+Select the A5EC008BM16AE device in the topology diagram
+
+Program the device
+
+        $ Edit --> Change File. Select output_files/Falcon_top.sof
+        $ Click the 'Program/Configure' check box.
+        $ Processing --> Start
+
+This will take a few seconds to complete.
+
+
+## Run the Nios V software
+
+### Launch the Nios V command shell
+
+        $ Windows search --> Nios V.
+
+### Navigate to the project directory
+
+        $ cd "agilex_5/refdes-agilex5/Falcon/first_niosv_refdes"  
+
+### Download the Nios V ELF file
+
+         $ niosv-download -g -r -c 1 software/app/build/Debug/app.elf
+
+### Open a JTAG UART terminal
+
+         $ juart-terminal
+
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/Falcon/niosv_hello_world_agilex5.png" width="850" hspace="20"/><br>
+
+## Build the Software project
+
+Use the steps detailed in chapter 5 of the [Lab Guide for Lab 2](https://Falcon.s3.us-east-1.amazonaws.com/Workshops/25.1/Lab_2_Introduction_to_FPGA_Simple_Nios_Lab.zip) to build and/or debug the software project. The source code for this project is provided in the software/app directory. Section 5.3.1 does not need to be implemented. 
+ 
+<br>  
+
+***
+
+**[Return - Table of Contents](https://github.com/ArrowElectronics/Agilex-5/wiki/Agilex-5-E-Series-Falcon-Development-Platform#table-of-contents)**  
