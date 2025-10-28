@@ -72,31 +72,9 @@ The AXE5-Falcon is an SoC board, based on Altera&reg; Agilex&trade; 5 E-Series S
 
 The following platforms are ready to be used in their existing state and do not require additional development effort
 
-* [First Agilex 5 Reference Design](https://github.com/ArrowElectronics/Agilex-5/wiki/First-Agilex5-Reference-Design)
-* [Golden Hardware Reference Design (GHRD)](https://github.com/ArrowElectronics/Agilex-5/wiki/The-Golden-Hardware-Reference-Design)
-* [Command-line Linux](https://github.com/ArrowElectronics/Agilex-5/wiki/Command-Line-Linux)
-* [Programming Heatsink Fan Controller](https://github.com/ArrowElectronics/Agilex-5/wiki/Programming-heatsink-fan-controller)
-* [MIPI camera -> HDMI](https://github.com/ArrowElectronics/Agilex-5/wiki/Mira%E2%80%90220-camera-to-HDMI-display)
-
-
-## Demonstrations
-
-The demonstration designs listed below have been developed by Arrow and our partners to highlight the capabilities and features of the Agilex&trade; 5 family of FPGAs.
-
-* [4K Camera](https://github.com/ArrowElectronics/Agilex-5/wiki/4K-Camera-demonstration)
-
-
-
-<!--
-* [Desktop Linux](https://github.com/ArrowElectronics/Agilex-5/wiki/AXE5-Falcon-Desktop-Quick-Start-Guide)
-* [MIPI Camera with HDMI Display](https://github.com/ArrowElectronics/Agilex-5/wiki/AXE5-Falcon-MIPI-Quick-Start-Guide)
-* [MLE SmartNIC](https://github.com/ArrowElectronics/Agilex-5/wiki/MLE_SmartNIC)
--->
-
-<!--
-SJK Tutorial
-* [Golden Hardware Reference Design (GHRD)](https://github.com/ArrowElectronics/Agilex-5/wiki/Golden-Hardware-Reference-Design)
--->
+* [First Agilex 5 Reference Design](https://github.com/ArrowElectronics/Agilex-5/wiki/First-Agilex5-Reference-Design-Falcon)
+* [Golden Hardware Reference Design (GHRD)](https://github.com/ArrowElectronics/Agilex-5/wiki/The-Golden-Hardware-Reference-Design-Falcon)
+* [Command-line Linux](https://github.com/ArrowElectronics/Agilex-5/wiki/Command-Line-Linux-Falcon)
 
 ## Developer Documentation
 
