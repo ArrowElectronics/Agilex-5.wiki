@@ -12,7 +12,7 @@ Additionally, the FPGA_PB2 and FPGA_PB3 push-buttons are tied directly to the Gr
 * Review [Getting Started](https://github.com/ArrowElectronics/Agilex-5/wiki/Getting-Started)
 * Host machine running Linux or Windows.
 * Internet connection to download the tools and clone the repositories from github. If you are behind a firewall you will need your system administrator to enable you to get to the git trees.
-* Quartus Prime Pro version 25.1
+* Quartus Prime Pro version 25.3
 
 ### Set up the Environment
 
@@ -27,7 +27,7 @@ This can be built under Windows or Linux.
 Clone the repository. Open a shell (niosv command shell for Windows)
 
         $ cd axe5_falcon
-        $ git clone -b QPDS25.1_REL_GSRD_PR https://github.com/ArrowElectronics/refdes-agilex5 refdes-agilex5
+        $ git clone -b QPDS25.3_REL_GSRD_PR https://github.com/ArrowElectronics/refdes-agilex5 refdes-agilex5
         $ cd refdes-agilex5/axe5_falcon/first_agilex5_refdes
 
 Open Quartus and load the Project located in the folder shown above
@@ -52,7 +52,7 @@ The following components are required for the demo:
 
 * AXE5-Falcon (TEI0183) development board,
 * 12VDC 40W power supply
-* Arrow-USB-Blaster (TEI-0004-02) for downloading to the FPGA
+* USB Type C cable
 
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/yocto-linux.png" width="800" hspace="20"/><br>
 
