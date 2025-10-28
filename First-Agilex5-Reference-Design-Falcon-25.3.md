@@ -18,7 +18,7 @@ Additionally, the FPGA_PB2 and FPGA_PB3 push-buttons are tied directly to the Gr
 
 Open a shell (niosv command shell for Windows)
 
-        $ mkdir axe5_Falcon
+        $ mkdir axe5_falcon
 
 ### Build the Reference Design
 
@@ -26,31 +26,31 @@ This can be built under Windows or Linux.
 
 Clone the repository. Open a shell (niosv command shell for Windows)
 
-        $ cd axe5_Falcon
+        $ cd axe5_falcon
         $ git clone -b QPDS25.1_REL_GSRD_PR https://github.com/ArrowElectronics/refdes-agilex5 refdes-agilex5
-        $ cd refdes-agilex5/axe5_Falcon/first_agilex5_refdes
+        $ cd refdes-agilex5/axe5_falcon/first_agilex5_refdes
 
 Open Quartus and load the Project located in the folder shown above
 
-        $ File --> Open Project. Select axe5_Falcon_top.qpf
+        $ File --> Open Project. Select axe5_falcon_top.qpf
 
 Add pin assignments
 
         $ View --> Tcl Console
-        $ In the Tcl Console window type 'source sources/axe5_Falcon_pin_assignment.tcl' and press Enter
+        $ In the Tcl Console window type 'source sources/axe5_falcon_pin_assignment.tcl' and press Enter
 
 Compile the Quartus project
 
         $ Processing --> Start Compilation
 
 The following file is created:
-* axe5_Falcon/refdes-agilex5/axe5_Falcon/first_agilex5_refdes/output_files/axe5_Falcon_top.sof
+* axe5_falcon/refdes-agilex5/axe5_falcon/first_agilex5_refdes/output_files/axe5_falcon_top.sof
 
 ## Configure the Board for the Demo
 
 The following components are required for the demo:
 
-* AXE5-Falcon (TEI0185) development board,
+* AXE5-Falcon (TEI0183) development board,
 * 12VDC 40W power supply
 * Arrow-USB-Blaster (TEI-0004-02) for downloading to the FPGA
 
@@ -91,7 +91,7 @@ Select the A5EC065BB32AE4SR0 device in the topology diagram
 
 Program the device
 
-        $ Edit --> Change File. Select output_files/axe5_Falcon_top.sof
+        $ Edit --> Change File. Select output_files/axe5_falcon_top.sof
         $ Click the 'Program/Configure' check box.
         $ Processing --> Start
 
