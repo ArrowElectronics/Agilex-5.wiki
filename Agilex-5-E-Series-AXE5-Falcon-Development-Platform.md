@@ -14,7 +14,7 @@
 1. [Workshops](https://github.com/ArrowElectronics/Agilex-5/wiki/Workshops)
 1. [Partner Solutions](https://github.com/ArrowElectronics/Agilex-5/wiki/Partner-Solutions)
 1. [Documentation](#developer-documentation)
-1. [Notes](https://github.com/ArrowElectronics/Agilex-5/wiki/Notes-for-AXE5-Eagle)
+1. [Notes](https://github.com/ArrowElectronics/Agilex-5/wiki/Notes-for-AXE5-Falcon)
 1. [Terms of Use](#terms-of-use)
 
 <!--
@@ -29,12 +29,12 @@ This Arrow Electronics full-featured development kit uses the latest Altera&reg;
 
 Arrow’s Devkit enables customers to evaluate the features of the Agilex&trade; 5 E and speed up their development. With the FMC and CRUVI LS/HS connectors, various adapter boards can be connected, to add more peripherals.
 
-<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/AXE5-Eagle_3 Angle with logos.png" width="800" hspace="30" />
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/AXE5-Falcon_3 Angle with logos.png" width="800" hspace="30" />
 
 Completed reference designs are provided with a Quick Start guide, and instructions on how to rebuild the design. Complete bootable SD card images are also provided for each reference design.
 
 ## Introduction
-The AXE5-Eagle is an SoC board, based on Altera&reg; Agilex&trade; 5 E-Series SoC FPGA.
+The AXE5-Falcon is an SoC board, based on Altera&reg; Agilex&trade; 5 E-Series SoC FPGA.
 
 ### Key Features
 
@@ -91,8 +91,8 @@ The demonstration designs listed below have been developed by Arrow and our part
 
 
 <!--
-* [Desktop Linux](https://github.com/ArrowElectronics/Agilex-5/wiki/AXE5-Eagle-Desktop-Quick-Start-Guide)
-* [MIPI Camera with HDMI Display](https://github.com/ArrowElectronics/Agilex-5/wiki/AXE5-Eagle-MIPI-Quick-Start-Guide)
+* [Desktop Linux](https://github.com/ArrowElectronics/Agilex-5/wiki/AXE5-Falcon-Desktop-Quick-Start-Guide)
+* [MIPI Camera with HDMI Display](https://github.com/ArrowElectronics/Agilex-5/wiki/AXE5-Falcon-MIPI-Quick-Start-Guide)
 * [MLE SmartNIC](https://github.com/ArrowElectronics/Agilex-5/wiki/MLE_SmartNIC)
 -->
 
@@ -103,12 +103,12 @@ SJK Tutorial
 
 ## Developer Documentation
 
-* [AXE5-Eagle User Guide](https://github.com/ArrowElectronics/Agilex-5/wiki/AXE5-Eagle-User-Guide)
-* [Board Block Diagrams](https://github.com/ArrowElectronics/Agilex-5/wiki/AXE5-Eagle-block-diagrams)
+* [AXE5-Falcon User Guide](https://github.com/ArrowElectronics/Agilex-5/wiki/AXE5-Falcon-User-Guide)
+* [Board Block Diagrams](https://github.com/ArrowElectronics/Agilex-5/wiki/AXE5-Falcon-block-diagrams)
 * [Board Schematics](https://github.com/ArrowElectronics/Agilex-5/wiki/TEI00185-schematics)
 * [Board Assembly Diagram](https://github.com/ArrowElectronics/Agilex-5/wiki/TEI00185-assembly)
 * [Board Bill of Materials](https://github.com/ArrowElectronics/Agilex-5/wiki/TEI00185-bill-of-materials)
-* [Connector Pinouts](https://github.com/ArrowElectronics/Agilex-5/wiki/AXE5-Eagle-connector-pinout)
+* [Connector Pinouts](https://github.com/ArrowElectronics/Agilex-5/wiki/AXE5-Falcon-connector-pinout)
 * [Agilex&trade; 5 E-Series Resources](https://github.com/ArrowElectronics/Agilex-5/wiki/Resources)
 
 
@@ -125,7 +125,7 @@ All rights in intellectual property owned or licensed by Seller or Supplier are 
 
 ***
 
-**[Return - Table of Contents](https://github.com/ArrowElectronics/Agilex-5/wiki/Agilex-5-E-Series-AXE5-Eagle-Development-Platform#table-of-contents)**  
-**[Return - AXE5-Eagle Platform](#arrow-axe5-eagle-development-platform-featuring-the-intel-agilex-5-e-series)**  
+**[Return - Table of Contents](https://github.com/ArrowElectronics/Agilex-5/wiki/Agilex-5-E-Series-AXE5-Falcon-Development-Platform#table-of-contents)**  
+**[Return - AXE5-Falcon Platform](#arrow-AXE5-Falcon-development-platform-featuring-the-intel-agilex-5-e-series)**  
 
   
