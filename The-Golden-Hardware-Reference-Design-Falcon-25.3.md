@@ -12,7 +12,7 @@ The Golden Hardware Reference Design (GHRD) for the AXE5-Falcon Development Plat
   
 ## Prerequisites
 
-   - Intel Quartus Prime Pro Edition v25.1
+   - Intel Quartus Prime Pro Edition v25.3
 
 ## Release Contents
 
@@ -20,7 +20,7 @@ The Golden Hardware Reference Design (GHRD) for the AXE5-Falcon Development Plat
 
 | __Component__ | __Location__ | __Branch__ | __Tag/Commit ID__ |
 | --- | --- | --- | --- |
-| GHRD | [https://github.com/ArrowElectronics/ghrd-socfpga](https://github.com/ArrowElectronics/ghrd-socfpga) | master | [QPDS25.1_REL_GSRD_PR](https://github.com/ArrowElectronics/ghrd-socfpga/releases/tag/QPDS25.1_REL_GSRD_PR)/3d4c1b7ef5fd1ad0ebfe02e35b40a1d1febc5418 |
+| GHRD | [https://github.com/ArrowElectronics/ghrd-socfpga](https://github.com/ArrowElectronics/ghrd-socfpga) | master | [QPDS25.3_REL_GSRD_PR](https://github.com/ArrowElectronics/ghrd-socfpga/releases/tag/QPDS25.3_REL_GSRD_PR)/3d4c1b7ef5fd1ad0ebfe02e35b40a1d1febc5418 |
 
 ## Overview
 
@@ -131,7 +131,7 @@ This can be built under Windows or Linux.
 
 Clone the repository.
 
-        $ git clone -b QPDS25.1_REL_GSRD_PR https://github.com/ArrowElectronics/ghrd-socfpga ghrd-socfpga
+        $ git clone -b QPDS25.3_REL_GSRD_PR https://github.com/ArrowElectronics/ghrd-socfpga ghrd-socfpga
         $ cd ghrd-socfpga/axe5_falcon_ghrd
 
 Open Quartus and load the Project
