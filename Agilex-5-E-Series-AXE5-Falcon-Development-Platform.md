@@ -41,30 +41,30 @@ The AXE5-Falcon is an SoC board, based on Altera&reg; Agilex&trade; 5 E-Series S
 - Speed Grade: 6
 - Temperature: Extended (Tj = 0 °C to 100 °C)
 #### __Memory/Storage__
-- 1 GB DDR4 SDRAM for HPS
+- 2 GB DDR4 SDRAM for HPS/FPGA
 - 256 Mb QSPI for configuration via the SDM
 - microSD Card cage connected to the HPS
 #### __On Board__
-- EEPROM
-- 2x Temperature Sensors
-- LED's & Buttons
+- 2x EEPROM
+- Fan Controller/Temperature Sensor
+- LEDs & Buttons
 #### __Interfaces__
-- FMC+ Connector
+- 2x MIPI CSI-2 connectors (22-pin Pi)
 - 2x CRUVI HS Connector
-- 2x CRUVI LS Connector
-- JTAG 
-- 2x UART via USB C Connector (for HPS & FPGA)
+- 1x CRUVI LS Connector
+- 40-pin Raspberry Pi Hat header
+- 1x dual-row PMOD connector 
+- 2x UART, JTAG via USB-C Connector (for HPS & FPGA)
 - 4-port USB HUB supporting 2.0 or devices
 - 1Gb Ethernet via RJ45 Connector
 - microSD connector
 - HDMI output
-- 2x 10Gb SFP+ cages
 - RGB LEDs
 - Push-Buttons
 - DIP Switches
 
 #### __Power__
-- 12 V Input supply voltage
+- 5 V Input supply voltage
 
 ## Reference Designs
 
