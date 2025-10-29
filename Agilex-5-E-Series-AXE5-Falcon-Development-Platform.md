@@ -36,14 +36,13 @@ The AXE5-Falcon is an SoC board, based on Altera&reg; Agilex&trade; 5 E-Series S
 ### Key Features
 
 #### __SoC FPGA__
-- Altera&reg; Agilex&trade; 5 E-Series SoC FPGA (A5ED065BB32AE4S)
-- Package: BGA 1596-pin 32mm x 32mm (B32A)
-- Speed Grade: 4
+- Altera&reg; Agilex&trade; 5 E-Series SoC FPGA (A5EE013BB23BE6S)
+- Package: BGA 795-pin 23mm x 23mm (B23B)
+- Speed Grade: 6
 - Temperature: Extended (Tj = 0 °C to 100 °C)
 #### __Memory/Storage__
-- 1 GB LPDDR4 SDRAM for HPS
-- 1 GB LPDDR4 SDRAM for FPGA Fabric
-- 2 Gb QSPI for configuration via the SDM
+- 1 GB DDR4 SDRAM for HPS
+- 256 Mb QSPI for configuration via the SDM
 - microSD Card cage connected to the HPS
 #### __On Board__
 - EEPROM
@@ -54,10 +53,9 @@ The AXE5-Falcon is an SoC board, based on Altera&reg; Agilex&trade; 5 E-Series S
 - 2x CRUVI HS Connector
 - 2x CRUVI LS Connector
 - JTAG 
-- UART via JTAG header (for FPGA)
-- UART via micro USB B Connector (for HPS)
-- 4-port USB HUB supporting 2.0 or 3.1 devices
-- 2x 1Gb Ethernet via RJ45 Connector
+- 2x UART via USB C Connector (for HPS & FPGA)
+- 4-port USB HUB supporting 2.0 or devices
+- 1Gb Ethernet via RJ45 Connector
 - microSD connector
 - HDMI output
 - 2x 10Gb SFP+ cages
