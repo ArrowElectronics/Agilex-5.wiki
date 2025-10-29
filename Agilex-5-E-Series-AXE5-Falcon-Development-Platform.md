@@ -47,13 +47,16 @@ The AXE5-Falcon is an SoC board, based on Altera&reg; Agilex&trade; 5 E-Series S
 #### __On Board__
 - 2x EEPROM
 - Fan Controller/Temperature Sensor
+- Configurable Clock Source
 - LEDs & Buttons
 #### __Interfaces__
 - 2x MIPI CSI-2 connectors (22-pin Pi)
-- 2x CRUVI HS Connector
+- 3x CRUVI HS Connector
 - 1x CRUVI LS Connector
 - 40-pin Raspberry Pi Hat header
 - 1x dual-row PMOD connector 
+- 1x 4-pin I2C1 header
+- 1x 4-pin I3C0 header
 - 2x UART, JTAG via USB-C Connector (for HPS & FPGA)
 - 4-port USB HUB supporting 2.0 or devices
 - 1Gb Ethernet via RJ45 Connector
