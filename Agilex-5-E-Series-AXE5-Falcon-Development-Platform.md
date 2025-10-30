@@ -24,7 +24,7 @@
 
 This Arrow Electronics full-featured development kit uses the latest Altera&reg; Agilex&trade; 5 E-series SoC FPGA.
 
-Arrow’s Devkit enables customers to evaluate the features of the Agilex&trade; 5 E and speed up their development. With the FMC and CRUVI LS/HS connectors, various adapter boards can be connected, to add more peripherals.
+Arrow’s Devkit enables customers to evaluate the features of the Agilex&trade; 5 E and speed up their development. With the CRUVI LS/HS, Raspberry Pi Hat and PMOD connectors, various adapter boards can be connected, to add more peripherals.
 
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/Falcon/AXE5-Falcon%20Angle%20with%20logos.png" width="800" hspace="30" />
 
