@@ -9,6 +9,7 @@
 1. [Getting Started](https://github.com/ArrowElectronics/Agilex-5/wiki/Getting-Started-AXE5000)
 1. [Reference Designs](#reference-designs)
 1. [Workshops](https://github.com/ArrowElectronics/Agilex-5/wiki/AXE5000-Workshops)
+1. [Partner Solutions](https://github.com/ArrowElectronics/Agilex-5/wiki/Partner-Solutions)
 1. [Documentation](#developer-documentation)
 1. [Notes](https://github.com/ArrowElectronics/Agilex-5/wiki/Notes-for-AXE5000)
 1. [Terms of Use](#terms-of-use)
