@@ -10,6 +10,7 @@
 1. [Getting Started](https://github.com/ArrowElectronics/Agilex-5/wiki/Getting-Started)
 1. [Unboxing](https://github.com/ArrowElectronics/Agilex-5/wiki/Falcon-Unboxing)
 1. [Reference Designs](#reference-designs)
+1. [Partner Solutions](https://github.com/ArrowElectronics/Agilex-5/wiki/Partner-Solutions)
 1. [Documentation](#developer-documentation)
 1. [Notes](https://github.com/ArrowElectronics/Agilex-5/wiki/Notes-for-AXE5-Falcon)
 1. [Terms of Use](#terms-of-use)
