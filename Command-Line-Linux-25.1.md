@@ -11,7 +11,7 @@ This _Quick Start Guide_ describes the hardware and software setup needed to run
 In this demo configuration, the Agilex&reg; 5 E boots a Yocto Linux Distribution which uses a terminal emulator to communicate with the user.
 
 To run the Yocto Linux Command-Line demo, follow the steps below:
-1. [Golden Hardware Reference Design (GHRD) Overview](#ghrd-hardware-reference-design-(ghrd)-overview)
+1. [Golden Hardware Reference Design (GHRD) Overview](#golden-hardware-reference-design-ghrd-overview)
 1. Install the Quartus Prime Pro Programmer
 1. [Prepare and install the SD Card](https://github.com/ArrowElectronics/Agilex-5/wiki/Prepare-and-Install-the-SD-Card-25-1).
 1. [Configure the Board for the Demo](#configure-the-board-for-the-demo)
