@@ -8,6 +8,19 @@
 
 This _Quick Start Guide_ describes the hardware and software setup needed to run the _Yocto Linux Command-Line demo_.
 
+In this demo configuration, the Agilex&reg; 5 E boots a Yocto Linux Distribution which uses a terminal emulator to communicate with the user.
+
+To run the Yocto Linux Command-Line demo, follow the steps below:
+1. [Golden Hardware Reference Design (GHRD) Overview](#ghrd-hardware-reference-design-(ghrd)-overview)
+1. Install the Quartus Prime Pro Programmer
+1. [Prepare and install the SD Card](https://github.com/ArrowElectronics/Agilex-5/wiki/Prepare-and-Install-the-SD-Card-25-1).
+1. [Configure the Board for the Demo](#configure-the-board-for-the-demo)
+1. [Flash the FPGA configuration file](#flash-the-fpga-configuration-file). 
+1. [Connect to the HPS target terminal](#connect-to-the-target-terminal).
+1. [Boot log](https://github.com/ArrowElectronics/Agilex-5/wiki/Boot-log-25-1)
+1. [Access FPGA PIO from Linux](#access-fpga-pio-from-linux)
+1. [Access FPGA Peripherals and FPGA/HPS LPDDR4 Memory from the FPGA & the HPS](#access-fpga-peripherals-and-fpgahps-lpddr4-memory-from-the-fpga--the-hps)
+
 ## Golden Hardware Reference Design (GHRD) Overview
 
 The Golden Hardware Reference Design is an important part of a bootable Linux system and consists of the following components:
@@ -99,17 +112,7 @@ The HPS exposes 64 interrupt inputs for the FPGA logic. The following table list
 | axi_dmac | fpga2hps_interrupt[4] | Video DMA Controller |
 
 
-In this demo configuration, the Agilex&reg; 5 E boots a Yocto Linux Distribution which uses a terminal emulator to communicate with the user.
 
-To run the Yocto Linux Command-Line demo, follow the steps below:
-1. Install the Quartus Prime Pro Programmer
-1. [Prepare and install the SD Card](https://github.com/ArrowElectronics/Agilex-5/wiki/Prepare-and-Install-the-SD-Card-25-1).
-1. [Configure the Board for the Demo](#configure-the-board-for-the-demo)
-1. [Flash the FPGA configuration file](#flash-the-fpga-configuration-file). 
-1. [Connect to the HPS target terminal](#connect-to-the-target-terminal).
-1. [Boot log](https://github.com/ArrowElectronics/Agilex-5/wiki/Boot-log-25-1)
-1. [Access FPGA PIO from Linux](#access-fpga-pio-from-linux)
-1. [Access FPGA Peripherals and FPGA/HPS LPDDR4 Memory from the FPGA & the HPS](#access-fpga-peripherals-and-fpgahps-lpddr4-memory-from-the-fpga--the-hps)
 
 ## Configure the Board for the Demo
 
