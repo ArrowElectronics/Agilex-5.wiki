@@ -244,6 +244,8 @@ List all JTAG masters
 
         $ get_service_paths master
 
+### FPGA J
+
 ### FPGA to HPS (F2H) Bridge / FPGA to HPS (F2SDRAM) SDRAM Bridge
 
 Select and open the fpga_master
