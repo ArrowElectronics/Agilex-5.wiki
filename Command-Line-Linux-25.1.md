@@ -371,13 +371,6 @@ The address of the PIO, accessible from the HPS, is
 0x2800 0050
 </pre>
 
-Select and open the fpga_master
-
-        select node 0 for access to the FPGA Only JTAG master
-        $ set fpga_only_master [lindex [get_service_paths master] 0]
-
-        $ open_service master $fpga_only_master 
-
 #### HPS master writes data to FPGA PIO via LWH2F bridge
 
 Turn on RGB_LED2 - red
