@@ -399,7 +399,7 @@ A FPGA External Memory Interface (EMIF) is connected to a local JTAG EMIF master
 
 Select and open the fpga_emif_only_master
 
-        select node 1 for access to the FPGA Only JTAG master
+        select node 1 for access to the FPGA EMIF Only JTAG master
         $ set fpga_emif_only_master [lindex [get_service_paths master] 1]
 
         $ open_service master $fpga_emif_only_master
