@@ -235,9 +235,7 @@ Reload the FPGA core image
 
 #### Open System Console
 
-Open Quartus and load the compiled Project
-
-        $ File --> Open Project. Select axe5_eagle_top.
+Open Quartus and then System Console
 
         $ Tools --> System Debugging Tools --> System Console
 
