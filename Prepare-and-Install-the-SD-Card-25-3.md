@@ -1,3 +1,5 @@
+Under construction
+
 **Note : This requires a 8GB micro-SD card**
 
 ### Copy the bootable image to the SD card using a Windows host
