@@ -8,7 +8,7 @@ SLL successfully support a wide range of Arrow and Altera [customers](https://sy
 
 * [Agilex 3, Agilex 5, Cyclone 10 GX, Cyclone 10 LP, MAX 10, Cyclone V, …](https://synaptic-labs.com/hw-fpga-intel/)
 
-* The production version of our IP employs the PHY hardware cores inside Agilex 3, Agilex 5 and Cyclone 10 GX devices:
+* The production version of our IP employs the hard PHY cores inside Agilex 3, Agilex 5 and Cyclone 10 GX devices:
   - High signal integrity margins over full temperature range
   - Support up to 200 MHz DDR x16 xSPI PSRAM
   - Supports accessing two x16 xSPI PSRAM devices in parallel to create x32 wide data path
@@ -84,7 +84,9 @@ Typically, all x8 PSRAM memory devices operating at 100 MHz DDR at -40’ to +80
 
 ![Upper bound effective memory bandwidth estimates for 8D-8D-8D @ 100 MHz DDR](https://github.com/ArrowElectronics/Agilex-5/blob/main/images/sll/SLL-xSPI-APMemory-PSRAM-8D8D8D-100MHz.png)
 
-The free trial version of SLL's xSPI memory controller in this Arrow Electronics repository for Agilex is therefore limited to 100 MHz DDR clock speed, and therefore only supports a maximum burst length of 256 bytes. Where as the full version of SLL's [xSPI Memory Controller](https://synaptic-labs.com/hw-fpga-intel/) for Agilex and Cyclone 10 GX supports 200 MHz DDR and therefore can support far longer burst lengths.  
+The free trial version of SLL's xSPI memory controller in this Arrow Electronics repository for Agilex is limited to 100 MHz DDR clock speed, and therefore only supports a maximum burst length of 256 bytes. Where as the full version of SLL's [xSPI Memory Controller](https://synaptic-labs.com/hw-fpga-intel/) for Agilex and Cyclone 10 GX supports 200 MHz DDR and therefore can support far longer burst lengths. 
+
+Note: The full version of SLL's xSPI memory controller requires precise mapping of the xSPI signals to Altera's Agilex and Cyclone 10 GX pins. Do not rely on the schematics of openly published reference designs for the correct pinout mapping.  Please [email SLL](mailto:info@synaptic-labs.com) and ask for pinout guidance *before* you start your PCB design to avoid board re-spins.  
 
 
 ## x8 PSRAM @ 200 MHz DDR
