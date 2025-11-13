@@ -4,13 +4,14 @@
 
 ## For all popular Altera FPGA device families
 
-* [Agilex 3, Agilex 5, Cyclone 10 LP, MAX 10, Cyclone V, …](https://synaptic-labs.com/hw-fpga-intel/)
+* [Agilex 3, Agilex 5, Cyclone 10 GX, Cyclone 10 LP, MAX 10, Cyclone V, …](https://synaptic-labs.com/hw-fpga-intel/)
 
-* Employs the PHY hardware cores inside Agilex 3 and 5 devices
+* Employs the PHY hardware cores inside Agilex 3, Agilex 5 and Cyclone 10 GX devices
   - High signal integrity margins over full temperature range
   - Support up to 200 MHz DDR x16 xSPI PSRAM
+  - Supports accessing two x16 xSPI PSRAM devices in parallel to create x32 wide data path
 
-* ~100% code coverage testing of memory controller core
+* ~100% code coverage testing of memory controller core to reduce project risk
 
 *  [Request trial access for full x8/x16 200 MHz DDR support](https://synaptic-labs.com/trial-ip-request/)
 
@@ -30,17 +31,17 @@
 
 # Understanding the relationship between various memory vendor product families and the xSPI standard 
 
-JEDEC xSPI is a standard that provides a unifying wrapper around similar, but otherwise binary incompatible, NOR Flash and PSRAM device families. Some memory devices are xSPI Profile 1.0 compliant, others are xSPI Profile 2.0 compliant, others are not similar to, but not compatible with xSPI Profile 1.0 or 2.0.  To be clear, two xSPI memory devices that are xSPI Profile 1.0 compliant may in fact be binary incompatible, with different command codes and timing behaviour.
+JEDEC xSPI is a standard that provides a unifying wrapper around similar, but otherwise binary incompatible, NOR Flash and PSRAM device families. Some memory devices are xSPI Profile 1.0 compliant, others are xSPI Profile 2.0 compliant, others are not similar to, but not compatible with xSPI Profile 1.0 or 2.0.  To be clear, two xSPI memory devices that are xSPI Profile 1.0 compliant may in fact be binary incompatible, with different command codes and timing behaviour. 
 
 | xSPI Profile                | CMD-ADDR-DATA | Compatible with                                                       |
 |-----------------------------|---------------|-----------------------------------------------------------------------|
 | SPI Mode (optional)         | 1S-1S-1S      | A minimal subset of SPI @ <= 50 MHz                                   |
-| xSPI Profile 1.0 (optional) | 8D-8D-8D      | OctalFlash, Octal Flash, Semper Flash xSPI, STT-MRAM and Xccela Flash |
-| xSPI Profile 2.0 (optional) | 8D-8D-8D      | HyperFlash 2.0, SemperFlash HyperBus, HyperRAM                        |
+| xSPI Profile 1.0 (optional) | 8D-8D-8D      | OctaFlash, OctalFlash, SemperFlash with xSPI interface, STT-MRAM and Xccela Flash    |
+| xSPI Profile 2.0 (optional) | 8D-8D-8D      | HyperFlash 2.0, SemperFlash with HyperBus interface, HyperRAM                        |
 | N/A                         | 8D-8D-8D      | IoT PSRAM, Octal RAM                                                  |
 | N/A                         | 8D-8D-16D     | HyperRAM 3.0, IoT PSRAM                                               |
 
-SLL's xSPI controller supports all the above memory device variants.
+SLL's [xSPI Memory Controller](https://synaptic-labs.com/hw-fpga-intel/) supports all the above memory device variants.
 
 In the rest of this section, when we refer to xSPI we implicitly imply all the xSPI and xSPI-like memory devices above.
 
@@ -74,7 +75,7 @@ Typically, all x8 PSRAM memory devices operating at 100 MHz DDR at -40’ to +80
 
 ![Upper bound effective memory bandwidth estimates for 8D-8D-8D @ 100 MHz DDR](https://github.com/ArrowElectronics/Agilex-5/blob/main/images/sll/SLL-xSPI-APMemory-PSRAM-8D8D8D-100MHz.png)
 
-The free trial version of SLL's xSPI memory controller for Agilex is therefore limited to 100 MHz DDR clock speed, and therefore only supports a maximum burst length of 256 bytes. Where as the full version of SLL's xSPI memory controller for Agilex supports 200 MHz DDR and therefore can support far longer burst lengths.  
+The free trial version of SLL's xSPI memory controller in this Arrow Electronics repository for Agilex is therefore limited to 100 MHz DDR clock speed, and therefore only supports a maximum burst length of 256 bytes. Where as the full version of SLL's [xSPI Memory Controller](https://synaptic-labs.com/hw-fpga-intel/) for Agilex and Cyclone 10 GX supports 200 MHz DDR and therefore can support far longer burst lengths.  
 
 
 ## x8 PSRAM @ 200 MHz DDR
@@ -94,9 +95,9 @@ Typically, all x16 PSRAM memory devices operating at 200 MHz DDR at -40’ to +8
 
 ![Upper bound effective memory bandwidth estimates for 8D-8D-16D @ 200 MHz DDR](https://github.com/ArrowElectronics/Agilex-5/blob/main/images/sll/SLL-xSPI-APMemory-PSRAM-8D8D16D-200MHz.png)
 
-A single instantiation of the full version of SLL's xSPI memory controller supports x16 PSRAM devices.  
+A single instantiation of the full version of SLL's [xSPI Memory Controller](https://synaptic-labs.com/hw-fpga-intel/) supports x16 PSRAM devices.  
 
-SLL also supports chaining two xSPI memory controller instantiations in parallel to support a *32-bit wide data path*. This enables approximately double the x16 bandwidth for frame buffer applications with very low power consumption. 
+SLL also supports chaining two xSPI memory controller instantiations in parallel to support a *32-bit wide data path*. In particular we can split a single AXI4 memory transfer request over two controllers to double the maximum burst length and approximately double the effective memory bandwidth of both read and write operations. 
 
 [Commercial customers can request trial access for full x16 and x32 200 MHz DDR support here](https://synaptic-labs.com/trial-ip-request/)
 
