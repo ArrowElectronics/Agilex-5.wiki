@@ -2,21 +2,21 @@
 
 # [xSPI Memory Controller](https://synaptic-labs.com/hw-fpga-intel/)
 
-SLL successfully support a wide range of Altera and Arrow customers using our IP since 2017.  We are the only dedicated xSPI IP design house, as this is our core business since 2016.  
+SLL successfully support a wide range of Arrow and Altera [customers](https://synaptic-labs.com/customers/) using our xSPI memory controller IP since 2017.  We are the only dedicated xSPI IP design house, as this is our core business since 2016.  Our xSPI IP is already contracted into more than 12 high volume ASIC dies.  Our xSPI IP's provide higher assurances for FPGA projects, fully supported by expert staff. 
 
 ## For all popular Altera FPGA device families
 
 * [Agilex 3, Agilex 5, Cyclone 10 GX, Cyclone 10 LP, MAX 10, Cyclone V, …](https://synaptic-labs.com/hw-fpga-intel/)
 
-* The production version of our IP employs the PHY hardware cores inside Agilex 3, Agilex 5 and Cyclone 10 GX devices
+* The production version of our IP employs the PHY hardware cores inside Agilex 3, Agilex 5 and Cyclone 10 GX devices:
   - High signal integrity margins over full temperature range
   - Support up to 200 MHz DDR x16 xSPI PSRAM
   - Supports accessing two x16 xSPI PSRAM devices in parallel to create x32 wide data path
 
-* ~100% code coverage testing of memory controller core to reduce project risk
-  - SLL's xSPI Initiator core (which forms the heart of the xSPI Initiator core for Altera FPGA) has been licensed for use in more than 10 high volume ASIC dies
+* ~100% code coverage testing of memory controller core to reduce project risk:
+  - SLL's xSPI Initiator core (which forms the heart of the xSPI Initiator core for Altera FPGA) has been licensed for use in more than 12 high volume ASIC dies
 
-*  [Request trial access for full x8/x16 200 MHz DDR support](https://synaptic-labs.com/trial-ip-request/)
+*  [Request trial access for full x8/x16/x32 200 MHz DDR support](https://synaptic-labs.com/trial-ip-request/)
 
 ## For all memory vendors devices
 
