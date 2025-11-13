@@ -66,7 +66,7 @@ SLL's effective memory bandwidth calculator takes into account the data path wid
 
 These estimated effective memory bandwidth calculations should be considered as *upper-bound* performance estimates: 
 * In practice, for frame buffer like applications, you should modestly over provision memory bandwidth for your application to provide a margin for error. 
-* For soft-core CPU applications, you should always enable both instruction and data caches. Where possible prefer larger cache sizes above 8 kilobytes in capacity. Where possible, select the largest supported cache-line length (e.g. 32-bytes) and write back mode of operation. Increasing the cache size capacity tends to reduce the amount of cache-line misses, with typically at most one outstanding cache-line miss being issued at a time.  Where viable, map the stack segment to on-chip SRAM to significantly reduce the amount of dirty cache-lines written to PSRAM.
+* For soft-core CPU applications, you should always enable both instruction and data caches. Where possible prefer larger cache sizes with 8 Kilobyte or larger capacity. Where possible, select the largest supported cache-line length (e.g. 32-bytes) and write back mode of operation. Increasing the cache size capacity tends to reduce the amount of cache-line misses, with typically at most one outstanding cache-line miss being issued at a time.  Where viable, map the stack segment to on-chip SRAM to significantly reduce the amount of dirty cache-lines written to PSRAM.
 
 The effective memory bandwidth of most PSRAM devices are some-what comparable. Please [email SLL](mailto:info@synaptic-labs.com) if you require effective memory bandwidth requirements for a specific memory device model. 
 
