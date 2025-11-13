@@ -73,9 +73,9 @@ The effective memory bandwidth of most PSRAM devices are some-what comparable. P
 
 ## x8 PSRAM @ 100 MHz DDR
 
-PSRAM devices autonomously perform self-refresh operation in-between memory transfer requests. This rate of self-refresh is dependent on the current temperature of the memory device.
+PSRAM devices autonomously perform self-refresh operation inbetween memory transfer requests. This rate of self-refresh is dependent on the current temperature of the memory device.
 
-Consequently, the maximum burst length of PSRAM devices is constrained by the wall-clock time of a memory transfer request. Given the self refresh of the PSRAM is incrementally performed row by row between memory transfer requests, the maximum burst length of a memory transfer request issued to a PSRAM device depends on multiple factors:
+Consequently, the maximum burst length of PSRAM devices is constrained by the maximum wall-clock time of a memory transfer request operation. Given the self refresh of the PSRAM is incrementally performed row by row between memory transfer requests, the maximum burst length of a memory transfer request issued to a PSRAM device depends on multiple factors:
 * The faster the clock speed, the more bytes that can be transmitted before a refresh operation is performed.
 * The wider the data path, the more bytes that can be transmitted before a refresh operation is performed.
 * The higher the maximum supported operating temperature, the less bytes that can be transmitted before a refresh operation is performed.
@@ -86,7 +86,7 @@ Typically, all x8 PSRAM memory devices operating at 100 MHz DDR at -40’ to +80
 
 The free trial version of SLL's xSPI memory controller in this Arrow Electronics repository for Agilex is limited to 100 MHz DDR clock speed, and therefore only supports a maximum burst length of 256 bytes. Where as the full version of SLL's [xSPI Memory Controller](https://synaptic-labs.com/hw-fpga-intel/) for Agilex and Cyclone 10 GX supports 200 MHz DDR and therefore can support far longer burst lengths. 
 
-Note: The full version of SLL's xSPI memory controller requires precise mapping of the xSPI signals to Altera's Agilex and Cyclone 10 GX pins. Do not rely on the schematics of openly published reference designs for the correct pinout mapping.  Please [email SLL](mailto:info@synaptic-labs.com) and ask for pinout guidance *before* you start your PCB design to avoid board re-spins.  
+Note: The full version of SLL's xSPI memory controller requires precise mapping of the xSPI signals to Altera's Agilex and Cyclone 10 GX pins. Do not rely on the schematics of any openly published reference designs for the correct pinout mapping.  Please [email SLL](mailto:info@synaptic-labs.com) and ask for pinout guidance *before* you start your PCB design to avoid board re-spins.  
 
 
 ## x8 PSRAM @ 200 MHz DDR
