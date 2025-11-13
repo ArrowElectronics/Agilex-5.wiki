@@ -2,6 +2,8 @@
 
 # [xSPI Memory Controller](https://synaptic-labs.com/hw-fpga-intel/)
 
+SLL successfully support a wide range of Altera and Arrow customers using our IP since 2017.  We are the only dedicated xSPI IP design house, as this is our core business since 2016.  
+
 ## For all popular Altera FPGA device families
 
 * [Agilex 3, Agilex 5, Cyclone 10 GX, Cyclone 10 LP, MAX 10, Cyclone V, …](https://synaptic-labs.com/hw-fpga-intel/)
