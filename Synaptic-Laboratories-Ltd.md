@@ -1,0 +1,83 @@
+![Synaptic Laboratories Ltd](https://github.com/ArrowElectronics/Agilex-5/blob/main/images/sll/SLL-Logo-Rectangle-Shape.svg)
+
+# [xSPI Memory Controller](https://synaptic-labs.com/hw-fpga-intel/)
+
+## For all popular Altera FPGA device families
+
+* [Agilex 3, Agilex 5, Cyclone 10 LP, MAX 10, Cyclone V, …](https://synaptic-labs.com/hw-fpga-intel/)
+
+* Employs the PHY hardware cores inside Agilex 3 and 5 devices
+  - High signal integrity margins over full temperature range
+  - Support up to 200 MHz DDR x16 xSPI PSRAM
+
+* ~100% code coverage testing of memory controller core
+
+*  [Request trial access for full x8/x16 200 MHz DDR support](https://synaptic-labs.com/trial-ip-request/)
+
+## For all memory vendors devices
+
+| Vendor     | Devices                         |
+|------------|---------------------------------|
+| AP Memory  | IOT x8/x16 PSRAM                |
+| Everspin   | xSPI x8 STT-MRAM                |
+| ISSI       | x8 Octal Flash, x8 Octal RAM, … |
+| Infineon   | x8 HyperFlash, x8/x16 HyperRAM  | 
+| GigaDevice | x8 JEDEC Profile 1.0 NOR Flash  |
+| Micron     | x8 Xccela Flash                 |
+| Macronix   | x8 xSPI Profile 1.0 OctaFlash   |
+| Winbond    | x8/x16 HyperRAM                 |
+| XC Memory  | x8 PSRAM                        |
+
+# Effective Memory Bandwidth Performance
+
+## The relationship between the xSPI standard and various memory devices
+
+JEDEC xSPI is a standard that provides a unifying wrapper around similar, but binary incompatible, NOR Flash and PSRAM devices. Some memory devices are xSPI Profile 1.0 compliant, others are xSPI Profile 2.0 compliant, others are not similar to, but not compatible with xSPI Profile 1.0 or 2.0. 
+
+| xSPI Profile                | CMD-ADDR-DATA | Compatible with                                                       |
+|-----------------------------|---------------|-----------------------------------------------------------------------|
+| SPI Mode (optional)         | 1S-1S-1S      | A minimal subset of SPI @ <= 50 MHz                                   |
+| xSPI Profile 1.0 (optional) | 8D-8D-8D      | OctalFlash, Octal Flash, Semper Flash xSPI, STT-MRAM and Xccela Flash |
+| xSPI Profile 2.0 (optional) | 8D-8D-8D      | HyperFlash 2.0, SemperFlash HyperBus, HyperRAM                        |
+| N/A                         | 8D-8D-8D      | IoT PSRAM, Octal RAM                                                  |
+| N/A                         | 8D-8D-16D     | HyperRAM 3.0, IoT PSRAM                                               |
+
+SLL's xSPI controller supports all the above modes of operation.
+
+# Effective memory bandwidth vs wire-speed memory bandwidth
+
+All the above memory devices follow the usual serialisation of Command - Address - Data  over the same IO[7:0] pins.  All memory transfer requests are sequentially, one at a time, in-order. 
+
+The wirespeed memory bandwidth is calculated as the data path width (e.g. IO[7:0]) x double data rate x clock speed of the memory channel.  So a x8 PSRAM operating at 200 MHz has (1 byte x 2 x 400 MHz) = 800 Megabyte/s wire speed. 
+
+The effective memory bandwidth of xSPI devices depends directly on the payload / burst length of the memory transfer request. The longer the payload, the closer the effective memory bandwidth approaches the wire speed bandwidth of the memory channel. However, some memory types, such as Pseudo-SRAM (PSRAM) must periodically self-refresh the contents of the SDRAM, which limits the maximum burst length.
+
+SLL has prepared an effective memory bandwidth calculator that estimates the bandwidth based on a DMA Bus Initiator that can sustain 2 outstanding memory transfer requests to SLL's xSPI memory controller: The first memory transfer request being issued to the memory device, and the second memory transfer request being queued in the memory controller. There is typically no benefit to sustaining more than 2 outstanding memory transfer requests with xSPI memory devices. The calculator takes into account the data path width, clock speed, the optimal initial access latency (wait states) for a given clock speed, any self-refresh requirements, and any wait states required between memory transfer requests.  These estimated calculations should be considered the upper-bound performance. In practice, for frame-buffer like applications, you should modestly over provision memory bandwidth for your application to provide a margin for error. 
+
+The effective memory bandwidth of most PSRAM devices are some-what comparable. Please [email SLL](mailto:info@synaptic-labs.com) if you require effective memory bandwidth requirements for a specific memory device model. 
+
+
+## x8 PSRAM @ 100 MHz DDR
+
+PSRAM devices autonomously perform self-refresh operation in-between memory transfer requests. This rate of refresh is dependent on the current temperature of the memory device. 
+
+Consequently, the maximum burst length of PSRAM devices is constrained by the wall-clock time of a memory transfer request. Given the refresh must occur periodically, the maximum burst length depends on multiple factors:
+* The faster the clock speed, the more bytes that can be transmitted before a refresh operation is performed.
+* The wider the data path, the more bytes that can be transmitted before a refresh operation is performed.
+* The higher the maximum supported operating temperature, the less bytes that can be transmitted before a refresh operation is performed.
+
+Typically, all x8 PSRAM memory devices operating at 100 MHz DDR at -40’ to +80’C have a maximum burst length of 256 bytes.   This is why the graph below stops at a burst length of 256 bytes.
+
+![Upper bound effective memory bandwidth estimates for 8D-8D-8D @ 100 MHz DDR](https://github.com/ArrowElectronics/Agilex-5/blob/main/images/sll/SLL-xSPI-APMemory-PSRAM-8D8D8D-100MHz.png)
+
+The free trial version of SLL's xSPI memory controller for Agilex is therefore limited to 100 MHz DDR clock speed, and therefore only supports a maximum burst length of 256 bytes. Where as the full version of SLL's xSPI memory controller for Agilex supports 200 MHz DDR and therefore can support far longer burst lengths.  
+
+
+
+
+
+
+
+
+
+
