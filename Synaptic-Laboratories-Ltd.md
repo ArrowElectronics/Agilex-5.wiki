@@ -6,7 +6,7 @@
 
 * [Agilex 3, Agilex 5, Cyclone 10 GX, Cyclone 10 LP, MAX 10, Cyclone V, …](https://synaptic-labs.com/hw-fpga-intel/)
 
-* Employs the PHY hardware cores inside Agilex 3, Agilex 5 and Cyclone 10 GX devices
+* The production version of our IP employs the PHY hardware cores inside Agilex 3, Agilex 5 and Cyclone 10 GX devices
   - High signal integrity margins over full temperature range
   - Support up to 200 MHz DDR x16 xSPI PSRAM
   - Supports accessing two x16 xSPI PSRAM devices in parallel to create x32 wide data path
@@ -49,15 +49,17 @@ In the rest of this section, when we refer to xSPI we implicitly imply all the x
 
 All the above memory devices follow the usual serialisation of {Command - Address - Wait States - Data Payload} over the same IO[7:0] / IO[15:0] pins.  All memory transfer requests are received and processed sequentially, one at a time, in-order. xSPI memory devices can process at most one memory transfer request at a time.
 
-The wire speed bandwidth of an xSPI memory channel is calculated as the data path width (e.g. IO[7:0]) x double data rate x clock speed of the memory channel.  So a x8 PSRAM operating at 200 MHz has (1 byte x 2 x 400 MHz) = 800 Megabyte/s wire speed. This is the bandwidth that is reported by memory device data sheets. 
+The wire speed bandwidth of an xSPI memory channel is calculated as the data path width (e.g. IO[7:0]) x double data rate x clock speed of the memory channel.  So a x8 PSRAM operating at 200 MHz has (1 byte x 2 bytes per clock cycle x 400 MHz) = 800 Megabyte/s wire speed. This is the bandwidth that is reported by memory device data sheets. 
 
-The effective memory bandwidth of xSPI devices is always less than the wire speed memory bandwidth.  The effective memory bandwidth is strongly dependent on the payload / burst length of the memory transfer request.  The longer the payload, the closer the effective memory bandwidth approaches the wire speed bandwidth of the memory channel.  However, some xSPI memory types, such as Pseudo-SRAM (PSRAM) must periodically self-refresh the contents of the SDRAM to avoid memory corruption, which in turn limits the maximum burst length.
+However, the effective memory bandwidth of xSPI devices is always less than the wire speed memory bandwidth.  The effective memory bandwidth is strongly dependent on the payload / burst length of the memory transfer request.  The longer the payload, the closer the effective memory bandwidth approaches the wire speed bandwidth of the memory channel.  However, some xSPI memory types, such as Pseudo-SRAM (PSRAM) must periodically self-refresh the contents of the SDRAM to avoid memory corruption, which in turn limits the maximum burst length.
 
-SLL has prepared an effective memory bandwidth calculator that estimates the bandwidth based on a DMA Bus Initiator that can sustain 2 outstanding memory transfer requests to SLL's xSPI memory controller: The first memory transfer request being issued to the memory device, and the second memory transfer request being queued in the memory controller. There is typically no benefit to a DMA bus initiator sustaining more than 2 outstanding memory transfer requests with xSPI memory devices. The DMA bus initiator should be careful not to issue memory transfer requests that cross the PSRAM row boundary.
+SLL has prepared an effective memory bandwidth calculator that estimates the bandwidth based on a DMA Bus Initiator that can sustain 2 outstanding memory transfer requests to SLL's xSPI memory controller: The first memory transfer request being issued to the memory device, and the second memory transfer request being queued in the memory controller. There is typically no benefit to a DMA bus initiator sustaining more than 2 outstanding memory transfer requests with xSPI memory devices. The DMA bus initiator should be careful not to issue memory transfer requests that cross the PSRAM row boundary (typically 1024 bytes for x8 PSRAM devices).
 
 The effective memory bandwidth calculator takes into account the data path width, clock speed, the optimal initial access latency (wait states) between the last byte of address and the first byte of the data payload for a given clock speed, temperature rating, any self-refresh requirements, and the number of wait states required between memory transfer requests. These parameters are somewhat similar between memory device variants.
 
-These estimated effective memory bandwidth calculations should be considered as *upper-bound* performance estimates. In practice, for frame buffer like applications, you should modestly over provision memory bandwidth for your application to provide a margin for error. For soft-core CPU applications, you should always enable a cache and select the largest supported cache-line length (e.g. 32-bytes).  
+These estimated effective memory bandwidth calculations should be considered as *upper-bound* performance estimates. 
+* In practice, for frame buffer like applications, you should modestly over provision memory bandwidth for your application to provide a margin for error. 
+* For soft-core CPU applications, you should always enable both instruction and data caches. Where possible prefer larger cache sizes above 8 kilobytes in capacity. Where possible, select the largest supported cache-line length (e.g. 32-bytes) and write back mode of operation. Increasing the cache size capacity tends to reduce the amount of cache-line misses, with typically at most one outstanding cache-line miss being issued at a time.  Where viable, map the stack segment to on-chip SRAM to significantly reduce the amount of dirty cache-lines written to PSRAM.
 
 The effective memory bandwidth of most PSRAM devices are some-what comparable. Please [email SLL](mailto:info@synaptic-labs.com) if you require effective memory bandwidth requirements for a specific memory device model. 
 
