@@ -22,16 +22,17 @@ SLL successfully support a wide range of Arrow and Altera [customers](https://sy
 
 | Vendor     | Devices                         |
 |------------|---------------------------------|
-| AP Memory  | IOT x8/x16 PSRAM                |
+| AP Memory  | IoT x8/x16 PSRAM                |
 | Everspin   | xSPI x8 STT-MRAM                |
 | ISSI       | x8 Octal Flash, x8 Octal RAM, … |
-| Infineon   | x8 HyperFlash, x8/x16 HyperRAM  | 
+| Infineon   | x8 SemperFlash, x8 HyperFlash, x8/x16 HyperRAM  | 
 | GigaDevice | x8 JEDEC Profile 1.0 NOR Flash  |
 | Micron     | x8 Xccela Flash                 |
 | Macronix   | x8 xSPI Profile 1.0 OctaFlash   |
 | Winbond    | x8/x16 HyperRAM                 |
 | XC Memory  | x8 PSRAM                        |
 
+SLL supports all LVCMOS I/O 1.2V, 1.35V, 1.8V, and 3.3V I/O memory device variants.
 
 # Understanding the relationship between various memory vendor product families and the xSPI standard 
 
