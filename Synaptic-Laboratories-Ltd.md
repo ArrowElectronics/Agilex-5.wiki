@@ -49,7 +49,7 @@ In the rest of this section, when we refer to xSPI we implicitly imply all the x
 
 All the above memory devices follow the usual serialisation of {Command - Address - Wait States - Data Payload} over the same IO[7:0] / IO[15:0] pins.  All memory transfer requests are received and processed sequentially, one at a time, in-order. xSPI memory devices can process at most one memory transfer request at a time.
 
-The wire speed bandwidth of an xSPI memory channel is calculated as the data path width (e.g. IO[7:0]) x double data rate x clock speed of the memory channel.  So a x8 PSRAM operating at 200 MHz has (1 byte x 2 bytes per clock cycle x 400 MHz) = 800 Megabyte/s wire speed. This is the bandwidth that is reported by memory device data sheets. 
+The wire speed bandwidth of an xSPI memory channel is calculated as the data path width (e.g. IO[7:0]) x double data rate x clock speed of the memory channel.  So a x8 PSRAM operating at 200 MHz has (1 byte wide data path x 2 data unit intervals per clock cycle x 200 MHz memory channel clock speed) = 400 Megabyte/s wire speed. This is the bandwidth that is reported by memory device data sheets. 
 
 However, the effective memory bandwidth of xSPI devices is always less than the wire speed memory bandwidth.  The effective memory bandwidth is strongly dependent on the payload / burst length of the memory transfer request.  The longer the payload, the closer the effective memory bandwidth approaches the wire speed bandwidth of the memory channel.  However, some xSPI memory types, such as Pseudo-SRAM (PSRAM) must periodically self-refresh the contents of the SDRAM to avoid memory corruption, which in turn limits the maximum burst length.
 
@@ -73,7 +73,7 @@ Consequently, the maximum burst length of PSRAM devices is constrained by the wa
 * The wider the data path, the more bytes that can be transmitted before a refresh operation is performed.
 * The higher the maximum supported operating temperature, the less bytes that can be transmitted before a refresh operation is performed.
 
-Typically, all x8 PSRAM memory devices operating at 100 MHz DDR at -40’ to +80’C have a maximum burst length of 256 bytes.   This is why the graph below stops at a burst length of 256 bytes.
+Typically, all x8 PSRAM memory devices operating at 100 MHz DDR at -40’ to +80’C have a maximum burst length of 256 bytes.   This is why the graph below stops at a burst length of 256 bytes.  The blue bar represents read operations, and the green bar implements write operations.
 
 ![Upper bound effective memory bandwidth estimates for 8D-8D-8D @ 100 MHz DDR](https://github.com/ArrowElectronics/Agilex-5/blob/main/images/sll/SLL-xSPI-APMemory-PSRAM-8D8D8D-100MHz.png)
 
@@ -99,7 +99,7 @@ Typically, all x16 PSRAM memory devices operating at 200 MHz DDR at -40’ to +8
 
 A single instantiation of the full version of SLL's [xSPI Memory Controller](https://synaptic-labs.com/hw-fpga-intel/) supports x16 PSRAM devices.  
 
-SLL also supports chaining two xSPI memory controller instantiations in parallel to support a *32-bit wide data path*. In particular we can split a single AXI4 memory transfer request over two controllers to double the maximum burst length and approximately double the effective memory bandwidth of both read and write operations. 
+SLL also supports chaining two xSPI memory controller instantiations in parallel to support a *32-bit wide data path*. In particular we can split a single AXI4 memory transfer request over two controllers which doubles the maximum burst length and approximately doubles the maximum effective memory bandwidth of both read and write operations. 
 
 [Commercial customers can request trial access for full x16 and x32 200 MHz DDR support here](https://synaptic-labs.com/trial-ip-request/)
 
