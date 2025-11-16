@@ -168,11 +168,11 @@ Determine the number of JTAG devices
         $ jtagconfig
 <pre>
 One JTAG device
-1) Arrow-USB-Blaster [ARA31601-TEI0004]
+1) USB-Blaster III [USB-1]
   0364F0DD   A5E(C065BB32AR0|D065BB32AR0)
 
 Two JTAG devices
-1) Arrow-USB-Blaster [ARA31601-TEI0004]
+1) USB-Blaster III [USB-1]
   4BA06477   ARM_CORESIGHT_SOC_600
   0364F0DD   A5E(C065BB32AR0|D065BB32AR0)
 </pre>
@@ -203,16 +203,16 @@ Press the 'NCONFIG' button to boot the demo. This will initiate the following bo
 
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/nconfig_button.png" width="300" hspace="20"/><br>
 
-* The Secure Device Manager (SDM) will read the jic file. This contains the FPGA image and the U-boot First Stage Boot Loader (FSBL)
+* The Secure Device Manager (SDM) will read the jic file. This contains the FPGA EMIF I/O image and the U-boot First Stage Boot Loader (FSBL)
 * When the FPGA is configured, the SDM will release the Arm processor cluster in the Hard Processing System (HPS) from reset.
-* The Arm processor cluster then boots U-boot and Linux from the SD card
+* The Arm processor cluster then boots U-boot and configures the FPGA I/O and core. Then Linux boots from the SD card
 * The Linux password is root
 
-## [Boot log](https://github.com/ArrowElectronics/Agilex-5/wiki/Boot-log-25-1)
+## [Boot log](https://github.com/ArrowElectronics/Agilex-5/wiki/Boot-log-25-3)
 
 ## Access FPGA PIO from Linux
 
-RGB_LED2 is connected to a PIO peripheral in the FPGA. This is mapped via the HPS2FPGA Lightweight Bridge (LW HPS2FPGA) to the HPS.RGB_LED2 has been added as an LED device in Linux. This was done with the following [lines of code in the Device Tree]( https://github.com/ArrowElectronics/linux-socfpga/blob/socfpga-6.6.22-lts/arch/arm64/boot/dts/arrow/socfpga_agilex5_axe5_eagle.dts#L69)
+RGB_LED2 is connected to a PIO peripheral in the FPGA. This is mapped via the HPS2FPGA Lightweight Bridge (LW HPS2FPGA) to the HPS.RGB_LED2 has been added as an LED device in Linux. This was done with the following [lines of code in the Device Tree]( https://github.com/ArrowElectronics/linux-socfpga/blob/socfpga-6.12.33-lts/arch/arm64/boot/dts/arrow/socfpga_agilex5_axe5_eagle.dts#L69)
 
 View the LEDs as devices
 
@@ -492,7 +492,7 @@ Open a shell (niosv command shell for Windows)
 
 For Linux, specify the path to the Quartus installation
 
-        $ export PATH="<path to >/intelFPGA_pro/25.3/quartus/bin64:$PATH"
+        $ export PATH="<path to >/altera_pro_pro/25.3/quartus/bin64:$PATH"
 
 Clone the repository
 
@@ -606,7 +606,7 @@ This section presents how to add the FSBL to the SOF file which is the output of
 
 #### Linux Environment
 
-        $ export PATH="<path to >/intelFPGA_pro/25.3/quartus/bin:$PATH"
+        $ export PATH="<path to >/altera_pro/25.3/quartus/bin:$PATH"
         $ cd $TOP_FOLDER/ghrd-socfpga/axe5_eagle_ghrd/output_files/
         $ quartus_pfg -c axe5_eagle_top.sof  axe5_eagle_top_hps.sof -o hps_path=$TOP_FOLDER/u-boot-socfpga/spl/u-boot-spl-dtb.hex
 
@@ -649,13 +649,13 @@ Determine the number of JTAG devices.
 <pre>
 Two devices:
 
-1) Arrow-USB-Blaster [ARA31601-TEI0004]
+1) USB Blaster III [USB-1]
   4BA06477   ARM_CORESIGHT_SOC_600
   0364F0DD   A5E(C065BB32AR0|D065BB32AR0)
 
 One device:
 
-1) Arrow-USB-Blaster [ARA31601-TEI0004]
+1) USB Blaster III [USB-1]
   0364F0DD   A5E(C065BB32AR0|D065BB32AR0)
 
 Substitute @n below with @1 for one device and @2 for two devices.
@@ -665,7 +665,7 @@ Download the sof.
 
         $ quartus_pgm -c 1 -m jtag -o "p;axe5_eagle_top_hps.sof@n"
 
-Flash the QSPI. Use the Intel Download cable when programming the AXE5-Eagle board from a Linux environment.
+Flash the QSPI.
 
         $ quartus_pgm -c 1 -m jtag -o "pvi;axe5_eagle_top.hps.jic@n"
 
@@ -780,24 +780,9 @@ Flush the changes to the SD card.
 
 ## Release Notes
 1. Quick Start
-    1. Added "Access FPGA and HPS Bridges" section
-1. Build 
-    1. Changed boot operation from FPGA first to HPS first.
-1. HPS EMAC2 enabled. To enable in linux, edit /etc/network/interface and reboot to utilize.
-1. U-boot build flow modified. 
-    1. defconfig - uses standard socfpga_agilex5_defconfig file plus custom config fragment for customization.
-    1. config fragment defines custom bootcommand for the Eagle board.
-    1. boot script flow removed.
+    1. Added "Convert Arrow Blaster to USB-Blaster III" section
 1. Linux build flow modified. 
-    1. defconfig - uses standard defconfig file plus custom config fragment for customization.
-    1. kernel.itb flow removed.
-1. Added "Configure the FPGA with a Device Tree Overlay" section
-
-
-
-
-
-
+    1. add support for NTFS and FAT file systems
 
 ***
 
