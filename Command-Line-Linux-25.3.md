@@ -782,7 +782,8 @@ Flush the changes to the SD card.
 1. Linux build flow modified. 
     1. add support for NTFS and FAT file systems
 1. HPS EMAC2 enabled. To enable in linux, edit /etc/network/interfaces and reboot to utilize.
-1. Ethernet now supported from U-boot
+    1. edit line 17 to read, auto eth1
+1. Ethernet now supported from U-boot on HPS EMAC2
 
 ***
 
