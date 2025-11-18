@@ -781,6 +781,8 @@ Flush the changes to the SD card.
     1. Added "Convert Arrow Blaster to USB-Blaster III" section
 1. Linux build flow modified. 
     1. add support for NTFS and FAT file systems
+1. HPS EMAC2 enabled. To enable in linux, edit /etc/network/interface and reboot to utilize.
+1. Ethernet now supported from U-boot
 
 ***
 
