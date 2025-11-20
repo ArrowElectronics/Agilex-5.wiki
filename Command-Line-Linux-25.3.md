@@ -303,6 +303,7 @@ Write and read FPGA LPDDR4 memory
         $ master_write_32 $fpga_emif_only_master 0x00000000 0x12345678
 
         $ master_read_32 $fpga_emif_only_master 0x00000000 1
+
 <br>  
 
 
@@ -353,8 +354,6 @@ Verify the data from HPS (u-boot)
         $ md.l 0x84000000 1
 
 Close the jtag master (System Console)
-
-        $ close_service master $f2h_f2s_master
 
 ### Lightweight HPS to FPGA (LWH2F) Bridge accesses
 
@@ -428,6 +427,12 @@ Write data to the FPGA DRAM (System Console)
 Verify the data from HPS (u-boot)
 
         $ md.l 0x40000000 1
+
+#### Close all service masters
+
+        $ close_service master $fpga_only_master
+        $ close_service master $fpga_emif_only_master
+        $ close_service master $f2h_f2s_master
 
 ## Build Instructions
 
