@@ -441,7 +441,7 @@ Press any key to stop at the u-boot prompt.
 
 #### Initialise the MII I/O pins. 
 
-The ADIN1300 Ethernet PHY MII interface is driven by HPS I/O pins. The phy I/O pins are sampled when the device is released from reset. This configures the PHY operating mode and MII address. The HPS I/O pins driving these signals must be configured with weak pull-ups disabled. This ensures that the default pull-up values on the PHY I/O pins are not pulled up to incorrect values. 
+The ADIN1300 Ethernet PHY MII interface is driven by HPS I/O pins. The PHY I/O pins are sampled when the device is released from reset. This configures the PHY operating mode and MII address. The HPS I/O pins driving these signals must be configured with weak pull-ups disabled. This ensures that the default pull-up values on the PHY I/O pins are not pulled up to incorrect values. 
 
 The commands shown below are included as part of the u-boot compilation and are automatically invoked after loading the FPGA image prior to launching Linux.
 
