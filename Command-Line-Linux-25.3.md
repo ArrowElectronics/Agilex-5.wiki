@@ -21,6 +21,7 @@ To run the Yocto Linux Command-Line demo, follow the steps below:
 1. [Boot log](https://github.com/ArrowElectronics/Agilex-5/wiki/Boot-log-25-3)
 1. [Access FPGA PIO from Linux](#access-fpga-pio-from-linux)
 1. [Access FPGA Peripherals and FPGA/HPS LPDDR4 Memory from the FPGA & the HPS](#access-fpga-peripherals-and-fpgahps-lpddr4-memory-from-the-fpga--the-hps)
+1. [Ping the Network from u-boot](#ping-the-network-from-u-boot)
 
 ## Golden Hardware Reference Design (GHRD) Overview
 
@@ -432,22 +433,43 @@ Verify the data from HPS (u-boot)
         $ close_service master $fpga_emif_only_master
         $ close_service master $f2h_f2s_master
 
-### Ethernet from u-boot
+### Ping the Network from u-boot
 
 Power cycle the AXE5-Eagle board.
 
 Press any key to stop at the u-boot prompt.
 
-#### Initialise the MII I/O pins. Enable the HPS GPIO port and set the pullup impedance values of the HPS I/O pins driving the MII signals
+#### Initialise the MII I/O pins. 
 
-        $ mw.l 10d13224 14; mw.l 10d13228 14; mw.l 10d1323c 14; mw.l 10d13234 14; mw.l 10d13248 14; mw.l 10d1324C 14; 
-        $ mw.l 0x10D11028 0x01027fb0 1; mw.l 0x10c03304 0x410 1; mw.l 0x10c03300 0x00000410; mw.l 0x10c03300 0x00000000; 
-        $ mw.l 0x10c03300 0x00000410;
+The ADIN1300 Ethernet PHY MII interface is driven by HPS I/O pins. The phy I/O pins are sampled when the device is released from reset. This configures the PHY operating mode and MII address. The HPS I/O pins driving these signals must be configured with weak pull-ups disabled. This ensures that the default pull-up values on the PHY I/O pins are not pulled up to incorrect values. 
+
+The commands shown below are included as part of the u-boot compilation and are automatically invoked after loading the FPGA image prior to launching Linux.
+
+Disable the pull-up impedance of the HPS I/O pins driving the MII signals
+
+        $ mw.l 10d13224 14; mw.l 10d13228 14; mw.l 10d1323c 14; mw.l 10d13234 14; mw.l 10d13248 14; mw.l 10d1324C 14;
+
+Release GPIO 1 from reset
+        $ mw.l 0x10D11028 0x01027fb0 1; 
+
+The ADIN1300 reset signal is driven by the HPS GPIO1 IO10 Data Register bit. Set this as an output signal. Modify the Data Direction Register (DDR) bit 10 to one. 
+
+        $ mw.l 0x10c03304 0x410 1; 
+
+Assert and deassert the PHY reset signal
+
+        $ mw.l 0x10c03300 0x00000410; mw.l 0x10c03300 0x00000000; w.l 0x10c03300 0x00000410;
 
 #### Specify the router gateway address and board ip address
 
+Example ip addresses used below. Modify accordingly.
+
         $ setenv gatewayip 192.168.68.1
         $ setenv ipaddr 192.168.68.99
+
+#### Ping the gateway
+
+        $ ping 192.168.68.1
 
 ## Build Instructions
 
