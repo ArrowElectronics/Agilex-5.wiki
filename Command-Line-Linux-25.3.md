@@ -432,6 +432,23 @@ Verify the data from HPS (u-boot)
         $ close_service master $fpga_emif_only_master
         $ close_service master $f2h_f2s_master
 
+### Ethernet from u-boot
+
+Power cycle the AXE5-Eagle board.
+
+Press any key to stop at the u-boot prompt.
+
+#### Initialise the MII I/O pins. Enable the HPS GPIO port and set the pullup impedance values of the HPS I/O pins driving the MII signals
+
+        $ mw.l 10d13224 14; mw.l 10d13228 14; mw.l 10d1323c 14; mw.l 10d13234 14; mw.l 10d13248 14; mw.l 10d1324C 14; 
+        $ mw.l 0x10D11028 0x01027fb0 1; mw.l 0x10c03304 0x410 1; mw.l 0x10c03300 0x00000410; mw.l 0x10c03300 0x00000000; 
+        $ mw.l 0x10c03300 0x00000410;
+
+#### Specify the router gateway address and board ip address
+
+        $ setenv gatewayip 192.168.68.1
+        $ setenv ipaddr 192.168.68.99
+
 ## Build Instructions
 
 This build flow is derived from the instructions on the [Building Bootloader for Agilex 5 page on RocketBoards](https://www.rocketboards.org/foswiki/Documentation/BuildingBootloaderForAgilex5) 
