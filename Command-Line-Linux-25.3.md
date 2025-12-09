@@ -450,6 +450,7 @@ Disable the pull-up impedance of the HPS I/O pins driving the MII signals
         $ mw.l 10d13224 14; mw.l 10d13228 14; mw.l 10d1323c 14; mw.l 10d13234 14; mw.l 10d13248 14; mw.l 10d1324C 14;
 
 Release GPIO 1 from reset
+
         $ mw.l 0x10D11028 0x01027fb0 1; 
 
 The ADIN1300 reset signal is driven by the HPS GPIO1 IO10 Data Register bit. Set this as an output signal. Modify the Data Direction Register (DDR) bit 10 to one. 
