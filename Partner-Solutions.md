@@ -18,7 +18,7 @@
 
 # IP/software Partners:
 -	[Missing Link Electronics](https://github.com/ArrowElectronics/Agilex-5/wiki/MLE)
--	[Synaptic Labs](https://github.com/ArrowElectronics/Agilex-5/wiki/synaptics-labs)
+-	[Synaptic Labs](https://github.com/ArrowElectronics/Agilex-5/wiki/Synaptic-Laboratories-Ltd)
 
 # Design Partners
 -	SynoGate
