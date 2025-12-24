@@ -39,6 +39,10 @@ catalog to implement PCI Express in your designs. A typical topology is shown in
 
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/pcie1.png" width="750"  />
 
+The Agilex&trade; 5 FPGA includes GTS high-speed transceivers. The assocaited GTS AXI Streaming IP is designed to implement a PCIe 4.0 interface in the Agilex 5 device family. The IP configuration support for Agilex 5 device families are detailed in the following table.
+
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/pcie2.png" width="750"  />
+
 
 
 The PCIe Endpoint Demo demonstrates communication over a PCIe interface between a host PC and an Agilex&trade; 5E device on the AXE5-Eagle development kit. The Demo was automatically created in Platform Designer and had minor modifications to function on the AXE5-Eagle board. In this example, the Agilex&trade; 5 FPGA is configured as a PCIe Endpoint and contains the following blocks
