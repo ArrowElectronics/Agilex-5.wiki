@@ -3,6 +3,7 @@
 # Table of Contents
 [Quick Start Guide](#quick-start-guide)\
 [Build Instructions](#build-instructions)
+[Reference Documents](#reference-documents)
 
 ## Quick Start Guide
 
@@ -12,7 +13,7 @@ In this demo configuration, a PCIe Root port communicates with the AXE5-Eagle bo
 
 To run the PCIe Endpoint demo, follow the steps below:
 
-[Prerequisites](#prerequisites)\
+[Prerequisites](#prerequisites)
 
 ### Prerequisites
 
@@ -28,8 +29,24 @@ To run the PCIe Endpoint demo, follow the steps below:
 
 ## PCIe Endpoint Design Overview
 
-The PCIe Endpoint Design demonstrates the PCIe functionality available as Hard IP (HIP) in an Agilex&trade; 5E FPGA.
+PCI Express is a point-to-point, serial interconnect bus with protocol stack that
+includes Transaction, Data Link and Physical Layers. The protocol is scalable – from 1
+lane to 32 lanes per link, with data on the link serialized and sent from one device to
+another. It uses differential signaling with complementary pair of signals for transmit
+and receive sides and uses packet-based transactions.
+You can use the IPs for PCI Express available in the Quartus® Prime Pro Edition
+catalog to implement PCI Express in your designs. A typical topology is shown in the diagram below.
 
-   - Hard Processor System (HPS)
-      - Dual core Arm Cortex-A76 processor
-      - Dual core Arm Cortex-A55 processor
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/pcie1.png" width="750"  />
+
+
+
+The PCIe Endpoint Demo demonstrates communication over a PCIe interface between a host PC and an Agilex&trade; 5E device on the AXE5-Eagle development kit. The Demo was automatically created in Platform Designer and had minor modifications to function on the AXE5-Eagle board. In this example, the Agilex&trade; 5 FPGA is configured as a PCIe Endpoint and contains the following blocks
+
+   - GTS AXI Streaming IP for PCI Express
+   - Multi Channel DMA IP for PCI Express
+
+## Reference Documents
+
+[GTS AXI Multichannel DMA IP for PCI Express* User Guide](https://www.intel.com/content/www/us/en/docs/programmable/847470/25-1-1/overview-07989.html)
+
