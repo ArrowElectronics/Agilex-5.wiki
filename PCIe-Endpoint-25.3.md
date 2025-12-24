@@ -8,27 +8,39 @@
 
 ## Overview
 
+The PCIe Endpoint example design for the AXE5-Eagle development kit demonstrates communication over a PCIe interface between a Host PC and an Agilex™ 5E FPGA device. The example design was automatically created in Platform Designer and underwent minor modifications to function on the AXE5-Eagle development kit. 
+
 ### PCI Express Topology
 
-PCI Express is a point-to-point, serial interconnect bus with protocol stack that
-includes Transaction, Data Link and Physical Layers. The protocol is scalable – from 1
-lane to 32 lanes per link, with data on the link serialized and sent from one device to
-another. It uses differential signaling with complementary pair of signals for transmit
-and receive sides and uses packet-based transactions.
-You can use the IPs for PCI Express available in the Quartus® Prime Pro Edition
-catalog to implement PCI Express in your designs. A typical topology is shown in the diagram below.
+PCI Express is a point-to-point, serial interconnect bus with protocol stack that includes Transaction, Data Link and Physical Layers. The protocol is scalable – from 1 lane to 32 lanes per link, with data on the link serialized and sent from one device to another. It uses differential signaling with complementary pair of signals for transmit and receive sides and uses packet-based transactions. You can use the IPs for PCI Express available in the Quartus® Prime Pro Edition catalog to implement PCI Express in your designs. A typical topology is shown in the diagram below.
 
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/pcie1.png" width="750"  />
 
-### GTS AXI Streaming IP
+### GTS AXI Streaming IP for PCI Express
 
 The Agilex&trade; 5 FPGA includes GTS high-speed transceivers. The associated GTS AXI Streaming IP is designed to implement a PCIe 4.0 interface in the Agilex 5 device family. The IP configuration support for Agilex 5 device families are detailed in the following table.
 
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/pcie2.png" width="750"  />
 
+The GTS AXI Streaming IP is built on the PCIe Hard IP block. It consists of the following major sub-blocks:
+
+* PCIe Hard IP (HIP) which consist of PMA, PCS, PIPE, PCIe controller, and PLD interface.
+* Soft logic blocks in the FPGA fabric to serve as an adapter between User Logic and HIP to allow user to configure the IP and access to the features supported by HIP.
+
+The PCIe Transaction Layer Packets are connected to the User Logic via AXI streaming ports
 
 
-The PCIe Endpoint Demo demonstrates communication over a PCIe interface between a host PC and an Agilex&trade; 5E device on the AXE5-Eagle development kit. The Demo was automatically created in Platform Designer and had minor modifications to function on the AXE5-Eagle board. In this example, the Agilex&trade; 5 FPGA is configured as a PCIe Endpoint and contains the following blocks
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/pcie3.png" width="750"  />
+
+### GTS AXI Multi Channel DMA IP for PCI Express
+
+The GTS AXI Multichannel DMA IP for PCI Express (GTS AXI MCDMA IP) allows you toimplement Multichannel DMA using the industry standard AXI interface protocol. The GTS AXI MCDMA IP interfaces with the GTS AXI Streaming IP for PCI Express (GTS AXI Streaming IP). It facilitates streamlined and high-performance data transfers by furnishing independent DMA channels that operate seamlessly over the underlying PCIe link connecting the host and the device.
+
+
+
+
+
+The PCIe Endpoint example design demonstrates communication over a PCIe interface between a host PC and an Agilex&trade; 5E device on the AXE5-Eagle development kit. The Demo was automatically created in Platform Designer and had minor modifications to function on the AXE5-Eagle board. In this example, the Agilex&trade; 5 FPGA is configured as a PCIe Endpoint and contains the following blocks
 
    - GTS AXI Streaming IP for PCI Express
    - Multi Channel DMA IP for PCI Express
