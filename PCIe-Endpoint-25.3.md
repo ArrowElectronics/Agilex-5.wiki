@@ -63,13 +63,15 @@ MCDMA IP transfers
 
 AXI4-Lite PIO Manager
 * Part of the MCDMA logic
-* Non-burst TLP packets are transferred to the AXI$-Lite port
+* Non-burst TLP packets are transferred to the AXI4-Lite port
 
 Bursting Master (BAM)
 * Host PC TLP burst are converted by the BAM into AXI-MM burst read and write transactions to User logic.This will bypass the MCDMA logic in the MCDMA IP.
 
 Bursting Slave (AS)
 *  User logic initiated AXI-MM transfers are translated to PCI Express TLP read and write packets.
+
+## PCIe Endpoint Example Design
 
 
 The PCIe Endpoint example design demonstrates communication over a PCIe interface between a host PC and an Agilex&trade; 5E device on the AXE5-Eagle development kit. The Demo was automatically created in Platform Designer and had minor modifications to function on the AXE5-Eagle board. In this example, the Agilex&trade; 5 FPGA is configured as a PCIe Endpoint and contains the following blocks
