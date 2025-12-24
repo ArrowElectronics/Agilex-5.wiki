@@ -32,12 +32,44 @@ The PCIe Transaction Layer Packets are connected to the User Logic via AXI strea
 
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/pcie3.png" width="750"  />
 
-### GTS AXI Multi Channel DMA IP for PCI Express
+### GTS AXI Multi Channel DMA IP (MCDMA IP) for PCI Express
 
-The GTS AXI Multichannel DMA IP for PCI Express (GTS AXI MCDMA IP) allows you toimplement Multichannel DMA using the industry standard AXI interface protocol. The GTS AXI MCDMA IP interfaces with the GTS AXI Streaming IP for PCI Express (GTS AXI Streaming IP). It facilitates streamlined and high-performance data transfers by furnishing independent DMA channels that operate seamlessly over the underlying PCIe link connecting the host and the device.
+The GTS AXI Multichannel DMA IP for PCI Express (GTS AXI MCDMA IP) allows you to implement Multichannel DMA using the industry-standard AXI interface protocol. The GTS AXI MCDMA IP interfaces with the GTS AXI Streaming IP for PCI Express (GTS AXI Streaming IP). It facilitates streamlined and high-performance data transfers by furnishing independent DMA channels that operate seamlessly over the underlying PCIe link connecting the host and the device. In the example design, the MCDMA IP is part of the User logic.  A functional block diagram of the MCDMA IP is shown below.
 
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/pcie4.png" width="750"  />
 
+#### Endpoint Mode features
 
+User mode and supported user interfaces
+
+Multichannel DMA
+* H2D AXI-S/MM Manager interface
+* D2H AXI-S/MM Subordinate interface
+* PIO AXI4-Lite Manager interface
+* User MSI-X interface
+* User FLR interface
+
+Bursting Master (BAM)
+* BAM AXI4 Manager interface
+
+Bursting Slave (BAS)
+* BAS AXI4 Subordinate interface
+* User MSI interface
+
+The MCDMA IP facilitates three different options for data transfers; 
+
+MCDMA IP transfers
+* Concurrent DMA controllers in the MCDMA IP transferring data between Host and Endpoint memory.
+
+AXI4-Lite PIO Manager
+* Part of the MCDMA logic
+* Non-burst TLP packets are transferred to the AXI$-Lite port
+
+Bursting Master (BAM)
+* Host PC TLP burst are converted by the BAM into AXI-MM burst read and write transactions to User logic.This will bypass the MCDMA logic in the MCDMA IP.
+
+Bursting Slave (AS)
+*  User logic initiated AXI-MM transfers are translated to PCI Express TLP read and write packets.
 
 
 The PCIe Endpoint example design demonstrates communication over a PCIe interface between a host PC and an Agilex&trade; 5E device on the AXE5-Eagle development kit. The Demo was automatically created in Platform Designer and had minor modifications to function on the AXE5-Eagle board. In this example, the Agilex&trade; 5 FPGA is configured as a PCIe Endpoint and contains the following blocks
