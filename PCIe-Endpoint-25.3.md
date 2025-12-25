@@ -74,7 +74,7 @@ Bursting Slave (AS)
 ## PCIe Endpoint Example Design
 
 
-The Demo was automatically created in Platform Designer from the Example Designs tab of the MultiChannel DMA for PCI Express IP Parameter Editor. The Parameter Editor allows a number of different designs to be created, each testing a different functional mode of the MCDMA IP. In this example, the Agilex&trade; 5 FPGA is configured as a PCIe Endpoint and supports the following PCI Express transfer types.
+The Demo was automatically created in Platform Designer from the Example Designs tab of the MultiChannel DMA for PCI Express IP Parameter Editor. The Parameter Editor allows a number of different designs to be created, each testing a different functional mode of the MCDMA IP. In this example, the Agilex&trade; 5 FPGA is configured as a Gen 4 x 4 PCIe Endpoint and supports the following PCI Express transfer types.
 
 *  Avalon-MM DMA
 *  PIO non-burst, reads and writes
