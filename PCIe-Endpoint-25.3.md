@@ -74,10 +74,18 @@ Bursting Slave (AS)
 ## PCIe Endpoint Example Design
 
 
-The PCIe Endpoint example design demonstrates communication over a PCIe interface between a host PC and an Agilex&trade; 5E device on the AXE5-Eagle development kit. The Demo was automatically created in Platform Designer and had minor modifications to function on the AXE5-Eagle board. In this example, the Agilex&trade; 5 FPGA is configured as a PCIe Endpoint and contains the following blocks
+The Demo was automatically created in Platform Designer from the Example Designs tab of the MultiChannel DMA for PCI Express IP Parameter Editor. The Parameter Editor allows a number of different designs to be created, each testing a different functional mode of the MCDMA IP. In this example, the Agilex&trade; 5 FPGA is configured as a PCIe Endpoint and supports the following PCI Express transfer types.
 
-   - GTS AXI Streaming IP for PCI Express
-   - Multi Channel DMA IP for PCI Express
+*  Avalon-MM DMA
+*  PIO non-burst, reads and writes
+
+A block diagram of the design is shown below.
+
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/pcie5.png" width="750"  />
+
+
+
+
 
 ## Quick Start Guide
 
