@@ -140,9 +140,44 @@ The MSEL2 and MSEL1 DIP switches need to be set to the ON position (left) for Bo
 
 * Plug the AXE5-Eagle gold fingers into the PCIE 4.0 Extension Cable connector.
 
-* Plug the Arrow-USB-Blaster (TEI0004-02) into J34 with the USB connector facing to the right.
+* Plug the Arrow-USB-Blaster (TEI0004-02) into J34.
 
-<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/pcie6.png" width="500"  />
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/pcie6.png" width="600"  />
+
+## Flash the FPGA configuration file
+
+* Download the FPGA jic image [axe5_eagle_top.hps.jic](https://axe5-eagle.s3.amazonaws.com/QPDS25.3_REL_AGILEX5_GSRD_PR/axe5_eagle_top.hps.jic)
+
+The FPGA JTAG chain will expose 1 or 2 devices when auto-detected from the programmer. Follow the appropriate instructions to program the Agilex 5 FPGA for either scenario. 
+
+Open a shell (Nios V Command Shell for Windows)
+
+Determine the number of JTAG devices
+
+        $ jtagconfig
+<pre>
+One JTAG device
+1) USB-Blaster III [USB-1]
+  0364F0DD   A5E(C065BB32AR0|D065BB32AR0)
+
+Two JTAG devices
+1) USB-Blaster III [USB-1]
+  4BA06477   ARM_CORESIGHT_SOC_600
+  0364F0DD   A5E(C065BB32AR0|D065BB32AR0)
+</pre>
+
+
+Option 1: One Device
+
+        $ quartus_pgm -c 1 -m jtag -o "pvi;axe5_eagle_top.hps.jic@1"
+
+Option 2: Two Devices
+
+        $ quartus_pgm -c 1 -m jtag -o "pvi;axe5_eagle_top.hps.jic@2"
+
+Program the device
+
+This will take a few minutes to complete.
 
 ## Reference Documents
 
