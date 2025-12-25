@@ -118,7 +118,31 @@ To run the PCIe Endpoint demo, follow the steps below:
 * Kernel: 6.6x. [Rollback required](https://www.intel.com/content/www/us/en/docs/programmable/683517/25-1-1/installing-the-required-kernel-version.html)
 * Quartus Prime Pro Programmer ([Windows](https://www.altera.com/download-center/license-agreement/78426/96f3a795afec23edbc5db27e16a83a67072e3c09?filename=QuartusProProgrammerSetup-25.3.0.109-windows.exe) or [Linux](https://www.altera.com/download-center/license-agreement/78691/358416d8d321d6b68fdc704508aa0b7d68a84a9a?filename=QuartusProProgrammerSetup-25.3.0.109-linux.run))
 
+## Configure the Board for the Demo
 
+The following components are required for the demo:
+
+* AXE5-Eagle (TEI0185-02 or -03) development board,
+* Arrow-USB-Blaster (TEI-0004-02) for downloading to the FPGA
+* 1 x micro-USB Cable (for the Arrow Blaster)
+* Host PC with PCIe x4 slot
+* [PCIE 4.0 Extension Cable](https://www.amazon.com/dp/B0CN6MNDQF?ref_=ppx_hzsearch_conn_dt_b_fed_asin_title_3)
+
+### Configure the MSEL DIP Switches
+
+The MSEL2 and MSEL1 DIP switches need to be set to the ON position (left) for Boot from QSPI configuration.
+
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/msel_for_qspi_boot.png" width="200" hspace="20"/><br>
+
+### Assemble the Hardware
+
+* Open the Host PC and install the PCIE 4.0 Extension Cable in an available PCIe slot.
+
+* Plug the AXE5-Eagle gold fingers into the PCIE 4.0 Extension Cable connector.
+
+* Plug the Arrow-USB-Blaster (TEI0004-02) into J34 with the USB connector facing to the right.
+
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/pcie6.png" width="500"  />
 
 ## Reference Documents
 
