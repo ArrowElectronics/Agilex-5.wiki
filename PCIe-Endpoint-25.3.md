@@ -105,20 +105,19 @@ In this demo configuration, a PCIe Root port communicates with the AXE5-Eagle bo
 
 To run the PCIe Endpoint demo, follow the steps below:
 
-### Prerequisites
 
-* Host system with a PCIe 4.0 x4 slot.
-* Operating System: Ubuntu 24.04.1 LTS
-* Kernel: 6.6x. [Rollback required](https://www.intel.com/content/www/us/en/docs/programmable/683517/25-1-1/installing-the-required-kernel-version.html)
-Ubuntu 24.02 required. 
-* Quartus Prime Pro Programmer ([Windows](https://www.altera.com/download-center/license-agreement/78426/96f3a795afec23edbc5db27e16a83a67072e3c09?filename=QuartusProProgrammerSetup-25.3.0.109-windows.exe) or [Linux](https://www.altera.com/download-center/license-agreement/78691/358416d8d321d6b68fdc704508aa0b7d68a84a9a?filename=QuartusProProgrammerSetup-25.3.0.109-linux.run)
-
+1. [Prerequisites](#prerequisites)
 1. [Convert the Arrow Blaster to a USB-Blaster III](https://github.com/ArrowElectronics/Agilex-5/wiki/USB-Blaster-III)
 1. Install the Quartus Prime Pro Programmer
 1. [Configure the Board for the Demo](#configure-the-board-for-the-demo)
 1. [Flash the FPGA configuration file](#flash-the-fpga-configuration-file).
 
+### Prerequisites
 
+* Host system with a PCIe 4.0 x4 slot.
+* Operating System: Ubuntu 24.04.1 LTS
+* Kernel: 6.6x. [Rollback required](https://www.intel.com/content/www/us/en/docs/programmable/683517/25-1-1/installing-the-required-kernel-version.html)
+* Quartus Prime Pro Programmer ([Windows](https://www.altera.com/download-center/license-agreement/78426/96f3a795afec23edbc5db27e16a83a67072e3c09?filename=QuartusProProgrammerSetup-25.3.0.109-windows.exe) or [Linux](https://www.altera.com/download-center/license-agreement/78691/358416d8d321d6b68fdc704508aa0b7d68a84a9a?filename=QuartusProProgrammerSetup-25.3.0.109-linux.run))
 
 
 
