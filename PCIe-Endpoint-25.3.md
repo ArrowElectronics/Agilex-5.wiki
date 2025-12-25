@@ -56,17 +56,17 @@ Bursting Slave (BAS)
 * BAS AXI4 Subordinate interface
 * User MSI interface
 
-The MCDMA IP facilitates three different options for data transfers; 
+The MCDMA IP facilitates three different options for data transfers. 
 
 MCDMA IP transfers
-* Concurrent DMA controllers in the MCDMA IP transferring data between Host and Endpoint memory.
+* Concurrent DMA controllers in the MCDMA IP transfer data between Host and Endpoint memory.
 
 AXI4-Lite PIO Manager
 * Part of the MCDMA logic
 * Non-burst TLP packets are transferred to the AXI4-Lite port
 
 Bursting Master (BAM)
-* Host PC TLP burst are converted by the BAM into AXI-MM burst read and write transactions to User logic.This will bypass the MCDMA logic in the MCDMA IP.
+* Host PC TLP bursts are converted by the BAM into AXI-MM burst read and write transactions to User logic.This will bypass the MCDMA logic in the MCDMA IP.
 
 Bursting Slave (AS)
 *  User logic initiated AXI-MM transfers are translated to PCI Express TLP read and write packets.
@@ -82,6 +82,16 @@ The Demo was automatically created in Platform Designer from the Example Designs
 A block diagram of the design is shown below.
 
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/pcie5.png" width="750"  />
+
+### Base Address Registers (BARs)
+
+The example design specifies two BARs. BAR0 and BAR2. BAR0 is used to access the internal configuration and status registers of the MCDMA IP. BAR2 maps the user logic to the host PC memory map. 
+
+The Host PC can access logic attached to the AXI4-Lite interface with non-burst CPU read and write transactions. 
+
+### DMA Transfers
+
+Host to Device (H2D) or Device to Host (D2H) transactions are initiated by the MCDMA IP. They transfer data using burst cycles between Host PC and FPGA memory. 
 
 
 
