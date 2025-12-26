@@ -155,11 +155,16 @@ Turn on the Host PC
 
 ## Flash the FPGA configuration file
 
-* Download the FPGA jic image [pcie_ed.jic](https://axe5-eagle.s3.amazonaws.com/QPDS25.3_REL_AGILEX5_GSRD_PR/pcie_ed.jic)
+* Download the FPGA SOF image [pcie_ed.sof](https://axe5-eagle.s3.amazonaws.com/QPDS25.3_REL_AGILEX5_GSRD_PR/pcie_ed.sof)
 
 The FPGA JTAG chain will expose 1 or 2 devices when auto-detected from the programmer. Follow the appropriate instructions to program the Agilex 5 FPGA for either scenario. 
 
-Open a shell (Nios V Command Shell for Windows)
+#### Open the Quartus Prime Pro Programmer
+
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/pic7.png" width="600"  />
+
+Select the SOF file. Edit --> Add File. Navigate to the sof file.
+
 
 Determine the number of JTAG devices
 
