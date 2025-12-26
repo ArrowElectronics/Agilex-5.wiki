@@ -112,7 +112,7 @@ To run the PCIe Endpoint demo, follow the steps below:
 1. [Flash the FPGA configuration file](#flash-the-fpga-configuration-file)
 1. [Test The Example Design](#test-the-example-design)
 
-### Prerequisites
+## Prerequisites
 
 * Host system with a PCIe 4.0 x4 slot.
 * Operating System: Ubuntu 24.04.1 LTS
