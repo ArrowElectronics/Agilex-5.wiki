@@ -122,7 +122,8 @@ To run the PCIe Endpoint demo, follow the steps below:
 
 The following components are required for the demo:
 
-* AXE5-Eagle (TEI0185-02 or -03) development board,
+* AXE5-Eagle (TEI0185-02 or -03) development board
+* 12VDC 40W power supply
 * Arrow-USB-Blaster (TEI-0004-02) for downloading to the FPGA
 * 1 x micro-USB Cable (for the Arrow Blaster)
 * Host PC with PCIe x4 slot
@@ -142,7 +143,11 @@ The MSEL2 and MSEL1 DIP switches need to be set to the ON position (left) for Bo
 
 * Plug the Arrow-USB-Blaster (TEI0004-02) into J34.
 
-<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/pcie6.png" width="600"  />
+* Connect the power supply to the AXE5-Eagle J29 barrel connector
+
+* Plug the AC-DC adapter into an AC outlet
+
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/pcie6a.png" width="600"  />
 
 ## Flash the FPGA configuration file
 
