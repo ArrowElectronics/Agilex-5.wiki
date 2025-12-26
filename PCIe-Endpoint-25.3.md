@@ -202,8 +202,7 @@ Follow the steps for the UIO driver installation **only**.
 
 [Avalon-MM DMA (AVMM DMA) Test](https://www.intel.com/content/www/us/en/docs/programmable/683517/25-1-1/avalon-mm-dma-avmm-dma-01082.html)
 
-
-[https://www.intel.com/content/www/us/en/docs/programmable/683517/25-1-1/build-the-reference-application.html](https://www.intel.com/content/www/us/en/docs/programmable/683517/25-1-1/build-the-reference-application.html)
+[Build the Reference Application](https://www.intel.com/content/www/us/en/docs/programmable/683517/25-1-1/build-the-reference-application.html)
 
 
 
@@ -222,5 +221,7 @@ Follow the steps for the UIO driver installation **only**.
 
 ## Reference Documents
 
+
 [GTS AXI Multichannel DMA IP for PCI Express* User Guide](https://www.intel.com/content/www/us/en/docs/programmable/847470/25-1-1/overview-07989.html)
+[Multi Channel DMA IP for PCI Express* Design Example User Guide](https://www.intel.com/content/www/us/en/docs/programmable/683517/25-1-1/multi-channel-dma-fpga-ip-for-pci-express.html)
 
