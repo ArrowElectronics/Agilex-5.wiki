@@ -169,33 +169,20 @@ Check the Program/Configure check box. Press Start. Wait till progress is 100%.
 
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/pcie8.png" width="600"  />
 
+### Reboot the Host PC
 
-Determine the number of JTAG devices
+Perform a warm reboot for the host system once the Agilex 5 FPGA is successfully configured.
 
-        $ jtagconfig
-<pre>
-One JTAG device
-1) USB-Blaster III [USB-1]
-  0364F0DD   A5E(C065BB32AR0|D065BB32AR0)
+Check the enumeration of the PCIe Endpoint device ( Stratix® 10 FPGA Development Kit) on the host system by running the lspci –d 1172: command in a Linux terminal.
 
-Two JTAG devices
-1) USB-Blaster III [USB-1]
-  4BA06477   ARM_CORESIGHT_SOC_600
-  0364F0DD   A5E(C065BB32AR0|D065BB32AR0)
-</pre>
+Expected result:
+
+        $ Unassigned class [ff00]: Altera Corporation Device 0000 (rev 01)
 
 
-Option 1: One Device
 
-        $ quartus_pgm -c 1 -m jtag -o "pvi;axe5_eagle_top.hps.jic@1"
 
-Option 2: Two Devices
 
-        $ quartus_pgm -c 1 -m jtag -o "pvi;axe5_eagle_top.hps.jic@2"
-
-Program the device
-
-This will take a few minutes to complete.
 
 ## Reference Documents
 
