@@ -218,7 +218,7 @@ Place 02 in the BB position of the BDF format to get a BDF of [0000:02:00.0].
 
 [Avalon-MM DMA (AVMM DMA) Test](https://www.intel.com/content/www/us/en/docs/programmable/683517/25-1-1/avalon-mm-dma-avmm-dma-01082.html)
 
-
+## Build Instructions
 
 ## Reference Documents
 
