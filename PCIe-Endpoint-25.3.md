@@ -137,6 +137,8 @@ The MSEL2 and MSEL1 DIP switches need to be set to the ON position (left) for Bo
 
 ### Assemble the Hardware
 
+Turn off the Host PC
+
 * Open the Host PC and install the PCIE 4.0 Extension Cable in an available PCIe slot.
 
 * Plug the AXE5-Eagle gold fingers into the PCIE 4.0 Extension Cable connector.
@@ -146,6 +148,8 @@ The MSEL2 and MSEL1 DIP switches need to be set to the ON position (left) for Bo
 * Connect the power supply to the AXE5-Eagle J29 barrel connector
 
 * Plug the AC-DC adapter into an AC outlet
+
+Turn on the Host PC
 
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/pic6a.png" width="600"  />
 
