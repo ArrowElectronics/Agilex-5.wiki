@@ -200,10 +200,12 @@ Follow the steps for the UIO driver installation **only**.
 
 #### Find the AXE5-Eagle PCIe BDF
 
+BDF is represented by B:D:F as hex [HHHH:BB:DD.F]
+
         $lspci -tv | grep 'Altera'
 
 Expected result
-        $+-[xy.z] ----00.0  Altera Corporation Device
+        $+-[XY.Z] ----00.0  Altera Corporation Device
 
 Concatenate [XY.Z] to 0000:00 to get a BDF of 0000:00:XY.Z
 
