@@ -198,6 +198,8 @@ Follow the steps for the UIO driver installation **only**.
 
 [Build and Install the User Space Library](https://www.intel.com/content/www/us/en/docs/programmable/683517/25-1-1/build-and-install-the-user-space-library.html)
 
+[Build the Reference Application](https://www.intel.com/content/www/us/en/docs/programmable/683517/25-1-1/build-the-reference-application.html)
+
 #### Find the AXE5-Eagle PCIe BDF
 
 BDF is represented by B:D:F as hex [HHHH:BB:DD.F] where
@@ -215,21 +217,6 @@ Place 02 in the BB position of the BDF format to get a BDF of [0000:02:00.0].
 [PIO Test](https://www.intel.com/content/www/us/en/docs/programmable/683517/25-1-1/pio-test-73051.html)
 
 [Avalon-MM DMA (AVMM DMA) Test](https://www.intel.com/content/www/us/en/docs/programmable/683517/25-1-1/avalon-mm-dma-avmm-dma-01082.html)
-
-[Build the Reference Application](https://www.intel.com/content/www/us/en/docs/programmable/683517/25-1-1/build-the-reference-application.html)
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 
 
