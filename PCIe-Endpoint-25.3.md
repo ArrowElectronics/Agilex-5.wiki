@@ -186,7 +186,7 @@ Download the [example source code](https://axe5-eagle.s3.us-east-1.amazonaws.com
 
 Open a Linux terminal. cd to the compressed file. Unzip the file.
 
-### Follow the directions in the Design Example User Guide
+#### Follow the directions in the Design Example User Guide
 
 [Installing the Required Kernel Version for Ubuntu v24.04](https://www.intel.com/content/www/us/en/docs/programmable/683517/25-1-1/installing-the-required-kernel-version.html)
 
