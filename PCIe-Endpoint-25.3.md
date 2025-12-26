@@ -155,7 +155,7 @@ Turn on the Host PC
 
 ## Flash the FPGA configuration file
 
-* Download the FPGA SOF image [pcie_ed.sof](https://axe5-eagle.s3.amazonaws.com/QPDS25.3_REL_AGILEX5_GSRD_PR/pcie_ed.sof)
+* Download the FPGA SOF image [pcie_ed.sof](https://axe5-eagle.s3.amazonaws.com/QPDS25.3_REL_AGILEX5_REFDES/pcie_ed.sof)
 
 #### Open the Quartus Prime Pro Programmer
 
@@ -169,15 +169,50 @@ Check the Program/Configure check box. Press Start. Wait till progress is 100%.
 
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/pcie8.png" width="600"  />
 
-### Reboot the Host PC
+#### Reboot the Host PC
 
 Perform a warm reboot for the host system once the Agilex 5 FPGA is successfully configured.
 
-Check the enumeration of the PCIe Endpoint device ( Stratix® 10 FPGA Development Kit) on the host system by running the lspci –d 1172: command in a Linux terminal.
+Check the enumeration of the PCIe Endpoint device ( AXE5-Eagle Development Kit) on the host system by running the **lspci –d 1172:** command in a Linux terminal.
 
 Expected result:
 
         $ Unassigned class [ff00]: Altera Corporation Device 0000 (rev 01)
+
+## Test the Example Design
+
+Download the [example source code](https://axe5-eagle.s3.us-east-1.amazonaws.com/QPDS25.3_REL_AGILEX5_REFDES/p0_software.zip)
+
+Open a shell. cd to the compressed file. Unzip the file.
+
+### Follow the directions in the Design Example User Guide
+
+[Installing the Required Kernel Version for Ubuntu v24.04](https://www.intel.com/content/www/us/en/docs/programmable/683517/25-1-1/installing-the-required-kernel-version.html)
+
+[Set the Boot Parameters](https://www.intel.com/content/www/us/en/docs/programmable/683517/25-1-1/set-the-boot-parameters-73067.html)
+
+[Install the Linux Kernel Driver](https://www.intel.com/content/www/us/en/docs/programmable/683517/25-1-1/install-the-linux-kernel-driver-97254.html)
+
+Follow the steps for the UIO driver installation only.
+
+[Build and Install the User Space Library](https://www.intel.com/content/www/us/en/docs/programmable/683517/25-1-1/build-and-install-the-user-space-library.html)
+
+[PIO Test](https://www.intel.com/content/www/us/en/docs/programmable/683517/25-1-1/pio-test-73051.html)
+
+[Avalon-MM DMA (AVMM DMA) Test](https://www.intel.com/content/www/us/en/docs/programmable/683517/25-1-1/avalon-mm-dma-avmm-dma-01082.html)
+
+
+[https://www.intel.com/content/www/us/en/docs/programmable/683517/25-1-1/build-the-reference-application.html](https://www.intel.com/content/www/us/en/docs/programmable/683517/25-1-1/build-the-reference-application.html)
+
+
+
+
+
+
+
+
+
+
 
 
 
