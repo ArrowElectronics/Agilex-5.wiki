@@ -109,7 +109,8 @@ To run the PCIe Endpoint demo, follow the steps below:
 1. [Prerequisites](#prerequisites)
 1. [Convert the Arrow Blaster to a USB-Blaster III](https://github.com/ArrowElectronics/Agilex-5/wiki/USB-Blaster-III)
 1. [Configure the Board for the Demo](#configure-the-board-for-the-demo)
-1. [Flash the FPGA configuration file](#flash-the-fpga-configuration-file).
+1. [Flash the FPGA configuration file](#flash-the-fpga-configuration-file)
+1. [Test The Example Design](test-the-example-design)
 
 ### Prerequisites
 
