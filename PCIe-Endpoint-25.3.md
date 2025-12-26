@@ -198,6 +198,15 @@ Follow the steps for the UIO driver installation **only**.
 
 [Build and Install the User Space Library](https://www.intel.com/content/www/us/en/docs/programmable/683517/25-1-1/build-and-install-the-user-space-library.html)
 
+#### Find the AXE5-Eagle PCIe BDF
+
+        $lspci -tv | grep 'Altera'
+
+Expected result
+        $+-[xy.z] ----00.0  Altera Corporation Device
+
+Concatenate [XY.Z] to 0000:00 to get a BDF of 0000:00:XY.Z
+
 [PIO Test](https://www.intel.com/content/www/us/en/docs/programmable/683517/25-1-1/pio-test-73051.html)
 
 [Avalon-MM DMA (AVMM DMA) Test](https://www.intel.com/content/www/us/en/docs/programmable/683517/25-1-1/avalon-mm-dma-avmm-dma-01082.html)
