@@ -223,5 +223,6 @@ Follow the steps for the UIO driver installation **only**.
 
 
 [GTS AXI Multichannel DMA IP for PCI Express* User Guide](https://www.intel.com/content/www/us/en/docs/programmable/847470/25-1-1/overview-07989.html)
+
 [Multi Channel DMA IP for PCI Express* Design Example User Guide](https://www.intel.com/content/www/us/en/docs/programmable/683517/25-1-1/multi-channel-dma-fpga-ip-for-pci-express.html)
 
