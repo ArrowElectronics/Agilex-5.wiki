@@ -157,13 +157,17 @@ Turn on the Host PC
 
 * Download the FPGA SOF image [pcie_ed.sof](https://axe5-eagle.s3.amazonaws.com/QPDS25.3_REL_AGILEX5_GSRD_PR/pcie_ed.sof)
 
-The FPGA JTAG chain will expose 1 or 2 devices when auto-detected from the programmer. Follow the appropriate instructions to program the Agilex 5 FPGA for either scenario. 
-
 #### Open the Quartus Prime Pro Programmer
 
-<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/pic7.png" width="600"  />
+Select the SOF file. Edit --> Add File. Navigate to the sof file. Press Open.
 
-Select the SOF file. Edit --> Add File. Navigate to the sof file.
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/pcie7.png" width="600"  />
+
+#### Download the SOF file
+
+Check the Program/Configure check box. Press Start. Wait till progress is 100%.
+
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/pcie8.png" width="600"  />
 
 
 Determine the number of JTAG devices
