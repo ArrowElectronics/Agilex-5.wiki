@@ -146,7 +146,7 @@ The MSEL2 and MSEL1 DIP switches need to be set to the ON position (left) for Bo
 
 ## Flash the FPGA configuration file
 
-* Download the FPGA jic image [axe5_eagle_top.hps.jic](https://axe5-eagle.s3.amazonaws.com/QPDS25.3_REL_AGILEX5_GSRD_PR/axe5_eagle_top.hps.jic)
+* Download the FPGA jic image [pcie_ed.jic](https://axe5-eagle.s3.amazonaws.com/QPDS25.3_REL_AGILEX5_GSRD_PR/pcie_ed.jic)
 
 The FPGA JTAG chain will expose 1 or 2 devices when auto-detected from the programmer. Follow the appropriate instructions to program the Agilex 5 FPGA for either scenario. 
 
