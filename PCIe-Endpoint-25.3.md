@@ -184,7 +184,7 @@ Expected result:
 
 Download the [example source code](https://axe5-eagle.s3.us-east-1.amazonaws.com/QPDS25.3_REL_AGILEX5_REFDES/p0_software.zip)
 
-Open a shell. cd to the compressed file. Unzip the file.
+Open a Linux terminal. cd to the compressed file. Unzip the file.
 
 ### Follow the directions in the Design Example User Guide
 
@@ -194,7 +194,7 @@ Open a shell. cd to the compressed file. Unzip the file.
 
 [Install the Linux Kernel Driver](https://www.intel.com/content/www/us/en/docs/programmable/683517/25-1-1/install-the-linux-kernel-driver-97254.html)
 
-Follow the steps for the UIO driver installation only.
+Follow the steps for the UIO driver installation **only**.
 
 [Build and Install the User Space Library](https://www.intel.com/content/www/us/en/docs/programmable/683517/25-1-1/build-and-install-the-user-space-library.html)
 
