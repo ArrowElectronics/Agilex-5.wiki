@@ -200,14 +200,17 @@ Follow the steps for the UIO driver installation **only**.
 
 #### Find the AXE5-Eagle PCIe BDF
 
-BDF is represented by B:D:F as hex [HHHH:BB:DD.F]
+BDF is represented by B:D:F as hex [HHHH:BB:DD.F] where
+
+HHHH represents the Host Domain, BB represents the Bus or Slot, DD represents the Device and F represents the Function.
 
         $lspci -tv | grep 'Altera'
 
-Expected result
-        $+-[XY.Z] ----00.0  Altera Corporation Device
+Expected result for example
 
-Concatenate [XY.Z] to 0000:00 to get a BDF of 0000:00:XY.Z
+        $+-[02.0] ----00.0  Altera Corporation Device
+
+Place 02 in the BB position of the BDF format to get a BDF of [0000:02:00.0]. 
 
 [PIO Test](https://www.intel.com/content/www/us/en/docs/programmable/683517/25-1-1/pio-test-73051.html)
 
