@@ -147,7 +147,7 @@ The MSEL2 and MSEL1 DIP switches need to be set to the ON position (left) for Bo
 
 * Plug the AC-DC adapter into an AC outlet
 
-<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/pcie6a.png" width="600"  />
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/pic6a.png" width="600"  />
 
 ## Flash the FPGA configuration file
 
