@@ -220,6 +220,23 @@ Place 02 in the BB position of the BDF format to get a BDF of [0000:02:00.0].
 
 ## Build Instructions
 
+The Demo was automatically created in Platform Designer from the Example Designs tab of the GTS AXI MultiChannel DMA for PCI Express IP Parameter Editor. The Parameter Editor allows a number of different designs to be created, each testing a different functional mode of the MCDMA IP. [In this example](https://www.intel.com/content/www/us/en/docs/programmable/683517/25-1-1/avalon-mm-dma.html), the Agilex&trade; 5 FPGA is configured as a Gen 4 x 4 PCIe Endpoint and supports the following PCI Express transfer types.
+
+*  Avalon-MM DMA
+*  PIO non-burst, reads and writes
+
+A block diagram of the design is shown below.
+
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/pcie5.png" width="750"  />
+
+To recreate the example design, use the following steps in the User Guide with specifics defined for the AXE5-Eagle board.
+
+[Create the Quartus® Prime Project](https://www.intel.com/content/www/us/en/docs/programmable/847470/25-1-1/creating-the-project.html)
+
+Target Device = A5ED065BB32AE4SR0
+
+
+
 ## Reference Documents
 
 
