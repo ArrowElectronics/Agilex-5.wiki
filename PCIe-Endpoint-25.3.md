@@ -231,9 +231,18 @@ A block diagram of the design is shown below.
 
 To recreate the example design, use the following steps in the User Guide with specifics defined for the AXE5-Eagle board.
 
-[Create the Quartus® Prime Project](https://www.intel.com/content/www/us/en/docs/programmable/847470/25-1-1/creating-the-project.html)
+### Create the Quartus® Prime Project
 
-Target Device = A5ED065BB32AE4SR0
+* In the Quartus® Prime Pro Edition software, create a new project by clicking File → New Project Wizard. Click Next.
+
+* Select Empty Project type and specify the Directory, Name, and Top-Level Entity. Click Next.
+
+* Specify the Family, Device & Board Settings as follows:
+Select Family: Agilex™ 5 (E-Series/D-Series).
+Select Target Device = A5ED065BB32AE4SR0
+Click Finish.
+
+
 
 
 
