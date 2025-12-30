@@ -268,7 +268,7 @@ The IP Parameter Editor appears as shown in the figure below. The GTS AXI Multic
 * Select the Synthesis check box and set the selected Example Design to **AXI-MM DMA**.
 * Set the System Settings Hard IP Mode to be Gen4 x4 Interface 256 bit
 
-<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/pcie_build2.png" width="500"  />
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/pcie_build2.png" width="600"  />
 
 #### IP Settings Tab
 
@@ -276,12 +276,12 @@ The IP Parameter Editor appears as shown in the figure below. The GTS AXI Multic
 * Click the **Generate Example Design** button.
 * Select **OK**.
 
-<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/pcie_build3.png" width="500"  />
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/pcie_build3.png" width="600"  />
 
 
 
 
-<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/pcie_build2.png" width="500"  />
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/pcie_build2.png" width="600"  />
 
 ## Reference Documents
 
