@@ -279,6 +279,26 @@ The IP Parameter Editor appears as shown in the figure below. The GTS AXI Multic
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/pcie_build3.png" width="600"  />
 
 
+### Compile the Quartus Project
+
+#### Launch the generated design in Quartus.
+
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/pcie_build4.png" width="600"  />
+
+#### Specify the Project Assignments
+
+Specify the pin locations and I/O standards.
+
+* Open the console. View --> Console
+* In the console window enter 'source pcie_assignments.tcl' at the prompt. Press enter.
+
+#### Compile the Example Design
+
+* Processing --> Start Compilation
+
+
+
+
 ## Reference Documents
 
 
