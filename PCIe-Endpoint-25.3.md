@@ -220,6 +220,8 @@ Place 02 in the BB position of the BDF format to get a BDF of [0000:02:00.0].
 
 ## Build Instructions
 
+* Quartus Prime Pro 25.3 required.
+
 The Demo was automatically created in Platform Designer from the Example Designs tab of the GTS AXI MultiChannel DMA for PCI Express IP Parameter Editor. The Parameter Editor allows a number of different designs to be created, each testing a different functional mode of the MCDMA IP. [In this example](https://www.intel.com/content/www/us/en/docs/programmable/683517/25-1-1/avalon-mm-dma.html), the Agilex&trade; 5 FPGA is configured as a Gen 4 x 4 PCIe Endpoint and supports the following PCI Express transfer types.
 
 *  Avalon-MM DMA
