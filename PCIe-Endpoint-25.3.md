@@ -261,7 +261,7 @@ The IP Parameter Editor appears as shown in the figure below. The GTS AXI Multic
 
 * Select the MCDMA sub-tab under the PCIe Settings Tab. Set the User Interface as **AXI-MM**
 
-<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/pcie_build1.png" width="400"  />
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/pcie_build1.png" width="600"  />
 
 #### Example Designs Tab
 
@@ -278,10 +278,6 @@ The IP Parameter Editor appears as shown in the figure below. The GTS AXI Multic
 
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/pcie_build3.png" width="600"  />
 
-
-
-
-<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/pcie_build2.png" width="600"  />
 
 ## Reference Documents
 
