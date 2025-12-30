@@ -242,6 +242,16 @@ Select Family: Agilex™ 5 (E-Series/D-Series).
 Select Target Device = A5ED065BB32AE4SR0
 Click Finish.
 
+### Configure the GTS AXI Multichannel DMA IP for PCI Express
+
+* Select from Tools → IP Catalog to open the IP Catalog
+
+* Select GTS AXI Multichannel DMA IP for PCI Express (Library → Interface Protocols → PCI Express → GTS AXI Multichannel DMA IP for PCI Express) and then click Add.
+
+* In the New IP Variant dialogue box, specify a top-level name for your new custom IP variation and the directory for it. The IP Parameter Editor saves the IP variation settings in a file named <your_ip>.ip.
+
+* Click Create. The IP Parameter Editor appears as shown in the figure below. The GTS AXI Multichannel DMA IP for PCI Express has IP Settings, PCIe Settings, and Example Designs tabs to allow you to quickly configure your custom IP variation.
+
 
 
 
