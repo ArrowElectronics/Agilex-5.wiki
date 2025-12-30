@@ -1,5 +1,3 @@
-## **Please note that PCIe is not currently supported. Please refer to the Notes section for more details.**
-
 Upon receipt of a new AXE5-Eagle-ES0 or AXE5-Eagle-ES board
 
 1. Review the [Development Kit Contents](https://github.com/ArrowElectronics/Agilex-5/wiki/Notes-for-AXE5-Eagle#development-kit-contents) list to determine which additional equipment is required to utilize this platform.
