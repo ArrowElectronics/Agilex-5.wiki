@@ -250,13 +250,38 @@ Click Finish.
 
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/gts_ip1.png" width="400"  />
 
+
 * In the New IP Variant dialogue box, specify a top-level name for your new custom IP variation and the directory for it. The IP Parameter Editor saves the IP variation settings in a file named <your_ip>.ip. Click Create. 
 
-The IP Parameter Editor appears as shown in the figure below. The GTS AXI Multichannel DMA IP for PCI Express has IP Settings, PCIe Settings, and Example Designs tabs to allow you to quickly configure your custom IP variation.
+### IP Parameter Editor
+
+The IP Parameter Editor appears as shown in the figure below. The GTS AXI Multichannel DMA IP for PCI Express features IP Settings, PCIe Settings, and Example Designs tabs, enabling you to configure your custom IP variation quickly.
+
+#### PCIe Settings Tab
+
+* Select the MCDMA sub-tab under the PCIe Settings Tab. Set the User Interface as **AXI-MM**
+
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/pcie_build1.png" width="400"  />
+
+#### Example Designs Tab
+
+* Select the Synthesis check box and set the selected Example Design to **AXI-MM DMA**.
+* Set the System Settings Hard IP Mode to be Gen4 x4 Interface 256 bit
+
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/pcie_build2.png" width="400"  />
+
+#### IP Settings Tab
+
+* Set the Data Width to **256**.
+* Click the **Generate Example Design** button.
+* Select **OK**.
+
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/pcie_build3.png" width="400"  />
 
 
 
 
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/pcie_build2.png" width="400"  />
 
 ## Reference Documents
 
