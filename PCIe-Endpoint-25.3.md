@@ -214,9 +214,9 @@ Expected result for example
 
 Place 02 in the BB position of the BDF format to get a BDF of [0000:02:00.0]. 
 
-[PIO Test](https://www.intel.com/content/www/us/en/docs/programmable/683517/25-1-1/pio-test-73051.html)
+[PIO Test](https://docs.altera.com/r/docs/683517/25.1.1/multi-channel-dma-ip-for-pci-express-design-example-user-guide/pio-test?tocId=YzsgET8pf1X7TnLcK95F~Q)
 
-[Avalon-MM DMA (AVMM DMA) Test](https://www.intel.com/content/www/us/en/docs/programmable/683517/25-1-1/avalon-mm-dma-avmm-dma-01082.html)
+[Avalon-MM DMA (AVMM DMA) Test](https://docs.altera.com/r/docs/683517/25.1.1/multi-channel-dma-ip-for-pci-express-design-example-user-guide/dma-test?tocId=G_Xu77nZMK~9SAwQb7YT8g)
 
 ## Build Instructions
 
