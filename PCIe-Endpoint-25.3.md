@@ -68,7 +68,7 @@ AXI4-Lite PIO Manager
 Bursting Master (BAM)
 * Host PC TLP bursts are converted by the BAM into AXI-MM burst read and write transactions to User logic.This will bypass the MCDMA logic in the MCDMA IP.
 
-Bursting Slave (AS)
+Bursting Slave (BAS)
 *  User logic initiated AXI-MM transfers are translated to PCI Express TLP read and write packets.
 
 ## PCIe Endpoint Example Design
