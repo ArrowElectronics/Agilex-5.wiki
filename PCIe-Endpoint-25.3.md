@@ -188,17 +188,17 @@ Open a Linux terminal. cd to the compressed file. Unzip the file.
 
 #### Follow the directions in the Design Example User Guide
 
-[Installing the Required Kernel Version for Ubuntu v24.04](https://www.intel.com/content/www/us/en/docs/programmable/683517/25-1-1/installing-the-required-kernel-version.html)
+[Installing the Required Kernel Version for Ubuntu v24.04](https://docs.altera.com/r/docs/683517/25.1.1/multi-channel-dma-ip-for-pci-express-design-example-user-guide/installing-the-required-kernel-version-for-ubuntu-v24.04)
 
-[Set the Boot Parameters](https://www.intel.com/content/www/us/en/docs/programmable/683517/25-1-1/set-the-boot-parameters-73067.html)
+[Set the Boot Parameters](https://docs.altera.com/r/docs/683517/25.1.1/multi-channel-dma-ip-for-pci-express-design-example-user-guide/set-the-boot-parameters)
 
-[Install the Linux Kernel Driver](https://www.intel.com/content/www/us/en/docs/programmable/683517/25-1-1/install-the-linux-kernel-driver-97254.html)
+[Install the Linux Kernel Driver](https://docs.altera.com/r/docs/683517/25.1.1/multi-channel-dma-ip-for-pci-express-design-example-user-guide/install-the-linux-kernel-driver)
 
 Follow the steps for the UIO driver installation **only**.
 
-[Build and Install the User Space Library](https://www.intel.com/content/www/us/en/docs/programmable/683517/25-1-1/build-and-install-the-user-space-library.html)
+[Build and Install the User Space Library](https://docs.altera.com/r/docs/683517/25.1.1/multi-channel-dma-ip-for-pci-express-design-example-user-guide/build-and-install-the-user-space-library)
 
-[Build the Reference Application](https://www.intel.com/content/www/us/en/docs/programmable/683517/25-1-1/build-the-reference-application.html)
+[Build the Reference Application](https://docs.altera.com/r/docs/683517/25.1.1/multi-channel-dma-ip-for-pci-express-design-example-user-guide/build-the-reference-application)
 
 #### Find the AXE5-Eagle PCIe BDF
 
@@ -216,7 +216,8 @@ Place 02 in the BB position of the BDF format to get a BDF of [0000:02:00.0].
 
 [PIO Test](https://docs.altera.com/r/docs/683517/25.1.1/multi-channel-dma-ip-for-pci-express-design-example-user-guide/pio-test?tocId=YzsgET8pf1X7TnLcK95F~Q)
 
-[Avalon-MM DMA (AVMM DMA) Test](https://docs.altera.com/r/docs/683517/25.1.1/multi-channel-dma-ip-for-pci-express-design-example-user-guide/dma-test?tocId=G_Xu77nZMK~9SAwQb7YT8g)
+[Avalon-MM DMA (AVMM DMA) Test](https://docs.altera.com/r/docs/683517/25.1.1/multi-channel-dma-ip-for-pci-express-design-example-user-guide/dma-test?tocId=G_Xu77nZMK~9SAwQb7YT8g)    **Use a payload length of 16384, not 32768.**
+
 
 ## Build Instructions
 
