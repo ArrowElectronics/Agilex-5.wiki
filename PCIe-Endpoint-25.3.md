@@ -188,7 +188,7 @@ Open a Linux terminal. cd to the compressed file. Unzip the file.
 
 #### Follow the directions in the Design Example User Guide
 
-[Installing the Required Kernel Version for Ubuntu v24.04](https://docs.altera.com/r/docs/683517/25.1.1/multi-channel-dma-ip-for-pci-express-design-example-user-guide/install-the-linux-kernel-driver)
+[Installing the Required Kernel Version for Ubuntu v24.04](https://docs.altera.com/r/docs/683517/25.1.1/multi-channel-dma-ip-for-pci-express-design-example-user-guide/installing-the-required-kernel-version-for-ubuntu-v24.04)
 
 [Set the Boot Parameters](https://docs.altera.com/r/docs/683517/25.1.1/multi-channel-dma-ip-for-pci-express-design-example-user-guide/set-the-boot-parameters)
 
