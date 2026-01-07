@@ -216,7 +216,7 @@ Place 02 in the BB position of the BDF format to get a BDF of [0000:02:00.0].
 
 [PIO Test](https://docs.altera.com/r/docs/683517/25.1.1/multi-channel-dma-ip-for-pci-express-design-example-user-guide/pio-test?tocId=YzsgET8pf1X7TnLcK95F~Q)
 
-[Avalon-MM DMA (AVMM DMA) Test](https://docs.altera.com/r/docs/683517/25.1.1/multi-channel-dma-ip-for-pci-express-design-example-user-guide/dma-test?tocId=G_Xu77nZMK~9SAwQb7YT8g)    **Use a payload length of 16384, not 32768.**
+[AXI-MM DMA (AXIMM DMA) Test](https://docs.altera.com/r/docs/683517/25.1.1/multi-channel-dma-ip-for-pci-express-design-example-user-guide/dma-test?tocId=G_Xu77nZMK~9SAwQb7YT8g)    **Use a payload length of 16384, not 32768.**
 
 
 ## Build Instructions
