@@ -403,7 +403,7 @@ The following file is created:
         $ make socfpga_agilex5_defconfig 
 
         use created custom configuration file to merge with the default configuration obtained in .config file. 
-        $ ./scripts/kconfig/merge_config.sh -O . -m .config config-fragment-Falcon
+        $ ./scripts/kconfig/merge_config.sh -O . -m .config config-fragment-falcon
         $ make -j 64
 
 The following files are created:
