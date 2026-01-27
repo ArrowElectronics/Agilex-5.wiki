@@ -477,14 +477,14 @@ This section shows how to take the integrated sof file and create a jic file tha
 
         $ export PATH="<path to >/intelFPGA_pro/25.3/quartus/bin64:$PATH"        
         $ cd $TOP_FOLDER/ghrd-socfpga/axe5_falcon_ghrd/output_files/
-        $ quartus_pfg -c axe5_Falcon_top.sof axe5_falcon_top.jic -o hps=on -o device=MT25QU02G -o flash_loader=A5ED065BB32AE5SR0 -o hps_path=$TOP_FOLDER/u-boot-socfpga/spl/u-boot-spl-dtb.hex -o mode=ASX4
+        $ quartus_pfg -c axe5_Falcon_top.sof axe5_falcon_top.jic -o hps=on -o device=MT25QU256 -o flash_loader=A5EE013BB23BE6S -o hps_path=$TOP_FOLDER/u-boot-socfpga/spl/u-boot-spl-dtb.hex -o mode=ASX4
 
 #### Windows Environment
 
         $ open a Nios V Command Shell
         $ cd <path to>/ghrd-socfpga/axe5_falcon_ghrd/output_files/
         $ copy u-boot-spl.ihex from linux host to the output_files directory
-        $ quartus_pfg -c axe5_Falcon_top.sof axe5_Falcon_top.jic -o hps=on -o device=MT25QU02G -o flash_loader=A5ED065BB32AE5SR0 -o hps_path=u-boot-spl-dtb.hex -o mode=ASX4
+        $ quartus_pfg -c axe5_Falcon_top.sof axe5_Falcon_top.jic -o hps=on -o device=MT25QU256 -o flash_loader=A5EE013BB23BE6S -o hps_path=u-boot-spl-dtb.hex -o mode=ASX4
 
 The following files are created:
 * $TOP_FOLDER/ghrd-socfpga/axe5_Falcon_ghrd/output_files/axe5_falcon_top.hps.jic
@@ -492,7 +492,7 @@ The following files are created:
 
 ### Downloading via JTAG
 
-The Agilex&trade; 5 device has two JTAG device IDs for the ARM SoC and FPGA respectively. The Secure Device Manager will determine whether to expose one or both. 
+The Agilex&trade; 5 device has two JTAG device IDs for the ARM SoC and FPGA, respectively. The Secure Device Manager will determine whether to expose one or both. 
 
 Determine the number of JTAG devices.
 
