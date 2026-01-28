@@ -2,12 +2,12 @@
 
 The AXE5-Falcon board contains an SoC FPGA device and many peripheral devices. 
 
-<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/Falcon/AXE5-Falcon_Block_Diagram%20details.png" width="600" hspace="30"/>
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/Falcon/AXE5-Falcon_Block_Diagram.png" width="600" hspace="30"/>
 
 <br><br>
 
 ## Top Board View
-<img src="https://https://github.com/ArrowElectronics/Agilex-5/blob/main/images/Falcon/AXE5-Falcon_Block_Diagram.png" width="600" hspace="30"/>
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/Falcon/AXE5-Falcon_numbered.png" width="900" hspace="30"/>
 
 <br><br>
 
