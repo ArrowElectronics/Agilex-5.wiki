@@ -6,8 +6,6 @@ The HDMI connector (J7) is driven by a Texas Instruments [TFP410PAP](https://www
 The TFP410PAP is driven from the SoC FPGA with a parallel 24-bit bus and control signals described in the table below.
 All signals are driven from HVIO banks powered at 1.8V.
 
-The HDMI I2C signals are driven by the I2C MUX (see TCA9544A above).
-
 | HDMI Signal | FPGA Ball |
 | --- | --- |
 | HDMI_SCL | CR8 |
