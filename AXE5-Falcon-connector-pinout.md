@@ -93,60 +93,61 @@ All pins, except SD_DETECT, go through a level translator between the SoC FPGA 1
 
 ## USB Type-A
 
-The Quad-USB Type A connectors are driven from a Microchip 4-port USB HUB (USB5734T). This HUB interfaces to the SoC FPGA via USB ULP PHY (USB3320C) and a PIPE3 interfaces.
+The Quad-USB Type A connectors are driven from a Microchip 4-port USB HUB (USB2514B). This HUB interfaces to the SoC FPGA via USB ULP PHY (USB3320C) interface.
 
-The ULPI signals are connected to the HPS MUX and the PIPE3 is connected to transceiver L1C_CH1
-
-<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/USB_Block_Diagram.png" width="600" hspace="10" />
+The ULPI signals are connected to the HPS MUX.
 
 USB interface signals:
 
 | Signal Name | FPGA Ball |
 | --- | --- |
-| USB_STP | L135 |
-| USB_NXT | AD134 |
-| USB_DIR | J135 |
-| USB_CLK | P132 |
-| USB_RST | B134 |
-| USB_DATA0 | AD135 |
-| USB_DATA1 | M132 |
-| USB_DATA2 | K132 |
-| USB_DATA3 | AG129 |
-| USB_DATA4 | J134 |
-| USB_DATA5 | AG120 |
-| USB_DATA6 | G134 |
-| USB_DATA7 | G135 |
-| USB_SSTX_P | GTSL1C_TX_CH2P (AN129) |
-| USB_SSTX_N | GTSL1C_TX_CH2N (AN126) |
-| USB_SSRX_P | GTSL1C_RX_CH2P (AM135) |
-| USB_SSRX_N | GTSL1C_RX_CH2N (AM133) |
-
+| USB_STP | BC67 |
+| USB_NXT | BA75 |
+| USB_DIR | AY67 |
+| USB_CLK | BC64 |
+| USB_RST | Y75 |
+| USB_DATA0 | AN72 |
+| USB_DATA1 | AY69 |
+| USB_DATA2 | BC71 |
+| USB_DATA3 | AU74 |
+| USB_DATA4 | AY71 |
+| USB_DATA5 | AU75 |
+| USB_DATA6 | BC72 |
+| USB_DATA7 | BP74 |
 
 <br>
 
-## USB-C (UART) Connector (J5)
+## USB-C (UART) Connector (J25)
 
-J5 is connected to UART0 of the HPS MUX via an FTDI USB to UART bridge device (FT234XD).
+J25 is connected to 2 UARTs in the FPGA, one is UART0 of the HPS MUX and the other is an optional debug UART, via an FTDI USB to UART bridge device (FT4232H).
 
 | Signal Name | FPGA Ball |
 | --- | --- |
-| UART0_TX | W134 |
-| UART0_RX | AK115 |
+| UART0_TX | AJ84 |
+| UART0_RX | AJ75 |
+| DBG_TXD | AJ2 |
+| DBG_RXD | AJ1 |
 
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/uart_j5.png" width="300" hspace="10" />
 
-
-## Debug UART Connector (J34)
-
-The 10-pin JTAG header provides a UART COM port into the FPGA fabric via the Arrow USB Blaster.
-These pins are connected to a 1.8V bank.
-
-| Signal Name | FPGA Ball |
-| --- | --- |
-| DBG_TXD | BK22|
-| DBG_RXD | CH4|
-
 <br>
+
+## MIPI CSI-2
+
+## PMOD
+
+## Pi Hat
+
+## CRUVI LS
+
+## CRUVI HS
+
+### HSX
+
+### HSZ
+
+### HSY
+
 
 ***
 
