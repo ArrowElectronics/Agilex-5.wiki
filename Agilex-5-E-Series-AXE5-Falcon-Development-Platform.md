@@ -81,7 +81,7 @@ The following platforms are ready to be used in their existing state and do not 
 
 * [AXE5-Falcon User Guide](https://github.com/ArrowElectronics/Agilex-5/wiki/AXE5-Falcon-User-Guide)
 * [Board Block Diagrams](https://github.com/ArrowElectronics/Agilex-5/wiki/AXE5-Falcon-block-diagrams)
-* [Board Schematics](https://github.com/ArrowElectronics/Agilex-5/wiki/TEI00185-schematics)
+* [Board Schematics](https://github.com/ArrowElectronics/Agilex-5/wiki/TEI00183-schematics)
 * [Board Assembly Diagram](https://github.com/ArrowElectronics/Agilex-5/wiki/TEI00185-assembly)
 * [Board Bill of Materials](https://github.com/ArrowElectronics/Agilex-5/wiki/TEI00185-bill-of-materials)
 * [Connector Pinouts](https://github.com/ArrowElectronics/Agilex-5/wiki/AXE5-Falcon-connector-pinout)
