@@ -13,6 +13,8 @@ The HDMI I2C signals are driven by the I2C MUX (see TCA9544A above).
 | HDMI_SCL | CR8 |
 | HDMI_SDA | DD3 |
 | CT_HPD | DN2 |
+| HDMI_PD | DM2 |
+| HDMI_HTPLG | DF3 |
 | HDMI_CLK | CE19 |
 | HDMI_HS | DH1 |
 | HDMI_VS | DC1  |
@@ -47,70 +49,46 @@ The HDMI I2C signals are driven by the I2C MUX (see TCA9544A above).
 
 ## RJ-45 Connectors (J4 and J28)
 
-There are 2 RJ-45 Ethernet connectors on the AXE5-Falcon board which are driven by [ADIN1300](https://www.analog.com/en/products/adin1300.html) Ethernet PHY devices.
-Each of the PHY devices is driven by the RGMII signals described below.
+There is 1 RJ-45 Ethernet connector on the AXE5-Falcon board which is driven by [KSZ9031](https://www.microchip.com/en-us/product/KSZ9031) Gigabit Ethernet PHY device.
+The PHY device is driven by the RGMII signals described below.
 
-The RJ45 (J4) is driven from the HPS EMAC2 connected to the HPS MUX and driven at 1.8V logic levels.
-
-| Signal Name | FPGA Ball |
-| --- | --- |
-| ETH_RST | T124 |
-| ETH_MDC | Y132 |
-| ETH_MDIO | T127 |
-| ETH_TXCK | M127 |
-| ETH_TXCTL | K127 |
-| ETH_RXCK | M124 |
-| ETH_RXCTL | AB127 |
-| ETH_TXD0 | K124 |
-| ETH_TXD1 | Y127 |
-| ETH_TXD2 | F127 |
-| ETH_TXD3 | Y124 |
-| ETH_RXD0 | H127 |
-| ETH_RXD1 | AB124 |
-| ETH_RXD2 | F124 |
-| ETH_RXD3 | D124 |
-
-
-The RJ45 (J28) is driven from the FPGA Fabric with HVIO powered by a 1.8V voltage source. This can be driven by HPS EMAC0 (through the FPGA fabric) or by an Ethernet Triple Speed Ethernet (TSE) IP in the FPGA.
-
-The interface to the HPS EMAC0 requires that the __ETH1_RXCK__ and __ETH1_RXD1__ pins are swapped. This is implemented in the AXE5-Falcon-ES release. HPS EMAC0 functionality will not be available with the AXE5-Falcon-ES0 release.
-
+The KSX9031 is driven from the HPS EMAC2 connected to the HPS MUX and driven at 1.8V logic levels.
 
 | Signal Name | FPGA Ball |
 | --- | --- |
-| ETH1_RST | F27|
-| ETH1_MDC | G1|
-| ETH1_MDIO | J1|
-| ETH1_TXCK | F24|
-| ETH1_TXCTL | F15|
-| ETH1_RXCK | D8|
-| ETH1_RXCTL | F18|
-| ETH1_TXD0 | H27|
-| ETH1_TXD1 | D24|
-| ETH1_TXD2 | H18|
-| ETH1_TXD3 | D15|
-| ETH1_RXD0 | K8|
-| ETH1_RXD1 | F8|
-| ETH1_RXD2 | H8|
-| ETH1_RXD3 | C2|
+| ETH_RST | P75 |
+| ETH_MDC | AK67 |
+| ETH_MDIO | U74|
+| ETH_TXCK | L75 |
+| ETH_TXCTL | N72|
+| ETH_RXCK | N71 |
+| ETH_RXCTL | AD72 |
+| ETH_TXD0 | F75 |
+| ETH_TXD1 | AD71 |
+| ETH_TXD2 | F74 |
+| ETH_TXD3 | AA71 |
+| ETH_RXD0 | K71 |
+| ETH_RXD1 | AK71 |
+| ETH_RXD2 | C74 |
+| ETH_RXD3 | D71 |
 
 <br>
 
 ## SD Card Connector (J24)
 
 The SD Card interface comes from the HPS MUX pins which are powered by a 1.8V rail.
-The SD_DETECT is implemented using a GPIO.
+The SD_DETECT is implemented using an HPS GPIO.
 All pins, except SD_DETECT, go through a level translator between the SoC FPGA 1.8V rail to the connector's 3.3V rail.
 
 | Signal Name | FPGA Ball |
 | --- | --- |
-| SD_CLK | D132 |
-| SD_CMD | AB132 |
-| SD_DETECT | P124 |
-| SD_DAT0 | E135 |
-| SD_DAT1 | F132 |
-| SD_DAT2 | AA135 |
-| SD_DAT3 | V127 |
+| SD_CLK | AC74 |
+| SD_CMD | AK69 |
+| SD_DETECT | P74 |
+| SD_DAT0 | AF75 |
+| SD_DAT1 | AC75 |
+| SD_DAT2 | AN64 |
+| SD_DAT3 | Y74 |
 
 
 ## USB Type-A
