@@ -132,6 +132,10 @@ J25 is connected to 2 UARTs in the FPGA, one is UART0 of the HPS MUX and the oth
 
 ## MIPI CSI-2
 
+### CSI0
+
+### CSI1
+
 ## PMOD
 
 ## Pi Hat
