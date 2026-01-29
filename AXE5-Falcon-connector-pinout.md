@@ -2,47 +2,45 @@
 
 ## HDMI Output
 
-The HDMI connector (J11) is driven by an Analog Device [ADV7511W](https://www.analog.com/en/products/adv7511w.html) HDMI Transmitter device.
-The ADV7511W is driven from the SoC FPGA with a parallel 24-bit bus and control signals described in the table below.
+The HDMI connector (J7) is driven by a Texas Instruments [TFP410PAP](https://www.analog.com/en/products/adv7511w.html) HDMI Transmitter device.
+The TFP410PAP is driven from the SoC FPGA with a parallel 24-bit bus and control signals described in the table below.
 All signals are driven from HVIO banks powered at 1.8V.
 
 The HDMI I2C signals are driven by the I2C MUX (see TCA9544A above).
 
 | HDMI Signal | FPGA Ball |
 | --- | --- |
-| HDMI_I2C_SCL | MUX_I2C_SCL (D4) |
-| HDMI_I2C_SDA | MUX_I2C_SDA (F4) |
-| CEC_CLK | BF25 |
-| CT_HPD | BW19 |
-| HDMI_CLK | BK31 |
-| HDMI_HS | CF12 |
-| HDMI_VS | BH19 |
-| HDMI_DE | BK19 |
-| HDMI_INT | BF16 |
-| HDMI_D0 | BF32 |
-| HDMI_D1 | CH12 |
-| HDMI_D2 | BM22 |
-| HDMI_D3 | BF21 |
-| HDMI_D4 | BE21 |
-| HDMI_D5 | BP22 |
-| HDMI_D6 | BR22 |
-| HDMI_D7 | BE25 |
-| HDMI_D8 | BU22 |
-| HDMI_D9 | BW28 |
-| HDMI_D10 | BU28 |
-| HDMI_D11 | BM31 |
-| HDMI_D12 | BR28 |
-| HDMI_D13 | BM28 |
-| HDMI_D14 | BK28 |
-| HDMI_D15 | BH28 |
-| HDMI_D16 | BF36 |
-| HDMI_D17 | BE43 |
-| HDMI_D18 | BU31 |
-| HDMI_D19 | BP31 |
-| HDMI_D20 | BR31 |
-| HDMI_D21 | BF29 |
-| HDMI_D22 | BF40 |
-| HDMI_D23 | BE29 |
+| HDMI_SCL | CR8 |
+| HDMI_SDA | DD3 |
+| CT_HPD | DN2 |
+| HDMI_CLK | CE19 |
+| HDMI_HS | DH1 |
+| HDMI_VS | DC1  |
+| HDMI_DE | DE1 |
+| HDMI_D0 | DH2 |
+| HDMI_D1 | DC2 |
+| HDMI_D2 | CV4 |
+| HDMI_D3 | CV6  |
+| HDMI_D4 | CV11 |
+| HDMI_D5 | CV14 |
+| HDMI_D6 | CV16 |
+| HDMI_D7 | CV19|
+| HDMI_D8 | CR11 |
+| HDMI_D9 | CR14 |
+| HDMI_D10 | CR19 |
+| HDMI_D11 | CH16 |
+| HDMI_D12 | CH19 |
+| HDMI_D13 | CH14 |
+| HDMI_D14 | CG23 |
+| HDMI_D15 | CE14 |
+| HDMI_D16 | CG26 |
+| HDMI_D17 | CD23 |
+| HDMI_D18 | CH4 |
+| HDMI_D19 | CA23 |
+| HDMI_D20 | BV11 |
+| HDMI_D21 | BV19 |
+| HDMI_D22 | BV16 |
+| HDMI_D23 | BV14 |
 
 
 <br>
