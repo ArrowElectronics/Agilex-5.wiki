@@ -2,7 +2,7 @@
 
 ## HDMI Output
 
-The HDMI connector (J7) is driven by a Texas Instruments [TFP410PAP](https://www.analog.com/en/products/adv7511w.html) HDMI Transmitter device.
+The HDMI connector (J7) is driven by a Texas Instruments [TFP410PAP](https://www.ti.com/product/TFP410/part-details/TFP410PAP) HDMI Transmitter device.
 The TFP410PAP is driven from the SoC FPGA with a parallel 24-bit bus and control signals described in the table below.
 All signals are driven from HVIO banks powered at 1.8V.
 
