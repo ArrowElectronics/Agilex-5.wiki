@@ -45,7 +45,7 @@ All signals are driven from HVIO banks powered at 1.8V.
 
 <br>
 
-## RJ-45 Connectors (J4 and J28)
+## RJ-45 Connectors (J3)
 
 There is 1 RJ-45 Ethernet connector on the AXE5-Falcon board which is driven by [KSZ9031](https://www.microchip.com/en-us/product/KSZ9031) Gigabit Ethernet PHY device.
 The PHY device is driven by the RGMII signals described below.
@@ -126,29 +126,208 @@ J25 is connected to 2 UARTs in the FPGA, one is UART0 of the HPS MUX and the oth
 | DBG_TXD | AJ2 |
 | DBG_RXD | AJ1 |
 
-<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/uart_j5.png" width="300" hspace="10" />
-
 <br>
 
 ## MIPI CSI-2
 
-### CSI0
+The Falcon board has 2 22-pin MIPI CSI-2 connectors (J8 and J9) for a camera.
 
-### CSI1
+### CSI0 (J8)
+J8 is ZIF FPC connector with 0.5mm pitch. Its pin assignment is listed below:
+The I2C pins CSI0_SCL/CSI0_SDA are driven from channel 2 of the I2C MUX (U45).
+
+| Signal Name | FPGA Ball | IO Voltage |
+| --- | --- | -- |
+| CSI0_GPIO0 | AE11 | 3.3V |
+| CSI0_GPIO1 | R6 | 3.3V |
+| MUX I2C_SCL | AC2 | 1.8V |
+| MUX I2C_SDA | AC1 | 1.8V |
+| CSI0_C_P | DP15 | VCCIO_2A_T* |
+| CSI0_C_N | DN15 | VCCIO_2A_T* |
+| CSI0_D0_P | DP20 | VCCIO_2A_T* |
+| CSI0_D0_N | DN17 | VCCIO_2A_T* |
+| CSI0_D1_P | DP22 | VCCIO_2A_T* |
+| CSI0_D1_N | DN20 | VCCIO_2A_T* |
+| CSI0_D2_P | DP10 | VCCIO_2A_T* |
+| CSI0_D2_N | DP13 | VCCIO_2A_T* |
+| CSI0_D3_P | DP7 | VCCIO_2A_T* |
+| CSI0_D3_N | DN10 | VCCIO_2A_T* |
+* 1.2V/1.3V depending on J17 setting. J17-1 to J17-2 = 1.2V, J17-2 to J17-3 = 1.3V AND SEL_1V3 I/O pin (1.8V FPGA pin BE8) = '1'
+
+
+
+### CSI1 (J9)
+J9 is ZIF FPC connector with 0.5mm pitch. Its pin assignment is listed below:
+The I2C pins CSI1_SCL/CSI1_SDA are driven from channel 1 of the I2C MUX (U45).
+
+| Signal Name | FPGA Ball | IO Voltage |
+| --- | --- | -- |
+| CSI1_GPIO0 | AV6 | 3.3V |
+| CSI1_GPIO1 | AV4 | 3.3V |
+| MUX I2C_SCL | AC2 | 1.8V |
+| MUX I2C_SDA | AC1 | 1.8V |
+| CSI1_C_P | DP15 | VCCIO_2A_T* |
+| CSI1_C_N | DN15 | VCCIO_2A_T* |
+| CSI1_D0_P | DJ21 | VCCIO_2A_T* |
+| CSI1_D0_N | DF21 | VCCIO_2A_T* |
+| CSI1_D1_P | DD21 | VCCIO_2A_T* |
+| CSI1_D1_N | DD18 | VCCIO_2A_T* |
+| CSI1_D2_P | DJ12 | VCCIO_2A_T* |
+| CSI1_D2_N | DF12 | VCCIO_2A_T* |
+| CSI1_D3_P | DD12 | VCCIO_2A_T* |
+| CSI1_D3_N | DD9 | VCCIO_2A_T* |
+* 1.2V/1.3V depending on J17 setting. J17-1 to J17-2 = 1.2V, J17-2 to J17-3 = 1.3V AND SEL_1V3 I/O pin (1.8V FPGA pin BE8) = '1'
+
 
 ## PMOD
 
+The dual-row PMOD connector (J16) is connected to HVIO pins driven at 3.3V.
+| Signal Name | FPGA Ball | PMOD Pin |
+| --- | --- | --- |
+| P0_IO1 | AH11 | 1 |
+| P0_IO2 | AE8 | 2 |
+| P0_IO3 | AE6 | 3 |
+| P0_IO4 | V4 | 4 |
+| P0_IO5 | AH14 | 7 |
+| P0_IO6 | V6 | 8 |
+| P0_IO7 | V11 | 9 |
+| P0_IO8 | AG23| 10 |
+
+
 ## Pi Hat
 
-## CRUVI LS
+The Falcon board provides a through hole footprint for a Pi Hat header (J4).
+It is connected to FPGA HVIO pins driven at 3.3V.
+
+| Signal Name | FPGA Ball | PiHat Pin |
+| --- | --- | --- |
+| GPIO2 | C14 | 2 |
+| GPIO3 | A13 | 5 |
+| GPIO4 | C11 | 7 |
+| GPIO5 | P2 | 29 |
+| GPIO6 | P1 | 31 |
+| GPIO7 | B5 | 26 |
+| GPIO8 | A10 | 24 |
+| GPIO9 | B15 | 21 |
+| GPIO10 | AH19 | 19 |
+| GPIO11 | C8 | 23 |
+| GPIO12 | F2 | 32 |
+| GPIO13 | U2 | 33 |
+| GPIO14 | A15 | 8 |
+| GPIO15 | B10 | 10 |
+| GPIO16 | V16 | 36 |
+| GPIO17 | H16 | 11 |
+| GPIO18 | B3 | 12 |
+| GPIO19 | Y1 | 35 |
+| GPIO20 | Y2 | 38 |
+| GPIO21 | C2 | 40 |
+| GPIO22 | H14 | 15 |
+| GPIO23 | H6 | 16 |
+| GPIO24 | H4 | 18 |
+| GPIO25 | R14 | 22 |
+| GPIO26 | AH16| 37 |
+| GPIO27 | H11| 13 |
+| ID_SCL | L1 | 28 |
+| ID_SDA | C6 | 27 |
+
+
+## CRUVI LS C
+The CRUVI LS C (J20) is a dual-row 2mm pitch connector. it is connected to HVIO pins driven at 3.3V.
+| Signal Name | FPGA Ball | CRUVI LS Pin |
+| --- | --- | --- |
+| C0 | BE11| 3 |
+| C1 | BR11 | 5 |
+| C2 | BH16 | 7  |
+| C3 | BH19 | 9 |
+| C4 | BR19 | 4 |
+| C5 | BH11 | 8 |
+| C6 | BE14 | 1 |
+| C7 | BR14 | 2 |
 
 ## CRUVI HS
+There are 3 CRUVI HS connectors (J1 (Z), J19 (Y), J21 (X)) on the Falcon board.
+J1 and J21 (X and Z) are connected to HSIO pins 
+In addition to differential pair signals, CRUVI HS connectors have single-ended signals driven from 3.3V HVIO pin.
+### HS_X
 
-### HSX
+| Signal Name | FPGA Ball | CRUVI HS J21 | IO Voltage |
+| --- | --- | -- | --- |
+| CX_REFCLK| CH6 | 11 | 3.3V |
+| CX_SMB_ALERT| CE8 | 3 | 3.3V |
+| CX_SMB_SCL | CE6 | 7 | 3.3V |
+| CX_SMB_SDA| DJ3 | 5 | 3.3V |
+| CX_B5_P | DD27 | 45 | VCCIO_2A_T* |
+| CX_B5_N | DD24 | 47 | VCCIO_2A_T* |
+| CX_B4_P | DD35 | 39 | VCCIO_2A_T* |
+| CX_B4_N | DD32 | 41 | VCCIO_2A_T* |
+| CX_B3_P | DJ35 | 33 | VCCIO_2A_T* |
+| CX_B3_N | DF35 | 35 | VCCIO_2A_T* |
+| CX_B2_P | DK32 | 27 | VCCIO_2A_T* |
+| CX_B2_N | DJ32 | 29 | VCCIO_2A_T* |
+| CX_A4_P | DJ27 | 38 | VCCIO_2A_T* |
+| CX_A4_N | DF27 | 40 | VCCIO_2A_T* |
+| CX_B0_P | DK39 | 15 | VCCIO_2A_B* |
+| CX_B0_N | DJ39 | 17 | VCCIO_2A_B* |
+| CX_B1_P | DP61 | 21 | VCCIO_2A_B** |
+| CX_B1_N | DN61 | 23 | VCCIO_2A_B* |
+| CX_A0_P | DP60 | 14 | VCCIO_2A_B* |
+| CX_A0_N | DN58 | 16 | VCCIO_2A_B* |
+| CX_A1_P | DP70 | 20 | VCCIO_2A_B* |
+| CX_A1_N | DN68 | 22 | VCCIO_2A_B* |
+| CX_A2_P | DN73 | 26 | VCCIO_2A_B* |
+| CX_A2_N | DN74 | 28 | VCCIO_2A_B* |
+| CX_A3_P | DP66 | 32 | VCCIO_2A_B* |
+| CX_A3_N | DN63 | 34 | VCCIO_2A_B* |
+| CX_A5_P | DP68 | 44 | VCCIO_2A_B* |
+| CX_A5_N | DN66 | 46 | VCCIO_2A_B* |
+| CX_HSIO | DJ42 | 2 | VCCIO_2A_B* |
+| CX_HSO | DF42 | 6 | VCCIO_2A_B* |
+| CX_HSI | DP47 | 10 | VCCIO_2A_B* |
+| CX_RESET | DN43 | 8 | VCCIO_2A_B* |
 
-### HSZ
+* VCCIO_2A_T Voltage : 1.2V/1.3V depending on J17 setting. J17-1 to J17-2 = 1.2V, J17-2 to J17-3 = 1.3V AND SEL_1V3 I/O pin (1.8V FPGA pin BE8) = '1'
+* VCCIO_2A_B Voltage : 1.3V when SEL_1V3 I/O pin (1.8V FPGA pin BE8) = '1', else 1.2V
 
-### HSY
+### HS_Z
+
+| Signal Name | FPGA Ball | CRUVI HS J1 | IO Voltage |
+| --- | --- | -- | --- |
+| CZ_REFCLK| BF23 | 11 | 3.3V |
+| CZ_SMB_ALERT| AV14 | 3 | 3.3V |
+| CZ_SMB_SCL | AV11 | 7 | 3.3V |
+| CZ_SMB_SDA | AV16| 5 | 3.3V |
+| CZ_B5_P | DP25 | 45 | VCCIO_2A_T* |
+| CZ_B5_N | DN25 | 47 | VCCIO_2A_T* |
+| CZ_B4_P | DP38 | 39 | VCCIO_2A_T* |
+| CZ_B4_N | DN38 | 41 | VCCIO_2A_T* |
+| CZ_B3_P | DP36 | 33 | VCCIO_2A_T* |
+| CZ_B3_N | DN33 | 35 | VCCIO_2A_T* |
+| CZ_B2_P | DP33 | 27 | VCCIO_2A_T* |
+| CZ_B2_N | DN30 | 29 | VCCIO_2A_T* |
+| CZ_A4_P | DP30 | 38 | VCCIO_2A_T* |
+| CZ_A4_N | DN28 | 40 | VCCIO_2A_T* |
+| CZ_B0_P | DP23 | 15 | VCCIO_2A_B* |
+| CZ_B0_N | DN22 | 17 | VCCIO_2A_B* |
+| CZ_B1_P | DD59 | 21 | VCCIO_2A_B* |
+| CZ_B1_N | DD56 | 23 | VCCIO_2A_B* |
+| CZ_A0_P | DK56 | 14 | VCCIO_2A_B* |
+| CZ_A0_N | DJ56 | 16 | VCCIO_2A_B* |
+| CZ_A1_P | DJ65 | 20 | VCCIO_2A_B* |
+| CZ_A1_N | DF65 | 22 | VCCIO_2A_B* |
+| CZ_A2_P | DD65 | 26 | VCCIO_2A_B* |
+| CZ_A2_N | DD62 | 28 | VCCIO_2A_B* |
+| CZ_A3_P | DJ59 | 32 | VCCIO_2A_B* |
+| CZ_A3_N | DF59 | 34 | VCCIO_2A_B* |
+| CZ_A5_P | DK62 | 44 | VCCIO_2A_B* |
+| CZ_A5_N | DJ62 | 46 | VCCIO_2A_B* |
+| CZ_HSIO | DJ48 | 2 | VCCIO_2A_B* |
+| CZ_HSO | DK48 | 6 | VCCIO_2A_B* |
+| CZ_HSI | DJ51 | 10 | VCCIO_2A_B* |
+| CZ_RESET | DD48 | 8 | VCCIO_2A_B* |
+* VCCIO_2A_T Voltage : 1.2V/1.3V depending on J17 setting. J17-1 to J17-2 = 1.2V, J17-2 to J17-3 = 1.3V AND SEL_1V3 I/O pin (1.8V FPGA pin BE8) = '1'
+* VCCIO_2A_B Voltage : 1.3V when SEL_1V3 I/O pin (1.8V FPGA pin BE8) = '1', else 1.2V
+
+### HS_Y
 
 
 ***
