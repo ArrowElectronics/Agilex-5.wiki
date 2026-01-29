@@ -7,5 +7,4 @@ Click on this link <a href="https://github.com/ArrowElectronics/Agilex-5/blob/ma
 
 ***
 
-**[Return - Developer Documentation](https://github.com/ArrowElectronics/Agilex-5/wiki/Agilex-5-E-Series-AXE5-Eagle-Development-Platform#developer-documentation)**\
-**[Return - AXE5-Eagle Development Platform](https://github.com/ArrowElectronics/Agilex-5/wiki/Agilex-5-E-Series-AXE5-Eagle-Development-Platform)**  
+**[Return - Developer Documentation](https://github.com/ArrowElectronics/Agilex-5/wiki/Agilex-5-E-Series-AXE5-Falcon-Development-Platform#developer-documentation)**   
