@@ -6,41 +6,25 @@ The HDMI connector (J7) is driven by a Texas Instruments [TFP410PAP](https://www
 The TFP410PAP is driven from the SoC FPGA with a parallel 24-bit bus and control signals described in the table below.
 All signals are driven from HVIO banks powered at 1.8V.
 
-| HDMI Signal | FPGA Ball |
-| --- | --- |
-| HDMI_SCL | CR8 |
-| HDMI_SDA | DD3 |
-| CT_HPD | DN2 |
-| HDMI_PD | DM2 |
-| HDMI_HTPLG | DF3 |
-| HDMI_CLK | CE19 |
-| HDMI_HS | DH1 |
-| HDMI_VS | DC1  |
-| HDMI_DE | DE1 |
-| HDMI_D0 | DH2 |
-| HDMI_D1 | DC2 |
-| HDMI_D2 | CV4 |
-| HDMI_D3 | CV6  |
-| HDMI_D4 | CV11 |
-| HDMI_D5 | CV14 |
-| HDMI_D6 | CV16 |
-| HDMI_D7 | CV19|
-| HDMI_D8 | CR11 |
-| HDMI_D9 | CR14 |
-| HDMI_D10 | CR19 |
-| HDMI_D11 | CH16 |
-| HDMI_D12 | CH19 |
-| HDMI_D13 | CH14 |
-| HDMI_D14 | CG23 |
-| HDMI_D15 | CE14 |
-| HDMI_D16 | CG26 |
-| HDMI_D17 | CD23 |
-| HDMI_D18 | CH4 |
-| HDMI_D19 | CA23 |
-| HDMI_D20 | BV11 |
-| HDMI_D21 | BV19 |
-| HDMI_D22 | BV16 |
-| HDMI_D23 | BV14 |
+| HDMI Signal | FPGA Ball || HDMI Signal | FPGA Ball |
+| --- | :---: | - | --- | :---: |
+| HDMI_SCL | CR8 || HDMI_SDA | DD3 |
+| CT_HPD | DN2 || HDMI_PD | DM2 |
+| HDMI_HTPLG | DF3 || HDMI_CLK | CE19 |
+| HDMI_HS | DH1 || HDMI_VS | DC1  |
+| HDMI_DE | DE1 ||||
+| HDMI_D0 | DH2 || HDMI_D1 | DC2 |
+| HDMI_D2 | CV4 || HDMI_D3 | CV6  |
+| HDMI_D4 | CV11 || HDMI_D5 | CV14 |
+| HDMI_D6 | CV16 || HDMI_D7 | CV19|
+| HDMI_D8 | CR11 || HDMI_D9 | CR14 |
+| HDMI_D10 | CR19 || HDMI_D11 | CH16 |
+| HDMI_D12 | CH19 || HDMI_D13 | CH14 |
+| HDMI_D14 | CG23 || HDMI_D15 | CE14 |
+| HDMI_D16 | CG26 || HDMI_D17 | CD23 |
+| HDMI_D18 | CH4 || HDMI_D19 | CA23 |
+| HDMI_D20 | BV11 || HDMI_D21 | BV19 |
+| HDMI_D22 | BV16 || HDMI_D23 | BV14 |
 
 
 <br>
@@ -52,23 +36,16 @@ The PHY device is driven by the RGMII signals described below.
 
 The KSX9031 is driven from the HPS EMAC2 connected to the HPS MUX and driven at 1.8V logic levels.
 
-| Signal Name | FPGA Ball |
-| --- | --- |
-| ETH_RST | P75 |
-| ETH_MDC | AK67 |
-| ETH_MDIO | U74|
-| ETH_TXCK | L75 |
-| ETH_TXCTL | N72|
-| ETH_RXCK | N71 |
-| ETH_RXCTL | AD72 |
-| ETH_TXD0 | F75 |
-| ETH_TXD1 | AD71 |
-| ETH_TXD2 | F74 |
-| ETH_TXD3 | AA71 |
-| ETH_RXD0 | K71 |
-| ETH_RXD1 | AK71 |
-| ETH_RXD2 | C74 |
-| ETH_RXD3 | D71 |
+| Signal Name | FPGA Ball || Signal Name | FPGA Ball |
+| --- | :---: | - | --- | :---: |
+| ETH_RST | P75 ||||
+| ETH_MDC | AK67 || ETH_MDIO | U74|
+| ETH_TXCK | L75 || ETH_RXCK | N71 |
+| ETH_TXCTL | N72|| ETH_RXCTL | AD72 |
+| ETH_TXD0 | F75 || ETH_RXD0 | K71 |
+| ETH_TXD1 | AD71 || ETH_RXD1 | AK71 |
+| ETH_TXD2 | F74 || ETH_RXD2 | C74 |
+| ETH_TXD3 | AA71 || ETH_RXD3 | D71 |
 
 <br>
 
@@ -79,7 +56,7 @@ The SD_DETECT is implemented using an HPS GPIO.
 All pins, except SD_DETECT, go through a level translator between the SoC FPGA 1.8V rail to the connector's 3.3V rail.
 
 | Signal Name | FPGA Ball |
-| --- | --- |
+| --- | :---: |
 | SD_CLK | AC74 |
 | SD_CMD | AK69 |
 | SD_DETECT | P74 |
@@ -98,7 +75,7 @@ The ULPI signals are connected to the HPS MUX.
 USB interface signals:
 
 | Signal Name | FPGA Ball |
-| --- | --- |
+| --- | :---: |
 | USB_STP | BC67 |
 | USB_NXT | BA75 |
 | USB_DIR | AY67 |
@@ -120,7 +97,7 @@ USB interface signals:
 J25 is connected to 2 UARTs in the FPGA, one is UART0 of the HPS MUX and the other is an optional debug UART, via an FTDI USB to UART bridge device (FT4232H).
 
 | Signal Name | FPGA Ball |
-| --- | --- |
+| --- | :---: |
 | UART0_TX | AJ84 |
 | UART0_RX | AJ75 |
 | DBG_TXD | AJ2 |
@@ -137,7 +114,7 @@ J8 is ZIF FPC connector with 0.5mm pitch. Its pin assignment is listed below:
 The I2C pins CSI0_SCL/CSI0_SDA are driven from channel 2 of the I2C MUX (U45).
 
 | Signal Name | FPGA Ball | IO Voltage |
-| --- | --- | -- |
+| --- | :---: | -- |
 | CSI0_GPIO0 | AE11 | 3.3V |
 | CSI0_GPIO1 | R6 | 3.3V |
 | MUX I2C_SCL | AC2 | 1.8V |
@@ -161,7 +138,7 @@ J9 is ZIF FPC connector with 0.5mm pitch. Its pin assignment is listed below:
 The I2C pins CSI1_SCL/CSI1_SDA are driven from channel 1 of the I2C MUX (U45).
 
 | Signal Name | FPGA Ball | IO Voltage |
-| --- | --- | -- |
+| --- | :---: | -- |
 | CSI1_GPIO0 | AV6 | 3.3V |
 | CSI1_GPIO1 | AV4 | 3.3V |
 | MUX I2C_SCL | AC2 | 1.8V |
@@ -183,7 +160,7 @@ The I2C pins CSI1_SCL/CSI1_SDA are driven from channel 1 of the I2C MUX (U45).
 
 The dual-row PMOD connector (J16) is connected to HVIO pins driven at 3.3V.
 | Signal Name | FPGA Ball | PMOD Pin |
-| --- | --- | --- |
+| --- | :---: | :---: |
 | P0_IO1 | AH11 | 1 |
 | P0_IO2 | AE8 | 2 |
 | P0_IO3 | AE6 | 3 |
@@ -199,42 +176,28 @@ The dual-row PMOD connector (J16) is connected to HVIO pins driven at 3.3V.
 The Falcon board provides a through hole footprint for a Pi Hat header (J4).
 It is connected to FPGA HVIO pins driven at 3.3V.
 
-| Signal Name | FPGA Ball | PiHat Pin |
-| --- | --- | --- |
-| GPIO2 | C14 | 2 |
-| GPIO3 | A13 | 5 |
-| GPIO4 | C11 | 7 |
-| GPIO5 | P2 | 29 |
-| GPIO6 | P1 | 31 |
-| GPIO7 | B5 | 26 |
-| GPIO8 | A10 | 24 |
-| GPIO9 | B15 | 21 |
-| GPIO10 | AH19 | 19 |
-| GPIO11 | C8 | 23 |
-| GPIO12 | F2 | 32 |
-| GPIO13 | U2 | 33 |
-| GPIO14 | A15 | 8 |
-| GPIO15 | B10 | 10 |
-| GPIO16 | V16 | 36 |
-| GPIO17 | H16 | 11 |
-| GPIO18 | B3 | 12 |
-| GPIO19 | Y1 | 35 |
-| GPIO20 | Y2 | 38 |
-| GPIO21 | C2 | 40 |
-| GPIO22 | H14 | 15 |
-| GPIO23 | H6 | 16 |
-| GPIO24 | H4 | 18 |
-| GPIO25 | R14 | 22 |
-| GPIO26 | AH16| 37 |
-| GPIO27 | H11| 13 |
-| ID_SCL | L1 | 28 |
-| ID_SDA | C6 | 27 |
+| Signal Name | FPGA Ball | PiHat Pin || Signal Name | FPGA Ball | PiHat Pin |
+| --- | :---: | :---: | - | --- | :---: | :---: |
+| ID_SCL | L1 | 28 || ID_SDA | C6 | 27 |
+| GPIO2 | C14 | 2 || GPIO3 | A13 | 5 |
+| GPIO4 | C11 | 7 || GPIO5 | P2 | 29 |
+| GPIO6 | P1 | 31 || GPIO7 | B5 | 26 |
+| GPIO8 | A10 | 24 || GPIO9 | B15 | 21 |
+| GPIO10 | AH19 | 19 || GPIO11 | C8 | 23 |
+| GPIO12 | F2 | 32 || GPIO13 | U2 | 33 |
+| GPIO14 | A15 | 8 || GPIO15 | B10 | 10 |
+| GPIO16 | V16 | 36 || GPIO17 | H16 | 11 |
+| GPIO18 | B3 | 12 || GPIO19 | Y1 | 35 |
+| GPIO20 | Y2 | 38 || GPIO21 | C2 | 40 |
+| GPIO22 | H14 | 15 || GPIO23 | H6 | 16 |
+| GPIO24 | H4 | 18 || GPIO25 | R14 | 22 |
+| GPIO26 | AH16| 37 || GPIO27 | H11| 13 |
 
 
 ## CRUVI LS C
 The CRUVI LS C (J20) is a dual-row 2mm pitch connector. it is connected to HVIO pins driven at 3.3V.
 | Signal Name | FPGA Ball | CRUVI LS Pin |
-| --- | --- | --- |
+| --- | :---: | :---: |
 | C0 | BE11| 3 |
 | C1 | BR11 | 5 |
 | C2 | BH16 | 7  |
@@ -251,7 +214,7 @@ In addition to differential pair signals, CRUVI HS connectors have single-ended 
 ### HS_X
 
 | Signal Name | FPGA Ball | CRUVI HS J21 | IO Voltage |
-| --- | --- | -- | --- |
+| --- | :---: | :---: | --- |
 | CX_REFCLK| CH6 | 11 | 3.3V |
 | CX_SMB_ALERT| CE8 | 3 | 3.3V |
 | CX_SMB_SCL | CE6 | 7 | 3.3V |
@@ -291,7 +254,7 @@ In addition to differential pair signals, CRUVI HS connectors have single-ended 
 ### HS_Z
 
 | Signal Name | FPGA Ball | CRUVI HS J1 | IO Voltage |
-| --- | --- | -- | --- |
+| --- | :---: | :---: | --- |
 | CZ_REFCLK| BF23 | 11 | 3.3V |
 | CZ_SMB_ALERT| AV14 | 3 | 3.3V |
 | CZ_SMB_SCL | AV11 | 7 | 3.3V |
@@ -328,6 +291,25 @@ In addition to differential pair signals, CRUVI HS connectors have single-ended 
 * VCCIO_2A_B Voltage : 1.3V when SEL_1V3 I/O pin (1.8V FPGA pin BE8) = '1', else 1.2V
 
 ### HS_Y
+J19 uses a CRUVI HS connector, but all of its signals are single-ended driven from 1.8V HVIO pins. It is wired to support 2 additional Ethernet ports. However, other [CRUVI-HS boards](https://www.trenz-electronic.de/en/Products/Trenz-Electronic/CRUVI/) which use a 1.8V interface can be used.
+The Trenz [CR00200-01](https://www.trenz-electronic.de/en/CRUVI-HS-Ethernet-Adapter-with-PHY/CR00200-01) and [CR00202-01](https://www.trenz-electronic.de/en/CRUVI-HS-Dual-Ethernet-Adapter-with-PHY/CR00202-01) 
+
+| Signal Name | FPGA Ball | CY Pin || Signal Name | FPGA Ball | CY Pin |
+| --- | :---: | :---: | - | --- | :---: | :---: |
+| RGMII_RESET | BR6 | 8 || RGMII_IRQ | BW2| 10 |
+| RGMII_MDC | BW1 | 6 || RGMII_MDIO | CB2| 2 |
+| RGMII0_TX_CK | CJ1 | 21 || RGMII1_TX_CK | AU2 | 45 |
+| RGMII0_RX_CK | CF2 | 27 || RGMII1_RX_CK | AP1 | 44 |
+| RGMII0_TX_CTRL | CJ2 | 23 || RGMII1_TX_CTRL | AU1 | 47 |
+| RGMII0_RX_CTRL | CF1 | 29 || RGMII1_RX_CTRL | AP2 | 46 |
+| RGMII0_TXD0 | DA1 | 39 || RGMII1_TXD0 | BL2 | 20 |
+| RGMII0_TXD1 | DA2 | 41 || RGMII1_TXD1 | BL1 | 22 |
+| RGMII0_TXD2 | CU2 | 32 || RGMII1_TXD2 | BH4 | 26 |
+| RGMII0_TXD3 | BV6 | 34 || RGMII1_TXD3 | BG2 | 28 |
+| RGMII0_RXD0 | CP1 | 38 || RGMII1_RXD0 | BD2 | 14 |
+| RGMII0_RXD1 | CP2 | 40 || RGMII1_RXD1 | BD1 | 16 |
+| RGMII0_RXD2 | CM1 | 33 || RGMII1_RXD2 | BH6 | 15 |
+| RGMII0_RXD3 | BV4 | 35 || RGMII1_RXD3 | BA1 | 17 |
 
 
 ***
