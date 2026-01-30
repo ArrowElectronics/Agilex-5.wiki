@@ -1,10 +1,9 @@
 
-[Agilex-5 Home](https://www.intel.com/content/www/us/en/products/details/fpga/agilex/5.html)   
-[Agilex-5 Documentation](https://www.intel.com/content/www/us/en/products/details/fpga/agilex/5/docs.html)   
-[Agilex-5 Pin Connection Guide](https://www.intel.com/content/www/us/en/docs/programmable/813266/current/pin-connection-guidelines-fpgas-and-socs.html)   
-[Agilex-5 Schematics Review Worksheet](https://www.intel.com/content/www/us/en/content-details/826415/agilex-5-device-schematic-review-worksheet-d-series-and-e-series.html)  
-[Agilex-5 Design Guidelines](https://www.intel.com/content/www/us/en/docs/programmable/813741/24-3-1/introduction-to-device-design-guidelines.html)   
-[Agilex-5 Pinout Spreadsheets](https://www.intel.com/content/www/us/en/products/details/fpga/agilex/5/docs.html?q=agilex-5%20pinout&s=Relevancy)   
+[Agilex-5 Home](https://www.altera.com/products/fpga/agilex/5)   
+[Agilex-5 Pin Connection Guide](https://docs.altera.com/r/docs/813266/current/pin-connection-guidelines-agilextm-5-fpgas-and-socs/pin-connection-guidelines-agilextm-5-fpgas-and-socs)   
+[Agilex-5 Schematics Review Worksheet](https://docs.altera.com/v/u/resources/826415/agilextm-5-device-schematic-review-worksheet-d-series-and-e-series)  
+[Agilex-5 Design Guidelines](https://docs.altera.com/r/docs/813741/25.3/device-design-guidelines-agilextm-5-fpgas-and-socs/introduction-to-agilextm-5-device-design-guidelines)   
+[Agilex-5 Pinout Spreadsheets](https://docs.altera.com/search?query=pin+information&value-filters=device_family~%2522Device+Families%257CAgilex+Families%257CAgilex+5%2522&content-lang=en-US&customSort=Relevance)   
 
 <br>  
 
