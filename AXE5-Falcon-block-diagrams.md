@@ -16,9 +16,9 @@ The AXE5-Falcon board contains an SoC FPGA device and many peripheral devices.
 This board has an A5EE013BB23BE6SCS SoC FPGA.
   - HPS:
     -	Dual ARM&reg; A55 and Dual ARM&reg; A76 CPUs
-    -	Up to 1.5 GHz max clock speed
-    -	Cortex-A55: 1.333 GHz, 32 KB L1, 128KB L2 Cache
-    -	Cortex-A76: 1.6 GHz, 64KB L1, 256KB L2 Cache
+    -	Up to 554 MHz max clock routing speed
+    -	Cortex-A55: 800 MHz, 32 KB L1, 128KB L2 Cache
+    -	Cortex-A76: 800 MHz, 64KB L1, 256KB L2 Cache
     -   1 MB shared L3 Cache
     -	48 Dedicated HPS I/O pins
     -   2 Hard Memory Controllers (LPDDR4, DDR4, LPDDR5)
