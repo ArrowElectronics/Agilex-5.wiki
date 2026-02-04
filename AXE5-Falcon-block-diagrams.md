@@ -11,7 +11,7 @@ The AXE5-Falcon board contains an SoC FPGA device and many peripheral devices.
 
 <br><br>
 
-<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/common/dot_1.png" width="30" valign="middle" />  [Intel Agilex 5 E-Series SoC]
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/common/dot_1.png" width="30" valign="middle" />  [Altera Agilex 5 E-Series SoC]
 
 This board has an A5EE013BB23BE6SCS SoC FPGA.
   - HPS:
@@ -31,7 +31,7 @@ This board has an A5EE013BB23BE6SCS SoC FPGA.
     - 192HSIO (1.05V - 1.3V) I/O pins
     - 2 Hard Memory Controllers (LPDDR4, LPDDR5, DDR4), x32
     - 14 MIPI D-PHY channels
-    - 2nd generation Intel Hyperflex Core architecture
+    - 2nd generation Altera Hyperflex Core architecture
 
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/common/dot_2.png" width="30" valign="middle" />  Shared HPS/FPGA [DDR4](https://www.micron.com/products/memory/dram-components/ddr4-sdram/part-catalog/part-detail/mt40a512m16tb-062e-r)  
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/common/dot_3.png" width="30" valign="middle" />  microSD Card Connector  
@@ -72,5 +72,5 @@ This board has an A5EE013BB23BE6SCS SoC FPGA.
 **[Return - AXE5-Falcon Development Platform](https://github.com/ArrowElectronics/Agilex-5/wiki/Agilex-5-E-Series-AXE5-Falcon-Development-Platform)**  
 **[Return - Developer Resources Page](https://github.com/ArrowElectronics/Agilex-5/wiki/Agilex-5-E-Series-AXE5-Falcon-Development-Platform#developer-starter-guides)**
 
-[Intel Agilex 5 E-Series SoC]: <https://www.intel.com/content/www/us/en/products/docs/programmable/agilex-5-e-series-fpga.html>
+[Altera Agilex 5 E-Series SoC]: <https://www.altera.com/products/fpga/agilex/5/e-series>
 
