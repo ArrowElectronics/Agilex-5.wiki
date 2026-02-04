@@ -1,6 +1,6 @@
 # AXE5-Falcon Bill of Material
 
-Click on this link <a href="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/Falcon/BOM-TEI0183-01-P001.csv">Download BOM</a>, to view the TEI0183-01 Bill of Materials.
+Click on this link <a href="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/Falcon/BOM-TEI0183-01-NHE22-B.csv">Download BOM</a>, to view the TEI0183-01 Bill of Materials.
 
 
 <br><br>
