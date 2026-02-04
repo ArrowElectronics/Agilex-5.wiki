@@ -7,8 +7,7 @@
 
 ## Kit Revisions
 
-1. AXE5-Falcon-ES0 (PCB Revision: TEI0185-02)
-1. AXE5-Falcon-ES  (PCB Revision: TEI0185-03)
+1. AXE5-Falcon (PCB Revision: TEI0183-01)
 
 <br>
 
