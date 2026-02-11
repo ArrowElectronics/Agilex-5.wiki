@@ -458,16 +458,16 @@ This section presents how to add the FSBL to the SOF file which is the output of
 
 #### Linux Environment
 
-        $ export PATH="<path to >/intelFPGA_pro/25.3/quartus/bin:$PATH"
+        $ export PATH="<path to >/altera_pro/25.3/quartus/bin:$PATH"
         $ cd $TOP_FOLDER/ghrd-socfpga/axe5_falcon_ghrd/output_files/
-        $ quartus_pfg -c axe5_Falcon_top.sof  axe5_falcon_top_hps.sof -o hps_path=$TOP_FOLDER/u-boot-socfpga/spl/u-boot-spl-dtb.hex
+        $ quartus_pfg -c axe5_falcon_top.sof  axe5_falcon_top_hps.sof -o hps_path=$TOP_FOLDER/u-boot-socfpga/spl/u-boot-spl-dtb.hex
 
 #### Windows Environment
 
         $ open a Nios V Command Shell
         $ cd <path to>/ghrd-socfpga/axe5_falcon_ghrd/output_files/
         $ copy u-boot-spl.ihex from the linux host to the output_files directory
-        $ quartus_pfg -c axe5_falcon_top.sof  axe5_Falcon_top_hps.sof -o hps_path=u-boot-spl-dtb.hex
+        $ quartus_pfg -c axe5_falcon_top.sof  axe5_falcon_top_hps.sof -o hps_path=u-boot-spl-dtb.hex
 
 ### Create an Integrated JIC file
 
@@ -475,7 +475,7 @@ This section shows how to take the integrated sof file and create a jic file tha
 
 #### Linux Environment
 
-        $ export PATH="<path to >/intelFPGA_pro/25.3/quartus/bin64:$PATH"        
+        $ export PATH="<path to >/altera_pro/25.3/quartus/bin64:$PATH"        
         $ cd $TOP_FOLDER/ghrd-socfpga/axe5_falcon_ghrd/output_files/
         $ quartus_pfg -c axe5_falcon_top.sof axe5_falcon_top.jic -o hps=on -o device=MT25QU256 -o flash_loader=A5EE013BB23BE6S -o hps_path=$TOP_FOLDER/u-boot-socfpga/spl/u-boot-spl-dtb.hex -o mode=ASX4
 
