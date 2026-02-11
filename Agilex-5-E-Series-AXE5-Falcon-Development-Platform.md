@@ -74,7 +74,10 @@ The AXE5-Falcon is an SoC board, based on Altera&reg; Agilex&trade; 5 E-Series S
 
 The following platforms are ready to be used in their existing state and do not require additional development effort
 
+<!--
 * [First Agilex 5 Reference Design](https://github.com/ArrowElectronics/Agilex-5/wiki/First-Agilex5-Reference-Design-Falcon)
+-->
+
 * [Command-line Linux](https://github.com/ArrowElectronics/Agilex-5/wiki/Command-Line-Linux-Falcon)
 
 ## Developer Documentation
