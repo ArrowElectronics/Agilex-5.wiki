@@ -58,7 +58,7 @@ The MSEL2 and MSEL1 DIP switches need to be set to the ON position (left) for Bo
 
 ## Flash the FPGA configuration file
 
-* Download the FPGA jic image [axe5_Falcon_top.hps.jic](https://axe5-Falcon.s3.amazonaws.com/QPDS25.1_REL_AGILEX5_GSRD_PR/axe5_Falcon_top.hps.jic)
+* Download the FPGA jic image [axe5_falcon_top.hps.jic](https://axe5-falcon.s3.amazonaws.com/QPDS25.1_REL_AGILEX5_GSRD_PR/axe5_falcon_top.hps.jic)
 
 Use the Intel Download cable when programming the AXE5-Falcon board from a Linux environment.
 
@@ -83,11 +83,11 @@ Two JTAG devices
 
 Option 1: One Device
 
-        $ quartus_pgm -c 1 -m jtag -o "pvi;axe5_Falcon_top.hps.jic@1"
+        $ quartus_pgm -c 1 -m jtag -o "pvi;axe5_falcon_top.hps.jic@1"
 
 Option 2: Two Devices
 
-        $ quartus_pgm -c 1 -m jtag -o "pvi;axe5_Falcon_top.hps.jic@2"
+        $ quartus_pgm -c 1 -m jtag -o "pvi;axe5_falcon_top.hps.jic@2"
 
 Program the device
 
@@ -115,7 +115,7 @@ Press the 'NCONFIG' button to boot the demo. This will initiate the following bo
 
 ## Access FPGA PIO from Linux
 
-RGB_LED2 is connected to a PIO peripheral in the FPGA. This is mapped via the HPS2FPGA Lightweight Bridge (LW HPS2FPGA) to the HPS.RGB_LED2 has been added as an LED device in Linux. This was done with the following [lines of code in the Device Tree]( https://github.com/ArrowElectronics/linux-socfpga/blob/socfpga-6.6.22-lts/arch/arm64/boot/dts/arrow/socfpga_agilex5_axe5_Falcon.dts#L69)
+RGB_LED2 is connected to a PIO peripheral in the FPGA. This is mapped via the HPS2FPGA Lightweight Bridge (LW HPS2FPGA) to the HPS.RGB_LED2 has been added as an LED device in Linux. This was done with the following [lines of code in the Device Tree]( https://github.com/ArrowElectronics/linux-socfpga/blob/socfpga-6.6.22-lts/arch/arm64/boot/dts/arrow/socfpga_agilex5_axe5_falcon.dts#L69)
 
 View the LEDs as devices
 
@@ -143,7 +143,7 @@ Reload the FPGA core image
 
 Open Quartus and load the compiled Project
 
-        $ File --> Open Project. Select axe5_Falcon_top.
+        $ File --> Open Project. Select axe5_falcon_top.
 
         $ Tools --> System Debugging Tools --> System Console
 
@@ -366,7 +366,7 @@ Compile the Quartus project
         $ Processing --> Start Compilation
 
 The following file is created:
-* $TOP_FOLDER/ghrd-socfpga/axe5_Falcon_ghrd/output_files/axe5_falcon_top.sof
+* $TOP_FOLDER/ghrd-socfpga/axe5_falcon_ghrd/output_files/axe5_falcon_top.sof
 
 ### Build Arm Trusted Firmware
 
@@ -517,7 +517,7 @@ Download the sof.
 
         $ quartus_pgm -c 1 -m jtag -o "p;axe5_falcon_top_hps.sof@n"
 
-Flash the QSPI. Use the Intel Download cable when programming the AXE5-Falcon board from a Linux environment.
+Flash the QSPI. Use the Intel Download cable when programming the AXE5-falcon board from a Linux environment.
 
         $ quartus_pgm -c 1 -m jtag -o "pvi;axe5_falcon_top.hps.jic@n"
 
