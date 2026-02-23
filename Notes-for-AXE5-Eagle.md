@@ -61,6 +61,7 @@ The current status of the development kit is listed below.
 | SFPA *** | EHIP 10G | Y |
 | SFPB *** | EHIP 10G | Y |
 | MIPI | MIPI D-PHY  | Y |
+| MIPI | CSI-2 RX | Y |
 | FMC ** | Loopback mode  | Y |
 | CRUVI HS | CRUVI adapter  | Y |
 | CRUVI LS | CRUVI adapter  | Y |
