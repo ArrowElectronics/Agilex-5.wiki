@@ -459,7 +459,7 @@ The ADIN1300 reset signal is driven by the HPS GPIO1 IO10 Data Register bit. Set
 
 Assert and deassert the PHY reset signal
 
-        $ mw.l 0x10c03300 0x00000410; mw.l 0x10c03300 0x00000000; w.l 0x10c03300 0x00000410;
+        $ mw.l 0x10c03300 0x00000410; mw.l 0x10c03300 0x00000000; mw.l 0x10c03300 0x00000410;
 
 #### Specify the router gateway address and board ip address
 
