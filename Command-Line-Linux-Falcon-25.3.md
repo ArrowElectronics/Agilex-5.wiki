@@ -32,14 +32,10 @@ The following components are required for the demo:
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/Falcon/yocto-linux.png" width="600" hspace="20"/><br>
 
 ### Assemble the Hardware
-* Insert the SD card in the J24 cage, on the right hand of the board.
 
-<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/sdcard_j24.png" width="200" hspace="20"/><br>
-
-* Attach the USB C cable to the USB (J5) connector
+* Insert the SD card in the SD card cage, on the under side of the board.
+* Attach the USB C cable to the USB (J25) connector
  
- <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/uart_j5.png" width="200" hspace="20"/><br>
-
 ## Flash the FPGA configuration file
 
 * Download the FPGA jic image [axe5_falcon_top.hps.jic](https://axe5-falcon.s3.amazonaws.com/QPDS25.1_REL_AGILEX5_GSRD_PR/axe5_falcon_top.hps.jic)
@@ -77,19 +73,19 @@ This will take a few minutes to complete.
 
 ## Connect to the target terminal
 
+The AXE5-Falcon exposes two COM ports. One is driven from the FPGA and the other from the HPS. Select the higher COM port number that is exposed (HPS).
+
 * Launch a terminal program (like _Tera Term VT_ or _Putty_) and connect using __serial port__
 * Select __115200__ baud
 * __[Select the appropriate target COM port](https://superuser.com/questions/1059447/how-to-check-com-ports-in-windows-10)__
 
 ## Run the demo
 
-Press the 'NCONFIG' button to boot the demo. This will initiate the following boot process.
+Press the 'CONF' button to boot the demo. This will initiate the following boot process.
 
-<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/nconfig_button.png" width="300" hspace="20"/><br>
-
-* The Secure Device Manager (SDM) will read the jic file. This contains the FPGA image and the U-boot First Stage Boot Loader (FSBL)
-* When the FPGA is configured, the SDM will release the Arm processor cluster in the Hard Processing System (HPS) from reset.
-* The Arm processor cluster then boots U-boot and Linux from the SD card
+* The Secure Device Manager (SDM) will read the jic file. This contains a partial FPGA image and the U-boot First Stage Boot Loader (FSBL). The partial image provides the HPS access to DDR and HPS I/O pins.
+* The SDM releases the Arm processor cluster in the Hard Processing System (HPS) from reset.
+* The Arm processor cluster then boots U-boot which completes the FPGA configuration. It then proceeds to boot Linux from the SD card
 * The Linux password is root
 
 ## [Boot log](https://github.com/ArrowElectronics/Agilex-5/wiki/Boot-log-25-1)
