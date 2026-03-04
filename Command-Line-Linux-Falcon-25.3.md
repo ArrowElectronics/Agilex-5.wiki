@@ -26,41 +26,23 @@ To run the Yocto Linux Command-Line demo, follow the steps below:
 The following components are required for the demo:
 
 * AXE5-Falcon (TEI0183) development board,
-* 12VDC 40W power supply
-* USB Cable (for the USB Blaster III and the HPS UART)
-* 8GB SD card
+* USB C to C Cable (for the USB Blaster III, HPS UART, and power)
+* 2GB SD card
 
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/yocto-linux.png" width="800" hspace="20"/><br>
-
-Depending on the kit revision, additional components may need to be obtained. Please click on [this link](https://github.com/ArrowElectronics/Agilex-5/wiki/Notes-for-AXE5-Falcon#development-kit-contents) to review.
-
-### Configure the MSEL DIP Switches
-
-The MSEL2 and MSEL1 DIP switches need to be set to the ON position (left) for Boot from QSPI configuration.
-
-<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/msel_for_qspi_boot.png" width="200" hspace="20"/><br>
 
 ### Assemble the Hardware
 * Insert the SD card in the J24 cage, on the right hand of the board.
 
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/sdcard_j24.png" width="200" hspace="20"/><br>
 
-* Attach the micro-USB cable to UART (J5) connector
+* Attach the USB C cable to the USB (J5) connector
  
  <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/uart_j5.png" width="200" hspace="20"/><br>
-
-* Plug the Arrow-USB-Blaster (TEI0004-02) into J34 with the USB connector facing to the right.
-
-<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/arrow-blaster.png" width="200" hspace="20"/><br>
-
-* Connect the power supply to the AXE5-Falcon J29 barrel connector
-* Plug the AC-DC adapter into an AC outlet
 
 ## Flash the FPGA configuration file
 
 * Download the FPGA jic image [axe5_falcon_top.hps.jic](https://axe5-falcon.s3.amazonaws.com/QPDS25.1_REL_AGILEX5_GSRD_PR/axe5_falcon_top.hps.jic)
-
-Use the Intel Download cable when programming the AXE5-Falcon board from a Linux environment.
 
 The FPGA JTAG chain will expose 1 or 2 devices when auto-detected from the programmer. Follow the appropriate instructions to program the Agilex 5 FPGA for either scenario. 
 
@@ -95,7 +77,6 @@ This will take a few minutes to complete.
 
 ## Connect to the target terminal
 
-* A wired Micro USB serial port connection between the host PC and the embedded target is required
 * Launch a terminal program (like _Tera Term VT_ or _Putty_) and connect using __serial port__
 * Select __115200__ baud
 * __[Select the appropriate target COM port](https://superuser.com/questions/1059447/how-to-check-com-ports-in-windows-10)__
@@ -272,16 +253,6 @@ Verify the data from HPS (u-boot)
 Verify the data from the FPGA (System Console)
 
         $ master_read_32 $fpga_emif_only_master 0x00000000 0x040
-
-#### FPGA master writes data to FPGA DRAM via local FPGA EMIF master
-
-Write data to the FPGA DRAM (System Console)
-
-        $ master_write_32 $fpga_emif_only_master 0x00000000 0x98765432
-
-Verify the data from HPS (u-boot)
-
-        $ md.l 0x40000000 1
 
 ## Build Instructions
 
