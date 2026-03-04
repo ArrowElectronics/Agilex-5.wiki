@@ -598,24 +598,7 @@ Flush the changes to the SD card.
         $ devmem2 0x28000000 w
 
 ## Release Notes
-1. Quick Start
-    1. Added "Access FPGA and HPS Bridges" section
-1. Build 
-    1. Changed boot operation from FPGA first to HPS first.
-1. HPS EMAC2 enabled. To enable in linux, edit /etc/network/interface and reboot to utilize.
-1. U-boot build flow modified. 
-    1. defconfig - uses standard socfpga_agilex5_defconfig file plus custom config fragment for customization.
-    1. config fragment defines custom bootcommand for the Falcon board.
-    1. boot script flow removed.
-1. Linux build flow modified. 
-    1. defconfig - uses standard defconfig file plus custom config fragment for customization.
-    1. kernel.itb flow removed.
-1. Added "Configure the FPGA with a Device Tree Overlay" section
-
-
-
-
-
+1. Initial release
 
 
 ***
