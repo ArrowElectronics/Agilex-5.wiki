@@ -29,7 +29,7 @@ The following components are required for the demo:
 * USB C to C Cable (for the USB Blaster III, HPS UART, and power)
 * 2GB SD card
 
-<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/yocto-linux.png" width="800" hspace="20"/><br>
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/Falcon/yocto-linux.png" width="800" hspace="20"/><br>
 
 ### Assemble the Hardware
 * Insert the SD card in the J24 cage, on the right hand of the board.
