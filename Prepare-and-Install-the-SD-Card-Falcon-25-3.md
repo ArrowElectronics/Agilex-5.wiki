@@ -17,7 +17,7 @@ Press the ___Write___ button
 
 Download the SD Card Image.
 
-        $ wget https://axe5-eagle.s3.amazonaws.com/QPDS25.1_REL_AGILEX5_GSRD_PR/sdcard.img
+        $ wget https://axe5-falcon.s3.us-east-1.amazonaws.com/QPDS25.3_REL_AGILEX5_REFDES/sdcard.img
 
 Insert the SD Adaptor. Use Windows Explorer to determine the drive letter
 
