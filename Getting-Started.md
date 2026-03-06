@@ -1,4 +1,4 @@
-Upon receipt of a new AXE5-Eagle-ES0 or AXE5-Eagle-ES board
+Upon receipt of a new AXE5-Falcon board
 
 1. Review the [Development Kit Contents](https://github.com/ArrowElectronics/Agilex-5/wiki/Notes-for-AXE5-Eagle#development-kit-contents) list to determine which additional equipment is required to utilize this platform.
 1. Visit the [Unboxing](https://github.com/ArrowElectronics/Agilex-5/wiki/Unboxing) page for an initial power on experience.
