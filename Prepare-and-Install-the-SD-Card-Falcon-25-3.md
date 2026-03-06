@@ -1,4 +1,4 @@
-**Note : This requires a 8GB micro-SD card**
+**Note : This requires a 2GB micro-SD card**
 
 ### Copy the bootable image to the SD card using a Windows host
 Download the SD card image [sdcard.img](https://axe5-falcon.s3.us-east-1.amazonaws.com/QPDS25.3_REL_AGILEX5_REFDES/sdcard.img)
