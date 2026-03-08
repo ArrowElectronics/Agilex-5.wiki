@@ -339,7 +339,7 @@ The following file is created:
 
         $ cd $TOP_FOLDER
         $ rm -rf arm-trusted-firmware
-        $ git clone -b QPDS25.3_REL_GSRD_PR_FALCONhttps://github.com/ArrowElectronics/arm-trusted-firmware arm-trusted-firmware
+        $ git clone -b QPDS25.3_REL_GSRD_PR_FALCON https://github.com/ArrowElectronics/arm-trusted-firmware arm-trusted-firmware
         $ cd arm-trusted-firmware
         $ make -j 48 PLAT=agilex5 bl31 
 
@@ -350,7 +350,7 @@ The following file is created:
 
         $ cd $TOP_FOLDER 
         $ rm -rf u-boot-socfpga 
-        $ git clone -b QPDS25.3_REL_GSRD_PR_FALCONhttps://github.com/ArrowElectronics/u-boot-socfpga u-boot-socfpga 
+        $ git clone -b QPDS25.3_REL_GSRD_PR_FALCON https://github.com/ArrowElectronics/u-boot-socfpga u-boot-socfpga 
         $ cd u-boot-socfpga
 
         enable dwarf4 debug info, for compatibility with arm ds
