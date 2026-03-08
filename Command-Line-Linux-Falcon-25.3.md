@@ -273,10 +273,10 @@ This build flow is derived from the instructions on the [Building Bootloader for
 
 | __Component__ | __Location__ | __Branch__ | __Tag/Commit ID__ |
 | --- | --- | --- | --- |
-| GHRD | [https://github.com/ArrowElectronics/ghrd-socfpga](https://github.com/ArrowElectronics/ghrd-socfpga) | master | [QPDS25.3_REL_GSRD_PR](https://github.com/ArrowElectronics/ghrd-socfpga/releases/tag/QPDS25.3_REL_GSRD_PR)/d7f20d009cbe3c136f0d7c5058aec52f41742ece |
-| Linux | [https://github.com/ArrowElectronics/linux-socfpga](https://github.com/ArrowElectronics/linux-socfpga) | socfpga-6.12.11-lts | [QPDS25.1_REL_GSRD_PR](https://github.com/ArrowElectronics/linux-socfpga/releases/tag/QPDS25.3_REL_GSRD_PR)/b57126d05dcb9abaa5854ae8a866c6499b87d750 |
-| U-Boot | [https://github.com/ArrowElectronics/u-boot-socfpga](https://github.com/ArrowElectronics/u-boot-socfpga) | socfpga_v2025.01 | [QPDS25.1_REL_GSRD_PR](https://github.com/ArrowElectronics/u-boot-socfpga/releases/tag/QPDS25.3_REL_GSRD_PR)/8f306de87f592181b3cb55c8e224309b6c6ec001 |
-| Arm Trusted Firmware | [https://github.com/ArrowElectronics/arm-trusted-firmware](https://github.com/ArrowElectronics/arm-trusted-firmware) | socfpga_v2.12.0 | [QPDS25.3_REL_GSRD_PR](https://github.com/ArrowElectronics/arm-trusted-firmware/releases/tag/QPDS25.3_REL_GSRD_PR)/58e71a6f67a332c9e3cecf7fdaab80fbc3d40238 |
+| GHRD | [https://github.com/ArrowElectronics/ghrd-socfpga](https://github.com/ArrowElectronics/ghrd-socfpga) | master | [QPDS25.3_REL_GSRD_PR_FALCON](https://github.com/ArrowElectronics/ghrd-socfpga/releases/tag/QPDS25.3_REL_GSRD_PR_FALCON)/d7f20d009cbe3c136f0d7c5058aec52f41742ece |
+| Linux | [https://github.com/ArrowElectronics/linux-socfpga](https://github.com/ArrowElectronics/linux-socfpga) | socfpga-6.12.11-lts | [QPDS25.3_REL_GSRD_PR_FALCON](https://github.com/ArrowElectronics/linux-socfpga/releases/tag/QPDS25.3_REL_GSRD_PR_FALCON)/b57126d05dcb9abaa5854ae8a866c6499b87d750 |
+| U-Boot | [https://github.com/ArrowElectronics/u-boot-socfpga](https://github.com/ArrowElectronics/u-boot-socfpga) | socfpga_v2025.01 | [QPDS25.3_REL_GSRD_PR_FALCON](https://github.com/ArrowElectronics/u-boot-socfpga/releases/tag/QPDS25.3_REL_GSRD_PR_FALCON)/8f306de87f592181b3cb55c8e224309b6c6ec001 |
+| Arm Trusted Firmware | [https://github.com/ArrowElectronics/arm-trusted-firmware](https://github.com/ArrowElectronics/arm-trusted-firmware) | socfpga_v2.12.0 | [QPDS25.3_REL_GSRD_PR_FALCON](https://github.com/ArrowElectronics/arm-trusted-firmware/releases/tag/QPDS25.3_REL_GSRD_PR_FALCON)/58e71a6f67a332c9e3cecf7fdaab80fbc3d40238 |
 
 ### Prerequisites
 
@@ -316,7 +316,7 @@ For Linux, specify the path to the Quartus installation
 Clone the repository
 
         $ cd $TOP_FOLDER
-        $ git clone -b QPDS25.1_REL_GSRD_PR https://github.com/ArrowElectronics/ghrd-socfpga ghrd-socfpga
+        $ git clone -b QPDS25.3_REL_GSRD_PR_FALCON https://github.com/ArrowElectronics/ghrd-socfpga ghrd-socfpga
         $ cd ghrd-socfpga/axe5_falcon_ghrd
 
 Open Quartus and load the Project
@@ -339,7 +339,7 @@ The following file is created:
 
         $ cd $TOP_FOLDER
         $ rm -rf arm-trusted-firmware
-        $ git clone -b QPDS25.3_REL_GSRD_PR https://github.com/ArrowElectronics/arm-trusted-firmware arm-trusted-firmware
+        $ git clone -b QPDS25.3_REL_GSRD_PR_FALCONhttps://github.com/ArrowElectronics/arm-trusted-firmware arm-trusted-firmware
         $ cd arm-trusted-firmware
         $ make -j 48 PLAT=agilex5 bl31 
 
@@ -350,7 +350,7 @@ The following file is created:
 
         $ cd $TOP_FOLDER 
         $ rm -rf u-boot-socfpga 
-        $ git clone -b QPDS25.3_REL_GSRD_PR https://github.com/ArrowElectronics/u-boot-socfpga u-boot-socfpga 
+        $ git clone -b QPDS25.3_REL_GSRD_PR_FALCONhttps://github.com/ArrowElectronics/u-boot-socfpga u-boot-socfpga 
         $ cd u-boot-socfpga
 
         enable dwarf4 debug info, for compatibility with arm ds
@@ -383,7 +383,7 @@ Download and compile Linux
 
         $ cd $TOP_FOLDER 
         $ rm -rf linux-socfpga
-        $ git clone -b QPDS25.3_REL_GSRD_PR https://github.com/ArrowElectronics/linux-socfpga linux-socfpga 
+        $ git clone -b QPDS25.3_REL_GSRD_PR_FALCON https://github.com/ArrowElectronics/linux-socfpga linux-socfpga 
         $ cd linux-socfpga
 
         add arrow dts folder as Makefile option 
