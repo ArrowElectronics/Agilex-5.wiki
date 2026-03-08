@@ -408,9 +408,9 @@ The rootfs has been built and can be downloaded from the links below. Download b
 
 * $TOP_FOLDER/yocto/build/tmp/deploy/images/agilex5/
 
-[core-image-minimal-agilex5.rootfs-20240513114121.tar.gz](https://axe5-falcon.s3.us-east-1.amazonaws.com/Workshops/core-image-minimal-agilex5.rootfs-20240513114121.tar.gz)
+[core-image-minimal-agilex5.rootfs-20240513114121.tar.gz](https://axe5-eagle.s3.us-east-1.amazonaws.com/Workshops/core-image-minimal-agilex5.rootfs-20240513114121.tar.gz)
 
-[core-image-minimal-agilex5.rootfs.tar.gz](https://axe5-falcon.s3.us-east-1.amazonaws.com/Workshops/core-image-minimal-agilex5.rootfs.tar.gz)
+[core-image-minimal-agilex5.rootfs.tar.gz](https://axe5-eagle.s3.us-east-1.amazonaws.com/Workshops/core-image-minimal-agilex5.rootfs.tar.gz)
 
 #### Build the Rootfs
 
