@@ -433,7 +433,7 @@ This section presents how to add the FSBL to the SOF file which is the output of
 
         $ open a Nios V Command Shell
         $ cd <path to>/ghrd-socfpga/axe5_falcon_ghrd/output_files/
-        $ copy u-boot-spl.ihex from the linux host to the output_files directory
+        $ copy u-boot-spl-dtb.hex from the linux host to the output_files directory
         $ quartus_pfg -c axe5_falcon_top.sof  axe5_falcon_top_hps.sof -o hps_path=u-boot-spl-dtb.hex
 
 ### Create an Integrated JIC file
