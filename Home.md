@@ -28,7 +28,7 @@ Arrow Electronics developed various workshops using the Intel&reg; Agilex&reg; 5
 <br>
 
 ## Development Platforms
-* Arrow [AXE5-Eagle Development Platform] featuring the Altera Agilex&reg; 5 E-Series
+* Arrow [AXE5-Eagle Development Platform (ES)] featuring the Altera Agilex&reg; 5 E-Series
 * Arrow [AXE5-Falcon Development Platform] featuring the Altera Agilex&reg; 5 E-Series
 * Arrow [AXE5000 Development Platform] featuring the Altera Agilex&reg; 5 E-Series
 
