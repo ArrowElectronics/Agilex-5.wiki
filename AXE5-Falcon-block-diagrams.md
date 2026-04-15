@@ -18,7 +18,6 @@ This board has an A5EE013BB23BE6SCS SoC FPGA.
     -	Dual ARM&reg; A55 and Dual ARM&reg; A76 CPUs
     -	Up to 554 MHz max clock routing speed
     -	Cortex-A55: 800 MHz, 32 KB L1, 128KB L2 Cache
-    -	Cortex-A76: 800 MHz, 64KB L1, 256KB L2 Cache
     -   1 MB shared L3 Cache
     -	48 Dedicated HPS I/O pins
     -   2 Hard Memory Controllers (LPDDR4, DDR4, LPDDR5)
@@ -28,7 +27,7 @@ This board has an A5EE013BB23BE6SCS SoC FPGA.
     - 2,340 (1.43Mb) MLAB Memory
     - 376 18x19 Multipliers 
     - 160 HVIO (1.8V - 3.3V) I/O pins
-    - 192HSIO (1.05V - 1.3V) I/O pins
+    - 192 HSIO (1.05V - 1.3V) I/O pins
     - 2 Hard Memory Controllers (LPDDR4, LPDDR5, DDR4), x32
     - 14 MIPI D-PHY channels
     - 2nd generation Altera Hyperflex Core architecture
