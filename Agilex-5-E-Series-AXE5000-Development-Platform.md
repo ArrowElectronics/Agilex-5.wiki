@@ -60,9 +60,9 @@ The AXE5000 is an FPGA board, based on Altera&reg; Agilex&trade; 5 E-Series FPGA
 The following platforms are ready to be used in their existing state and do not require additional development effort
 
 * [First Agilex 5 Reference Design](https://github.com/ArrowElectronics/Agilex-5/wiki/First-Agilex5-Reference-Design-AXE5000)
-* [First Nios V Reference Design](https://github.com/ArrowElectronics/Agilex-5/wiki/First-Nios-V-Reference-Design-AXE5000)
+* [First Nios&reg V Reference Design](https://github.com/ArrowElectronics/Agilex-5/wiki/First-Nios-V-Reference-Design-AXE5000)
 * [Accelerometer/Temperature/Power Reference Design](https://github.com/ArrowElectronics/Agilex-5/wiki/Accelerometer-Temperature-Power-Reference-Design-AXE5000)
-* [Nios V/g Boot Copier Reference Design](https://github.com/ArrowElectronics/Agilex-5/wiki/NiosVg-Boot-Copier-Reference-Design-AXE5000)
+* [Nios&reg V/g Boot Copier Reference Design](https://github.com/ArrowElectronics/Agilex-5/wiki/NiosVg-Boot-Copier-Reference-Design-AXE5000)
 
 
 
