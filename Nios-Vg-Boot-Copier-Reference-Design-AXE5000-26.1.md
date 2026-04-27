@@ -1,9 +1,8 @@
 # Under Construction
 
 # Table of Contents
-[Introduction](#introduction)
 [Quick Start Guide](#quick-start-guide)\
-[Build Instructions](#build-instructions)\
+[Build Instructions](#build-instructions)
 
 ## Quick Start Guide
 
