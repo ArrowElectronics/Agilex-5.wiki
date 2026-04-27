@@ -1,0 +1,1 @@
+[26.1](https://github.com/ArrowElectronics/Agilex-5/wiki/Nios-Vg-Boot-Copier-Reference-Design-AXE5000-26.1)
