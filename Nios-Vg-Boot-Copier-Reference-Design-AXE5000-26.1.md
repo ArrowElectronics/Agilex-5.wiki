@@ -49,7 +49,9 @@ The following components are required for the demo:
 
 * Plug the USB Cable into J9, the USB C connector.
 
-## Program the FPGA JIC file
+## Flash the FPGA Configuration File
+
+* Download the FPGA jic image [axe5000_top.jic](https://axe5-eagle.s3.amazonaws.com/QPDS26.1_REL_AGILEX5_GSRD_PR/axe5000_top.jic)
 
 Open the Quartus Programmer
 
@@ -61,15 +63,7 @@ Open the Quartus Programmer
 
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/prog_auto_2_jtag.png" width="400" hspace="20"/><br>
 
-Select the A5EC008BM16AE device in the topology diagram
-
-## Flash the FPGA Configuration File
-
-* Download the FPGA jic image [axe5000_top.jic](https://axe5-eagle.s3.amazonaws.com/QPDS26.1_REL_AGILEX5_GSRD_PR/axe5000_top.jic)
-
-### Open the Quartus Programmer
-
-### Program the device
+### Flash the QSPI device
 
 This will take a few minutes to complete.
 
@@ -77,9 +71,7 @@ This will take a few minutes to complete.
         $ Click the 'Program/Configure' check box.
         $ Processing --> Start
 
-Add image
-
-This will take a few seconds to complete.
+This will take up to a minute to complete.
 
 ## Run the Demo
 
@@ -87,7 +79,7 @@ This will take a few seconds to complete.
 
          $ Open Tera-Term or equivalent terminal program
          $ set its baud rate to 115200
-         $ Press S2 button to reconfigure the FPGA
+         $ Press the S1 button to configure the FPGA
 
 Each time S2 is pressed, the readings are refreshed.
 
