@@ -23,7 +23,7 @@ This reference design demonstrates a Nios&reg; V/g processor copying an applicat
 
 The reference design includes
 
-* Nios@reg; V/g Microcontroller
+* Nios&reg; V/g Microcontroller
 * Onchip RAM (64KB)
 * SLL xSPI (HyperRAM) memory controller
 * System ID peripheral
