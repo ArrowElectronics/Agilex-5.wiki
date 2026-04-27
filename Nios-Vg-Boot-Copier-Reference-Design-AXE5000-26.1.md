@@ -6,9 +6,7 @@
 
 ## Quick Start Guide
 
-This _Quick Start Guide_ describes the hardware and software setup needed to run the _Yocto Linux Command-Line demo_.
-
-In this demo configuration, the Agilex&reg; 5 E boots a Yocto Linux Distribution which uses a terminal emulator to communicate with the user.
+This _Quick Start Guide_ describes the hardware and software setup needed to run the Nios&reg; V/g Boot Copier reference design.
 
 To run the Yocto Linux Command-Line demo, follow the steps below:
 1. [Overview](#overview)
@@ -19,7 +17,7 @@ To run the Yocto Linux Command-Line demo, follow the steps below:
 
 ## Overview
 
-This reference design demonstrates a Nios@reg; V/g processor copying a User Application from QSPI flash to HyperRAM, and then executing from HyperRAM. The Nios V/g processor has optional instruction and data caches that facilitate efficient execution from HyperRAM.
+This reference design demonstrates a Nios&reg; V/g processor copying an application payload from QSPI flash to HyperRAM. When this is complete, it determines the entry point of the application, and executes it from HyperRAM. The Nios V/g processor has optional instruction and data caches that facilitate efficient execution from HyperRAM.
 
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/axe5000_assembly.png" width="600" hspace="20"/><br>
 
