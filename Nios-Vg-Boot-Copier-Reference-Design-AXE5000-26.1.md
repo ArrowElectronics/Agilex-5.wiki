@@ -1,0 +1,154 @@
+# Under Construction
+
+# Table of Contents
+[Introduction](#introduction)
+[Quick Start Guide](#quick-start-guide)\
+[Build Instructions](#build-instructions)\
+
+## Quick Start Guide
+
+This _Quick Start Guide_ describes the hardware and software setup needed to run the _Yocto Linux Command-Line demo_.
+
+In this demo configuration, the Agilex&reg; 5 E boots a Yocto Linux Distribution which uses a terminal emulator to communicate with the user.
+
+To run the Yocto Linux Command-Line demo, follow the steps below:
+1. [Overview](#overview)
+1. Install the Quartus Prime Pro Programmer
+1. [Configure the Board for the Demo](#configure-the-board-for-the-demo)
+1. [Flash the FPGA configuration file](#flash-the-fpga-configuration-file). 
+1. [Run the Demo](#run-the-demo)
+
+## Overview
+
+This reference design demonstrates a Nios@reg; V/g processor copying a User Application from QSPI flash to HyperRAM, and then executing from HyperRAM. The Nios V/g processor has optional instruction and data caches that facilitate efficient execution from HyperRAM.
+
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/axe5000_assembly.png" width="600" hspace="20"/><br>
+
+The reference design includes
+
+* Nios@reg; V/g Microcontroller
+* Onchip RAM (64KB)
+* SLL xSPI (HyperRAM) memory controller
+* System ID peripheral
+* Mailbox Client
+* Push-Button
+* RGB LED
+* Light Weight UART
+
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/AXE5000/Boot_copier.png" width="700" hspace="20"/><br>
+
+## Configure the Board for the Demo
+
+The following components are required for the demo:
+
+* AXE5000 (TEI0181) development board,
+* USB C Cable
+
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/AXE5000/AXE5000.png" width="400" hspace="20"/><br>
+
+### Assemble the Hardware
+
+* Plug the USB Cable into J9, the USB C connector.
+
+## Program the FPGA JIC file
+
+Open the Quartus Programmer
+
+        $ Tools --> Programmer
+
+### Detect the JTAG chain
+
+        $ Processing --> Auto Detect
+
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/prog_auto_2_jtag.png" width="400" hspace="20"/><br>
+
+Select the A5EC008BM16AE device in the topology diagram
+
+## Flash the FPGA Configuration File
+
+* Download the FPGA jic image [axe5000_top.jic](https://axe5-eagle.s3.amazonaws.com/QPDS26.1_REL_AGILEX5_GSRD_PR/axe5000_top.jic)
+
+### Open the Quartus Programmer
+
+### Program the device
+
+This will take a few minutes to complete.
+
+        $ Edit --> Change File. Select axe5000_top.jic
+        $ Click the 'Program/Configure' check box.
+        $ Processing --> Start
+
+Add image
+
+This will take a few seconds to complete.
+
+## Run the Demo
+
+### Open a terminal
+
+         $ Open Tera-Term or equivalent terminal program
+         $ set its baud rate to 115200
+         $ Press S2 button to reconfigure the FPGA
+
+Each time S2 is pressed, the readings are refreshed.
+
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/AXE5000/Demo_Accel/accel-temp-power2.png" width="400" hspace="20"/><br>
+
+### Build the Quartus Reference Design
+
+This can be built under Windows or Linux. 
+
+Clone the repository. Open a shell (niosv command shell for Windows)
+
+        $ git clone -b QPDS26.1_REL_GSRD_PR https://github.com/ArrowElectronics/refdes-agilex5 refdes-agilex5
+        $ cd refdes-agilex5/axe5000/niosv_qspi_hyperram_refdes
+
+Open Quartus and load the Project located in the folder shown above
+
+        $ File --> Open Project. Select axe5000_top.qpf
+
+Add pin assignments
+
+        $ View --> Console
+        $ In the Tcl Console window type 'source sources/axe5000_pin_assignment.tcl' and press Enter
+
+Compile the Quartus project
+
+        $ Processing --> Start Compilation
+
+The following file is created:
+* agilex_5/refdes-agilex5/axe5000/accel_temp_refdes/axe5000_top.sof
+
+## Build the Software project
+
+Use the steps detailed in chapter 5 of the [Lab Guide for Lab 2](https://axe5000.s3.us-east-1.amazonaws.com/Workshops/25.1/Lab_2_Introduction_to_FPGA_Simple_Nios_Lab.zip) to build and/or debug the software project. The source code for this project is provided in the software/app directory. Section 5.3.1 does not need to be implemented. 
+
+In section 5.3.2.2 use the following command to create the software project.
+
+        niosv-app --bsp_dir=software/bsp --app_dir=software/app -s=software/app/axe5000_demo_refdes.c
+
+A [script file](https://github.com/ArrowElectronics/refdes-agilex5/blob/main/axe5000/accel_temp_refdes/scripts/scripts.txt) has been provided with useful commands
+
+### Prerequisites
+
+* Review [Getting Started](https://github.com/ArrowElectronics/Agilex-5/wiki/Getting-Started-AXE5000)
+* Host machine running Linux or Windows.
+* Internet connection to download the tools and clone the repositories from github. If you are behind a firewall you will need your system administrator to enable you to get to the git trees.
+* Quartus Prime Pro version 26.1 (with NIOS-V license)
+* Ashling RiscFree IDE for Intel FPGAs 26.1, if modifying software
+
+### Set up the Environment
+
+Open a shell (niosv command shell for Windows)
+
+        $ mkdir agilex_5
+        $ cd agilex_5
+
+
+
+ 
+<br>  
+
+***
+
+**[Return - Table of Contents](https://github.com/ArrowElectronics/Agilex-5/wiki/Agilex-5-E-Series-AXE5000-Development-Platform#table-of-contents)**  
