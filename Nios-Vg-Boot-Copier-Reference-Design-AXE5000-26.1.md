@@ -10,6 +10,7 @@ This _Quick Start Guide_ describes the hardware and software setup needed to run
 
 To run the Yocto Linux Command-Line demo, follow the steps below:
 1. [Overview](#overview)
+1. [Theory of Operation](theory-of-operation)
 1. Install the Quartus Prime Pro Programmer
 1. [Configure the Board for the Demo](#configure-the-board-for-the-demo)
 1. [Flash the FPGA configuration file](#flash-the-fpga-configuration-file). 
@@ -33,6 +34,14 @@ The reference design includes
 * Light Weight UART
 
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/AXE5000/Boot_copier.png" width="700" hspace="20"/><br>
+
+## Theory of Operation
+
+Reference design block diagram. Power-on sequence of events.
+
+SLL xSPI IP description and features
+
+Nios description and features
 
 ## Configure the Board for the Demo
 
