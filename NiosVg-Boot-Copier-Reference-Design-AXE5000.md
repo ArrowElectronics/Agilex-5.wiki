@@ -1,1 +1,1 @@
-[26.1](https://github.com/ArrowElectronics/Agilex-5/wiki/[Accelerometer-Temperature-Power-Reference-Design-AXE5000](https://github.com/ArrowElectronics/Agilex-5/wiki/NiosVg-Boot-Copier-Reference-Design-AXE5000-26.1)
+[26.1](https://github.com/ArrowElectronics/Agilex-5/wiki/NiosVg-Boot-Copier-Reference-Design-AXE5000-26.1)
