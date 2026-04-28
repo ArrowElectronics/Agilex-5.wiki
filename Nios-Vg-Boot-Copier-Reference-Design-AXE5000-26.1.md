@@ -292,16 +292,53 @@ Open a shell (niosv command shell for Windows)
         $ cd agilex_5
         $ export TOP_FOLDER=`pwd`
 
-For Linux, specify the path to the Quartus installation
-
-        $ export PATH="<path to >/altera_pro_pro/26.1/quartus/bin64:$PATH"
-
 ### Clone the repository
 
         $ cd $TOP_FOLDER
         $ git clone -b QPDS26.1_REL_GSRD_PR https://github.com/ArrowElectronics/refdes-agilex5 refdes-agilex5
+        $ cd refdes-agilex5/axe5000/niosv_qspi_hyperram_refdes
 
 ### Build the Software
+
+#### Create the Boot Copier Application
+
+Create the Boot Copier BSP
+
+        $ niosv-bsp \
+	./software/bootcopier_bsp/settings.bsp \
+	--create \
+	--qsys=./top_system.qsys \
+	--quartus-project=./axe5000_top.qpf \
+	--type=hal \
+	--cpu-instance=niosv_system_0_niosv_g \
+	--script=./software/bootcopier_bsp/settings.tcl
+
+Create the BSP project
+
+         $ niosv-app \
+	-b=software/bootcopier_bsp \
+	-a=software/bootcopier_app \
+	-s=software/bootcopier_app/mailbox_bootloader.c
+
+Create the project Makefile
+
+        $ cmake \
+	-G "Unix Makefiles" \
+	-DCMAKE_BUILD_TYPE=Release \
+	-B software/bootcopier_app/build/release \
+	-S software/bootcopier_app
+
+Build the Application
+
+        $ cmake \
+	--build software/bootcopier_app/build/release
+
+
+
+
+
+
+
 
 ### Open Quartus and load the Project
 
