@@ -283,30 +283,64 @@ Compile the Quartus project
 The following file is created:
 * agilex_5/refdes-agilex5/axe5000/accel_temp_refdes/axe5000_top.sof
 
-## Build the Software project
+## Build Instructions
 
-Use the steps detailed in chapter 5 of the [Lab Guide for Lab 2](https://axe5000.s3.us-east-1.amazonaws.com/Workshops/25.1/Lab_2_Introduction_to_FPGA_Simple_Nios_Lab.zip) to build and/or debug the software project. The source code for this project is provided in the software/app directory. Section 5.3.1 does not need to be implemented. 
+[Release Contents](#release-contents)\
+[Prerequisites](#prerequisites)\
+[Build the Reference Design](#build-the-reference-design)\
 
-In section 5.3.2.2 use the following command to create the software project.
+### Release Contents
 
-        niosv-app --bsp_dir=software/bsp --app_dir=software/app -s=software/app/axe5000_demo_refdes.c
+#### Latest Source Code Release Contents - Branches and Commit IDs
 
-A [script file](https://github.com/ArrowElectronics/refdes-agilex5/blob/main/axe5000/accel_temp_refdes/scripts/scripts.txt) has been provided with useful commands
+| __Component__ | __Location__ | __Branch__ | __Tag/Commit ID__ |
+| --- | --- | --- | --- |
+| GHRD | [https://github.com/ArrowElectronics/refdes-agilex5](https://github.com/ArrowElectronics/refdes-agilex5) | master | [QPDS26.1_REL_GSRD_PR](https://github.com/ArrowElectronics/refdes-agilex5/releases/tag/QPDS26.1_REL_GSRD_PR)/4c386a5259ca487f4fdc80e9d7c9a404b5ec39fc |
+
 
 ### Prerequisites
 
-* Review [Getting Started](https://github.com/ArrowElectronics/Agilex-5/wiki/Getting-Started-AXE5000)
-* Host machine running Linux or Windows.
+* Host machine running Windows or Linux.
 * Internet connection to download the tools and clone the repositories from github. If you are behind a firewall you will need your system administrator to enable you to get to the git trees.
 * Quartus Prime Pro version 26.1 (with NIOS-V license)
 * Ashling RiscFree IDE for Intel FPGAs 26.1, if modifying software
+* Synaptic Labs xSPI IP License
+
+## Build the Reference Design
 
 ### Set up the Environment
 
 Open a shell (niosv command shell for Windows)
 
+        $ sudo rm -rf agilex_5
         $ mkdir agilex_5
         $ cd agilex_5
+        $ export TOP_FOLDER=`pwd`
+
+For Linux, specify the path to the Quartus installation
+
+        $ export PATH="<path to >/altera_pro_pro/26.1/quartus/bin64:$PATH"
+
+Clone the repository
+
+        $ cd $TOP_FOLDER
+        $ git clone -b QPDS26.1_REL_GSRD_PR https://github.com/ArrowElectronics/refdes-agilex5 refdes-agilex5
+
+Open Quartus and load the Project
+
+        $ File --> Open Project. Select axe5000_top.
+
+Add pin assignments
+
+        $ View --> Console
+        $ In the Tcl Console window type 'source sources/axe50000_pin_assignment.tcl' and press Enter
+
+Compile the Quartus project
+
+        $ Processing --> Start Compilation
+
+The following file is created:
+* $TOP_FOLDER/ghrd-socfpga/axe5_eagle_ghrd/output_files/axe5_eagle_top.sof
 
 
 
