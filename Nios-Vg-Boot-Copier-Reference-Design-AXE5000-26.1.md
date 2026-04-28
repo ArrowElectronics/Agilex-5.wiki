@@ -42,11 +42,25 @@ The reference design includes
 
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/AXE5000/boot_copier.png" width="600" hspace="20"/><br>
 
-## Power-on sequence of events.
+### Power-on sequence of events.
 
 When power is applied to the Agilex 5 device, the SDM (Secure Device Manager) takes control of the boot process. The SDM is a dedicated hardened processor inside the device whose sole responsibility at this stage is to read the FPGA configuration bitstream from QSPI flash and program the FPGA fabric. Embedded within that bitstream is the pre-initialised OCM containing the bootcopier binary — so by the time the FPGA fabric is fully configured, the bootcopier code is already resident in OCM and ready to execute. The SDM then releases the Nios V/g processor from reset, at which point the processor begins executing from its reset vector, which points to the base of OCM.
 
 The bootcopier runs entirely from OCM and has one job — to locate the user application image in QSPI flash, copy it to HyperRAM, and transfer execution to it. It communicates with the SDM via a mailbox interface to gain access to the QSPI flash, reads a structured image from a known offset in flash, and copies the application binary directly into HyperRAM. Once the copy is complete, the bootcopier performs the necessary cache maintenance operations to ensure the freshly written data is coherent with the instruction fetch path, then jumps to the application entry point in HyperRAM. From that point forward, the user application is in full control of the processor and the system.
+
+### Managing Cache
+
+When the bootcopier copies the user application binary from QSPI flash into HyperRAM, the writes go through the Nios V/g data cache. Because the data cache operates in write-back mode, dirty cache lines — lines that have been written but not yet propagated to physical HyperRAM — may still be sitting in the cache when the copy loop completes. Physical HyperRAM may therefore not yet contain the correct application code. At the same time, the instruction cache has no knowledge of what the data cache has written and will fetch instructions directly from HyperRAM when the processor jumps to the application entry point. If the data cache has not been flushed before that jump, the instruction cache fetches stale or uninitialised memory, and the application fails to run correctly.
+
+Three operations must be performed in order immediately before the jump:
+
+First, `alt_dcache_flush_all()` is called to write every dirty data cache line back to physical HyperRAM. After this call, HyperRAM contains the complete and correct application binary.
+
+Second, `alt_icache_flush_all()` is called to invalidate the entire instruction cache. This forces the processor to fetch fresh instructions from HyperRAM rather than from any speculatively cached lines that may have been loaded before the copy was complete.
+
+Third, a `fence.i` instruction is executed. This is the RISC-V architectural instruction-fetch fence — it guarantees that all data writes preceding it are globally visible and that all instruction fetches following it will see those writes. It also flushes the processor pipeline, discarding any prefetched instructions that may have been loaded from stale memory addresses.
+
+Only after these three steps in this order can the `jr` jump to the application entry point be guaranteed to execute the correct code.
 
 ## QSPI Flash Layout
 
