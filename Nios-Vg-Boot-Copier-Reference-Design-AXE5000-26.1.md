@@ -87,10 +87,10 @@ QSPI Flash @ PAYLOAD_OFFSET (0x200000):
 
  ┌────────────────────────────────────────────────┐
  │  +0x00  Length  = N  (e.g. 90,724 bytes)       │  ← Record 1 header
- │  +0x04  Dest    = 0x00000000  (DRAM base)       │
+ │  +0x04  Dest    = 0x00000000  (DRAM base)      │
  ├────────────────────────────────────────────────┤
- │  +0x08  [N bytes of application binary]         │  ← Record 1 data
- │         .text, .rodata, .data sections          │
+ │  +0x08  [N bytes of application binary]        │  ← Record 1 data
+ │         .text, .rodata, .data sections         │
  ├────────────────────────────────────────────────┤
  │  +0x08+N  Length  = 0x00000000  (terminator)   │  ← Record 2 header
  │  +0x0C+N  Dest    = 0x000004D4  (entry point)  │
