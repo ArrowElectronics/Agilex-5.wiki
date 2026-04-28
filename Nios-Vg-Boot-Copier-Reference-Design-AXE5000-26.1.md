@@ -24,8 +24,6 @@ A common and effective approach for larger embedded designs is the bootcopier pa
 
 The bootcopier bridges all three: it lives in OCM, reads from flash via the SDM mailbox interface (the only path to QSPI available to the Nios V on Agilex 5), copies the application to DRAM, and hands off execution cleanly. Understanding how the bootcopier works — including the flash record format, the toolchain steps that produce it, and the cache coherency requirements when the Nios V/g instruction and data caches are enabled — is essential for any engineer deploying a larger Nios V-based application on Agilex 5.
 
-<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/axe5000_assembly.png" width="600" hspace="20"/><br>
-
 The reference design includes
 
 * Nios&reg; V/g Microcontroller
@@ -37,7 +35,7 @@ The reference design includes
 * RGB LED
 * Light Weight UART
 
-<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/AXE5000/boot_copier.png" width="700" hspace="20"/><br>
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/AXE5000/boot_copier.png" width="600" hspace="20"/><br>
 
 ## Theory of Operation
 
