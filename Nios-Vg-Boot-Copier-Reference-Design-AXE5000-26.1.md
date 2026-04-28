@@ -347,13 +347,13 @@ Create the OCM payload
 Create the User BSP
 
         niosv-bsp \
-	  ./software/user_bsp/settings.bsp \
-	  --create \
-	  --qsys=./top_system.qsys \
-	  --quartus-project=./axe5000_top.qpf \
-	  --type=hal \
-	  --cpu-instance=niosv_system_0_niosv_g \
-	  --script=./software/user_bsp/settings.tcl
+          ./software/user_bsp/settings.bsp \
+          --create \
+          --qsys=./top_system.qsys \
+          --quartus-project=./axe5000_top.qpf \
+          --type=hal \
+          --cpu-instance=niosv_system_0_niosv_g \
+          --script=./software/user_bsp/settings.tcl
 
 Create the BSP project
 
@@ -375,6 +375,19 @@ Build the Application
         make \
           -C software/user_app/build/release
 
+Convert the binary to an S record format and add a wrapper to the payload defining the record structure            
+
+        elf2flash \
+          --input software/user_app/build/release/user_app.elf 
+          --output=software/user_app/build/release/user_app.srec \
+          --epcs \
+          --offset 0x200000
+
+Convert to a hex file format for deployment to Flash
+
+        riscv32-unknown-elf-objcopy \
+          -I srec \
+          -O ihex software/user_app/build/release/user_app.srec software/user_app/build/release/user_app.hex
 
 ### Open Quartus and load the Project
 
