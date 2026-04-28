@@ -378,7 +378,7 @@ Build the Application
 Convert the binary to an S record format and add a wrapper to the payload defining the record structure            
 
         elf2flash \
-          --input software/user_app/build/release/user_app.elf 
+          --input software/user_app/build/release/user_app.elf \
           --output=software/user_app/build/release/user_app.srec \
           --epcs \
           --offset 0x200000
