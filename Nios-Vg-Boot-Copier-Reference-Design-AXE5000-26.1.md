@@ -28,8 +28,6 @@ The bootcopier bridges all three: it lives in OCM, reads from flash via the SDM 
 
 ### Block diagram.
 
-<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/AXE5000/boot_copier.png" width="600" hspace="20"/><br>
-
 The reference design includes
 
 * Nios&reg; V/g Microcontroller
@@ -40,6 +38,8 @@ The reference design includes
 * Push-Button
 * RGB LED
 * Light Weight UART
+
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/AXE5000/boot_copier.png" width="600" hspace="20"/><br>
 
 ## Power-on sequence of events.
 
