@@ -316,28 +316,64 @@ Create the Boot Copier BSP
 Create the BSP project
 
         niosv-app \
-	-b=software/bootcopier_bsp \
-	-a=software/bootcopier_app \
-	-s=software/bootcopier_app/mailbox_bootloader.c
+	  -b=software/bootcopier_bsp \
+	  -a=software/bootcopier_app \
+	  -s=software/bootcopier_app/mailbox_bootloader.c
 
 Create the project Makefile
 
-        $ cmake \
-	-G "Unix Makefiles" \
-	-DCMAKE_BUILD_TYPE=Release \
-	-B software/bootcopier_app/build/release \
-	-S software/bootcopier_app
+        cmake \
+	  -G "Unix Makefiles" \
+	  -DCMAKE_BUILD_TYPE=Release \
+	  -B software/bootcopier_app/build/release \
+	  -S software/bootcopier_app
 
 Build the Application
 
-        $ cmake \
-	--build software/bootcopier_app/build/release
+        cmake \
+	  --build software/bootcopier_app/build/release
+
+Create the OCM payload
+
+        elf2hex software/bootcopier_app/build/release/bootcopier_app.elf \
+	  -b 0x1000000 \
+	  -w 32 \
+	  -e 0x100ffff \
+	  -o software/bootcopier_app/build/release/niosv_system_0_bootcopier_ocm.hex
 
 
+#### Create the User Application
 
+Create the User BSP
 
+        niosv-bsp \
+	  ./software/user_bsp/settings.bsp \
+	  --create \
+	  --qsys=./top_system.qsys \
+	  --quartus-project=./axe5000_top.qpf \
+	  --type=hal \
+	  --cpu-instance=niosv_system_0_niosv_g \
+	  --script=./software/user_bsp/settings.tcl
 
+Create the BSP project
 
+        niosv-app \
+          -b=software/user_bsp \
+          -a=software/user_app \
+          -s=software/user_app/user_application.c
+
+Create the project Makefile
+
+        cmake \
+          -G "Unix Makefiles" \
+          -DCMAKE_BUILD_TYPE=Release \
+          -B software/user_app/build/release \
+          -S software/user_app
+
+Build the Application
+
+        make \
+          -C software/user_app/build/release
 
 
 ### Open Quartus and load the Project
