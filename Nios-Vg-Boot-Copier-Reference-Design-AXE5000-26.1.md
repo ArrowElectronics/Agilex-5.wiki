@@ -258,31 +258,6 @@ Initially, the code displays 16 different colors on the RGB LED. Once it is comp
 
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/AXE5000/user_app.png" width="400" hspace="20"/><br>
 
-### Build the Quartus Reference Design
-
-This can be built under Windows or Linux. 
-
-Clone the repository. Open a shell (niosv command shell for Windows)
-
-        $ git clone -b QPDS26.1_REL_GSRD_PR https://github.com/ArrowElectronics/refdes-agilex5 refdes-agilex5
-        $ cd refdes-agilex5/axe5000/niosv_qspi_hyperram_refdes
-
-Open Quartus and load the Project located in the folder shown above
-
-        $ File --> Open Project. Select axe5000_top.qpf
-
-Add pin assignments
-
-        $ View --> Console
-        $ In the Tcl Console window type 'source sources/axe5000_pin_assignment.tcl' and press Enter
-
-Compile the Quartus project
-
-        $ Processing --> Start Compilation
-
-The following file is created:
-* agilex_5/refdes-agilex5/axe5000/accel_temp_refdes/axe5000_top.sof
-
 ## Build Instructions
 
 [Release Contents](#release-contents)\
@@ -321,12 +296,14 @@ For Linux, specify the path to the Quartus installation
 
         $ export PATH="<path to >/altera_pro_pro/26.1/quartus/bin64:$PATH"
 
-Clone the repository
+### Clone the repository
 
         $ cd $TOP_FOLDER
         $ git clone -b QPDS26.1_REL_GSRD_PR https://github.com/ArrowElectronics/refdes-agilex5 refdes-agilex5
 
-Open Quartus and load the Project
+### Build the Software
+
+### Open Quartus and load the Project
 
         $ File --> Open Project. Select axe5000_top.
 
@@ -340,7 +317,9 @@ Compile the Quartus project
         $ Processing --> Start Compilation
 
 The following file is created:
-* $TOP_FOLDER/ghrd-socfpga/axe5_eagle_ghrd/output_files/axe5_eagle_top.sof
+* agilex_5/refdes-agilex5/axe5000/accel_temp_refdes/axe5000_top.sof
+
+### Create the QSPI Flash Image
 
 
 
