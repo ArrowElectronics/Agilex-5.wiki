@@ -238,9 +238,16 @@ Add JTAG Hardware. If the Hardware Setup has 'No hardware'
 
 ### Flash the QSPI device
 
+Select the A5EC008BM16A device in the topology diagram
+
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/AXE5000/select_device.png" width="400" hspace="20"/><br>
+
         $ Edit --> Change File. Select axe5000_top.jic
         $ Click the 'Program/Configure' check box.
         $ Processing --> Start
+
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/AXE5000/program_configure.png" width="400" hspace="20"/><br>
+
 
 This will take up to a minute to complete.
 
