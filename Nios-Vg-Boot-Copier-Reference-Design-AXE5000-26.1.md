@@ -291,12 +291,6 @@ For Linux or WSL: Open a shell and then enter niosv-shell at the prompt.
 
 ### Set up the Environment
 
-Open a niosv shell. 
-
-For Windows: Start --> Altera 26.1.xx Pro Edition --> Nios V Command Shell.
-
-For Linux or WSL: Open a shell and then enter niosv-shell at the prompt.
-
         $ sudo rm -rf agilex_5
         $ mkdir agilex_5
         $ cd agilex_5
