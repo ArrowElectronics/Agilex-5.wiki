@@ -313,7 +313,7 @@ Create the Boot Copier BSP
           --cpu-instance=niosv_system_0_niosv_g \
           --script=./software/bootcopier_bsp/settings.tcl
 
-Create the BSP project
+Create the project
 
         niosv-app \
           -b=software/bootcopier_bsp \
@@ -328,7 +328,7 @@ Create the project Makefile
           -B software/bootcopier_app/build/release \
           -S software/bootcopier_app
 
-Build the Application
+Build the project
 
         cmake \
           --build software/bootcopier_app/build/release
@@ -355,7 +355,7 @@ Create the User BSP
           --cpu-instance=niosv_system_0_niosv_g \
           --script=./software/user_bsp/settings.tcl
 
-Create the BSP project
+Create the project
 
         niosv-app \
           -b=software/user_bsp \
@@ -370,7 +370,7 @@ Create the project Makefile
           -B software/user_app/build/release \
           -S software/user_app
 
-Build the Application
+Build the project
 
         make \
           -C software/user_app/build/release
