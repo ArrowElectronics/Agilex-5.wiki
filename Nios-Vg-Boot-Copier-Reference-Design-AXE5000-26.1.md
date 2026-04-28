@@ -18,11 +18,17 @@ To run the Yocto Linux Command-Line demo, follow the steps below:
 
 ## Overview
 
-The Nios V/g processor is a soft-core RISC-V processor implemented in many of the Altera FPGA family fabrics. Unlike a Hard Processor System (HPS), it has no dedicated boot ROM or autonomous boot hardware. The Agilex 5 family of devices uses a Secure Device Manager (SDM) to configure the fabric. When the SDM releases the processor from reset, it begins executing from wherever its reset vector points. This makes the boot strategy entirely the responsibility of the system designer. 
+The Nios V/g processor is a soft-core RISC-V processor implemented across many Altera FPGA family fabrics. Unlike a Hard Processor System (HPS), it has no dedicated boot ROM or autonomous boot hardware. The Agilex 5 family of devices uses a Secure Device Manager (SDM) to configure the fabric. When the SDM releases the processor from reset, it begins executing from wherever its reset vector points. This makes the boot strategy entirely the responsibility of the system designer. 
 
 A common and effective approach for larger embedded designs is the bootcopier pattern: a small, self-contained application pre-initialised into On-Chip Memory (OCM) as part of the FPGA bitstream, which runs immediately at reset and copies the main user application from external QSPI flash into fast external DRAM before jumping to it. This pattern is relevant for several practical reasons. OCM is limited in size and cannot hold a large application. DRAM offers far greater capacity and bandwidth for a full-featured embedded application, and QSPI flash provides non-volatile persistent storage that survives power cycles. 
 
 The bootcopier bridges all three: it lives in OCM, reads from flash via the SDM mailbox interface (the only path to QSPI available to the Nios V on Agilex 5), copies the application to DRAM, and hands off execution cleanly. Understanding how the bootcopier works — including the flash record format, the toolchain steps that produce it, and the cache coherency requirements when the Nios V/g instruction and data caches are enabled — is essential for any engineer deploying a larger Nios V-based application on Agilex 5.
+
+## Theory of Operation
+
+### Block diagram.
+
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/AXE5000/boot_copier.png" width="600" hspace="20"/><br>
 
 The reference design includes
 
@@ -35,11 +41,11 @@ The reference design includes
 * RGB LED
 * Light Weight UART
 
-<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/AXE5000/boot_copier.png" width="600" hspace="20"/><br>
+### Power-on sequence of events.
 
-## Theory of Operation
+When power is applied to the Agilex 5 device, the SDM (Secure Device Manager) takes control of the boot process. The SDM is a dedicated hardened processor inside the device whose sole responsibility at this stage is to read the FPGA configuration bitstream from QSPI flash and program the FPGA fabric. Embedded within that bitstream is the pre-initialised OCM containing the bootcopier binary — so by the time the FPGA fabric is fully configured, the bootcopier code is already resident in OCM and ready to execute. The SDM then releases the Nios V/g processor from reset, at which point the processor begins executing from its reset vector, which points to the base of OCM.
 
-Reference design block diagram. Power-on sequence of events.
+The bootcopier runs entirely from OCM and has one job — to locate the user application image in QSPI flash, copy it to DRAM, and transfer execution to it. It communicates with the SDM via a mailbox interface to gain access to the QSPI flash, reads a structured image from a known offset in flash, and copies the application binary directly into DRAM. Once the copy is complete, the bootcopier performs the necessary cache maintenance operations to ensure the freshly written data is coherent with the instruction fetch path, then jumps to the application entry point in DRAM. From that point forward, the user application is in full control of the processor and the system.
 
 SLL xSPI IP description and features
 
