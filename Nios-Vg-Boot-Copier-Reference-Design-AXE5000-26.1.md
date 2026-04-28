@@ -199,14 +199,6 @@ Nios V application execution</strong> is the primary use case in this system. Hy
 
 For a Nios V/g processor running a typical embedded application — which is exactly the use case in this system — HyperRAM hits a practical sweet spot: enough capacity for a full application binary plus working data, low enough pin count and controller complexity to be practical in an FPGA design, and fast enough with caching to deliver adequate application performance.
 
-SLL xSPI IP description and features
-
-Nios description and features
-
-
-
-OCM contents
-
 ## Configure the Board for the Demo
 
 The following components are required for the demo:
@@ -236,8 +228,6 @@ Open the Quartus Programmer
 
 ### Flash the QSPI device
 
-This will take a few minutes to complete.
-
         $ Edit --> Change File. Select axe5000_top.jic
         $ Click the 'Program/Configure' check box.
         $ Processing --> Start
@@ -254,7 +244,7 @@ This will take up to a minute to complete.
 
 Each time S2 is pressed, the readings are refreshed.
 
-<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/AXE5000/Demo_Accel/accel-temp-power2.png" width="400" hspace="20"/><br>
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/AXE5000/Demo_Accel/axe5000_s1_s2.png" width="400" hspace="20"/><br>
 
 ### Build the Quartus Reference Design
 
