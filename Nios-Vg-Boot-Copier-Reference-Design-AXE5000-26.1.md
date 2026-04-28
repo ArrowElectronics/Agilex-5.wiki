@@ -41,17 +41,106 @@ The reference design includes
 * RGB LED
 * Light Weight UART
 
-### Power-on sequence of events.
+## Power-on sequence of events.
 
 When power is applied to the Agilex 5 device, the SDM (Secure Device Manager) takes control of the boot process. The SDM is a dedicated hardened processor inside the device whose sole responsibility at this stage is to read the FPGA configuration bitstream from QSPI flash and program the FPGA fabric. Embedded within that bitstream is the pre-initialised OCM containing the bootcopier binary — so by the time the FPGA fabric is fully configured, the bootcopier code is already resident in OCM and ready to execute. The SDM then releases the Nios V/g processor from reset, at which point the processor begins executing from its reset vector, which points to the base of OCM.
 
 The bootcopier runs entirely from OCM and has one job — to locate the user application image in QSPI flash, copy it to HyperRAM, and transfer execution to it. It communicates with the SDM via a mailbox interface to gain access to the QSPI flash, reads a structured image from a known offset in flash, and copies the application binary directly into HyperRAM. Once the copy is complete, the bootcopier performs the necessary cache maintenance operations to ensure the freshly written data is coherent with the instruction fetch path, then jumps to the application entry point in HyperRAM. From that point forward, the user application is in full control of the processor and the system.
 
+## Packaging the User Application into QSPI Flash
+
+The user application is not stored raw in QSPI flash. It is wrapped in a simple record-based format by the `elf2flash` tool before being placed in flash. This format allows the bootcopier to locate, copy, and jump to the application without needing any knowledge of the ELF file format or linker internals — it only needs to understand the simple record structure.
+
+### The Record Structure
+
+Each record consists of an 8-byte header followed by the data payload:
+
+```
+┌───────────────────────────────────────┐
+│  Word 0 (+0x00) : Length  (4 bytes)   │
+│  Word 1 (+0x04) : Dest    (4 bytes)   │
+├───────────────────────────────────────┤
+│  Data payload   (Length bytes)        │
+└───────────────────────────────────────┘
+```
+
+**Length** is the number of bytes in the data payload. A length of zero is the terminator — it signals the end of the image and carries no data.
+
+**Dest** is the destination address in DRAM where the bootcopier writes the payload. For the terminator record, the Dest field is repurposed as the **application entry point** — the address the bootcopier jumps to after copying is complete.
+
+Two special length values are handled by the bootcopier as error conditions — a length of `0xFFFFFFFF` indicates erased/unprogrammed flash, causing the bootcopier to halt rather than attempt a copy of uninitialised data.
+
+---
+
+### The Complete Flash Image Layout
+
+A typical single-section application produces two records in flash:
+
+```
+QSPI Flash @ PAYLOAD_OFFSET (0x200000):
+
+ ┌────────────────────────────────────────────────┐
+ │  +0x00  Length  = N  (e.g. 90,724 bytes)       │  ← Record 1 header
+ │  +0x04  Dest    = 0x00000000  (DRAM base)       │
+ ├────────────────────────────────────────────────┤
+ │  +0x08  [N bytes of application binary]         │  ← Record 1 data
+ │         .text, .rodata, .data sections          │
+ ├────────────────────────────────────────────────┤
+ │  +0x08+N  Length  = 0x00000000  (terminator)   │  ← Record 2 header
+ │  +0x0C+N  Dest    = 0x000004D4  (entry point)  │
+ └────────────────────────────────────────────────┘
+```
+
+---
+
+### How the Bootcopier Processes the Records
+
+The bootcopier maintains a pointer starting at `PAYLOAD_OFFSET` and walks through the records sequentially:
+
+```
+record_ptr = PAYLOAD_OFFSET (0x200000)
+      │
+      ▼
+Read 8-byte header
+      │
+      ├── Length == 0xFFFFFFFF? ──► error() — flash not programmed
+      │
+      ├── Length == 0? ──────────► Dest = entry point — break out of loop
+      │
+      └── Length > 0? ──────────► Copy Length bytes from flash
+                                   to Dest address in DRAM
+                                   advance record_ptr by 8 + Length
+                                   read next header
+```
+
+---
+
+### The Entry Point Jump
+
+After the loop exits on the zero-length terminator, the bootcopier retrieves the entry point from the terminator's Dest field and jumps to it:
+
+```
+DRAM after copy:
+
+ 0x00000000  ┌─────────────────────────────┐
+             │  HAL startup / init code    │  ← first byte copied
+             │  crt0, BSS clear, etc.      │
+             │                             │
+ 0x000004D4  │  ► entry point ◄            │  ← jr jumps here
+             │  main() or _start           │
+             │                             │
+             │  rest of application...     │
+             │                             │
+ 0x00016263  └─────────────────────────────┘  ← last byte copied
+```
+
+The entry point is not necessarily the first byte of the copied image. The HAL places startup and initialisation code at the lowest address, and the linker places the application entry symbol (`_start` or `main`) at a higher offset. The `elf2flash` tool reads the ELF `e_entry` field — the official entry point declared by the linker — and stores it in the terminator record's Dest field, ensuring the bootcopier always jumps to exactly the right address regardless of where it falls within the image.
+
 SLL xSPI IP description and features
 
 Nios description and features
 
-QSPI contents
+
 
 OCM contents
 
