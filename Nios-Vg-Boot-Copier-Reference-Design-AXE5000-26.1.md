@@ -224,7 +224,7 @@ Open the Quartus Programmer
 
         $ Processing --> Auto Detect
 
-<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/AXE5000/prog_auto_2_jtag.png" width="400" hspace="20"/><br>
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/AXE5000/axe5000_s1_s2.png" width="400" hspace="20"/><br>
 
 ### Flash the QSPI device
 
