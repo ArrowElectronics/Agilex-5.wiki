@@ -6,9 +6,8 @@
 
 ## Quick Start Guide
 
-This _Quick Start Guide_ describes the hardware and software setup needed to run the Nios&reg; V/g Boot Copier reference design.
+This _Quick Start Guide_ describes the architecture of this reference design. It also describes the hardware and software setup needed to run it.
 
-To run the Yocto Linux Command-Line demo, follow the steps below:
 1. [Overview](#overview)
 1. [Theory of Operation](#theory-of-operation)
 1. [QSPI Flash Layout](#qspi-flash-layout)
@@ -149,6 +148,10 @@ The entry point is not necessarily the first byte of the copied image. The HAL p
 ### What Is HyperRAM?
 
 HyperRAM is a low-pin-count DRAM device that uses the HyperBus interface, originally developed by Cypress Semiconductor (now Infineon). It is designed for embedded systems that need significantly more RAM than on-chip memory can provide, but where a full DDR SDRAM controller would be too complex, too power-hungry, or too large in PCB footprint.
+
+### Synaptic Labs
+
+Synaptic Labs developed the xSPI Memory Controller used in this reference design. Click on this [link](https://github.com/ArrowElectronics/Agilex-5/wiki/Synaptic-Laboratories-Ltd) to learn more about this solution.
 
 ### Interface Characteristics
 
