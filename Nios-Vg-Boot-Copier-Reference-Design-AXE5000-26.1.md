@@ -407,7 +407,7 @@ The following file is created:
 
 ### Create the QSPI Flash Image
 
-        $ quartus_pfg -c axe5000.pfg 
+        quartus_pfg -c axe5000.pfg 
 
 <br>  
 
