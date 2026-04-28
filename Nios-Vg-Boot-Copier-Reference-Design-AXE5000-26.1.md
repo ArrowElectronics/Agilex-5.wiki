@@ -14,7 +14,6 @@ This _Quick Start Guide_ describes the architecture of this reference design. It
 1. [HyperRAM](#hyperram)
 1. Install the Quartus Prime Pro Programmer
 1. [Configure the Board for the Demo](#configure-the-board-for-the-demo)
-1. [Run the Demo](#run-the-demo)
 1. [Flash the FPGA configuration file](#flash-the-fpga-configuration-file). 
 1. [Run the Demo](#run-the-demo)
 
