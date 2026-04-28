@@ -230,11 +230,6 @@ Add JTAG Hardware. If the Hardware Setup has 'No hardware'
 
  <img src="https://github.com/ArrowElectronics/Agilex-3/blob/main/images/AXC3000/add_hardware.png" width="400" hspace="20"/><br>
 
-
-### Detect the JTAG chain
-
-        $ Processing --> Auto Detect
-
 ### Flash the QSPI device
 
 Select the A5EC008BM16A device in the topology diagram
