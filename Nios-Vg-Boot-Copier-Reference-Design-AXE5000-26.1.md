@@ -144,14 +144,13 @@ The entry point is not necessarily the first byte of the copied image. The HAL p
 
 ## HyperRAM
 
-<html>
-<body>
-<!--StartFragment--><html><head></head><body><h2>HyperRAM on Agilex 5</h2>
-<h3>What Is HyperRAM?</h3>
-<p>HyperRAM is a low-pin-count DRAM device that uses the HyperBus interface, originally developed by Cypress Semiconductor (now Infineon). It is designed for embedded systems that need significantly more RAM than on-chip memory can provide, but where a full DDR SDRAM controller would be too complex, too power-hungry, or too large in PCB footprint.</p>
-<hr>
-<h3>Interface Characteristics</h3>
-<p>HyperRAM connects to the FPGA using a very small number of signals compared to DDR:</p>
+### What Is HyperRAM?
+
+HyperRAM is a low-pin-count DRAM device that uses the HyperBus interface, originally developed by Cypress Semiconductor (now Infineon). It is designed for embedded systems that need significantly more RAM than on-chip memory can provide, but where a full DDR SDRAM controller would be too complex, too power-hungry, or too large in PCB footprint.
+
+### Interface Characteristics
+
+HyperRAM connects to the FPGA using a very small number of signals compared to DDR:
 
 Signal | Count | Purpose
 -- | -- | --
@@ -161,31 +160,25 @@ RWDS | 1 | Read/write data strobe
 DQ[7:0] | 8 | Bidirectional data bus
 Total | 12 | vs ~40+ for DDR3
 
+The bus is source-synchronous and double-data-rate on the data lines, giving an effective bandwidth of 2 x clock frequency x 8 bits. At 200 MHz this yields 400 MB/s — sufficient for a Nios V/g application processor with instruction and data caches providing the burst access pattern the interface needs.
 
-<p>The bus is source-synchronous and double-data-rate on the data lines, giving effective bandwidth of 2 x clock frequency x 8 bits. At 200 MHz this yields 400 MB/s — sufficient for a Nios V/g application processor with instruction and data caches providing the burst access pattern the interface needs.</p>
-<hr>
-<h3>Use Cases</h3>
-<p><strong>Nios V application execution</strong> is the primary use case in this system. HyperRAM provides the working memory into which the bootcopier copies the user application binary. With instruction and data caches on the Nios V/g, the bursty nature of cache-line fills maps well onto HyperRAM's pipelined access model, hiding the relatively high initial latency behind the cache hierarchy.</p>
-<p><strong>Frame buffers and display memory.</strong> HyperRAM is widely used in embedded display systems where a full frame buffer is needed but DDR is overkill. A 480x272 RGB565 display requires only approximately 255 KB — trivially within HyperRAM's 8 MB or 16 MB capacities.</p>
-<p><strong>Packet buffers and network queues.</strong> Networking and communications applications on soft-core processors often need large FIFO buffers that exceed OCM capacity. HyperRAM provides this without the routing complexity of DDR.</p>
-<p><strong>Data logging and ring buffers.</strong> Industrial or sensor applications that collect data faster than it can be processed or transmitted can use HyperRAM as a deep ring buffer between acquisition and processing stages.</p>
-<p><strong>Code overlays.</strong> Systems with more application code than fits in a single transfer window can implement code overlays, swapping segments in and out of a smaller execution region at runtime.</p>
-<hr>
-<h3>Virtues for FPGA-Based Systems</h3>
-<p><strong>Minimal pin count.</strong> 12 signals versus 40+ for DDR3 is a dramatic reduction. On an FPGA where I/O bank resources are shared with other peripherals, saving 30 pins is significant. It also simplifies PCB layout considerably — HyperRAM requires no complex impedance-matched differential pairs across long traces.</p>
-<p><strong>Simple controller.</strong> The HyperBus protocol is straightforward enough that the controller IP in Platform Designer is compact and consumes far less FPGA fabric than a DDR memory controller. This matters in applications where logic resources are at a premium.</p>
-<p><strong>No training or calibration.</strong> DDR interfaces require complex initialisation sequences, write levelling, read training, and ongoing calibration. HyperRAM requires none of this — it is ready to use after a simple initialisation sequence. This greatly simplifies bring-up and eliminates a common source of board-level debugging pain.</p>
-<p><strong>Single supply voltage.</strong> HyperRAM typically operates at 1.8 V, the same voltage as many FPGA I/O banks, avoiding the need for an additional power rail or level shifters.</p>
-<p><strong>Integrated DRAM and controller in one package.</strong> Unlike DDR which requires a separate external controller, HyperRAM packages the memory array and the interface logic together. The FPGA only needs to implement the HyperBus master side.</p>
-<p><strong>Small PCB footprint.</strong> HyperRAM is available in compact BGA packages as small as 5x5 mm, making it suitable for space-constrained designs where a DDR SODIMM or TSOP package would not fit.</p>
-<hr>
-<h3>Limitations to Be Aware Of</h3>
-<p><strong>Higher latency than DDR.</strong> Initial access latency is typically 40-160 ns depending on clock frequency and configuration, compared to approximately 10-15 ns for DDR3. This is why the Nios V/g cache is essential — without it every instruction fetch would incur this penalty and performance would be severely degraded.</p>
-<p><strong>Lower peak bandwidth than DDR.</strong> A single HyperRAM device tops out at around 400 MB/s. DDR3 at comparable clock rates delivers several GB/s. For bandwidth-intensive applications such as high-resolution video processing, HyperRAM may be insufficient.</p>
-<p><strong>Single rank only.</strong> HyperRAM does not support multiple ranks or chip-select interleaving in the way DDR does, limiting options for increasing capacity or bandwidth beyond a single device, though multiple devices on the same bus are possible.</p>
-<p>For a Nios V/g processor running a typical embedded application — which is exactly the use case in this system — HyperRAM hits a practical sweet spot: enough capacity for a full application binary plus working data, low enough pin count and controller complexity to be practical in an FPGA design, and fast enough with caching to deliver adequate application performance.</p></body></html><!--EndFragment-->
-</body>
-</html>
+Nios V application execution</strong> is the primary use case in this system. HyperRAM provides the working memory into which the bootcopier copies the user application binary. With instruction and data caches on the Nios V/g, the bursty nature of cache-line fills maps well onto HyperRAM's pipelined access model, hiding the relatively high initial latency behind the cache hierarchy.
+
+### Virtues for use on AXE5000 Development Kit <
+
+<strong>Minimal pin count.</strong> 12 signals versus 40+ for DDR3 is a dramatic reduction. On an FPGA where I/O bank resources are shared with other peripherals, saving 30 pins is significant. It also simplifies PCB layout considerably — HyperRAM requires no complex impedance-matched differential pairs across long traces.
+
+<strong>Simple controller.</strong> The HyperBus protocol is straightforward enough that the controller IP in Platform Designer is compact and consumes far less FPGA fabric than a DDR memory controller. This matters in applications where logic resources are at a premium.
+
+<strong>No training or calibration.</strong> DDR interfaces require complex initialisation sequences, write levelling, read training, and ongoing calibration. HyperRAM requires none of this — it is ready to use after a simple initialisation sequence. This greatly simplifies bring-up and eliminates a common source of board-level debugging pain.
+
+<strong>Single supply voltage.</strong> HyperRAM typically operates at 1.8 V, the same voltage as many FPGA I/O banks, avoiding the need for an additional power rail or level shifters.
+
+<strong>Integrated DRAM and controller in one package.</strong> Unlike DDR which requires a separate external controller, HyperRAM packages the memory array and the interface logic together. The FPGA only needs to implement the HyperBus master side.
+
+<strong>Small PCB footprint.</strong> HyperRAM is available in compact BGA packages as small as 5x5 mm, making it suitable for space-constrained designs where a DDR SODIMM or TSOP package would not fit.
+
+For a Nios V/g processor running a typical embedded application — which is exactly the use case in this system — HyperRAM hits a practical sweet spot: enough capacity for a full application binary plus working data, low enough pin count and controller complexity to be practical in an FPGA design, and fast enough with caching to deliver adequate application performance.
 
 SLL xSPI IP description and features
 
