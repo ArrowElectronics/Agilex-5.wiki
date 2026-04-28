@@ -287,7 +287,7 @@ The following file is created:
 
 [Release Contents](#release-contents)\
 [Prerequisites](#prerequisites)\
-[Build the Reference Design](#build-the-reference-design)\
+[Build the Reference Design](#build-the-reference-design)
 
 ### Release Contents
 
