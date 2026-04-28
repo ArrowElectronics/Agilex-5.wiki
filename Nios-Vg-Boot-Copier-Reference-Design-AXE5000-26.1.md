@@ -142,6 +142,30 @@ DRAM after copy:
 
 The entry point is not necessarily the first byte of the copied image. The HAL places startup and initialisation code at the lowest address, and the linker places the application entry symbol (`_start` or `main`) at a higher offset. The `elf2flash` tool reads the ELF `e_entry` field — the official entry point declared by the linker — and stores it in the terminator record's Dest field, ensuring the bootcopier always jumps to exactly the right address regardless of where it falls within the image.
 
+## HyperRAM
+
+<html>
+<body>
+<!--StartFragment--><h3 class="text-text-100 mt-3 -mb-1 text-[1.125rem] font-bold">HyperRAM on Agilex 5</h3>
+<h4 class="text-text-100 mt-2 -mb-1 text-base font-bold">What Is HyperRAM?</h4>
+<p class="font-claude-response-body break-words whitespace-normal leading-[1.7]">HyperRAM is a low-pin-count DRAM device that uses the HyperBus interface — a high-speed synchronous interface originally developed by Cypress Semiconductor (now Infineon). It is designed specifically for embedded systems that need significantly more RAM than on-chip memory can provide, but where a full DDR SDRAM controller would be too complex, too power-hungry, or too large in PCB footprint.</p>
+<hr class="border-border-200 border-t-0.5 my-3 mx-1.5">
+<h4 class="text-text-100 mt-2 -mb-1 text-base font-bold">Interface Characteristics</h4>
+<p class="font-claude-response-body break-words whitespace-normal leading-[1.7]">HyperRAM connects to the FPGA using a very small number of signals compared to DDR:</p>
+<div class="overflow-x-auto w-full px-2 mb-6">
+Signal | Count | Purpose
+-- | -- | --
+CK / CK# | 2 | Differential clock
+CS# | 1 | Chip select
+RWDS | 1 | Read/write data strobe
+DQ[7:0] | 8 | Bidirectional data bus
+Total | 12 | vs ~40+ for DDR3
+
+</div>
+<p class="font-claude-response-body break-words whitespace-normal leading-[1.7]">The bus is source-synchronous and double-data-rate on the data lines, giving effective bandwidth of 2 × clock frequency × 8 bits. At 200 MHz this yields 400 MB/s — sufficient for a Nios V/g application processor with instruction and data caches providing the burst access pattern the interface needs.</p><!--EndFragment-->
+</body>
+</html>
+
 SLL xSPI IP description and features
 
 Nios description and features
