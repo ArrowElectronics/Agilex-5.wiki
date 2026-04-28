@@ -47,6 +47,12 @@ When power is applied to the Agilex 5 device, the SDM (Secure Device Manager) ta
 
 The bootcopier runs entirely from OCM and has one job — to locate the user application image in QSPI flash, copy it to HyperRAM, and transfer execution to it. It communicates with the SDM via a mailbox interface to gain access to the QSPI flash, reads a structured image from a known offset in flash, and copies the application binary directly into HyperRAM. Once the copy is complete, the bootcopier performs the necessary cache maintenance operations to ensure the freshly written data is coherent with the instruction fetch path, then jumps to the application entry point in HyperRAM. From that point forward, the user application is in full control of the processor and the system.
 
+## QSPI Flash Layout
+
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/AXE5000/qspi_flash_layout.png" width="400" hspace="20"/><br>
+
+The diagram shows the three regions of the QSPI flash as seen after the `quartus_pfg` utility has generated and programmed the JIC file. The SDM region at the bottom of flash is always present and owned entirely by the SDM — the application designer does not place content there. The user application payload sits at `0x200000`, fixed by the `PAYLOAD_OFFSET` constant in the bootcopier and the `s_addr` in the `.pfg` file. The FPGA SOF bitstream sits above it at `0x300000`, grows upward toward higher addresses, and contains the FPGA fabric configuration with the OCM pre-initialised bootcopier embedded within it. The gap between `0x200000` and `0x300000` is a deliberate 1 MB separation ensuring the User Application has enough space to grow and not overwrite the contents of the FPGA SOF bitstream.
+
 ## Packaging the User Application into QSPI Flash
 
 The user application is not stored raw in QSPI flash. It is wrapped in a simple record-based format by the `elf2flash` tool before being placed in flash. This format allows the bootcopier to locate, copy, and jump to the application without needing any knowledge of the ELF file format or linker internals — it only needs to understand the simple record structure.
