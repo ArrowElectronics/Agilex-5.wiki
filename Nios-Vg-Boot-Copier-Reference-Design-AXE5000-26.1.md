@@ -283,9 +283,19 @@ Initially, the code displays 16 different colors on the RGB LED. Once it is comp
 
 ## Build the Reference Design
 
+### Open a niosv shell. 
+
+For Windows: Start --> Altera 26.1.xx Pro Edition --> Nios V Command Shell.
+
+For Linux or WSL: Open a shell and then enter niosv-shell at the prompt.
+
 ### Set up the Environment
 
-Open a shell (niosv command shell for Windows)
+Open a niosv shell. 
+
+For Windows: Start --> Altera 26.1.xx Pro Edition --> Nios V Command Shell.
+
+For Linux or WSL: Open a shell and then enter niosv-shell at the prompt.
 
         $ sudo rm -rf agilex_5
         $ mkdir agilex_5
