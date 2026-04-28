@@ -316,30 +316,30 @@ Create the Boot Copier BSP
 Create the BSP project
 
         niosv-app \
-	  -b=software/bootcopier_bsp \
-	  -a=software/bootcopier_app \
-	  -s=software/bootcopier_app/mailbox_bootloader.c
+          -b=software/bootcopier_bsp \
+          -a=software/bootcopier_app \
+          -s=software/bootcopier_app/mailbox_bootloader.c
 
 Create the project Makefile
 
         cmake \
-	  -G "Unix Makefiles" \
-	  -DCMAKE_BUILD_TYPE=Release \
-	  -B software/bootcopier_app/build/release \
-	  -S software/bootcopier_app
+          -G "Unix Makefiles" \
+          -DCMAKE_BUILD_TYPE=Release \
+          -B software/bootcopier_app/build/release \
+          -S software/bootcopier_app
 
 Build the Application
 
         cmake \
-	  --build software/bootcopier_app/build/release
+          --build software/bootcopier_app/build/release
 
 Create the OCM payload
 
         elf2hex software/bootcopier_app/build/release/bootcopier_app.elf \
-	  -b 0x1000000 \
-	  -w 32 \
-	  -e 0x100ffff \
-	  -o software/bootcopier_app/build/release/niosv_system_0_bootcopier_ocm.hex
+          -b 0x1000000 \
+          -w 32 \
+          -e 0x100ffff \
+          -o software/bootcopier_app/build/release/niosv_system_0_bootcopier_ocm.hex
 
 
 #### Create the User Application
