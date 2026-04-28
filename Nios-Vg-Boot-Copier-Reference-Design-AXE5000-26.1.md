@@ -260,7 +260,7 @@ This will take up to a minute to complete.
 
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/AXE5000/axe5000_s1_s2.png" width="400" hspace="20"/><br>
 
-Initially, the code displays 16 different colors on the RGB LED. Each time S2 is pressed. Once it is complete, it reads the System ID peripheral and displays it. It is then held in a while loop forever. Press the S2 push button to interrupt the processor. The interrupt service routine will change the color on the LED
+Initially, the code displays 16 different colors on the RGB LED. Once it is complete, it reads the System ID peripheral and displays it. It is then held in a while loop forever. Press S2 to invoke the Interrupt Service Routine (ISR) to change the LED color.
 
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/AXE5000/user_app.png" width="400" hspace="20"/><br>
 
