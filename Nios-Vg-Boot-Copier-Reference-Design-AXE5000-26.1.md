@@ -305,13 +305,13 @@ Open a shell (niosv command shell for Windows)
 Create the Boot Copier BSP
 
         $ niosv-bsp \
-	./software/bootcopier_bsp/settings.bsp \
-	--create \
-	--qsys=./top_system.qsys \
-	--quartus-project=./axe5000_top.qpf \
-	--type=hal \
-	--cpu-instance=niosv_system_0_niosv_g \
-	--script=./software/bootcopier_bsp/settings.tcl
+          ./software/bootcopier_bsp/settings.bsp \
+          --create \
+          --qsys=./top_system.qsys \
+          --quartus-project=./axe5000_top.qpf \
+          --type=hal \
+          --cpu-instance=niosv_system_0_niosv_g \
+          --script=./software/bootcopier_bsp/settings.tcl
 
 Create the BSP project
 
