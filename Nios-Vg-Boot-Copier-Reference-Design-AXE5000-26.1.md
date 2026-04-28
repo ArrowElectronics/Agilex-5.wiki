@@ -11,6 +11,8 @@ This _Quick Start Guide_ describes the hardware and software setup needed to run
 To run the Yocto Linux Command-Line demo, follow the steps below:
 1. [Overview](#overview)
 1. [Theory of Operation](#theory-of-operation)
+1. [QSPI Flash Layout](#qspi-flash-layout)
+1. [HyperRAM](#hyperram)
 1. Install the Quartus Prime Pro Programmer
 1. [Configure the Board for the Demo](#configure-the-board-for-the-demo)
 1. [Flash the FPGA configuration file](#flash-the-fpga-configuration-file). 
@@ -164,7 +166,7 @@ The bus is source-synchronous and double-data-rate on the data lines, giving an 
 
 Nios V application execution</strong> is the primary use case in this system. HyperRAM provides the working memory into which the bootcopier copies the user application binary. With instruction and data caches on the Nios V/g, the bursty nature of cache-line fills maps well onto HyperRAM's pipelined access model, hiding the relatively high initial latency behind the cache hierarchy.
 
-### Virtues for use on AXE5000 Development Kit <
+### Virtues for use on AXE5000 Development Kit
 
 <strong>Minimal pin count.</strong> 12 signals versus 40+ for DDR3 is a dramatic reduction. On an FPGA where I/O bank resources are shared with other peripherals, saving 30 pins is significant. It also simplifies PCB layout considerably — HyperRAM requires no complex impedance-matched differential pairs across long traces.
 
