@@ -151,7 +151,7 @@ HyperRAM is a low-pin-count DRAM device that uses the HyperBus interface, origin
 
 ### Synaptic Labs
 
-Synaptic Labs developed the xSPI Memory Controller used in this reference design. Click on this [link](https://github.com/ArrowElectronics/Agilex-5/wiki/Synaptic-Laboratories-Ltd) to learn more about this solution.
+Synaptic Labs developed the xSPI Memory Controller used in this reference design. Click on this [link](https://github.com/ArrowElectronics/Agilex-5/wiki/Synaptic-Laboratories-Ltd) to learn more about their solution.
 
 ### Interface Characteristics
 
