@@ -393,25 +393,25 @@ Convert to a hex file format for deployment to Flash
           -I srec \
           -O ihex software/user_app/build/release/user_app.srec software/user_app/build/release/user_app.hex
 
-### Open Quartus and load the Project
-
-        $ File --> Open Project. Select axe5000_top.
+### Build the Hardware
 
 Add pin assignments
 
-        $ View --> Console
-        $ In the Tcl Console window type 'source sources/axe5000_pin_assignment.tcl' and press Enter
+        quartus_sh -t sources/axe5000_top.tcl
 
 Compile the Quartus project
 
-        $ Processing --> Start Compilation
+        quartus_sh --flow compile axe5000_top
 
 The following file is created:
-* agilex_5/refdes-agilex5/axe5000/accel_temp_refdes/axe5000_top.sof
+* agilex_5/refdes-agilex5/axe5000/niosv_qspi_hyperram_refdes/output_files/axe5000_top.sof
 
 ### Create the QSPI Flash Image
 
         quartus_pfg -c axe5000.pfg 
+
+The following file is created:
+* agilex_5/refdes-agilex5/axe5000/niosv_qspi_hyperram_refdes/output_files/axe5000_top.jic
 
 <br>  
 
