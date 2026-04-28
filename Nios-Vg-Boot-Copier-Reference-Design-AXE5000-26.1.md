@@ -333,7 +333,7 @@ Open Quartus and load the Project
 Add pin assignments
 
         $ View --> Console
-        $ In the Tcl Console window type 'source sources/axe50000_pin_assignment.tcl' and press Enter
+        $ In the Tcl Console window type 'source sources/axe5000_pin_assignment.tcl' and press Enter
 
 Compile the Quartus project
 
