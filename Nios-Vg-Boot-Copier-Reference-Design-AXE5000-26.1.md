@@ -304,7 +304,7 @@ Open a shell (niosv command shell for Windows)
 
 Create the Boot Copier BSP
 
-        $ niosv-bsp \
+        niosv-bsp \
           ./software/bootcopier_bsp/settings.bsp \
           --create \
           --qsys=./top_system.qsys \
@@ -315,7 +315,7 @@ Create the Boot Copier BSP
 
 Create the BSP project
 
-         $ niosv-app \
+        niosv-app \
 	-b=software/bootcopier_bsp \
 	-a=software/bootcopier_app \
 	-s=software/bootcopier_app/mailbox_bootloader.c
