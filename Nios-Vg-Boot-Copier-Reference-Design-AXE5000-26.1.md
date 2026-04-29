@@ -214,7 +214,7 @@ The following components are required for the demo:
 
 ## Flash the FPGA Configuration File
 
-* Download the FPGA jic image [axe5000_top.jic](https://axe5-eagle.s3.amazonaws.com/QPDS26.1_REL_AGILEX5_GSRD_PR/axe5000_top.jic)
+* Download the FPGA jic image [axe5000_top.jic](https://axe5000.s3.us-east-1.amazonaws.com/QPDS26.1_REL_AGILEX5_REFDES/axe5000_top.jic)
 
 Open the Quartus Programmer
 
