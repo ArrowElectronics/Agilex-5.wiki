@@ -279,7 +279,7 @@ Initially, the code displays 16 different colors on the RGB LED. Once it is comp
 * Internet connection to download the tools and clone the repositories from github. If you are behind a firewall you will need your system administrator to enable you to get to the git trees.
 * Quartus Prime Pro version 26.1 (with NIOS-V license)
 * Ashling RiscFree IDE for Intel FPGAs 26.1, if modifying software
-* Synaptic Labs xSPI IP License
+* Synaptic Labs xSPI IP [License](https://synaptic-labs.com/trial-ip-request/)
 
 ## Build the Reference Design
 
