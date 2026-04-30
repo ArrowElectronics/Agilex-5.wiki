@@ -76,6 +76,7 @@ The following platforms are ready to be used in their existing state and do not 
 
 <!--
 * [First Agilex 5 Reference Design](https://github.com/ArrowElectronics/Agilex-5/wiki/First-Agilex5-Reference-Design-Falcon)
+* [Dual Camera Picture-in-Picture](https://github.com/ArrowElectronics/Agilex-5/wiki/Dual-Camera-PiP)
 -->
 
 * [Command-line Linux](https://github.com/ArrowElectronics/Agilex-5/wiki/Command-Line-Linux-Falcon)
