@@ -183,104 +183,47 @@ For Linux or WSL: Open a shell and then enter niosv-shell at the prompt.
 
 ### Build the Software
 
-#### Create the Boot Copier Application
-
-Create the Boot Copier BSP
-
-        niosv-bsp \
-          ./software/bootcopier_bsp/settings.bsp \
-          --create \
-          --qsys=./top_system.qsys \
-          --quartus-project=./axe5000_top.qpf \
-          --type=hal \
-          --cpu-instance=niosv_system_0_niosv_g \
-          --script=./software/bootcopier_bsp/settings.tcl
-
-Create the project
-
-        niosv-app \
-          -b=software/bootcopier_bsp \
-          -a=software/bootcopier_app \
-          -s=software/bootcopier_app/mailbox_bootloader.c
-
-Create the project Makefile
-
-        cmake \
-          -G "Unix Makefiles" \
-          -DCMAKE_BUILD_TYPE=Release \
-          -B software/bootcopier_app/build/release \
-          -S software/bootcopier_app
-
-Build the project
-
-        cmake \
-          --build software/bootcopier_app/build/release
-
-Create the OCM payload
-
-        elf2hex software/bootcopier_app/build/release/bootcopier_app.elf \
-          -b 0x1000000 \
-          -w 32 \
-          -e 0x100ffff \
-          -o software/bootcopier_app/build/release/niosv_system_0_bootcopier_ocm.hex
-
-
 #### Create the User Application
 
 Create the User BSP
 
         niosv-bsp \
-          ./software/user_bsp/settings.bsp \
           --create \
-          --qsys=./top_system.qsys \
-          --quartus-project=./axe5000_top.qpf \
+          --qsys=./quartus/top_system.qsys \
+          --quartus-project=./quartus/falcon_mipi_pip.qpf \
           --type=hal \
-          --cpu-instance=niosv_system_0_niosv_g \
-          --script=./software/user_bsp/settings.tcl
+          ./software/mipi_bsp/settings.bsp
 
 Create the project
 
-        niosv-app \
-          -b=software/user_bsp \
-          -a=software/user_app \
-          -s=software/user_app/user_application.c
+        niosv-app\
+          --bsp_dir=software/mipi_bsp\
+          --app_dir=software/mipi_app\
+          --srcs=software/mipi_app/niosv_mipi_mira220.c\
+          --srcs=software/mipi_app/Mira220_setup.h 
+
 
 Create the project Makefile
 
         cmake \
           -G "Unix Makefiles" \
-          -DCMAKE_BUILD_TYPE=Release \
-          -B software/user_app/build/release \
-          -S software/user_app
+          -DCMAKE_BUILD_TYPE=Debug\
+          -B software/mipi_app/build/Debug\
+          -S software/mipi_app
 
 Build the project
 
-        make \
-          -C software/user_app/build/release
+        cmake \
+          --build software/mipi_app/build/Debug
 
-Convert the binary to an S record format and add a wrapper to the payload defining the record structure            
 
-        elf2flash \
-          --input software/user_app/build/release/user_app.elf \
-          --output=software/user_app/build/release/user_app.srec \
-          --epcs \
-          --offset 0x200000
 
-Convert to a hex file format for deployment to Flash
-
-        riscv32-unknown-elf-objcopy \
-          -I srec \
-          -O ihex software/user_app/build/release/user_app.srec software/user_app/build/release/user_app.hex
 
 ### Build the Hardware
 
-Add pin assignments
-
-        quartus_sh -t sources/axe5000_top.tcl
-
 Compile the Quartus project
 
-        quartus_sh --flow compile axe5000_top
+        quartus_sh --flow compile quartus/falcon_mipi_pip
 
 The following file is created:
 * agilex_5/refdes-agilex5/axe5000/niosv_qspi_hyperram_refdes/output_files/axe5000_top.sof
