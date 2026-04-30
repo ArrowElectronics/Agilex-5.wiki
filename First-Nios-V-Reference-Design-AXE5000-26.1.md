@@ -19,7 +19,7 @@ This reference design implements a Nios V/m Microcontroller. The Nios® V/m Micr
 
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/AXE5000/niosv_m_bd.png" width="850" hspace="20"/><br>
 
-For more information on the suite of Nios V processor, click on the [Nios V processor landing page](https://www.intel.com/content/www/us/en/products/details/fpga/intellectual-property/processors-peripherals/niosv.html).
+For more information on the suite of Nios V processor, click on the [Nios V processor landing page](https://www.altera.com/products/ip/po-3098/nios-v-processors).
 
 ## Block Diagram
 
