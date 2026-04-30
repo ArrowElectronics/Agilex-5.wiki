@@ -1,4 +1,15 @@
+# Table of Contents
+[Quick Start Guide](#quick-start-guide)\
+[Build Instructions](#build-instructions)
 
+## Quick Start Guide
+
+1. [Introduction](#introduction)
+1. [Block Diagram](#block-diagram)
+1. Install the Quartus Prime Pro Programmer
+1. [Configure the Board for the Demo](#configure-the-board-for-the-demo)
+1. [Program the FPGA configuration file](#program-the-fpga-configuration-file).
+1. [Run the Demo](#run-the-demo)
 
 ## Introduction
 
@@ -18,48 +29,6 @@ The reference design includes
 * System ID peripheral
 
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/AXE5000/first_niosv_refdes.png" width="500" hspace="20"/><br>
-
-### Prerequisites
-
-* Review [Getting Started](https://github.com/ArrowElectronics/Agilex-5/wiki/Getting-Started-AXE5000)
-* Host machine running Linux or Windows.
-* Internet connection to download the tools and clone the repositories from github. If you are behind a firewall you will need your system administrator to enable you to get to the git trees.
-* Quartus Prime Pro version 26.1
-* Ashling RiscFree IDE for Intel FPGAs 26.1
-
-
-
-### Set up the Environment
-
-Open a shell (niosv command shell for Windows)
-
-        $ mkdir agilex_5
-        $ cd agilex_5
-
-### Build the Quartus Reference Design
-
-This can be built under Windows or Linux. 
-
-Clone the repository. Open a shell (niosv command shell for Windows)
-
-        $ git clone https://github.com/ArrowElectronics/refdes-agilex5
-        $ cd refdes-agilex5/axe5000/first_niosv_refdes
-
-Open Quartus and load the Project located in the folder shown above
-
-        $ File --> Open Project. Select axe5000_top.qpf
-
-Add pin assignments
-
-        $ View --> Tcl Console
-        $ In the Tcl Console window type 'source sources/axe5000_pin_assignment.tcl' and press Enter
-
-Compile the Quartus project
-
-        $ Processing --> Start Compilation
-
-The following file is created:
-* agilex_5/refdes-agilex5/axe5000/first_niosv_refdes/output_files/axe5000_top.sof
 
 ## Configure the Board for the Demo
 
@@ -96,8 +65,7 @@ Program the device
 
 This will take a few seconds to complete.
 
-
-## Run the Nios V software
+## Run the Demo
 
 ### Launch the Nios V command shell
 
@@ -117,10 +85,103 @@ This will take a few seconds to complete.
 
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/AXE5000/niosv_hello_world_agilex5.png" width="850" hspace="20"/><br>
 
-## Build the Software project
+## Build Instructions
 
-Use the steps detailed in chapter 5 of the [Lab Guide for Lab 2](https://axe5000.s3.us-east-1.amazonaws.com/Workshops/26.1/Lab_2_Introduction_to_FPGA_Simple_Nios_Lab.zip) to build and/or debug the software project. The source code for this project is provided in the software/app directory. Section 5.3.1 does not need to be implemented. 
- 
+[Release Contents](#release-contents)\
+[Prerequisites](#prerequisites)\
+[Build the Reference Design](#build-the-reference-design)
+
+### Prerequisites
+
+* Review [Getting Started](https://github.com/ArrowElectronics/Agilex-5/wiki/Getting-Started-AXE5000)
+* Host machine running Linux or Windows.
+* Internet connection to download the tools and clone the repositories from github. If you are behind a firewall you will need your system administrator to enable you to get to the git trees.
+* Quartus Prime Pro version 26.1 (with NIOS-V license)
+* Ashling RiscFree IDE for Altera FPGAs 26.1
+
+## Build the Reference Design
+
+### Open a Nios V shell. 
+
+For Windows: Start --> Altera 26.1.xx Pro Edition --> Nios V Command Shell.
+
+For Linux or WSL: Open a shell and then enter niosv-shell at the prompt.
+
+### Set up the Environment
+
+Open a shell (niosv command shell for Windows)
+
+        $ sudo rm -rf agilex_5
+        $ mkdir agilex_5
+        $ cd agilex_5
+        $ export TOP_FOLDER=`pwd`
+
+### Build the Quartus Reference Design
+
+This can be built under Windows or Linux. 
+
+Clone the repository. Open a shell (niosv command shell for Windows)
+
+        $ git clone https://github.com/ArrowElectronics/refdes-agilex5
+        $ cd refdes-agilex5/axe5000/first_niosv_refdes
+
+### Build the Software
+
+#### Create the Boot Copier Application
+
+Create the Boot Copier BSP
+
+        niosv-bsp \
+          ./software/bootcopier_bsp/settings.bsp \
+          --create \
+          --qsys=./top_system.qsys \
+          --quartus-project=./axe5000_top.qpf \
+          --type=hal \
+          --cpu-instance=niosv_system_0_niosv_g \
+          --script=./software/bootcopier_bsp/settings.tcl
+
+Create the project
+
+        niosv-app \
+          -b=software/bootcopier_bsp \
+          -a=software/bootcopier_app \
+          -s=software/bootcopier_app/mailbox_bootloader.c
+
+Create the project Makefile
+
+        cmake \
+          -G "Unix Makefiles" \
+          -DCMAKE_BUILD_TYPE=Release \
+          -B software/bootcopier_app/build/release \
+          -S software/bootcopier_app
+
+Build the project
+
+        cmake \
+          --build software/bootcopier_app/build/release
+
+Create the OCM payload
+
+        elf2hex software/bootcopier_app/build/release/bootcopier_app.elf \
+          -b 0x1000000 \
+          -w 32 \
+          -e 0x100ffff \
+          -o software/bootcopier_app/build/release/niosv_system_0_bootcopier_ocm.hex
+
+### Build the Hardware
+
+Add pin assignments
+
+        quartus_sh -t sources/axe5000_top.tcl
+
+Compile the Quartus project
+
+        quartus_sh --flow compile axe5000_top
+
+The following file is created:
+* agilex_5/refdes-agilex5/axe5000/niosv_qspi_hyperram_refdes/output_files/axe5000_top.sof
+
+
 <br>  
 
 ***
