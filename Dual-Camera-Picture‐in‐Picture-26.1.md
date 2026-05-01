@@ -191,7 +191,7 @@ The following file is created:
 
 ### Create the QSPI Flash Image
 
-        quartus_pfg.exe -c quartus/output_files/falcon_mipi_pip.sof quartus/output_files/falcon_mipi_pip.jic -o device=MT25QU256 -o flash_loader=A5EE013BB23BE6SCS -o mode=ASX4
+        quartus_pfg -c quartus/output_files/falcon_mipi_pip.sof quartus/output_files/falcon_mipi_pip.jic -o device=MT25QU256 -o flash_loader=A5EE013BB23BE6SCS -o mode=ASX4
  
 
 The following file is created:
