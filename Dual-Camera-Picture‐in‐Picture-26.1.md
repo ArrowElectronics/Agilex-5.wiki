@@ -8,8 +8,6 @@ This _Quick Start Guide_ describes the architecture of this reference design. It
 
 1. [Overview](#overview)
 1. [Theory of Operation](#theory-of-operation)
-1. [QSPI Flash Layout](#qspi-flash-layout)
-1. [HyperRAM](#hyperram)
 1. Install the Quartus Prime Pro Programmer
 1. [Configure the Board for the Demo](#configure-the-board-for-the-demo)
 1. [Flash the FPGA configuration file](#flash-the-fpga-configuration-file). 
@@ -23,13 +21,15 @@ This _Quick Start Guide_ describes the architecture of this reference design. It
 
 The reference design includes
 
-* Nios&reg; V/g Microcontroller
+* Nios&reg; V/m Microcontroller
 * Onchip RAM (64KB)
-* SLL xSPI (HyperRAM) memory controller
+* DDR4 memory
 * System ID peripheral
 * Mailbox Client
+* MIPI DPHY/CSI2
+* Video & Vision Processing IP
 * Push-Button
-* RGB LED
+* 2x RGB LED
 * Light Weight UART
 
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/AXE5000/boot_copier.png" width="600" hspace="20"/><br>
