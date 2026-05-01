@@ -32,60 +32,21 @@ The reference design includes
 * 2x RGB LED
 * Light Weight UART
 
-<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/AXE5000/boot_copier.png" width="600" hspace="20"/><br>
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/Falcon/falcon_pip_bd.png" width="600" hspace="20"/><br>
 
-### Power-on sequence of events.
 
-## HyperRAM
-
-### What Is HyperRAM?
-
-HyperRAM is a low-pin-count DRAM device that uses the HyperBus interface, originally developed by Cypress Semiconductor (now Infineon). It is designed for embedded systems that need significantly more RAM than on-chip memory can provide, but where a full DDR SDRAM controller would be too complex, too power-hungry, or too large in PCB footprint.
-
-### Synaptic Labs
-
-Synaptic Labs developed the xSPI Memory Controller used in this reference design. Click on this [link](https://github.com/ArrowElectronics/Agilex-5/wiki/Synaptic-Laboratories-Ltd) to learn more about their solution.
-
-### Interface Characteristics
-
-HyperRAM connects to the FPGA using a very small number of signals compared to DDR:
-
-Signal | Count | Purpose
--- | -- | --
-CK / CK# | 2 | Differential clock
-CS# | 1 | Chip select
-RWDS | 1 | Read/write data strobe
-DQ[7:0] | 8 | Bidirectional data bus
-Total | 12 | vs ~40+ for DDR3
-
-The bus is source-synchronous and double-data-rate on the data lines, giving an effective bandwidth of 2 x clock frequency x 8 bits. At 200 MHz this yields 400 MB/s — sufficient for a Nios V/g application processor with instruction and data caches providing the burst access pattern the interface needs.
-
-Nios V application execution</strong> is the primary use case in this system. HyperRAM provides the working memory into which the bootcopier copies the user application binary. With instruction and data caches on the Nios V/g, the bursty nature of cache-line fills maps well onto HyperRAM's pipelined access model, hiding the relatively high initial latency behind the cache hierarchy.
-
-### Virtues for use on AXE5000 Development Kit
-
-<strong>Minimal pin count.</strong> 12 signals versus 40+ for DDR3 is a dramatic reduction. On an FPGA where I/O bank resources are shared with other peripherals, saving 30 pins is significant. It also simplifies PCB layout considerably — HyperRAM requires no complex impedance-matched differential pairs across long traces.
-
-<strong>Simple controller.</strong> The HyperBus protocol is straightforward enough that the controller IP in Platform Designer is compact and consumes far less FPGA fabric than a DDR memory controller. This matters in applications where logic resources are at a premium.
-
-<strong>No training or calibration.</strong> DDR interfaces require complex initialisation sequences, write levelling, read training, and ongoing calibration. HyperRAM requires none of this — it is ready to use after a simple initialisation sequence. This greatly simplifies bring-up and eliminates a common source of board-level debugging pain.
-
-<strong>Single supply voltage.</strong> HyperRAM typically operates at 1.8 V, the same voltage as many FPGA I/O banks, avoiding the need for an additional power rail or level shifters.
-
-<strong>Integrated DRAM and controller in one package.</strong> Unlike DDR which requires a separate external controller, HyperRAM packages the memory array and the interface logic together. The FPGA only needs to implement the HyperBus master side.
-
-<strong>Small PCB footprint.</strong> HyperRAM is available in compact BGA packages as small as 5x5 mm, making it suitable for space-constrained designs where a DDR SODIMM or TSOP package would not fit.
-
-For a Nios V/g processor running a typical embedded application — which is exactly the use case in this system — HyperRAM hits a practical sweet spot: enough capacity for a full application binary plus working data, low enough pin count and controller complexity to be practical in an FPGA design, and fast enough with caching to deliver adequate application performance.
 
 ## Configure the Board for the Demo
 
 The following components are required for the demo:
 
-* AXE5000 (TEI0181) development board,
+* AXE5-Falcon (TEI0183) development board,
 * USB C Cable
+* 2x ams OSRAM Mira220 cameras
+* HDMI Cable
+* HDMI Monitor/TV
 
-<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/AXE5000/AXE5000.png" width="400" hspace="20"/><br>
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/Falcon/falcon_pip_pic.png" width="400" hspace="20"/><br>
 
 ### Assemble the Hardware
 
