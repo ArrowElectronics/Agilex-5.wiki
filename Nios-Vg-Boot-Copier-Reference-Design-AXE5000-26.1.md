@@ -233,7 +233,7 @@ Select the A5EC008BM16A device in the topology diagram
 
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/AXE5000/select_device.png" width="400" hspace="20"/><br>
 
-        $ Edit --> Change File. Select axe5000_top.jic
+        $ Edit --> Change File. Select output_files/axe5000_top.jic
         $ Click the 'Program/Configure' check box.
         $ Processing --> Start
 
