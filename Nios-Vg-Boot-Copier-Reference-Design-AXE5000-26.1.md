@@ -296,7 +296,6 @@ For Linux or WSL: Open a shell and then enter niosv-shell at the prompt.
 
 ### Clone the repository
 
-        $ cd $TOP_FOLDER
         $ git clone https://github.com/ArrowElectronics/refdes-agilex5
         $ cd refdes-agilex5/axe5000/niosv_qspi_hyperram_refdes
 
