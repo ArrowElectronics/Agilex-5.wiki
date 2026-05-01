@@ -226,14 +226,15 @@ Compile the Quartus project
         quartus_sh --flow compile quartus/falcon_mipi_pip
 
 The following file is created:
-* agilex_5/refdes-agilex5/axe5000/niosv_qspi_hyperram_refdes/output_files/axe5000_top.sof
+* agilex_5/refdes-agilex5/axe5_falcon/falcon_mipi_pip_26.1/output_files/falcon_mipi_pip.sof
 
 ### Create the QSPI Flash Image
 
-        quartus_pfg -c axe5000.pfg 
+        quartus_pfg.exe -c quartus/output_files/falcon_mipi_pip.sof quartus/output_files/falcon_mipi_pip.jic -o device=MT25QU256 -o flash_loader=A5EE013BB23BE6SCS -o mode=ASX4
+ 
 
 The following file is created:
-* agilex_5/refdes-agilex5/axe5000/niosv_qspi_hyperram_refdes/output_files/axe5000_top.jic
+* agilex_5/refdes-agilex5/axe5_falcon/falcon_mipi_pip_26.1/output_files/falcon_mipi_pip.jic
 
 <br>  
 
