@@ -757,7 +757,7 @@ Flush the changes to the SD card.
 
         copy the updated linux files to the FAT partition of the SD card
         $ Image
-        $ sopcfpga_agilex5_axe5_eagle.dtb
+        $ socfpga_agilex5_axe5_eagle.dtb
         $ overlay.dtb
 
 ### Boot Linux and execute the overlay
