@@ -626,7 +626,7 @@ The following files are created:
 
 #### Download the Rootfs
 
-The rootfs has been built and can be downloaded from the links below. Download the file and place it in the following folder
+The rootfs has been built and can be downloaded from the link below. Download the file and place it in the following folder
 
 * $TOP_FOLDER/yocto/build/tmp/deploy/images/agilex5/
 
