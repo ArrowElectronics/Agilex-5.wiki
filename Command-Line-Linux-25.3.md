@@ -626,11 +626,9 @@ The following files are created:
 
 #### Download the Rootfs
 
-The rootfs has been built and can be downloaded from the links below. Download both files and place them in the following folder
+The rootfs has been built and can be downloaded from the links below. Download the file and place it in the following folder
 
 * $TOP_FOLDER/yocto/build/tmp/deploy/images/agilex5/
-
-[core-image-minimal-agilex5.rootfs-20240513114121.tar.gz](https://axe5-eagle.s3.us-east-1.amazonaws.com/Workshops/core-image-minimal-agilex5.rootfs-20240513114121.tar.gz)
 
 [core-image-minimal-agilex5.rootfs.tar.gz](https://axe5-eagle.s3.us-east-1.amazonaws.com/Workshops/core-image-minimal-agilex5.rootfs.tar.gz)
 
