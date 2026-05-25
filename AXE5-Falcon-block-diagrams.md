@@ -62,7 +62,7 @@ This board has an A5EE013BB23BE6SCS SoC FPGA.
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/common/dot_29.png" width="30" valign="middle" />  Power Modules   
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/common/dot_30.png" width="30" valign="middle" />  Reset Buttons   
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/common/dot_31.png" width="30" valign="middle" />  22-pin MIPI CSI-2 Connectors   
-<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/common/dot_32.png" width="30" valign="middle" />  12 VDC Power Jack  
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/common/dot_32.png" width="30" valign="middle" />  5 VDC Power Jack  
 
 
 <br>
