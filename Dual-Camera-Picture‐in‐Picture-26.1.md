@@ -21,7 +21,7 @@ One of the video streams is displayed on the screen's background. The second vid
 
 The Video ISP used is a minimal set necessary to cary the video across. It is not implemented to do any color correction or auto exposure. These tasks are left to the user to add, if they need them.
 
-<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/Falcon/PiP/falcon_pip_bd.png" width="700" hspace="20"/>
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/Falcon/PiP/falcon_pip_bd.png" width="800" hspace="20"/>
 <br>
 
 ## Theory of Operation
@@ -42,8 +42,6 @@ In addition to setting up IP blocks in the Platform Designer tool, the user stil
 
 ### Block diagram.
 
-<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/Falcon/PiP/falcon_pip_bd.png" width="700" hspace="20"/><br>
-
 The reference design includes:
 
 * Nios&reg; V/m Microcontroller
@@ -57,7 +55,7 @@ The reference design includes:
 * 2x RGB LED
 * Light Weight UART
 
-<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/Falcon/PiP/falcon_pip_detail_bd.png" width="600" hspace="20"/><br>
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/Falcon/PiP/falcon_pip_detail_bd.png" width="800" hspace="20"/><br>
 
 
 
@@ -68,18 +66,23 @@ The following components are required for the demo:
 * AXE5-Falcon (TEI0183) development board,
 * USB C Cable
 * 2x ams OSRAM Mira220 cameras
+* 2x 15-pin to 22-pin FPC cables
 * HDMI Cable
 * HDMI Monitor/TV
 
-<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/Falcon/falcon_pip_pic.png" width="400" hspace="20"/><br>
-
 ### Assemble the Hardware
 
-* Plug the USB Cable into J9, the USB C connector.
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/Falcon/PiP/falcon_pip_assembly.png" width="400" hspace="20"/><br>
+
+* Plug the USB Cable into J25, the USB C connector.
+* Plug the HDMI cable in J7, the HDMI connector.
+* Connect an FPC cable between a camera and J8, 22-pin CSI2 connector.
+* Connect the other FPC cable between a camera and J9, 22-pin CSI2 connector.
+
 
 ## Flash the FPGA Configuration File
 
-* Download the FPGA jic image [axe5000_top.jic](https://axe5000.s3.us-east-1.amazonaws.com/QPDS26.1_REL_AGILEX5_REFDES/axe5000_top.jic)
+* Download the FPGA jic image [falcon_mipi_pip.jic](https://axe5000.s3.us-east-1.amazonaws.com/QPDS26.1_REL_AGILEX5_REFDES/falcon_mipi_pip.jic)
 
 Open the Quartus Programmer
 
@@ -87,37 +90,28 @@ Open the Quartus Programmer
 
 Add JTAG Hardware. If the Hardware Setup has 'No hardware'
 
- <img src="https://github.com/ArrowElectronics/Agilex-3/blob/main/images/AXC3000/blaster_setup.png" width="400" hspace="20"/><br>
-
         $ Press the Hardware Setup button
-        $ Double click USB Blaster III. Press Close
+        $   Double click USB Blaster III, then Press Close
+        $ Select the FPGA image and click on the **Change File...** button, 
+        $   Navigate to the **output_files/falcon_mipi_pip.jic** file and select it
+        $ Check the **Program/Configure** box on the .jic row
+        $ Click the Start Button
 
- <img src="https://github.com/ArrowElectronics/Agilex-3/blob/main/images/AXC3000/add_hardware.png" width="400" hspace="20"/><br>
-
-### Flash the QSPI device
-
-Select the A5EC008BM16A device in the topology diagram
-
-<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/AXE5000/select_device.png" width="400" hspace="20"/><br>
-
-        $ Edit --> Change File. Select axe5000_top.jic
-        $ Click the 'Program/Configure' check box.
-        $ Processing --> Start
-
-<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/AXE5000/program_configure.png" width="400" hspace="20"/><br>
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/Falcon/PiP/falcon_pip_programmer.png" width="500" hspace="20"/><br>
 
 
 This will take up to a minute to complete.
 
 ## Run the Demo
 
-### Open a terminal
+The demo runs without using a terminal for user interaction, but it is optional to perform other tasks.
+
+### (optional) Open a terminal
 
          $ Open Tera-Term or equivalent terminal program
          $ set its baud rate to 115200
-         $ Press the S1 button to configure the FPGA
 
-<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/AXE5000/axe5000_s1_s2.png" width="400" hspace="20"/><br>
+<img src=".png" width="400" hspace="20"/><br>
 
 Initially, the code displays 16 different colors on the RGB LED. Once it is complete, it reads the System ID peripheral and displays it. It is then held in a while loop forever. Press S2 to invoke the Interrupt Service Routine (ISR) to change the LED color.
 
@@ -143,8 +137,12 @@ Initially, the code displays 16 different colors on the RGB LED. Once it is comp
 * Host machine running Windows or Linux.
 * Internet connection to download the tools and clone the repositories from github. If you are behind a firewall you will need your system administrator to enable you to get to the git trees.
 * Quartus Prime Pro version 26.1 (with NIOS-V license)
+* Licenses : 
+   * NIOS-V free license
+   * CSI-2 and DSI-2 free licenses
+   * Video and Vision Processing IP evaluation License
+   * Synaptic Labs xSPI IP [License](https://synaptic-labs.com/trial-ip-request/) 
 * Ashling RiscFree IDE for Intel FPGAs 26.1, if modifying software
-* Synaptic Labs xSPI IP [License](https://synaptic-labs.com/trial-ip-request/)
 
 ## Build the Reference Design
 
@@ -152,7 +150,7 @@ Initially, the code displays 16 different colors on the RGB LED. Once it is comp
 
 For Windows: Start --> Altera 26.1.xx Pro Edition --> Nios V Command Shell.
 
-For Linux or WSL: Open a shell and then enter niosv-shell at the prompt.
+For Linux: Open a shell and then enter niosv-shell at the prompt.
 
 ### Set up the Environment
 
@@ -165,7 +163,7 @@ For Linux or WSL: Open a shell and then enter niosv-shell at the prompt.
 
         $ cd $TOP_FOLDER
         $ git clone https://github.com/ArrowElectronics/refdes-agilex5
-        $ cd refdes-agilex5/axe5000/niosv_qspi_hyperram_refdes
+        $ cd refdes-agilex5/axe5-falcon/falcon_mipi_pip_refdes
 
 ### Build the Software
 
@@ -175,8 +173,8 @@ Create the User BSP
 
         niosv-bsp \
           --create \
-          --qsys=./quartus/top_system.qsys \
-          --quartus-project=./quartus/falcon_mipi_pip.qpf \
+          --qsys=./top_system.qsys \
+          --quartus-project=./falcon_mipi_pip.qpf \
           --type=hal \
           ./software/mipi_bsp/settings.bsp
 
@@ -185,8 +183,7 @@ Create the project
         niosv-app\
           --bsp_dir=software/mipi_bsp\
           --app_dir=software/mipi_app\
-          --srcs=software/mipi_app/niosv_mipi_mira220.c\
-          --srcs=software/mipi_app/Mira220_setup.h 
+          --srcs=software/mipi_app/niosv_mipi_mira220.c
 
 
 Create the project Makefile
@@ -199,8 +196,7 @@ Create the project Makefile
 
 Build the project
 
-        cmake \
-          --build software/mipi_app/build/Debug
+        cmake --build software/mipi_app/build/Debug
 
 
 
@@ -209,14 +205,14 @@ Build the project
 
 Compile the Quartus project
 
-        quartus_sh --flow compile quartus/falcon_mipi_pip
+        quartus_sh --flow compile falcon_mipi_pip
 
 The following file is created:
 * agilex_5/refdes-agilex5/axe5_falcon/falcon_mipi_pip_26.1/output_files/falcon_mipi_pip.sof
 
 ### Create the QSPI Flash Image
 
-        quartus_pfg -c quartus/output_files/falcon_mipi_pip.sof quartus/output_files/falcon_mipi_pip.jic -o device=MT25QU256 -o flash_loader=A5EE013BB23BE6SCS -o mode=ASX4
+        quartus_pfg -c ./output_files/falcon_mipi_pip.sof ./output_files/falcon_mipi_pip.jic -o device=MT25QU256 -o flash_loader=A5EE013BB23BE6SCS -o mode=ASX4
  
 
 The following file is created:
@@ -226,4 +222,4 @@ The following file is created:
 
 ***
 
-**[Return - Table of Contents](https://github.com/ArrowElectronics/Agilex-5/wiki/Agilex-5-E-Series-AXE5000-Development-Platform#table-of-contents)**  
+**[Return - Table of Contents](https://github.com/ArrowElectronics/Agilex-5/wiki/Agilex-5-E-Series-AXE5-Falcon-Development-Platform#table-of-contents)**  
