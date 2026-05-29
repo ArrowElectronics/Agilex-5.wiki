@@ -111,11 +111,9 @@ The demo runs without using a terminal for user interaction, but it is optional 
          $ Open Tera-Term or equivalent terminal program
          $ set its baud rate to 115200
 
-<img src=".png" width="400" hspace="20"/><br>
+Observe boot progress on the terminal and see available commands,.
 
-Initially, the code displays 16 different colors on the RGB LED. Once it is complete, it reads the System ID peripheral and displays it. It is then held in a while loop forever. Press S2 to invoke the Interrupt Service Routine (ISR) to change the LED color.
-
-<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/AXE5000/user_app.png" width="400" hspace="20"/><br>
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/Falcon/PiP/teraterm.png" width="400" hspace="20"/><br>
 
 ## Build Instructions
 
