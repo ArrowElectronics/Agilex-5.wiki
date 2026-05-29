@@ -19,7 +19,9 @@ This reference design demonstrates the Agilex-5 MIPI capabilities. Video from du
 
 One of the video streams is displayed on the screen's background. The second video stream is displayed as a Picture-in-Picture (PiP) window moving around the screen and bouncing off its walls.
 
-<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/Falcon/PiP/falcon_pip_pic.png" width="600" hspace="20"/>
+The Video ISP used is a minimal set necessary to cary the video across. It is not implemented to do any color correction or auto exposure. These tasks are left to the user to add, if they need them.
+
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/Falcon/PiP/falcon_pip_bd.png" width="700" hspace="20"/>
 <br>
 
 ## Theory of Operation
@@ -27,7 +29,7 @@ One of the video streams is displayed on the screen's background. The second vid
 Both Mira220 cameras are initialized to generate 960x540 (arbitrary 1/4 HD)image at 30fps, in RAW12 format over 2 data lanes running at 900Mbps per lane. MIPI camera data enters the Agilex-5 via the hard DPHY IP then goes thorough the CSI-2 RX IP to be processed and sent out as an axi4 video streaming interface. It passes through a minimal set of Video ISP blocks, namely the White Balance Correction IP and the Demosaic IP which converts the 12-bit Bayer to 24-bit RGB per pixel and flow as 4 pixels in parallel. The axi4 streaming data enters a Scaler IP. For the main background video, it gets scaled to a ful HD format of 1920x1080. For the PiP video, it gets scaled down to an arbitrary 512x300 resolution. From there the corresponding Video Frame Writers stores the frame in 3 rolling buffers located in the DDR4 memory.
 <br>
 
-On the output side, there are 2 Video Frame Reader IPs, where each one reads from their designated frame buffers as 1 pixel in parallel. The 2 video streams enter a video mixer which blends the PiP video over the background video. The Clocked Video Output IP generates the proper timing for a 1920x1080 @6fps image. The Full Raster to Clocked Video Converter IP converts the AXI streaming video into 24-bit RGB with Sync signals to be forwarded to the external HDMI transmitter.
+On the output side, there are 2 Video Frame Reader IPs, where each one reads from their designated frame buffers as 1 pixel in parallel. The 2 video streams enter a video mixer which blends the PiP video over the background video. The Clocked Video Output IP generates the proper timing for a 1920x1080 @60fps image. The Full Raster to Clocked Video Converter IP converts the AXI streaming video into 24-bit RGB with Sync signals to be forwarded to the external HDMI transmitter.
 
 
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/Falcon/PiP/falcon_pip_flow_diagram.png" width="800" hspace="20"/><br>
@@ -40,12 +42,12 @@ In addition to setting up IP blocks in the Platform Designer tool, the user stil
 
 ### Block diagram.
 
-<img src="https://github.com/ArrowElectronics/Agilex-3/blob/main/images/AXC3000/CSI2_DSI2/csi2_dsi2_block_diagram.png" width="700" hspace="20"/><br>
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/Falcon/PiP/falcon_pip_bd.png" width="700" hspace="20"/><br>
 
-The reference design includes
+The reference design includes:
 
 * Nios&reg; V/m Microcontroller
-* Onchip RAM (64KB)
+* Onchip RAM (160KB)
 * DDR4 memory
 * System ID peripheral
 * Mailbox Client
@@ -55,7 +57,7 @@ The reference design includes
 * 2x RGB LED
 * Light Weight UART
 
-<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/Falcon/falcon_pip_bd.png" width="600" hspace="20"/><br>
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/Falcon/PiP/falcon_pip_detail_bd.png" width="600" hspace="20"/><br>
 
 
 
