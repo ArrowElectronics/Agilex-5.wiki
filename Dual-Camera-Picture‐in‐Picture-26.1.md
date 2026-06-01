@@ -161,7 +161,7 @@ For Linux: Open a shell and then enter niosv-shell at the prompt.
 
         $ cd $TOP_FOLDER
         $ git clone https://github.com/ArrowElectronics/refdes-agilex5
-        $ cd refdes-agilex5/axe5-falcon/falcon_mipi_pip_refdes
+        $ cd refdes-agilex5/axe5_falcon/falcon_mipi_pip_refdes
 
 ### Build the Software
 
