@@ -15,18 +15,18 @@ This _Quick Start Guide_ describes the architecture of this reference design. It
 
 ## Overview
 
-This reference design demonstrates the Agilex-5 MIPI capabilities. Video from dual ams OSRAM Mira220 cameras enters the Agilex-5 via the MIPI DPHY/CSI-2 and goes though a few Video ISP modules and gets triple-buffered in DDR4 memory. From there it is read, passes through more Video ISP and HDMI transmitter, on its way to an HDMI display.
+This reference design demonstrates the Agilex-5 MIPI capabilities. Video from dual ams OSRAM Mira220 cameras enters the Agilex-5 via the MIPI DPHY/CSI-2 and goes through a few Video ISP modules and gets triple-buffered in DDR4 memory. From there, it is read, passes through more Video ISP and an HDMI transmitter, on its way to an HDMI display.
 
 One of the video streams is displayed on the screen's background. The second video stream is displayed as a Picture-in-Picture (PiP) window moving around the screen and bouncing off its walls.
 
-The Video ISP used is a minimal set necessary to cary the video across. It is not implemented to do any color correction or auto exposure. These tasks are left to the user to add, if they need them.
+The Video ISP used is a minimal set necessary to carry the video across. It is not implemented to do any color correction or auto exposure. These tasks are left to the user to add, if they need them.
 
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/Falcon/PiP/falcon_pip_bd.png" width="800" hspace="20"/>
 <br>
 
 ## Theory of Operation
 
-Both Mira220 cameras are initialized to generate 960x540 (arbitrary 1/4 HD)image at 30fps, in RAW12 format over 2 data lanes running at 900Mbps per lane. MIPI camera data enters the Agilex-5 via the hard DPHY IP then goes thorough the CSI-2 RX IP to be processed and sent out as an axi4 video streaming interface. It passes through a minimal set of Video ISP blocks, namely the White Balance Correction IP and the Demosaic IP which converts the 12-bit Bayer to 24-bit RGB per pixel and flow as 4 pixels in parallel. The axi4 streaming data enters a Scaler IP. For the main background video, it gets scaled to a ful HD format of 1920x1080. For the PiP video, it gets scaled down to an arbitrary 512x300 resolution. From there the corresponding Video Frame Writers stores the frame in 3 rolling buffers located in the DDR4 memory.
+Both Mira220 cameras are initialized to generate a 960x540 (arbitrary 1/4 HD)image at 30fps, in RAW12 format over 2 data lanes running at 900Mbps per lane. MIPI camera data enters the Agilex-5 via the hard DPHY IP, then goes through the CSI-2 RX IP to be processed and sent out as an axi4 video streaming interface. It passes through a minimal set of Video ISP blocks, namely the White Balance Correction IP and the Demosaic IP, which converts the 12-bit Bayer to 24-bit RGB per pixel and flow as 4 pixels in parallel. The axi4 streaming data enters a Scaler IP. For the main background video, it gets scaled to a full HD format of 1920x1080. For the PiP video, it gets scaled down to an arbitrary 512x300 resolution. From there, the corresponding Video Frame Writers store the frame in 3 rolling buffers located in the DDR4 memory.
 <br>
 
 On the output side, there are 2 Video Frame Reader IPs, where each one reads from their designated frame buffers as 1 pixel in parallel. The 2 video streams enter a video mixer which blends the PiP video over the background video. The Clocked Video Output IP generates the proper timing for a 1920x1080 @60fps image. The Full Raster to Clocked Video Converter IP converts the AXI streaming video into 24-bit RGB with Sync signals to be forwarded to the external HDMI transmitter.
@@ -160,7 +160,7 @@ For Linux: Open a shell and then enter niosv-shell at the prompt.
 ### Clone the repository
 
         $ cd $TOP_FOLDER
-        $ git clone https://github.com/ArrowElectronics/refdes-agilex5
+        $ git clone -b QPDS26.1_REL_AGILEX5_REFDES https://github.com/ArrowElectronics/refdes-agilex5 refdes-agilex5
         $ cd refdes-agilex5/axe5_falcon/falcon_mipi_pip_refdes
 
 ### Build the Software
