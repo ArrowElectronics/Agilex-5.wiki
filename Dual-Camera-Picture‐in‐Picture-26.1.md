@@ -206,7 +206,7 @@ Compile the Quartus project
         quartus_sh --flow compile falcon_mipi_pip
 
 The following file is created:
-* agilex_5/refdes-agilex5/axe5_falcon/falcon_mipi_pip_26.1/output_files/falcon_mipi_pip.sof
+* agilex_5/refdes-agilex5/axe5_falcon/falcon_mipi_pip_refdes/output_files/falcon_mipi_pip.sof
 
 ### Create the QSPI Flash Image
 
@@ -214,7 +214,7 @@ The following file is created:
  
 
 The following file is created:
-* agilex_5/refdes-agilex5/axe5_falcon/falcon_mipi_pip_26.1/output_files/falcon_mipi_pip.jic
+* agilex_5/refdes-agilex5/axe5_falcon/falcon_mipi_pip_refdes/output_files/falcon_mipi_pip.jic
 
 <br>  
 
