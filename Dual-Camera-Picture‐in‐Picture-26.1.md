@@ -82,7 +82,7 @@ The following components are required for the demo:
 
 ## Flash the FPGA Configuration File
 
-* Download the FPGA jic image [falcon_mipi_pip.jic](https://axe5000.s3.us-east-1.amazonaws.com/QPDS26.1_REL_AGILEX5_REFDES/falcon_mipi_pip.jic)
+* Download the FPGA jic image [falcon_mipi_pip.jic](https://axe5-falcon.s3.us-east-1.amazonaws.com/QPDS26.1_REL_AGILEX5_REFDES/falcon_mipi_pip.jic)
 
 Open the Quartus Programmer
 
