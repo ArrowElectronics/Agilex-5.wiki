@@ -37,8 +37,8 @@ The AXE5-Falcon is an SoC board, based on Altera&reg; Agilex&trade; 5 E-Series S
 ### Key Features
 
 #### __SoC FPGA__
-- Altera&reg; Agilex&trade; 5 E-Series SoC FPGA (A5EE013BB23BE6S)
-- Package: BGA 795-pin 23mm x 23mm (B23B)
+- Altera&reg; Agilex&trade; 5 E-Series SoC FPGA (A5EE013BB23BE6SCS)
+- Package: BGA 820-pin 23mm x 23mm (B23B)
 - Speed Grade: 6
 - Temperature: Extended (Tj = 0 °C to 100 °C)
 #### __Memory/Storage__
