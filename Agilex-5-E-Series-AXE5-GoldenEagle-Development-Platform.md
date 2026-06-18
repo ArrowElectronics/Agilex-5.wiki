@@ -1,4 +1,4 @@
-# Arrow AXE5-GoldenEagle Development Platform (ES) featuring the [Altera&reg; Agilex&trade; 5 E-Series](https://www.intel.com/content/www/us/en/products/details/fpga/agilex/5.html)
+# Arrow AXE5-GoldenEagle Development Platform featuring the [Altera&reg; Agilex&trade; 5 E-Series](https://www.intel.com/content/www/us/en/products/details/fpga/agilex/5.html)
 
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/read_getting_started.png" width="500"  />
 
@@ -24,7 +24,7 @@
 
 # Overview
 
-This Arrow Electronics full-featured development kit uses the latest Altera&reg; Agilex&trade; 5 E-series SoC FPGA.
+This Arrow Electronics full-featured development kit uses the latest Altera&reg; Agilex&trade; 5 E-series, Group A SoC FPGA.
 
 Arrow’s Devkit enables customers to evaluate the features of the Agilex&trade; 5 E and speed up their development. With the FMC and CRUVI LS/HS connectors, various adapter boards can be connected, to add more peripherals.
 
