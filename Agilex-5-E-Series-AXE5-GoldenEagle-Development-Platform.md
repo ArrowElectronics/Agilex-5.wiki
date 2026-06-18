@@ -104,9 +104,9 @@ SJK Tutorial
 
 * [AXE5-GoldenEagle User Guide](https://github.com/ArrowElectronics/Agilex-5/wiki/AXE5-GoldenEagle-User-Guide)
 * [Board Block Diagrams](https://github.com/ArrowElectronics/Agilex-5/wiki/AXE5-GoldenEagle-block-diagrams)
-* [Board Schematics](https://github.com/ArrowElectronics/Agilex-5/wiki/TEI00185-schematics)
-* [Board Assembly Diagram](https://github.com/ArrowElectronics/Agilex-5/wiki/TEI00185-assembly)
-* [Board Bill of Materials](https://github.com/ArrowElectronics/Agilex-5/wiki/TEI00185-bill-of-materials)
+* [Board Schematics](https://github.com/ArrowElectronics/Agilex-5/wiki/TEI00185-G1E13-schematics)
+* [Board Assembly Diagram](https://github.com/ArrowElectronics/Agilex-5/wiki/TEI00185-G1E13-assembly)
+* [Board Bill of Materials](https://github.com/ArrowElectronics/Agilex-5/wiki/TEI00185-G1E13-bill-of-materials)
 * [Connector Pinouts](https://github.com/ArrowElectronics/Agilex-5/wiki/AXE5-GoldenEagle-connector-pinout)
 * [Agilex&trade; 5 E-Series Resources](https://github.com/ArrowElectronics/Agilex-5/wiki/Resources)
 
