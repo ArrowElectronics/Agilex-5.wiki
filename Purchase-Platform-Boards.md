@@ -1,6 +1,8 @@
 AXE5-GoldenEagle Development Platform - Available Q4 2026
 
-AXE5-Eagle Development Platform - Currently under redesign, Available Q4 2026
+AXE5-Eagle Development Platform (Production release) - Currently under redesign, Available Q4 2026
+
+AXE5-Eagle Development Platform (ES versions -02,-03) - No longer in stock, still supported.
 
 AXE5-Falcon Development Platform - Available Q2/Q3 2026
 
