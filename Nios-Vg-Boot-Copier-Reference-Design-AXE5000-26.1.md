@@ -268,7 +268,7 @@ Initially, the code displays 16 different colors on the RGB LED. Once it is comp
 
 | __Component__ | __Location__ | __Branch__ | __Tag/Commit ID__ |
 | --- | --- | --- | --- |
-| GHRD | [https://github.com/ArrowElectronics/refdes-agilex5](https://github.com/ArrowElectronics/refdes-agilex5) | master | [QPDS26.1_REL_GSRD_PR](https://github.com/ArrowElectronics/refdes-agilex5/releases/tag/QPDS26.1_REL_GSRD_PR)/d9c891e349d392689d28255925b944be28a61d8b |
+| GHRD | [https://github.com/ArrowElectronics/refdes-agilex5](https://github.com/ArrowElectronics/refdes-agilex5) | master | [QPDS26.1_REL_GSRD_PR](https://github.com/ArrowElectronics/refdes-agilex5/releases/tag/QPDS26.1_REL_AGILEX5_REFDES)/d9c891e349d392689d28255925b944be28a61d8b |
 
 
 ### Prerequisites
@@ -296,7 +296,7 @@ For Linux or WSL: Open a shell and then enter niosv-shell at the prompt.
 
 ### Clone the repository
 
-        $ git clone -b QPDS26.1_REL_GSRD_PR https://github.com/ArrowElectronics/refdes-agilex5
+        $ git clone -b QPDS26.1_REL_AGILEX5_REFDES https://github.com/ArrowElectronics/refdes-agilex5
         $ cd refdes-agilex5/axe5000/niosv_qspi_hyperram_refdes
 
 ### Build the Software
