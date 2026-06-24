@@ -160,7 +160,7 @@ For Linux: Open a shell and then enter niosv-shell at the prompt.
 ### Clone the repository
 
         $ cd $TOP_FOLDER
-        $ git clone -b QPDS26.1_REL_AGILEX5_REFDES https://github.com/ArrowElectronics/refdes-agilex5 refdes-agilex5
+        $ git clone -b QPDS26.1_REL_GSRD_PR https://github.com/ArrowElectronics/refdes-agilex5 refdes-agilex5
         $ cd refdes-agilex5/axe5_falcon/falcon_mipi_pip_refdes
 
 ### Build the Software
