@@ -325,12 +325,12 @@ Open Quartus and load the Project
 
 Add pin assignments
 
-        $ View --> Console
-        $ In the Tcl Console window type 'source sources/axe5_falcon_pin_assignment.tcl' and press Enter
+        quartus_sh -t sources/axe5_falcon_top.tcl
 
 Compile the Quartus project
 
-        $ Processing --> Start Compilation
+        quartus_sh --flow compile axe5_falcon_top
+
 
 The following file is created:
 * $TOP_FOLDER/ghrd-socfpga/axe5_falcon_ghrd/output_files/axe5_falcon_top.sof
