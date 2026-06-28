@@ -319,10 +319,6 @@ Clone the repository
         $ git clone -b QPDS26.1_REL_GSRD_PR_FALCON https://github.com/ArrowElectronics/ghrd-socfpga ghrd-socfpga
         $ cd ghrd-socfpga/axe5_falcon_ghrd
 
-Open Quartus and load the Project
-
-        $ File --> Open Project. Select axe5_falcon_top.
-
 Add pin assignments
 
         quartus_sh -t sources/axe5_falcon_top.tcl
