@@ -18,7 +18,7 @@ To run the Yocto Linux Command-Line demo, follow the steps below:
 1. [Configure the Board for the Demo](#configure-the-board-for-the-demo)
 1. [Flash the FPGA configuration file](#flash-the-fpga-configuration-file). 
 1. [Connect to the HPS target terminal](#connect-to-the-target-terminal).
-1. [Boot log](https://github.com/ArrowElectronics/Agilex-5/wiki/Boot-log-25-3)
+1. [Boot log](https://github.com/ArrowElectronics/Agilex-5/wiki/Boot-log-26-1)
 1. [Access FPGA PIO from Linux](#access-fpga-pio-from-linux)
 1. [Access FPGA Peripherals and FPGA/HPS LPDDR4 Memory from the FPGA & the HPS](#access-fpga-peripherals-and-fpgahps-lpddr4-memory-from-the-fpga--the-hps)
 1. [Ping the Network from u-boot](#ping-the-network-from-u-boot)
@@ -124,7 +124,7 @@ The following components are required for the demo:
 * 12VDC 40W power supply
 * Arrow-USB-Blaster (TEI-0004-02) for downloading to the FPGA
 * 2 x micro-USB Cable (one for the Arrow Blaster, one for the HPS UART)
-* 8GB SD card
+* 2GB SD card
 
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/yocto-linux.png" width="800" hspace="20"/><br>
 
@@ -205,7 +205,7 @@ Press the 'NCONFIG' button to boot the demo. This will initiate the following bo
 * The Arm processor cluster then boots U-boot and configures the FPGA I/O and core. Then Linux boots from the SD card
 * The Linux password is root
 
-## [Boot log](https://github.com/ArrowElectronics/Agilex-5/wiki/Boot-log-25-3)
+## [Boot log](https://github.com/ArrowElectronics/Agilex-5/wiki/Boot-log-26-1)
 
 ## Access FPGA PIO from Linux
 
