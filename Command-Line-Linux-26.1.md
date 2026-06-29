@@ -47,11 +47,12 @@ The Golden Hardware Reference Design is an important part of a bootable Linux sy
    - FPGA Peripherals connected to HPS-to-FPGA (S2F) AXI Bridge
       - FPGA External Memory Interface (EMIF)
 
-The GHRD is constructed with hierarchy. There is a top level which instantiates multiple subsystems. These include the following subsystems:
+The GHRD is constructed with a hierarchy. There is a top level that instantiates multiple subsystems. These include the following subsystems:
 * Board
 * Clock
 * HPS
 * EMIF
+* Ethernet (EMAC through the FPGA)
 * Peripheral
 
 
