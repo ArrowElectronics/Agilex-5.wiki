@@ -814,7 +814,7 @@ Flush the changes to the SD card.
 
 ## Release Notes
 1. Removed the video subsystem. Not functional with ES grade devices
-1. Next revision of the Eagle and GoldenEagle development kits will utilise the Vision and Video Processing IP in a new video subsystem design. This will be used to support Desktop Linux. 
+1. The next revision of the Eagle and GoldenEagle development kits will utilise the Vision and Video Processing IP in a new video subsystem design. This will be used to support Desktop Linux. 
 
 
 ***
