@@ -14,7 +14,7 @@ To run the Yocto Linux Command-Line demo, follow the steps below:
 1. [Golden Hardware Reference Design (GHRD) Overview](#golden-hardware-reference-design-ghrd-overview)
 1. [Convert the Arrow Blaster to a USB-Blaster III](https://github.com/ArrowElectronics/Agilex-5/wiki/USB-Blaster-III)
 1. Install the Quartus Prime Pro Programmer
-1. [Prepare and install the SD Card](https://github.com/ArrowElectronics/Agilex-5/wiki/Prepare-and-Install-the-SD-Card-25-3).
+1. [Prepare and install the SD Card](https://github.com/ArrowElectronics/Agilex-5/wiki/Prepare-and-Install-the-SD-Card-26-1).
 1. [Configure the Board for the Demo](#configure-the-board-for-the-demo)
 1. [Flash the FPGA configuration file](#flash-the-fpga-configuration-file). 
 1. [Connect to the HPS target terminal](#connect-to-the-target-terminal).
