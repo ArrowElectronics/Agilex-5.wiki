@@ -53,7 +53,6 @@ The GHRD is constructed with hierarchy. There is a top level which instantiates 
 * HPS
 * EMIF
 * Peripheral
-* Video
 
 
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/AXE5-Eagle_GHRD.png" width="800" /> 
