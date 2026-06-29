@@ -813,13 +813,9 @@ Flush the changes to the SD card.
         $ devmem2 0x28000000 w
 
 ## Release Notes
-1. Quick Start
-    1. Added "Convert Arrow Blaster to USB-Blaster III" section
-1. Linux build flow modified. 
-    1. add support for NTFS and FAT file systems
-1. HPS EMAC0 enabled. To enable in linux, edit /etc/network/interfaces and reboot to utilize.
-    1. edit line 17 to read, auto eth1
-1. Ethernet now supported from U-boot on HPS EMAC2
+1. Removed the video subsystem. Not functional with ES grade devices
+1. Next revision of the Eagle and GoldenEagle development kits will utilise the Vision and Video Processing IP in a new video subsystem design. This will be used to support Desktop Linux. 
+
 
 ***
 
