@@ -110,7 +110,6 @@ The HPS exposes 64 interrupt inputs for the FPGA logic. The following table list
 | --- | --- | --- |
 | dipsw | fpga2hps_interrupt[1] | 2 DIP switch inputs (either edge) |
 | pd | fpga2hps_interrupt[3] | 2 push button (falling edge) |
-| axi_dmac | fpga2hps_interrupt[4] | Video DMA Controller |
 
 
 
