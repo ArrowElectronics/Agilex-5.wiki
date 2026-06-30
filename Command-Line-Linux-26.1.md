@@ -83,8 +83,8 @@ The memory map of system peripherals in the FPGA portion of the SoC as viewed by
 | rgb_led1 | 0x0800_0040 | 16 | RGB LED1 output display |
 | rgb_led2 | 0x0800_0050 | 16 | RGB LED2 output display |
 | rgb_led3 | 0x0800_0060 | 16 | RGB LED3 output display |
-| hdmi_dmac | 0x1001_0000 | 2K | HDMI DMA Controller |
-| axi_hdmi_tx | 0x1000_0000 | 64K | HDMI Transmit IP |
+| usb_hub_rst | 0x0800_0070 | 16 | USB Hub reset |
+| eth1_rst | 0x0800_0080 | 16 | Ethernet Phy (FPGA) reset |
 
 ### JTAG Master Address Map
 
