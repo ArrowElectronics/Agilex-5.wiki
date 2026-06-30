@@ -38,7 +38,6 @@ The Golden Hardware Reference Design is an important part of a bootable Linux sy
          - USB 3.1 (2.0 mode)
    - Multi-Ported FrontEnd(MPFE) for HPS External Memory Interface (EMIF)
    - FPGA Peripherals connected to Lightweight HPS-to-FPGA (LWS2F) AXI Bridge and JTAG to Avalon Master Bridge
-      - HDMI Video output
       - Two user push-button inputs
       - Two user DIP switch inputs
       - Four user I/O for RGB LED outputs
