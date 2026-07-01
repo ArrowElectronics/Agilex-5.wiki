@@ -728,6 +728,10 @@ Determine the device associated with the SD card on the host. Run the command be
         $ cd ..
         $ mkdir rootfs && cd rootfs
         $ sudo tar xf $TOP_FOLDER/yocto/build/tmp/deploy/images/agilex5/core-image-minimal-agilex5.rootfs.tar.gz
+
+        select eth1 as the default Ethernet adaptor
+        $ sudo sed -i '/^auto eth0/d; /^iface eth1/i auto eth1' sd_card/rootfs/etc/network/interfaces
+
         $ cd ..
         $ sudo python3 make_sdimage_p3.py -f \
           -P fatfs/*,num=1,format=fat32,size=512M \
@@ -823,7 +827,7 @@ Flush the changes to the SD card.
 1. Linux build flow modified. 
     1. add support for NTFS and FAT file systems
 1. HPS EMAC0 enabled. To enable in linux, edit /etc/network/interfaces and reboot to utilize.
-    1. edit line 17 to read, auto eth1
+    1. edit line 17 to read, auto eth1, then reboot the hardware
 1. Ethernet now supported from U-boot on HPS EMAC2
 
 ***
