@@ -821,7 +821,7 @@ Flush the changes to the SD card.
 1. Removed the video subsystem. Not functional with ES grade devices
 1. The next revision of the Eagle and GoldenEagle development kits will utilise the Vision and Video Processing Suite IP in a new video subsystem design. This will be used to support Desktop Linux. 
 1. HPS EMAC0 enabled. To enable in linux, edit /etc/network/interfaces and reboot to utilize.
-    1. edit line 17 to read, auto eth0
+    1. edit line 17 to read, auto eth0, then reboot the hardware
 
 
 ***
