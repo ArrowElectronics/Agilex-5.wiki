@@ -387,7 +387,7 @@ Download and compile Linux
 
         $ make defconfig 
         use created custom configuration file to merge with the default configuration obtained in .config file.
-        ./scripts/kconfig/merge_config.sh -O ./ ./.config ./config-fragment-falcon
+        $ ./scripts/kconfig/merge_config.sh -O ./ ./.config ./config-fragment-falcon
 
         make oldconfig
         $ make -j 64 Image && make arrow/socfpga_agilex5_axe5_falcon.dtb 
