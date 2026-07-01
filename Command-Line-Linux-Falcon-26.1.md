@@ -316,7 +316,7 @@ For Linux, specify the path to the Quartus installation
 Clone the repository
 
         $ cd $TOP_FOLDER
-        $ git clone -b QPDS26.1_REL_GSRD_PR_FALCON https://github.com/ArrowElectronics/ghrd-socfpga ghrd-socfpga
+        $ git clone -b QPDS26.1_REL_GSRD_PR https://github.com/ArrowElectronics/ghrd-socfpga ghrd-socfpga
         $ cd ghrd-socfpga/axe5_falcon_ghrd
 
 Add pin assignments
@@ -335,7 +335,7 @@ The following file is created:
 
         $ cd $TOP_FOLDER
         $ rm -rf arm-trusted-firmware
-        $ git clone -b QPDS26.1_REL_GSRD_PR_FALCON https://github.com/ArrowElectronics/arm-trusted-firmware arm-trusted-firmware
+        $ git clone -b QPDS26.1_REL_GSRD_PR https://github.com/ArrowElectronics/arm-trusted-firmware arm-trusted-firmware
         $ cd arm-trusted-firmware
         $ make -j 48 PLAT=agilex5 bl31 
 
@@ -379,7 +379,7 @@ Download and compile Linux
 
         $ cd $TOP_FOLDER 
         $ rm -rf linux-socfpga
-        $ git clone -b QPDS26.1_REL_GSRD_PR_FALCON https://github.com/ArrowElectronics/linux-socfpga linux-socfpga 
+        $ git clone -b QPDS26.1_REL_GSRD_PR https://github.com/ArrowElectronics/linux-socfpga linux-socfpga 
         $ cd linux-socfpga
 
         add arrow dts folder as Makefile option 
