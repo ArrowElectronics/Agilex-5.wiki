@@ -38,7 +38,7 @@ The following components are required for the demo:
  
 ## Flash the FPGA configuration file
 
-* Download the FPGA jic image [axe5_falcon_top.hps.jic](https://axe5-falcon.s3.us-east-1.amazonaws.com/QPDS26.1_REL_AGILEX5_REFDES/axe5_falcon_top.hps.jic)
+* Download the FPGA jic image [axe5_falcon_top.hps.jic](https://axe5-falcon.s3.us-east-1.amazonaws.com/QPDS26.1_REL_AGILEX5_GSRD_PR/axe5_falcon_top.hps.jic)
 
 The FPGA JTAG chain will expose 1 or 2 devices when auto-detected from the programmer. Follow the appropriate instructions to program the Agilex 5 FPGA for either scenario. 
 
