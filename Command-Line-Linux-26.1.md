@@ -605,8 +605,9 @@ Download and compile Linux
         $ sed -i '$ a subdir-y += arrow' arch/arm64/boot/dts/Makefile
 
         $ make defconfig 
+
         use created custom configuration file to merge with the default configuration obtained in .config file.
-        ./scripts/kconfig/merge_config.sh -O ./ ./.config ./config-fragment-eagle
+        $ ./scripts/kconfig/merge_config.sh -O ./ ./.config ./config-fragment-eagle
 
         make oldconfig
         $ make -j 64 Image && make arrow/socfpga_agilex5_axe5_eagle.dtb 
@@ -710,8 +711,10 @@ Determine the device associated with the SD card on the host. Run the command be
         $ cd $TOP_FOLDER
         $ sudo rm -rf sd_card && mkdir sd_card && cd sd_card
         $ wget https://releases.rocketboards.org/release/2020.11/gsrd/tools/make_sdimage_p3.py
-        $ # remove mkfs.fat parameter which has some issues on Ubuntu 22.04
+
+        remove mkfs.fat parameter which has some issues on Ubuntu 22.04
         $ sed -i 's/\"\-F 32\",//g' make_sdimage_p3.py
+
         $ chmod +x make_sdimage_p3.py
         $ mkdir fatfs &&  cd fatfs
         $ cp $TOP_FOLDER/ghrd-socfpga/axe5_eagle_ghrd/output_files/ghrd.core.rbf .
@@ -721,6 +724,10 @@ Determine the device associated with the SD card on the host. Run the command be
         $ cd ..
         $ mkdir rootfs && cd rootfs
         $ sudo tar xf $TOP_FOLDER/yocto/build/tmp/deploy/images/agilex5/core-image-minimal-agilex5.rootfs.tar.gz
+
+        select eth1 as the default Ethernet adaptor
+        $ sudo sed -i '/^auto eth0/d; /^iface eth1/i auto eth1' sd_card/rootfs/etc/network/interfaces
+
         $ cd ..
         $ sudo python3 make_sdimage_p3.py -f \
           -P fatfs/*,num=1,format=fat32,size=512M \
