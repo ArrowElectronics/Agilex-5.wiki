@@ -88,7 +88,7 @@ Press the 'CONF' button to boot the demo. This will initiate the following boot 
 * The Arm processor cluster then boots U-boot which completes the FPGA configuration. It then proceeds to boot Linux from the SD card
 * The Linux password is root
 
-## [Boot log](https://github.com/ArrowElectronics/Agilex-5/wiki/Boot-log-26-1)
+## [Boot log](https://github.com/ArrowElectronics/Agilex-5/wiki/Boot-log-Falcon-26-1)
 
 ## Access FPGA PIO from Linux
 
