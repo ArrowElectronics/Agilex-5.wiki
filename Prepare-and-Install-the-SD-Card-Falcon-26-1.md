@@ -1,7 +1,7 @@
 **Note : This requires a 2GB micro-SD card**
 
 ### Copy the bootable image to the SD card using a Windows host
-Download the SD card image [sdcard.img](https://axe5-falcon.s3.us-east-1.amazonaws.com/QPDS26.1_REL_AGILEX5_GSRD_PR/sdcard.img)
+Download the SD card image [sdcard.img](https://axe5-falcon.s3.us-east-1.amazonaws.com/QPDS26.1_REL_GSRD_PR/sdcard.img)
 
 Get disk imaging software [Win32diskimager](http://sourceforge.net/projects/win32diskimager)
 
@@ -17,7 +17,7 @@ Press the ___Write___ button
 
 Download the SD Card Image.
 
-        $ wget https://axe5-falcon.s3.us-east-1.amazonaws.com/QPDS26.1_REL_AGILEX5_GSRD_PR/sdcard.img
+        $ wget https://axe5-falcon.s3.us-east-1.amazonaws.com/QPDS26.1_REL_GSRD_PR/sdcard.img
 
 Insert the SD Adaptor. Use Windows Explorer to determine the drive letter
 
@@ -36,7 +36,7 @@ Flush the changes to the SD card.
 
 | __Component__ | __Location__ | __MD5SUM__ |
 | --- | --- | --- |
-| sdcard.img | https://axe5-falcon.s3.us-east-1.amazonaws.com/QPDS26.1_REL_AGILEX5_GSRD_PR/sdcard.img | bc27bfcf5b4d71cb7397eaa2a90af5a5 |
+| sdcard.img | https://axe5-falcon.s3.us-east-1.amazonaws.com/QPDS26.1_REL_GSRD_PR/sdcard.img | bc27bfcf5b4d71cb7397eaa2a90af5a5 |
 
 <br><br>
 
