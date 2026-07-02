@@ -1,7 +1,6 @@
 # Table of Contents
 [Kit Revisions](#kit-revisions)\
 [Development Kit Contents](#development-kit-contents)\
-[Development Kit status](#development-kit-status)
 
 <br>
 
