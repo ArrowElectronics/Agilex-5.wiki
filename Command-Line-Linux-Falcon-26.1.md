@@ -54,7 +54,7 @@ There are two optional subsystems that can be included. They are not included in
 * Video
 
 
-<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/AXE5-Eagle_Falcon.png" width="800" /> 
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/AXE5-Falcon_GHRD.png" width="800" /> 
 
 ## MPU Address Maps
 
