@@ -62,11 +62,7 @@ This section presents the address maps as seen from the MPU .
 
 ### HPS-to-FPGA Address Map
 
-The three FPGA windows in the MPU address map provide access to 256 GB of FPGA space. First window is 1 GB from 00_4000_0000, second window is 15 GB from 04_4000_0000, third window is 240 GB from 44_0000_0000. The following table lists the offset of each peripheral from the HPS-to-FPGA bridge in the FPGA portion of the SoC.
-
-| __Periheral__ | __Address Offset__ | __Size (bytes)__ | __Attribute__ |
-| --- | --- | --- | --- |
-| FPGA EMIF | 0x0000_0000 | 1G | LPDDR4 |
+The three FPGA windows in the MPU address map provide access to 256 GB of FPGA space. First window is 1 GB from 00_4000_0000, second window is 15 GB from 04_4000_0000, third window is 240 GB from 44_0000_0000. There are no FPGA peripherals connected to the HPS-to-FPGA bridge in the default configuration.
 
 ### Lightweight HPS-to-FPGA Address Map
 
