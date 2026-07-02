@@ -27,7 +27,6 @@ To run the Yocto Linux Command-Line demo, follow the steps below:
 The Golden Hardware Reference Design is an important part of a bootable Linux system and consists of the following components:
 
    - Hard Processor System (HPS)
-      - Dual core Arm Cortex-A76 processor
       - Dual core Arm Cortex-A55 processor
       - HPS Peripherals:
          - SDMMC
