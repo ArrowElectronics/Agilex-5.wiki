@@ -5,7 +5,7 @@
 # Table of Contents
 1. [Overview](#overview)
 1. [Introduction](#introduction) 
-1. [Getting Started](https://github.com/ArrowElectronics/Agilex-5/wiki/Getting-Started)
+1. [Getting Started](https://github.com/ArrowElectronics/Agilex-5/wiki/Getting-Started-Falcon)
 1. [Reference Designs](#reference-designs)
 1. [Partner Solutions](https://github.com/ArrowElectronics/Agilex-5/wiki/Partner-Solutions)
 1. [Documentation](#developer-documentation)
