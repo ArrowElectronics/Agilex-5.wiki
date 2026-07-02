@@ -55,7 +55,7 @@ The GHRD is constructed with a hierarchy. There is a top level that instantiates
 * Peripheral
 
 
-<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/AXE5-Eagle_GHRD.png" width="800" /> 
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/AXE5-Eagle_GHRD_26.1.png" width="800" /> 
 
 ## MPU Address Maps
 
