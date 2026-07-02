@@ -36,7 +36,7 @@ Flush the changes to the SD card.
 
 | __Component__ | __Location__ | __MD5SUM__ |
 | --- | --- | --- |
-| sdcard.img | https://axe5-eagle.s3.us-east-1.amazonaws.com/QPDS26.1_REL_AGILEX5_PR/sdcard.img | b2819ee25e93ee4a95c9993ecc6f091d |
+| sdcard.img | https://axe5-eagle.s3.us-east-1.amazonaws.com/QPDS26.1_REL_AGILEX5_PR/sdcard.img | 06455d3b6c3539d454af299506c16300 |
 
 <br><br>
 
