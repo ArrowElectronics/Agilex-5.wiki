@@ -36,8 +36,8 @@ The Golden Hardware Reference Design is an important part of a bootable Linux sy
          - USB 2.0
    - Multi-Ported FrontEnd(MPFE) for HPS External Memory Interface (EMIF)
    - FPGA Peripherals connected to Lightweight HPS-to-FPGA (LWS2F) AXI Bridge and JTAG to Avalon Master Bridge
-      - Two user push-button inputs
-      - Two user DIP switch inputs
+      - Four user push-button inputs
+      - Six user DIP switch inputs
       - Four user I/O for RGB LED outputs
       - JTAG UART
       - System ID
@@ -48,6 +48,10 @@ The GHRD is constructed with a hierarchy. There is a top level that instantiates
 * HPS
 * EMIF
 * Peripheral
+
+There are two optional subsystems that can be included. They are not included in the default configuration.
+* MIPI
+* Video
 
 
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/AXE5-Eagle_Falcon.png" width="800" /> 
