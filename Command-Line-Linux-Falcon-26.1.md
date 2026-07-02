@@ -21,6 +21,90 @@ To run the Yocto Linux Command-Line demo, follow the steps below:
 1. [Access FPGA PIO from Linux](#access-fpga-pio-from-linux)
 1. [Access FPGA and HPS Bridges](#access-fpga-and-hps-bridges)
 
+## Golden Hardware Reference Design (GHRD) Overview
+
+The Golden Hardware Reference Design is an important part of a bootable Linux system and consists of the following components:
+
+   - Hard Processor System (HPS)
+      - Dual core Arm Cortex-A76 processor
+      - Dual core Arm Cortex-A55 processor
+      - HPS Peripherals:
+         - SDMMC
+         - EMAC
+         - USB UART
+         - I2C
+         - USB 2.0
+   - Multi-Ported FrontEnd(MPFE) for HPS External Memory Interface (EMIF)
+   - FPGA Peripherals connected to Lightweight HPS-to-FPGA (LWS2F) AXI Bridge and JTAG to Avalon Master Bridge
+      - Two user push-button inputs
+      - Two user DIP switch inputs
+      - Four user I/O for RGB LED outputs
+      - JTAG UART
+      - System ID
+
+The GHRD is constructed with a hierarchy. There is a top level that instantiates multiple subsystems. These include the following subsystems:
+* Board
+* Clock
+* HPS
+* EMIF
+* Peripheral
+
+
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/AXE5-Eagle_Falcon.png" width="800" /> 
+
+## MPU Address Maps
+
+This section presents the address maps as seen from the MPU .
+
+### HPS-to-FPGA Address Map
+
+The three FPGA windows in the MPU address map provide access to 256 GB of FPGA space. First window is 1 GB from 00_4000_0000, second window is 15 GB from 04_4000_0000, third window is 240 GB from 44_0000_0000. The following table lists the offset of each peripheral from the HPS-to-FPGA bridge in the FPGA portion of the SoC.
+
+| __Periheral__ | __Address Offset__ | __Size (bytes)__ | __Attribute__ |
+| --- | --- | --- | --- |
+| FPGA EMIF | 0x0000_0000 | 1G | LPDDR4 |
+
+### Lightweight HPS-to-FPGA Address Map
+
+The memory map of system peripherals in the FPGA portion of the SoC as viewed by the MPU, which starts at the lightweight HPS-to-FPGA base address 0x00_2000_0000, is listed in the following table.
+
+| __Periheral__ | __Address Offset__ | __Size (bytes)__ | __Attribute__ |
+| --- | --- | --- | --- |
+| sys_id | 0x0800_0000 | 8 | Unique system ID |
+| pb | 0x0800_0010 | 16 | DIP switch input |
+| dipsw | 0x0800_0020 | 16 | Push button input |
+| rgb_led0 | 0x0800_0030 | 16 | RGB LED0 output display |
+| rgb_led1 | 0x0800_0040 | 16 | RGB LED1 output display |
+| rgb_led2 | 0x0800_0050 | 16 | RGB LED2 output display |
+| rgb_led3 | 0x0800_0060 | 16 | RGB LED3 output display |
+| usb_hub_rst | 0x0800_0070 | 16 | USB Hub reset |
+| eth1_rst | 0x0800_0080 | 16 | Ethernet Phy (FPGA) reset |
+
+### JTAG Master Address Map
+
+There are three JTAG master interfaces in the design, one for accessing non-secure peripherals in the FPGA fabric, and another for accessing SDRAM attached to the HPS through the FPGA-to-SDRAM Interface and another for FPGA fabric to SDRAM.
+The following table lists the address of each peripheral in the FPGA portion of the SoC, as seen through the non-secure JTAG master interface.
+
+| __Periheral__ | __Address Offset__ | __Size (bytes)__ | __Attribute__ |
+| --- | --- | --- | --- |
+| sys_id | 0x0800_0000 | 8 | Unique system ID |
+| pb | 0x0800_0010 | 16 | DIP switch input |
+| dipsw | 0x0800_0020 | 16 | Push button input |
+| rgb_led0 | 0x0800_0030 | 16 | RGB LED0 output display |
+| rgb_led1 | 0x0800_0040 | 16 | RGB LED1 output display |
+| rgb_led2 | 0x0800_0050 | 16 | RGB LED2 output display |
+| rgb_led3 | 0x0800_0060 | 16 | RGB LED3 output display |
+| usb_hub_rst | 0x0800_0070 | 16 | USB Hub reset |
+
+### Interrupt Routing
+
+The HPS exposes 64 interrupt inputs for the FPGA logic. The following table lists the interrupts from soft IP peripherals to the HPS interrupt input interface.
+
+| __Periheral__ | __Interrupt Number__ | __Attribute__ |
+| --- | --- | --- |
+| dipsw | fpga2hps_interrupt[1] | 2 DIP switch inputs (either edge) |
+| pd | fpga2hps_interrupt[3] | 2 push button (falling edge) |
+
 ## Configure the Board for the Demo
 
 The following components are required for the demo:
