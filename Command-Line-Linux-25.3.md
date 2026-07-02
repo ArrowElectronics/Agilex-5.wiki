@@ -730,7 +730,7 @@ Determine the device associated with the SD card on the host. Run the command be
         $ sudo tar xf $TOP_FOLDER/yocto/build/tmp/deploy/images/agilex5/core-image-minimal-agilex5.rootfs.tar.gz
 
         select eth1 as the default Ethernet adaptor
-        $ sudo sed -i '/^auto eth0/d; /^iface eth1/i auto eth1' sd_card/rootfs/etc/network/interfaces
+        $ sudo sed -i '/^auto eth0/d; /^iface eth1/i auto eth1' etc/network/interfaces
 
         $ cd ..
         $ sudo python3 make_sdimage_p3.py -f \
