@@ -1,5 +1,5 @@
 # Table of Contents
-[Kit Revisions](#kit-revisions)
+[Kit Revisions](#kit-revisions)\
 [Development Kit Contents](#development-kit-contents)
 
 <br>
