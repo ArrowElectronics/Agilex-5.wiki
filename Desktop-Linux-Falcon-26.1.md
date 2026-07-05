@@ -8,9 +8,6 @@
 
 This _Quick Start Guide_ describes the architecture, hardware, and software setup needed to run the Desktop Linux demo_.
 
-
-In this demo configuration, the Agilex&reg; 5 E boots a Yocto Linux Distribution which uses a terminal emulator to communicate with the user.
-
 To run the Yocto Linux Command-Line demo, follow the steps below:
 1. [Overview](#overview)
 2. [Theory of Operation](#theory-of-operation)
