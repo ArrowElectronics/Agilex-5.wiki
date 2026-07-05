@@ -28,8 +28,6 @@ The driver allocates an 8 MB physically contiguous framebuffer from the Linux CM
 
 The driver targets kernel 6.18 and above, adapting to API changes introduced across recent kernel releases including the rename of CMA GEM helpers from CMA to DMA, the removal of the `.date` field from `drm_driver`, the addition of `fbdev_probe` as a required driver callback, and the migration of fbdev client setup to `drm_client_setup_with_fourcc()`.
 
----
-
 ## Theory of Operation
 
 At probe time the driver maps two MMIO register blocks — the VFR at `0x20008000` and the Clocked Video Output (CVO) at `0x20006000` — and performs a VID_PID sanity check to confirm the correct IP is present. Since both components operate in Lite mode, the AXI4-S stream between them carries no embedded metadata packets. The CVO therefore has no way to determine frame dimensions from the stream and must be explicitly programmed via its `IMG_INFO` registers at startup. The driver's `altera_vfr_cvo_init()` function writes the frame width, height, colorspace, and bits-per-symbol to the CVO before the VFR is started, and forces the CVO input multiplexer to select the VFR stream via the `REG_FALLBACK` register.
@@ -72,32 +70,6 @@ The MIPI subsystem can be included to support dual camera inputs.
 
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/AXE5-Falcon_GHRD.png" width="800" /> 
 
-## MPU Address Maps
-
-This section presents the address maps as seen from the MPU .
-
-### HPS-to-FPGA Address Map
-
-The three FPGA windows in the MPU address map provide access to 256 GB of FPGA space. First window is 1 GB from 00_4000_0000, second window is 15 GB from 04_4000_0000, third window is 240 GB from 44_0000_0000. There are no FPGA peripherals connected to the HPS-to-FPGA bridge in the default configuration.
-
-### Lightweight HPS-to-FPGA Address Map
-
-The memory map of system peripherals in the FPGA portion of the SoC as viewed by the MPU, which starts at the lightweight HPS-to-FPGA base address 0x00_2000_0000, is listed in the following table.
-
-| __Periheral__ | __Address Offset__ | __Size (bytes)__ | __Attribute__ |
-| --- | --- | --- | --- |
-| sys_id | 0x0800_0000 | 8 | Unique system ID |
-| pb | 0x0800_0010 | 16 | DIP switch input |
-| dipsw | 0x0800_0020 | 16 | Push button input |
-| rgb_led0 | 0x0800_0030 | 16 | RGB LED0 output display |
-| rgb_led1 | 0x0800_0040 | 16 | RGB LED1 output display |
-| rgb_led2 | 0x0800_0050 | 16 | RGB LED2 output display |
-| rgb_led3 | 0x0800_0060 | 16 | RGB LED3 output display |
-| usb_hub_rst | 0x0800_0070 | 16 | USB Hub reset |
-| eth1_rst | 0x0800_0080 | 16 | Ethernet Phy (FPGA) reset |
-
-
-
 ## Configure the Board for the Demo
 
 The following components are required for the demo:
@@ -115,8 +87,11 @@ The following components are required for the demo:
 
 ### Assemble the Hardware
 
-* Insert the SD card in the SD card cage, on the under side of the board.
-* Attach the USB C cable to the USB (J25) connector
+* Insert the SD card into the SD card cage on the underside of the board.
+* Attach the USB-C cable to the USB (J25) connector
+* Insert the HDMI cable. Connect it to a 1080p60-compatible monitor.
+* Connect a separate USB Keyboard and Mouse. Alternatively, a wireless mouse/keyboard dongle can be connected.
+* Optionally, connect an Ethernet cable and a USB hard drive.
  
 ## Flash the FPGA configuration file
 
