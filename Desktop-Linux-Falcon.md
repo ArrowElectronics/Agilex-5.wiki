@@ -1,0 +1,1 @@
+[26.1 revision](https://github.com/ArrowElectronics/Agilex-5/wiki/Desktop-Linux-Falcon-26.1)
