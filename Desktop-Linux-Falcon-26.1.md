@@ -40,8 +40,6 @@ The driver uses a no-vblank design because the VFR in Lite mode does not expose 
 
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/hdmi_video_pipeline.png" width="800" /> 
 
----
-
 ## Golden Hardware Reference Design (GHRD)
 
 The Golden Hardware Reference Design is an important part of a bootable Linux system and consists of the following components:
@@ -68,11 +66,9 @@ The GHRD is constructed with a hierarchy. There is a top level that instantiates
 * HPS
 * EMIF
 * Peripheral
-
-There are two optional subsystems that can be included. They are not included in the default configuration.
-* MIPI
 * Video
 
+The MIPI subsystem can be included to support dual camera inputs. 
 
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/AXE5-Falcon_GHRD.png" width="800" /> 
 
@@ -173,6 +169,8 @@ Press the 'CONF' button to boot the demo. This will initiate the following boot 
 * The SDM releases the Arm processor cluster in the Hard Processing System (HPS) from reset.
 * The Arm processor cluster then boots U-boot which completes the FPGA configuration. It then proceeds to boot Linux from the SD card
 * The Linux password is root
+
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/falcon/light_show.png" width="800" /> 
 
 
 ## Build Instructions
