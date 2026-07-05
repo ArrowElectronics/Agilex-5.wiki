@@ -21,12 +21,6 @@ To run the Yocto Linux Command-Line demo, follow the steps below:
 1. [Access FPGA PIO from Linux](#access-fpga-pio-from-linux)
 1. [Access FPGA and HPS Bridges](#access-fpga-and-hps-bridges)
 
-# Altera VVP Video Frame Reader — Linux DRM Driver Overview
-
-**Platform:** Agilex 5 SoC (Arrow AXE5-Falcon) · **Kernel:** Linux 6.12 · **Pipeline:** VFR → CVO → FR2CV → TFP410PAP → HDMI → 1920×1080p60
-
----
-
 ## Overview
 
 The Arrow AXE5-Falcon is an Agilex 5 SoC development kit combining a dual ARM Cortex-A55 HPS cluster with a substantial FPGA fabric. While the HPS provides a capable embedded Linux platform, the Agilex 5 SoC does not include an integrated GPU or display controller — making HDMI output unavailable without FPGA assistance. The Altera VVP Video Frame Reader IP core bridges this gap by implementing a display pipeline entirely within the FPGA fabric, reading a Linux framebuffer from HPS DDR memory via a high-bandwidth AXI DMA master and driving a full 1920×1080p60 HDMI output through a chain of VVP video IP components. With this driver in place the AXE5-Falcon boots directly to a graphical Linux console on a standard HDMI monitor, enabling full desktop Linux development and demonstration workflows on the platform without any external display adapter or GPU.
