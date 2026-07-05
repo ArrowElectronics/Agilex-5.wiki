@@ -77,7 +77,7 @@ The following platforms are ready to be used in their existing state and do not 
 -->
 
 * [Command-line Linux](https://github.com/ArrowElectronics/Agilex-5/wiki/Command-Line-Linux-Falcon)
-* [Command-line Linux](https://github.com/ArrowElectronics/Agilex-5/wiki/Desktop-Linux-Falcon)
+* [Desktop Linux](https://github.com/ArrowElectronics/Agilex-5/wiki/Desktop-Linux-Falcon)
 * [Dual Camera Picture-in-Picture](https://github.com/ArrowElectronics/Agilex-5/wiki/Dual-Camera-PiP)
 
 ## Developer Documentation
