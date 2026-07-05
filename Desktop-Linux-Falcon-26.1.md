@@ -108,6 +108,10 @@ The following components are required for the demo:
 
 * AXE5-Falcon (TEI0183) development board,
 * USB C to C Cable (for the USB Blaster III, HPS UART, and power)
+* USB 2.0 Keyboard and mouse
+* HDMI Cable
+* 1080p60 capable monitor
+* Ethernet Cable (not necessary, but useful)
 * 2GB SD card
 
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/Falcon/yocto-linux.png" width="800" hspace="20"/><br>
