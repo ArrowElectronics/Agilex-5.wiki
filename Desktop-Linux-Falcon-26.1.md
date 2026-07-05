@@ -6,13 +6,15 @@
 
 ## Quick Start Guide
 
-This _Quick Start Guide_ describes the hardware and software setup needed to run the _Yocto Linux Command-Line demo_.
+This _Quick Start Guide_ describes the architecture, hardware, and software setup needed to run the Desktop Linux demo_.
 
 
 In this demo configuration, the Agilex&reg; 5 E boots a Yocto Linux Distribution which uses a terminal emulator to communicate with the user.
 
 To run the Yocto Linux Command-Line demo, follow the steps below:
-1. [Golden Hardware Reference Design (GHRD) Overview](#golden-hardware-reference-design-ghrd-overview)
+1. [Overview](#overview)
+2. [Theory of Operation](#theory-of-operation)
+1. [Golden Hardware Reference Design (GHRD)](#golden-hardware-reference-design-ghrd)
 1. Install the Quartus Prime Pro Programmer
 1. [Prepare and install the SD Card](https://github.com/ArrowElectronics/Agilex-5/wiki/Prepare-and-Install-the-SD-Card-Falcon-26-1).
 1. [Configure the Board for the Demo](#configure-the-board-for-the-demo)
@@ -22,7 +24,35 @@ To run the Yocto Linux Command-Line demo, follow the steps below:
 1. [Access FPGA PIO from Linux](#access-fpga-pio-from-linux)
 1. [Access FPGA and HPS Bridges](#access-fpga-and-hps-bridges)
 
-## Golden Hardware Reference Design (GHRD) Overview
+# Altera VVP Video Frame Reader — Linux DRM Driver Overview
+
+**Platform:** Agilex 5 SoC (Arrow AXE5-Falcon) · **Kernel:** Linux 6.12 · **Pipeline:** VFR → CVO → FR2CV → TFP410PAP → HDMI → 1920×1080p60
+
+---
+
+## Overview
+
+The Arrow AXE5-Falcon is an Agilex 5 SoC development kit combining a dual ARM Cortex-A55 HPS cluster with a substantial FPGA fabric. While the HPS provides a capable embedded Linux platform, the Agilex 5 SoC does not include an integrated GPU or display controller — making HDMI output unavailable without FPGA assistance. The Altera VVP Video Frame Reader IP core bridges this gap by implementing a display pipeline entirely within the FPGA fabric, reading a Linux framebuffer from HPS DDR memory via a high-bandwidth AXI DMA master and driving a full 1920×1080p60 HDMI output through a chain of VVP video IP components. With this driver in place the AXE5-Falcon boots directly to a graphical Linux console on a standard HDMI monitor, enabling full desktop Linux development and demonstration workflows on the platform without any external display adapter or GPU.
+
+The Altera VVP Video Frame Reader (VFR) is an FPGA IP core that performs continuous AXI DMA reads from a framebuffer in HPS DDR memory and streams the pixel data to a downstream video pipeline terminating at an HDMI transmitter. To expose this hardware to Linux as a standard display device, a DRM/KMS platform driver was developed for the Agilex 5 SoC. DRM/KMS (Direct Rendering Manager / Kernel Mode Setting) is the modern Linux display framework used by all current display stacks including Wayland, X11, and the kernel framebuffer console. It provides atomic modesetting, standardised buffer management via GEM, and fbdev emulation — the last of which allows the Linux boot console to appear on the HDMI display without any user-space display manager.
+
+The driver allocates an 8 MB physically contiguous framebuffer from the Linux CMA (Contiguous Memory Allocator) pool and programs its physical address into the VFR hardware. CMA is required because the VFR DMA master takes a single base address and reads sequentially through memory — it cannot follow a scatter-gather list. The framebuffer is allocated as non-cacheable via the `dma-noncoherent` device tree property, ensuring that CPU writes bypass the ARM L1/L2 cache and go directly to DDR where the VFR can read them immediately via the F2SDRAM bridge. This avoids cache thrashing since the 8 MB framebuffer is four times the size of the Agilex 5 L3 cache, and keeps the cache available for the real CPU workload.
+
+The driver targets kernel 6.12 and above, adapting to API changes introduced across recent kernel releases including the rename of CMA GEM helpers from CMA to DMA, the removal of the `.date` field from `drm_driver`, the addition of `fbdev_probe` as a required driver callback, and the migration of fbdev client setup to `drm_client_setup_with_fourcc()`.
+
+---
+
+## Theory of Operation
+
+At probe time the driver maps two MMIO register blocks — the VFR at `0x20008000` and the Clocked Video Output (CVO) at `0x20006000` — and performs a VID_PID sanity check to confirm the correct IP is present. Since both components operate in Lite mode, the AXI4-S stream between them carries no embedded metadata packets. The CVO therefore has no way to determine frame dimensions from the stream and must be explicitly programmed via its `IMG_INFO` registers at startup. The driver's `altera_vfr_cvo_init()` function writes the frame width, height, colorspace, and bits-per-symbol to the CVO before the VFR is started, and forces the CVO input multiplexer to select the VFR stream via the `REG_FALLBACK` register.
+
+On the first DRM atomic commit, `vfr_program_bufset()` stops the VFR, writes the full buffer set 0 descriptor — base address, stride, width, height, pixel format metadata, and field count — then commits and restarts the VFR in `FREE_RUNNING` mode. The framebuffer format is XRGB8888 (4 bytes per pixel), chosen because 4-byte pixels divide evenly into any power-of-2 AXI bus width, avoiding the fractional pixel alignment problems that occur with 3-byte RGB888 over a 256-bit AXI bus. The VFR is configured with 4 colour planes and Pixel Packing, so it reads 4 bytes per pixel from DDR and outputs a 32-bit tdata AXI4-S stream; the X padding byte is discarded at the TFP410 which only uses the lower 24 data pins. Subsequent page flips call `vfr_update_base_addr()` which updates only the base address and issues a commit, allowing the VFR to latch the new address at the next frame boundary without stopping.
+
+The driver uses a no-vblank design because the VFR in Lite mode does not expose a hardware interrupt. A custom CRTC reset callback sets `no_vblank=true` on the CRTC state, and a custom non-blocking commit tail delivers page flip events immediately in `atomic_flush` rather than waiting for a hardware vblank signal. The VFR and CVO are clocked at 200 MHz (`vid_clock`) while the CVO timing generator and downstream pipeline run at 148.5 MHz (`fr_clock`). Running `vid_clock` faster than `fr_clock` provides headroom for DDR latency; the CVO `VID_IS_ASYNC=1` parameter enables its internal CDC FIFO to safely bridge the two clock domains.
+
+---
+
+## Golden Hardware Reference Design (GHRD)
 
 The Golden Hardware Reference Design is an important part of a bootable Linux system and consists of the following components:
 
