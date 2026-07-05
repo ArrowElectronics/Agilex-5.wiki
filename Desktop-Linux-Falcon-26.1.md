@@ -1,7 +1,6 @@
 # Table of Contents
 [Quick Start Guide](#quick-start-guide)\
 [Build Instructions](#build-instructions)\
-[Configure the FPGA with a Device Tree Overlay](#configure-the-fpga-with-a-device-tree-overlay)\
 [Release Notes](#release-notes)
 
 ## Quick Start Guide
@@ -17,9 +16,7 @@ To run the Yocto Linux Command-Line demo, follow the steps below:
 1. [Configure the Board for the Demo](#configure-the-board-for-the-demo)
 1. [Flash the FPGA configuration file](#flash-the-fpga-configuration-file). 
 1. [Connect to the HPS target terminal](#connect-to-the-target-terminal).
-1. [Boot log](https://github.com/ArrowElectronics/Agilex-5/wiki/Boot-log-Falcon-26-1)
-1. [Access FPGA PIO from Linux](#access-fpga-pio-from-linux)
-1. [Access FPGA and HPS Bridges](#access-fpga-and-hps-bridges)
+
 
 ## Overview
 
@@ -39,7 +36,7 @@ At probe time the driver maps two MMIO register blocks — the VFR at `0x2000800
 
 On the first DRM atomic commit, `vfr_program_bufset()` stops the VFR, writes the full buffer set 0 descriptor — base address, stride, width, height, pixel format metadata, and field count — then commits and restarts the VFR in `FREE_RUNNING` mode. The framebuffer format is XRGB8888 (4 bytes per pixel), chosen because 4-byte pixels divide evenly into any power-of-2 AXI bus width, avoiding the fractional pixel alignment problems that occur with 3-byte RGB888 over a 256-bit AXI bus. The VFR is configured with 4 colour planes and Pixel Packing, so it reads 4 bytes per pixel from DDR and outputs a 32-bit tdata AXI4-S stream; the X padding byte is discarded at the TFP410 which only uses the lower 24 data pins. Subsequent page flips call `vfr_update_base_addr()` which updates only the base address and issues a commit, allowing the VFR to latch the new address at the next frame boundary without stopping.
 
-The driver uses a no-vblank design because the VFR in Lite mode does not expose a hardware interrupt. A custom CRTC reset callback sets `no_vblank=true` on the CRTC state, and a custom non-blocking commit tail delivers page flip events immediately in `atomic_flush` rather than waiting for a hardware vblank signal. The VFR and CVO are clocked at 200 MHz (`vid_clock`) while the CVO timing generator and downstream pipeline run at 148.5 MHz (`fr_clock`). Running `vid_clock` faster than `fr_clock` provides headroom for DDR latency; the CVO `VID_IS_ASYNC=1` parameter enables its internal CDC FIFO to safely bridge the two clock domains. A block diagram of the hardware pipeline is shown below.
+The driver uses a no-vblank design because the VFR in Lite mode does not expose a hardware interrupt. A custom CRTC reset callback sets `no_vblank=true` on the CRTC state, and a custom non-blocking commit tail delivers page flip events immediately in `atomic_flush` rather than waiting for a hardware vblank signal. The VFR and CVO are clocked at 200 MHz (`vid_clock`) while the CVO timing generator and downstream pipeline run at 148.5 MHz (`fr_clock`). Running `vid_clock` faster than `fr_clock` provides headroom for DDR latency; the CVO `VID_IS_ASYNC=1` parameter enables its internal CDC FIFO to safely bridge the two clock domains. A block diagram of the hardware pipeline is shown below and is integrated into the GHRD as the Video Subsystem.
 
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/hdmi_video_pipeline.png" width="800" /> 
 
@@ -103,30 +100,7 @@ The memory map of system peripherals in the FPGA portion of the SoC as viewed by
 | usb_hub_rst | 0x0800_0070 | 16 | USB Hub reset |
 | eth1_rst | 0x0800_0080 | 16 | Ethernet Phy (FPGA) reset |
 
-### JTAG Master Address Map
 
-There are three JTAG master interfaces in the design, one for accessing non-secure peripherals in the FPGA fabric, and another for accessing SDRAM attached to the HPS through the FPGA-to-SDRAM Interface and another for FPGA fabric to SDRAM.
-The following table lists the address of each peripheral in the FPGA portion of the SoC, as seen through the non-secure JTAG master interface.
-
-| __Periheral__ | __Address Offset__ | __Size (bytes)__ | __Attribute__ |
-| --- | --- | --- | --- |
-| sys_id | 0x0800_0000 | 8 | Unique system ID |
-| pb | 0x0800_0010 | 16 | DIP switch input |
-| dipsw | 0x0800_0020 | 16 | Push button input |
-| rgb_led0 | 0x0800_0030 | 16 | RGB LED0 output display |
-| rgb_led1 | 0x0800_0040 | 16 | RGB LED1 output display |
-| rgb_led2 | 0x0800_0050 | 16 | RGB LED2 output display |
-| rgb_led3 | 0x0800_0060 | 16 | RGB LED3 output display |
-| usb_hub_rst | 0x0800_0070 | 16 | USB Hub reset |
-
-### Interrupt Routing
-
-The HPS exposes 64 interrupt inputs for the FPGA logic. The following table lists the interrupts from soft IP peripherals to the HPS interrupt input interface.
-
-| __Periheral__ | __Interrupt Number__ | __Attribute__ |
-| --- | --- | --- |
-| dipsw | fpga2hps_interrupt[1] | 2 DIP switch inputs (either edge) |
-| pd | fpga2hps_interrupt[3] | 2 push button (falling edge) |
 
 ## Configure the Board for the Demo
 
@@ -195,167 +169,6 @@ Press the 'CONF' button to boot the demo. This will initiate the following boot 
 * The Arm processor cluster then boots U-boot which completes the FPGA configuration. It then proceeds to boot Linux from the SD card
 * The Linux password is root
 
-## [Boot log](https://github.com/ArrowElectronics/Agilex-5/wiki/Boot-log-Falcon-26-1)
-
-## Access FPGA PIO from Linux
-
-RGB_LED2 is connected to a PIO peripheral in the FPGA. This is mapped via the HPS2FPGA Lightweight Bridge (LW HPS2FPGA) to the HPS.RGB_LED2 has been added as an LED device in Linux. This was done with the following [lines of code in the Device Tree]( https://github.com/ArrowElectronics/linux-socfpga/blob/socfpga-6.6.22-lts/arch/arm64/boot/dts/arrow/socfpga_agilex5_axe5_falcon.dts#L69)
-
-View the LEDs as devices
-
-        $ ls /sys/class/leds
-
-Illuminate RGB_LED2 - red
-
-        $ echo 1 > /sys/class/leds/fpga_led2_red/brightness
-
-Turn off RGB_LED2
-
-        $ echo 0 > /sys/class/leds/fpga_led2_red/brightness
-
-## Access FPGA and HPS Bridges
-
-Reboot the linux system. Halt at the u-boot prompt
-
-Reload the FPGA core image
-
-        $ load mmc 0:1 ${loadaddr} ghrd.core.rbf;
-        $ fpga load 0 ${loadaddr} ${filesize};
-        $ bridge enable;
-
-#### Open System Console
-
-Open Quartus and load the compiled Project
-
-        $ File --> Open Project. Select axe5_falcon_top.
-
-        $ Tools --> System Debugging Tools --> System Console
-
-<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/system_console.png" width="700" hspace="20"/><br>
-
-List all JTAG masters
-
-        $ get_service_paths master
-
-### FPGA to HPS (F2H) Bridge / FPGA to HPS (F2SDRAM) SDRAM Bridge
-
-Select and open the fpga_master
-
-        select node 2 for f2h bridge transfers
-        $ set f2h_f2s_master [lindex [get_service_paths master] 2]
-
-        **OR**
-
-        select node 3 for f2s bridge transfers
-        $ set f2h_f2s_master [lindex [get_service_paths master] 3]
-
-        $ open_service master $f2h_f2s_master
-
-#### FPGA master reads data from HPS DRAM via F2H/F2S bridge
-
-Write a test pattern (u-boot)
-
-        $ mtest 0x84000000 0x84000100 0x12345600 1
-
-Flush the data cache into DRAM (u-boot)
-
-        $ dcache flush
-
-Verify the data from HPS (u-boot)
-
-        $ md.l 0x84000000 0x40
-
-Verify the data from the FPGA (System Console)
-
-        $ master_read_32 $f2h_f2s_master 0x84000000 0x040
-
-#### FPGA master writes data to HPS DRAM via F2H/F2S bridge
-
-Flush the data cache into DRAM (u-boot)
-
-        $ dcache flush
-
-Write data from the FPGA to HPS DRAM (System Console)
-
-        $ master_write_32 $f2h_f2s_master 0x84000000 0x98765432
-
-Verify the data from HPS (u-boot)
-
-        $ md.l 0x84000000 1
-
-Close the jtag master (System Console)
-
-        $ close_service master $f2h_f2s_master
-
-### Lightweight HPS to FPGA (LWH2F) Bridge
-
-FPGA peripherals are connected to a local JTAG master and an LWH2F bridge for HPS master access.
-
-RGB_LED2 is connected to a PIO peripheral in the FPGA. This is mapped to the HPS via the LWH2F Bridge. The LWH2F bridge has a base address of 0x2000 0000 within the HPS memory map. Its span is defined in Platform Designer. The PIO has a local address of 0x0800 0050.
-
-<pre>
-The address of the PIO, accessible from the HPS, is 
-
-0x2000 0000       LWH2F Bridge address 
-+
-0x0800 0050       PIO offset address in the FPGA
------------
-0x2800 0050
-</pre>
-
-Select and open the fpga_master
-
-        select node 0 for access to the FPGA Only JTAG master
-        $ set fpga_only_master [lindex [get_service_paths master] 0]
-
-        $ open_service master $fpga_only_master 
-
-#### HPS master writes data to FPGA PIO via LWH2F bridge
-
-Turn on RGB_LED2 - red
-
-        $ mw.l 0x28000050 0x03 (u-boot)
-
-Turn on RGB_LED2 - green
-
-        $ mw.l 0x28000050 0x05 (u-boot)
-
-Turn on RGB_LED2 - blue
-
-        $ mw.l 0x28000050 0x06 (u-boot)
-
-Verify the data from the FPGA (System Console)
-
-        $ master_read_32 $fpga_only_master 0x08000050 1
-
-Turn off RGB_LED2
-
-        $ mw.l 0x28000050 0x07 (u-boot)
-
-### HPS to FPGA (H2F) Bridge
-
-A FPGA External Memory Interface (EMIF) is connected to a local JTAG EMIF master and an H2F bridge for HPS master access. This is mapped to the HPS via the H2F Bridge. The H2F bridge has a base address of 0x4000 0000 within the HPS memory map. Its span is defined in Platform Designer. The EMIF has a local address of 0x0000 0000. A one-gigabyte LPDDR4 device is connected to the EMIF controller in the FPGA.
-
-Select and open the fpga_emif_only_master
-
-        select node 1 for access to the FPGA Only JTAG master
-        $ set fpga_emif_only_master [lindex [get_service_paths master] 1]
-
-        $ open_service master $fpga_emif_only_master
-
-#### FPGA master reads data from FPGA DRAM via local FPGA EMIF master
-
-Write a test pattern (u-boot)
-
-        $ mtest 0x40000000 0x40000100 0x12345600 1
-
-Verify the data from HPS (u-boot)
-
-        $ md.l 0x40000000 0x40
-
-Verify the data from the FPGA (System Console)
-
-        $ master_read_32 $fpga_emif_only_master 0x00000000 0x040
 
 ## Build Instructions
 
@@ -627,78 +440,6 @@ Use dd utility to write the SD image to the SD card. Substitute the letter x wit
 Flush the changes to the SD card.
 
         $ sudo sync
-
-## Configure the FPGA with a Device Tree Overlay
-
-### Modify u-boot
-
-        $ cd $TOP_FOLDER/u-boot-socfpga
-
-        comment out default bootcommand
-        $ sed -i 's|CONFIG_BOOTCOMMAND=|# &|' config-fragment-falcon
-
-        add new bootcommand. no reference to fpga peripherals
-        $ echo 'CONFIG_BOOTCOMMAND="mmc rescan; mw.l 10d13224 14; mw.l 10d13228 14; mw.l 10d1323c 14; mw.l 10d13234 14; mw.l 10d13248 14;
-          mw.l 10d1324C 14; mw.l 0x10D11028 0x01027fb0 1; mw.l 0x10c03304 0x410 1; mw.l 0x10c03300 0x00000410; mw.l 0x10c03300 0x00000000;
-          mw.l 0x10c03300 0x00000410; fatload mmc 0:1 82000000 Image;fatload mmc 0:1 86000000 socfpga_agilex5_axe5_falcon.dtb;
-          setenv bootargs console=ttyS0,115200 root=\${mmcroot} rw rootwait;booti 0x82000000 - 0x86000000"' >> config-fragment-falcon
-
-        build U-Boot
-        $ make clean && make mrproper
-        $ make socfpga_agilex5_defconfig 
-
-        use created custom configuration file to merge with the default configuration obtained in .config file. 
-        $ ./scripts/kconfig/merge_config.sh -O . -m .config config-fragment-falcon
-        $ make -j 64
-
-### Modify linux
-
-        $ cd $TOP_FOLDER/linux-socfpga
-
-        omit the ghrd devicetree
-        $ sed -i 's|#include "socfpga_agilex_ghrd.dtsi"|// &|' arch/arm64/boot/dts/arrow/socfpga_agilex5_axe5_falcon.dts
-
-        disable the emac routed through the fpga
-        $ sed -i '/&gmac0 {/,/}/{s/status = "okay"/status = "disabled"/}' arch/arm64/boot/dts/arrow/socfpga_agilex5_axe5_falcon.dts
-
-        modify the defconfig to support overlays
-        $ make defconfig 
-
-        use created custom configuration file to merge with the default configuration obtained in .config file.
-        $ ./scripts/kconfig/merge_config.sh -O ./ ./.config ./config-fragment-falcon-overlay
-
-        $ make -j 64 Image && make arrow/socfpga_agilex5_axe5_falcon.dtb && make arrow/overlay.dtb
-
-        create the /lib/firmware directory on the linux partition of the SD card
-
-### Update the SD card
-
-        copy the following files to the /lib/firmware directory on the linux partition of the SD card
-        $ ghrd.core.rbf
-        $ overlay.dtb
-
-        copy the updated u-boot file to the FAT partition of the SD card
-        $ u-boot.itb
-
-        copy the updated linux files to the FAT partition of the SD card
-        $ Image
-        $ sopcfpga_agilex5_axe5_falcon.dtb
-        $ overlay.dtb
-
-### Boot Linux and execute the overlay
-
-        load the overlay
-        $ mkdir /sys/kernel/config/device-tree/overlays/0
-        $ cd /lib/firmware/
-        $ echo overlay.dtb > /sys/kernel/config/device-tree/overlays/0/path
-
-### Access the FPGA peripherals
-
-        access the fpga led
-        $ devmem2 0x28000030 w 0x06
-
-        access the system id peripheral
-        $ devmem2 0x28000000 w
 
 ## Release Notes
 1. Initial release
