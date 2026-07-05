@@ -81,7 +81,7 @@ The following components are required for the demo:
 * 1080p60 capable monitor
 * Ethernet Cable (not necessary, but useful)
 * USB Hard Drive (not necessary, but useful)
-* 2GB SD card
+* 64GB SD card
 
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/Falcon/desktop_setup.png" width="800" hspace="20"/><br>
 
