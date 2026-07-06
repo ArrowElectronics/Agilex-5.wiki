@@ -220,7 +220,20 @@ Clone the repository
 
 Enable the Video Subsystem
 
-        sed -i '12407s/altera:enabled="false"/altera:enabled="true"/' ghrd_system.qsys
+        open the project in Platform Designer
+        $ qsys-edit --quartus-project=axe5_falcon_top --1=ghrd_system.qsys
+
+        check the 'Use' checkbox next to the video_subsystem
+        enter the four hdmi signals in the export column. ensure it is exactly as shown in the snapshot below.
+
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/Falcon/enable_video.png" width="800" />
+
+ 
+
+
+
+
+        
         sed -i '30s|^//`define wHDMI|`define wHDMI|' sources/axe5_falcon_top.v
         sed -i '14s/^set wHDMI 0/set wHDMI 1/' sources/axe5_falcon_pin_assignment.tcl
 
