@@ -221,6 +221,10 @@ Add pin assignments
 
         quartus_sh -t sources/axe5_falcon_top.tcl
 
+Enable the Video Subsystem
+
+        sed -i '12389s/altera:enabled="false"/altera:enabled="true"/' ghrd_system.qsys
+
 Compile the Quartus project
 
         quartus_sh --flow compile axe5_falcon_top
