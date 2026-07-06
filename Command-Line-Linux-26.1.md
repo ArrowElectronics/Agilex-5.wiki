@@ -531,7 +531,7 @@ Open a shell (niosv command shell for Windows)
 
 For Linux, specify the path to the Quartus installation
 
-        $ export PATH="<path to >/altera_pro_pro/26.1/quartus/bin64:$PATH"
+        export PATH="<path to >/altera_pro/26.1/quartus/bin:$PATH"
 
 Clone the repository
 
