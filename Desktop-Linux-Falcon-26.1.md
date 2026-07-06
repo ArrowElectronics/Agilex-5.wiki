@@ -226,6 +226,9 @@ Enable the Video Subsystem
         check the 'Use' checkbox next to the video_subsystem
         enter the four hdmi signals in the export column. ensure it is exactly as shown in the snapshot below.
 
+        Save and exit.
+        $ File-->Save. Close. File-->Exit. No
+
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/Falcon/enable_video.png" width="800" />
 
 Modify the Verilog and pin assignments files to include the video subsystem
