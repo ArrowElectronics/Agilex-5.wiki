@@ -181,6 +181,7 @@ This build flow is derived from the instructions on the [Building Bootloader for
 * Host machine running Linux (for Quartus, ATF, U-Boot, Linux & Yocto). Ubuntu 22.04 was used, but other versions may work too. For Quartus only, optionally, a Host Machine running Windows.
 * Internet connection to download the tools and clone the repositories from github. If you are behind a firewall you will need your system administrator to enable you to get to the git trees.
 * Quartus Prime Pro version 26.1
+* Altera Video and Vision Processing (VVP) Suite License
 
 ### Set up the Environment
 
@@ -217,13 +218,15 @@ Clone the repository
         $ git clone -b QPDS26.1_REL_GSRD_PR https://github.com/ArrowElectronics/ghrd-socfpga ghrd-socfpga
         $ cd ghrd-socfpga/axe5_falcon_ghrd
 
+Enable the Video Subsystem
+
+        sed -i '12407s/altera:enabled="false"/altera:enabled="true"/' ghrd_system.qsys
+        sed -i '30s|^//`define wHDMI|`define wHDMI|' sources/axe5_falcon_top.v
+        sed -i '14s/^set wHDMI 0/set wHDMI 1/' sources/axe5_falcon_pin_assignment.tcl
+
 Add pin assignments
 
         quartus_sh -t sources/axe5_falcon_top.tcl
-
-Enable the Video Subsystem
-
-        sed -i '12389s/altera:enabled="false"/altera:enabled="true"/' ghrd_system.qsys
 
 Compile the Quartus project
 
