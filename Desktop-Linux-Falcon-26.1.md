@@ -228,11 +228,7 @@ Enable the Video Subsystem
 
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/Falcon/enable_video.png" width="800" />
 
- 
-
-
-
-
+Modify the Verilog and pin assignments files to include the video subsystem
         
         sed -i '30s|^//`define wHDMI|`define wHDMI|' sources/axe5_falcon_top.v
         sed -i '14s/^set wHDMI 0/set wHDMI 1/' sources/axe5_falcon_pin_assignment.tcl
