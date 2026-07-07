@@ -432,12 +432,12 @@ Determine the device associated with the SD card on the host. Run the command be
         $ cp $TOP_FOLDER/linux-socfpga/arch/arm64/boot/dts/arrow/socfpga_agilex5_axe5_falcon.dtb .
         $ cd ..
         $ mkdir rootfs && cd rootfs
-        $ sudo tar xf $TOP_FOLDER/yocto/build/tmp/deploy/images/agilex5/core-image-minimal-agilex5.rootfs.tar.gz
+        $ sudo tar xf $TOP_FOLDER/bookworm/bookworm.rootfs.tar.gz
         $ cd ..
         $ sudo python3 make_sdimage_p3.py -f \
           -P fatfs/*,num=1,format=fat32,size=512M \
-          -P rootfs/*,num=2,format=ext3,size=512M \
-          -s 1024M \
+          -P rootfs/*,num=2,format=ext3,size=6656M \
+          -s 7168M \
           -n sdcard.img
         $ sudo chmod 777 sdcard.img
         $ cd ..
