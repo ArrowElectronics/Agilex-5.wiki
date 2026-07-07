@@ -21,6 +21,8 @@ Download the SD Card Image.
 
         $ wget https://axe5-falcon.s3.us-east-1.amazonaws.com/QPDS26.1_REL_AGILEX5_REFDES/desktop_linux/sd_card_desktop_linux.img.bz2
 
+Extract the SD card image, sd_card_desktop_linux.img
+
 Insert the SD Adaptor. Use Windows Explorer to determine the drive letter
 
 Determine the device associated with the SD card on the host. Run the command below before and after inserting the SD card. The new drive letter will show up as /dev/sdx/ where x represents the actual letter (a,b,c,d etc). Substitute the letter x with the actual letter in the dd commands listed below.
