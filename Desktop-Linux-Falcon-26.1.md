@@ -11,7 +11,8 @@ This _Quick Start Guide_ describes the architecture, hardware, and software setu
 
 To run the Yocto Linux Command-Line demo, follow the steps below:
 1. [Overview](#overview)
-2. [Theory of Operation](#theory-of-operation)
+1. [Theory of Operation](#theory-of-operation)
+1. [Driver Development Summary](https://github.com/ArrowElectronics/Agilex-5/wiki/driver-development-summary-26-1).
 1. [Golden Hardware Reference Design (GHRD)](#golden-hardware-reference-design-ghrd)
 1. Install the Quartus Prime Pro Programmer
 1. [Prepare and install the SD Card](https://github.com/ArrowElectronics/Agilex-5/wiki/Prepare-and-Install-the-SD-Card-Falcon-26-1).
