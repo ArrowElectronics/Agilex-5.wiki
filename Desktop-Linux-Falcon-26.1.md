@@ -28,7 +28,7 @@ A DRM/KMS platform driver was developed to expose the VFR to Linux as a standard
 
 The driver targets kernel 6.12 and above and has been ported through to 6.18, tracking API changes including the CMA-to-DMA helper rename, removal of the `.date` field from `drm_driver`, the addition of `fbdev_probe` as a required driver callback, and migration of fbdev client setup to `drm_client_setup_with_fourcc()`.
 
-<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/falcon/linux_desktop_framebuffer_pipeline.png" width="800" />
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/Falcon/linux_desktop_framebuffer_pipeline.png" width="800" />
 
 
 ## Theory of Operation
