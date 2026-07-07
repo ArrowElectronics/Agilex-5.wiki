@@ -28,30 +28,8 @@ A DRM/KMS platform driver was developed to expose the VFR to Linux as a standard
 
 The driver targets kernel 6.12 and above and has been ported through to 6.18, tracking API changes including the CMA-to-DMA helper rename, removal of the `.date` field from `drm_driver`, the addition of `fbdev_probe` as a required driver callback, and migration of fbdev client setup to `drm_client_setup_with_fourcc()`.
 
- an HDMI output pipeline.
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/falcon/linux_desktop_framebuffer_pipeline.png" width="800" />
 
-┌─────────────────────────────────────────────────────────────────┐
-│  Linux User-space (Wayland / X11 / DRM/KMS API)                 │
-└────────────────────────┬────────────────────────────────────────┘
-                         │ DRM IOCTL
-┌────────────────────────▼────────────────────────────────────────┐
-│  DRM Core   ─── CRTC ─── Primary Plane (CMA GEM)                │
-│             └── Encoder ─── Bridge chain                        │
-└────────────────────────┬────────────────────────────────────────┘
-                         │ atomic_update → writes regs
-┌────────────────────────▼────────────────────────────────────────┐
-│  Altera VFB IP core (MMIO register block)                       │
-│  • AXI4 DMA read master (fetches from CMA frame buffer)         │
-│  • Timing generator (H/V sync, blanking)                        │
-│  • Pixel format converter                                       │
-│  • Avalon-ST video output stream                                │
-└────────────────────────┬────────────────────────────────────────┘
-                         │ Avalon-ST / parallel RGB
-┌────────────────────────▼────────────────────────────────────────┐
-│  HDMI Transmitter Bridge (e.g. ADV7511, IT6263, TC358867)       │
-└────────────────────────┬────────────────────────────────────────┘
-                         │ HDMI
-                      Display
 
 ## Theory of Operation
 
