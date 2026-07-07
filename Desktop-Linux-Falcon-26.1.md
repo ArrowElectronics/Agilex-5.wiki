@@ -152,7 +152,10 @@ Press the 'CONF' button to boot the demo. This will initiate the following boot 
 * The Secure Device Manager (SDM) will read the jic file. This contains a partial FPGA image and the U-boot First Stage Boot Loader (FSBL). The partial image provides the HPS access to DDR and HPS I/O pins.
 * The SDM releases the Arm processor cluster in the Hard Processing System (HPS) from reset.
 * The Arm processor cluster then boots U-boot which completes the FPGA configuration. It then proceeds to boot Linux from the SD card
-* The Linux password is root
+* Rapsberry Pi Bookworm will take about two minutes to boot.
+* The terminal login credentials are username=arrow, password=falcon. 
+
+The image below shows the default splash screen. The Python interpreter has been opened and is running the RGB LED lightshow.
 
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/Falcon/light_show.png" width="800" /> 
 
