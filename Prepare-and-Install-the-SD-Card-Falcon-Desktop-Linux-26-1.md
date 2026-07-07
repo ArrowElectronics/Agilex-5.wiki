@@ -38,7 +38,7 @@ Flush the changes to the SD card.
 
 | __Component__ | __Location__ | __MD5SUM__ |
 | --- | --- | --- |
-| sd_card_desktop_linux.img | https://axe5-falcon.s3.us-east-1.amazonaws.com/QPDS26.1_REL_AGILEX5_REFDES/desktop_linux/sd_card_desktop_linux.img.bz2 | 1b5b978be37e22ca2b3d4f2ba5fb2353 |
+| sd_card_desktop_linux.img | https://axe5-falcon.s3.us-east-1.amazonaws.com/QPDS26.1_REL_AGILEX5_REFDES/desktop_linux/sd_card_desktop_linux.img.bz2 | 68c79995582458de99193bc05dff467a |
 
 <br><br>
 
