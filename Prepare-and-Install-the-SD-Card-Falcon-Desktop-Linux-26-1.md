@@ -1,13 +1,15 @@
 **Note : This requires a 32GB micro-SD card**
 
 ### Copy the bootable image to the SD card using a Windows host
-Download the SD card image [sdcard.img](https://axe5-falcon.s3.us-east-1.amazonaws.com/QPDS26.1_REL_AGILEX5_REFDES/desktop_linux/sd_card_desktop_linux.img.bz2)
+Download the SD card compressed image [sd_card_desktop_linux.img.bz2](https://axe5-falcon.s3.us-east-1.amazonaws.com/QPDS26.1_REL_AGILEX5_REFDES/desktop_linux/sd_card_desktop_linux.img.bz2)
+
+Extract the SD card image, sd_card_desktop_linux.img
 
 Get disk imaging software [Win32diskimager](http://sourceforge.net/projects/win32diskimager)
 
 Insert the SD Adaptor. Use Windows Explorer to determine the drive letter
 
-Select the ___Image File___. Navigate to _sdcard.img_
+Select the ___Image File___. Navigate to _sd_card_desktop_linux.img_
 
 Press the ___Write___ button
 
@@ -27,7 +29,7 @@ Determine the device associated with the SD card on the host. Run the command be
 
 Use dd utility to write the SD image to the SD card. Substitute the letter x with the actual drive letter discovered above.
 
-        $ sudo dd if=$TOP_FOLDER/sd_card/sdcard.img of=/dev/sdx bs=1M status=progress
+        $ sudo dd if=$TOP_FOLDER/sd_card/sd_card_desktop_linux.img of=/dev/sdx bs=1M status=progress
 
 Flush the changes to the SD card.
 
@@ -36,7 +38,7 @@ Flush the changes to the SD card.
 
 | __Component__ | __Location__ | __MD5SUM__ |
 | --- | --- | --- |
-| sdcard.img | https://axe5-falcon.s3.us-east-1.amazonaws.com/QPDS26.1_REL_AGILEX5_REFDES/desktop_linux/sd_card_desktop_linux.img.bz2 | 1b5b978be37e22ca2b3d4f2ba5fb2353 |
+| sd_card_desktop_linux.img | https://axe5-falcon.s3.us-east-1.amazonaws.com/QPDS26.1_REL_AGILEX5_REFDES/desktop_linux/sd_card_desktop_linux.img.bz2 | 1b5b978be37e22ca2b3d4f2ba5fb2353 |
 
 <br><br>
 
