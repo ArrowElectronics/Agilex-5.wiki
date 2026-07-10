@@ -171,10 +171,9 @@ This build flow is derived from the instructions on the [Building Bootloader for
 [Build Arm Trusted Firmware](#build-arm-trusted-firmware)\
 [Build u-boot](#build-u-boot)\
 [Build the Linux kernel](#build-the-linux-kernel)\
-[Customize the Raspberry Pi Bookworm Distribution](#customize-the-raspberry-pi-bookworm-distribution)\
 [Create an Integrated SOF file](#create-an-integrated-sof-file)\
 [Create an Integrated JIC file](#create-an-integrated-jic-file)\
-[Build the SD Card Image](#build-the-sd-card-image)\
+[Customize the Raspberry Pi Bookworm Distribution](#customize-the-raspberry-pi-bookworm-distribution)\
 [Downloading via JTAG](#downloading-via-jtag)
 
 ### Release Contents
