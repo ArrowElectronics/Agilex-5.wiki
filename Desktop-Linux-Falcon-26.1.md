@@ -394,7 +394,7 @@ Flash the QSPI. Use the Intel Download cable when programming the AXE5-falcon bo
 
         $ quartus_pgm -c 1 -m jtag -o "pvi;axe5_falcon_top.hps.jic@n"
 
-### Download the Raspberry Pi Bookworm Distribution
+### [Download the Raspberry Pi Bookworm Distribution](https://github.com/ArrowElectronics/Agilex-5/wiki/Download-the-Raspberry-Pi_Distribution-26.1)
 
 Download the distribution and customize it with the GHRD, u-boot and Linux builds
 
