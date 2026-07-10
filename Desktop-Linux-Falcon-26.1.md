@@ -174,7 +174,7 @@ This build flow is derived from the instructions on the [Building Bootloader for
 [Create an Integrated SOF file](#create-an-integrated-sof-file)\
 [Create an Integrated JIC file](#create-an-integrated-jic-file)\
 [Downloading via JTAG](#downloading-via-jtag)\
-[Customize the Raspberry Pi Bookworm Distribution](#customize-the-raspberry-pi-bookworm-distribution)\
+[Customize the Raspberry Pi Bookworm Distribution](#customize-the-raspberry-pi-bookworm-distribution)
 
 
 ### Release Contents
@@ -398,14 +398,18 @@ Flash the QSPI. Use the Intel Download cable when programming the AXE5-falcon bo
 
 [Download the Raspberry Pi Bookworm Distribution](https://github.com/ArrowElectronics/Agilex-5/wiki/Download-the-Raspberry-Pi_Distribution-26.1)
 
-Download the distribution and customize it with the GHRD, u-boot and Linux builds
-
 copy the following files to the fat partition
 
 * $TOP_FOLDER/ghrd-socfpga/axe5_falcon_ghrd/output_files/ghrd.core.rbf
 * $TOP_FOLDER/u-boot-socfpga/u-boot.itb
 * $TOP_FOLDER/linux-socfpga/arch/arm64/boot/Image
 * $TOP_FOLDER/linux-socfpga/arch/arm64/boot/dts/arrow/socfpga_agilex5_axe5_falcon.dtb
+
+### BootBookworm
+
+Configure the hardware as shown in the [Quick Start section](#configure-the-board-for-the-demo). 
+
+Flash $TOP_FOLDER/ghrd-socfpga/axe5_falcon_ghrd/output_files/axe5_falcon_top.hps.jic as described in Flash the FPGA configuration file(#flash-the-fpga-configuration-file)
         
 
 
