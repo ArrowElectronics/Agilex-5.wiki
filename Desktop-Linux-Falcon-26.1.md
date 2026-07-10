@@ -173,8 +173,9 @@ This build flow is derived from the instructions on the [Building Bootloader for
 [Build the Linux kernel](#build-the-linux-kernel)\
 [Create an Integrated SOF file](#create-an-integrated-sof-file)\
 [Create an Integrated JIC file](#create-an-integrated-jic-file)\
-[Customize the Raspberry Pi Bookworm Distribution](#customize-the-raspberry-pi-bookworm-distribution)\
 [Downloading via JTAG](#downloading-via-jtag)
+[Customize the Raspberry Pi Bookworm Distribution](#customize-the-raspberry-pi-bookworm-distribution)\
+
 
 ### Release Contents
 
