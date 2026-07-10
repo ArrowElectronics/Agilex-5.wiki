@@ -398,7 +398,7 @@ Flash the QSPI. Use the Intel Download cable when programming the AXE5-falcon bo
 
 [Download the Raspberry Pi Bookworm Distribution](https://github.com/ArrowElectronics/Agilex-5/wiki/Download-the-Raspberry-Pi_Distribution-26.1)
 
-copy the following files to the fat partition
+copy the following files to the FAT partition of the SD card.
 
 * $TOP_FOLDER/ghrd-socfpga/axe5_falcon_ghrd/output_files/ghrd.core.rbf
 * $TOP_FOLDER/u-boot-socfpga/u-boot.itb
@@ -424,16 +424,6 @@ Ensure the AXE5-Falcon is connected to the internet. This will be used to comple
 A username and password must be specified.
 
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/Falcon/bookworm_username_pwd.png" width="500" /> 
-
-
-
-
-
-
-        
-
-
-
 
 
 
