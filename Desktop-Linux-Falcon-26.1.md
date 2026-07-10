@@ -410,6 +410,12 @@ copy the following files to the fat partition
 Configure the hardware as shown in the [Quick Start section](#configure-the-board-for-the-demo). 
 
 Flash $TOP_FOLDER/ghrd-socfpga/axe5_falcon_ghrd/output_files/axe5_falcon_top.hps.jic as described in [Flash the FPGA configuration file](#flash-the-fpga-configuration-file)
+
+[Connect to the HPS target terminal](#connect-to-the-target-terminal).
+
+[Run the demo](run-the-demo)
+
+
         
 
 
