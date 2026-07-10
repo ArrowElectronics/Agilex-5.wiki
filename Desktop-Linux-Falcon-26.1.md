@@ -409,20 +409,14 @@ copy the following files to the fat partition
 
 Configure the hardware as shown in the [Quick Start section](#configure-the-board-for-the-demo). 
 
-Flash $TOP_FOLDER/ghrd-socfpga/axe5_falcon_ghrd/output_files/axe5_falcon_top.hps.jic as described in Flash the FPGA configuration file(#flash-the-fpga-configuration-file)
+Flash $TOP_FOLDER/ghrd-socfpga/axe5_falcon_ghrd/output_files/axe5_falcon_top.hps.jic as described in [Flash the FPGA configuration file](#flash-the-fpga-configuration-file)
         
 
 
 
 
 
-Use dd utility to write the SD image to the SD card. Substitute the letter x with the actual drive letter discovered above.
 
-        $ sudo dd if=$TOP_FOLDER/sd_card/sdcard.img of=/dev/sdx bs=1M status=progress
-
-Flush the changes to the SD card.
-
-        $ sudo sync
 
 ## Release Notes
 1. Initial release
