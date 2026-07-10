@@ -400,6 +400,16 @@ Flash the QSPI. Use the Intel Download cable when programming the AXE5-falcon bo
 
 Download the distribution and customize it with the GHRD, u-boot and Linux builds
 
+copy the following files to the fat partition
+
+* $TOP_FOLDER/ghrd-socfpga/axe5_falcon_ghrd/output_files/ghrd.core.rbf
+* $TOP_FOLDER/u-boot-socfpga/u-boot.itb
+* $TOP_FOLDER/linux-socfpga/arch/arm64/boot/Image
+* $TOP_FOLDER/linux-socfpga/arch/arm64/boot/dts/arrow/socfpga_agilex5_axe5_falcon.dtb
+        
+
+
+
 
 
 Use dd utility to write the SD image to the SD card. Substitute the letter x with the actual drive letter discovered above.
