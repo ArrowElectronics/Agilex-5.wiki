@@ -38,12 +38,6 @@ Flush the changes to the SD card.
         $ sudo sync
 <br><br>
 
-| __Component__ | __Location__ | __MD5SUM__ |
-| --- | --- | --- |
-| 2026-06-18-raspios-bookworm-arm64-full.img | https://axe5-falcon.s3.us-east-1.amazonaws.com/QPDS26.1_REL_AGILEX5_REFDES/desktop_linux/2026-06-18-raspios-bookworm-arm64-full.img | 68c79995582458de99193bc05dff467a |
-
-<br><br>
-
 ***
 
 __Press the back browser button to return__   
