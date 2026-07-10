@@ -1,5 +1,3 @@
-# Under construction
-
 # Table of Contents
 [Quick Start Guide](#quick-start-guide)\
 [Build Instructions](#build-instructions)\
@@ -425,7 +423,7 @@ Ensure the AXE5-Falcon is connected to the internet. This will be used to comple
 
 A username and password must be specified.
 
-<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/Falcon/bookworm_username_pwd.png" width="800" /> 
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/Falcon/bookworm_username_pwd.png" width="500" /> 
 
 
 
