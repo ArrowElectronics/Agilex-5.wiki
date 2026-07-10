@@ -171,7 +171,7 @@ This build flow is derived from the instructions on the [Building Bootloader for
 [Build Arm Trusted Firmware](#build-arm-trusted-firmware)\
 [Build u-boot](#build-u-boot)\
 [Build the Linux kernel](#build-the-linux-kernel)\
-[Download or Build the Yocto Rootfs](#download-or-build-the-yocto-rootfs)\
+[Download the Raspberry Pi Bookworm Distribution](# download-the-raspberry-pi-bookworm-distribution)\
 [Create an Integrated SOF file](#create-an-integrated-sof-file)\
 [Create an Integrated JIC file](#create-an-integrated-jic-file)\
 [Build the SD Card Image](#build-the-sd-card-image)\
@@ -325,25 +325,6 @@ The following files are created:
 * $TOP_FOLDER/linux-socfpga/arch/arm64/boot/Image
 * $TOP_FOLDER/linux-socfpga/arch/arm64/boot/dts/arrow/socfpga_agilex5_axe5_falcon.dtb
 
-### Download or build the Yocto Rootfs
-
-#### Download the Rootfs
-
-The rootfs has been built and can be downloaded from the links below. Download both files and place them in the following folder
-
-* $TOP_FOLDER/yocto/build/tmp/deploy/images/agilex5/
-
-[core-image-minimal-agilex5.rootfs-20240513114121.tar.gz](https://axe5-eagle.s3.us-east-1.amazonaws.com/Workshops/core-image-minimal-agilex5.rootfs-20240513114121.tar.gz)
-
-[core-image-minimal-agilex5.rootfs.tar.gz](https://axe5-eagle.s3.us-east-1.amazonaws.com/Workshops/core-image-minimal-agilex5.rootfs.tar.gz)
-
-#### Build the Rootfs
-
-Use [these instructions](https://www.rocketboards.org/foswiki/Documentation/BuildingBootloaderForAgilex5#Building_Yocto_Rootfs) on Rocketboards to build the Rootfs. This is useful if you'd like to customize packages included in the rootfs.
-
-The following file is created:
-* $TOP_FOLDER/yocto/build/tmp/deploy/images/agilex5/core-image-minimal-agilex5.rootfs.tar.gz
-
 ### Create an Integrated SOF file
 
 This section presents how to add the FSBL to the SOF file which is the output of the hardware project compilation. This creates a new SOF file which can be used to configure the device through the Quartus Programmer. This is useful during development, as it takes much less time than writing a configuration image to QSPI.
@@ -413,34 +394,11 @@ Flash the QSPI. Use the Intel Download cable when programming the AXE5-falcon bo
 
         $ quartus_pgm -c 1 -m jtag -o "pvi;axe5_falcon_top.hps.jic@n"
 
-### Build the SD Card Image
+### Download the Raspberry Pi Bookworm Distribution
 
-Determine the device associated with the SD card on the host. Run the command below before and after inserting the SD card. The new drive letter will show up as /dev/sdx/ where x represents the actual letter (a,b,c,d etc). Substitute the letter x with the actual letter in the dd commands listed below.
+Download the distribution and customize it with the GHRD, u-boot and Linux builds
 
-        $ cat /proc/partitions
 
-        $ cd $TOP_FOLDER
-        $ sudo rm -rf sd_card && mkdir sd_card && cd sd_card
-        $ wget https://releases.rocketboards.org/release/2020.11/gsrd/tools/make_sdimage_p3.py
-        $ # remove mkfs.fat parameter which has some issues on Ubuntu 22.04
-        $ sed -i 's/\"\-F 32\",//g' make_sdimage_p3.py
-        $ chmod +x make_sdimage_p3.py
-        $ mkdir fatfs &&  cd fatfs
-        $ cp $TOP_FOLDER/ghrd-socfpga/axe5_falcon_ghrd/output_files/ghrd.core.rbf .
-        $ cp $TOP_FOLDER/u-boot-socfpga/u-boot.itb .
-        $ cp $TOP_FOLDER/linux-socfpga/arch/arm64/boot/Image .
-        $ cp $TOP_FOLDER/linux-socfpga/arch/arm64/boot/dts/arrow/socfpga_agilex5_axe5_falcon.dtb .
-        $ cd ..
-        $ mkdir rootfs && cd rootfs
-        $ sudo tar xf $TOP_FOLDER/bookworm/bookworm.rootfs.tar.gz
-        $ cd ..
-        $ sudo python3 make_sdimage_p3.py -f \
-          -P fatfs/*,num=1,format=fat32,size=512M \
-          -P rootfs/*,num=2,format=ext3,size=6656M \
-          -s 7168M \
-          -n sdcard.img
-        $ sudo chmod 777 sdcard.img
-        $ cd ..
 
 Use dd utility to write the SD image to the SD card. Substitute the letter x with the actual drive letter discovered above.
 
