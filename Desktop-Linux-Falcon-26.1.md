@@ -171,7 +171,7 @@ This build flow is derived from the instructions on the [Building Bootloader for
 [Build Arm Trusted Firmware](#build-arm-trusted-firmware)\
 [Build u-boot](#build-u-boot)\
 [Build the Linux kernel](#build-the-linux-kernel)\
-[Download the Raspberry Pi Bookworm Distribution](#download-the-raspberry-pi-bookworm-distribution)\
+[Customize the Raspberry Pi Bookworm Distribution](#customize-the-raspberry-pi-bookworm-distribution)\
 [Create an Integrated SOF file](#create-an-integrated-sof-file)\
 [Create an Integrated JIC file](#create-an-integrated-jic-file)\
 [Build the SD Card Image](#build-the-sd-card-image)\
@@ -394,7 +394,9 @@ Flash the QSPI. Use the Intel Download cable when programming the AXE5-falcon bo
 
         $ quartus_pgm -c 1 -m jtag -o "pvi;axe5_falcon_top.hps.jic@n"
 
-### [Download the Raspberry Pi Bookworm Distribution](https://github.com/ArrowElectronics/Agilex-5/wiki/Download-the-Raspberry-Pi_Distribution-26.1)
+### Customize the Raspberry Pi Bookworm Distribution
+
+[Download the Raspberry Pi Bookworm Distribution](https://github.com/ArrowElectronics/Agilex-5/wiki/Download-the-Raspberry-Pi_Distribution-26.1)
 
 Download the distribution and customize it with the GHRD, u-boot and Linux builds
 
