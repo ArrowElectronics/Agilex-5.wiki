@@ -175,6 +175,8 @@ This build flow is derived from the instructions on the [Building Bootloader for
 [Create an Integrated JIC file](#create-an-integrated-jic-file)\
 [Downloading via JTAG](#downloading-via-jtag)\
 [Customize the Raspberry Pi Bookworm Distribution](#customize-the-raspberry-pi-bookworm-distribution)
+[Boot Bookworm](boot-bookworm)
+[Complete the Customization](complete-the-customization)
 
 
 ### Release Contents
@@ -405,7 +407,7 @@ copy the following files to the fat partition
 * $TOP_FOLDER/linux-socfpga/arch/arm64/boot/Image
 * $TOP_FOLDER/linux-socfpga/arch/arm64/boot/dts/arrow/socfpga_agilex5_axe5_falcon.dtb
 
-### BootBookworm
+### Boot Bookworm
 
 Configure the hardware as shown in the [Quick Start section](#configure-the-board-for-the-demo). 
 
@@ -414,6 +416,20 @@ Flash $TOP_FOLDER/ghrd-socfpga/axe5_falcon_ghrd/output_files/axe5_falcon_top.hps
 [Connect to the HPS target terminal](#connect-to-the-target-terminal).
 
 [Run the demo](run-the-demo)
+
+### Complete the Customization
+
+Bookworm requires the user to customize and complete the installation during the first boot session.
+
+Ensure the AXE5-Falcon is connected to the internet. This will be used to complete the installation.
+
+A username and password must be specified.
+
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/Falcon/bookworm_username_pwd.png" width="800" /> 
+
+
+
+
 
 
         
