@@ -3,21 +3,13 @@
 ### Copy the bootable image to the SD card using a Windows host
 Download the SD card compressed image [2026-06-18-raspios-bookworm-arm64-full.img.xz](https://downloads.raspberrypi.com/raspios_oldstable_full_arm64/images/raspios_oldstable_full_arm64-2026-06-19/2026-06-18-raspios-bookworm-arm64-full.img.xz)
 
-Extract the SD card image, expand rapsberry pi ext4 partition
-
-sudo raspi-config
-
-→ Advanced Options → Expand Filesystem → reboot.xz
+Extract the SD card image, expand rapsberry pi ext4 partition 2026-06-18-raspios-bookworm-arm64-full.img.xz
 
 Get disk imaging software [Win32diskimager](http://sourceforge.net/projects/win32diskimager)
 
 Insert the SD Adaptor. Use Windows Explorer to determine the drive letter
 
-Select the ___Image File___. Navigate to _expand rapsberry pi ext4 partition
-
-sudo raspi-config
-
-→ Advanced Options → Expand Filesystem → reboot.xz_
+Select the ___Image File___. Navigate to _2026-06-18-raspios-bookworm-arm64-full.img.xz_
 
 Press the ___Write___ button
 
