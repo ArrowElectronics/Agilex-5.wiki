@@ -173,8 +173,8 @@ This build flow is derived from the instructions on the [Building Bootloader for
 [Create an Integrated JIC file](#create-an-integrated-jic-file)\
 [Downloading via JTAG](#downloading-via-jtag)\
 [Customize the Raspberry Pi Bookworm Distribution](#customize-the-raspberry-pi-bookworm-distribution)\
-[Boot Bookworm](boot-bookworm)\
-[Complete the Customization](complete-the-customization)
+[Boot Bookworm](#boot-bookworm)\
+[Complete the Customization](#complete-the-customization)
 
 
 ### Release Contents
