@@ -427,7 +427,7 @@ A username and password must be specified.
 
 #### Expand the Linux file partition
 
-It is useful to maximize the size of the ext4 partition. To do so using the host terminal or a shell on the AXE5-Falcon, do the following.
+It is useful to maximize the size of the ext4 partition. Using the host terminal or a shell on the AXE5-Falcon, do the following.
 
         $sudo raspi-config
 
