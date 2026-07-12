@@ -425,6 +425,16 @@ A username and password must be specified.
 
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/Falcon/bookworm_username_pwd.png" width="500" /> 
 
+#### Expand the Linux file partition
+
+It is useful to maximize the size of the ext4 partition. To do so using the host terminal or a shell on the AXE5-Falcon, do the following.
+
+        $sudo raspi-config
+
+Then perform the following operation. 
+
+        → Advanced Options → Expand Filesystem → reboot
+
 
 
 
