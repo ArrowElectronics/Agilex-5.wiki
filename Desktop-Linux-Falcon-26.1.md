@@ -160,8 +160,6 @@ The image below shows the default splash screen. The Python interpreter has been
 
 ## Build Instructions
 
-This build flow is derived from the instructions on the [Building Bootloader for Agilex 5 page on RocketBoards](https://www.rocketboards.org/foswiki/Documentation/BuildingBootloaderForAgilex5) 
-
 [Release Contents](#release-contents)\
 [Prerequisites](#prerequisites)\
 [Set up the Environment](#set-up-the-environment)\
