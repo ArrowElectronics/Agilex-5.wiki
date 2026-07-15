@@ -1,11 +1,9 @@
 # Arrow AXE5-GoldenEagle Development Platform featuring the [Altera&reg; Agilex&trade; 5 E-Series](https://www.intel.com/content/www/us/en/products/details/fpga/agilex/5.html)
 
-<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/read_getting_started.png" width="500"  />
-
 # Table of Contents
+1. [Getting Started](https://github.com/ArrowElectronics/Agilex-5/wiki/Getting-Started)
 1. [Overview](#overview)
 1. [Introduction](#introduction) 
-1. [Getting Started](https://github.com/ArrowElectronics/Agilex-5/wiki/Getting-Started)
 1. [Unboxing](https://github.com/ArrowElectronics/Agilex-5/wiki/Unboxing)
 1. [Reference Designs](#reference-designs)
 1. [Demonstrations](#demonstrations)
