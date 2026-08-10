@@ -1,6 +1,6 @@
 # AXE5-GoldenEagle Bill of Material
 
-Click on this link <a href="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/BOM-TEI0185-G1E13-04-P001.csv">Download BOM</a>, to view the TEI0185-G1E13-04 Bill of Materials.
+Click on this link <a href="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/GoldenEagle/BOM-TEI0185-04-G1E13-A.csv">Download BOM</a>, to view the TEI0185-G1E13-04 Bill of Materials.
 
 <br><br>
 
