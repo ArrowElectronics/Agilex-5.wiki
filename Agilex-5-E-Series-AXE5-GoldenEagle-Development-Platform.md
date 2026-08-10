@@ -26,19 +26,19 @@ This Arrow Electronics full-featured development kit uses the latest Altera&reg;
 
 Arrow’s Devkit enables customers to evaluate the features of the Agilex&trade; 5 E and speed up their development. With the FMC and CRUVI LS/HS connectors, various adapter boards can be connected, to add more peripherals.
 
-<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/AXE5-GoldenEagle_3 Angle with logos.png" width="800" hspace="30" />
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/AXE5-Eagle_3 Angle with logos.png" width="800" hspace="30" />
 
 Completed reference designs are provided with a Quick Start guide, and instructions on how to rebuild the design. Complete bootable SD card images are also provided for each reference design.
 
 ## Introduction
-The AXE5-GoldenEagle is an SoC board, based on Altera&reg; Agilex&trade; 5 E-Series SoC FPGA.
+The AXE5-GoldenEagle is an SoC board, based on Altera&reg; Agilex&trade; 5 E-Series Group A SoC FPGA.
 
 ### Key Features
 
 #### __SoC FPGA__
-- Altera&reg; Agilex&trade; 5 E-Series SoC FPGA (A5ED065BB32AE4S)
+- Altera&trade; Agilex&trade; 5 E-Series Group A SoC FPGA (A5ED065AB32AE1S)
 - Package: BGA 1596-pin 32mm x 32mm (B32A)
-- Speed Grade: 4
+- Speed Grade: 1
 - Temperature: Extended (Tj = 0 °C to 100 °C)
 #### __Memory/Storage__
 - 1 GB LPDDR4 SDRAM for HPS
@@ -52,14 +52,16 @@ The AXE5-GoldenEagle is an SoC board, based on Altera&reg; Agilex&trade; 5 E-Ser
 #### __Interfaces__
 - FMC+ Connector
 - 2x CRUVI HS Connector
-- 2x CRUVI LS Connector
+- 1x CRUVI LS Connector
+- 1x CRUVI GTX Connector
+- 1x PMOD Connector
 - JTAG 
 - UART via JTAG header (for FPGA)
 - UART via micro USB B Connector (for HPS)
 - 4-port USB HUB supporting 2.0 or 3.1 devices
 - 2x 1Gb Ethernet via RJ45 Connector
-- microSD connector
 - HDMI output
+- NVMe Connector
 - 2x 10Gb SFP+ cages
 - RGB LEDs
 - Push-Buttons
