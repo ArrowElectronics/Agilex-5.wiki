@@ -7,7 +7,7 @@ The AXE5-GoldenEagle board contains an SoC FPGA device and many peripheral devic
 <br><br>
 
 ## Top Board View
-<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/GoldenEagle/AXE5-GoldenEagle_3 Top_num.png" width="600" hspace="30"/>
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/GoldenEagle/AXE5-GoldenEagle_4 Top_num.png" width="600" hspace="30"/>
 
 <br><br>
 
@@ -31,7 +31,7 @@ The initial release of boards will have the Engineering Silicon SoC with a densi
     - 384 HSIO (1.05V - 1.3V) I/O pins
     - 4 Hard Memory Controllers (LPDDR4, LPDDR5, DDR4), x32
     - 28 MIPI D-PHY channels
-    - 24x 17.1Gbps Transceivers
+    - 24x 28.1Gbps Transceivers
     - 6x PCIe Gen4 Hard blocks
     - 6x 10Gb EMAC Hard IP blocks
     - 2nd generation Intel Hyperflex Core architecture
