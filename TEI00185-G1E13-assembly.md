@@ -12,3 +12,5 @@ Click on the Board name for the Assembly Diagram for the [TEI0185-04-G1E13] (Rev
 [TEI0185-02]: <https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/AD-TEI0185-02-P001.PDF>
 
 [TEI0185-03]: <https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/AD-TEI0185-03-P001.PDF>
+
+[TEI0185-04-G1E13]: <https://github.com/ArrowElectronics/Agilex-5/blob/main/images/GoldenEagle/AD-TEI0185-04-G1E13-A.PDF>
