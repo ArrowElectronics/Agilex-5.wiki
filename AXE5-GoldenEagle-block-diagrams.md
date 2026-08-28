@@ -13,12 +13,12 @@ The AXE5-GoldenEagle board contains an SoC FPGA device and many peripheral devic
 
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/common/dot_1.png" width="30" valign="middle" />  [Intel Agilex 5 E-Series SoC]
 
-The initial release of boards will have the Engineering Silicon SoC with a density of 656KLE. When the Production 434KLE device comes out, the board will be shipped with an A5ED043BB32AE4S SoC FPGA.
+The Agilex-5 E-Series group A device is a 656KLE A5ED065AB32AE1S SoC FPGA.
   - HPS:
     -	Dual ARM&reg; A55 and Dual ARM&reg; A76 CPUs
     -	Up to 1.5 GHz max clock speed
-    -	Cortex-A55: 1.333 GHz, 32 KB L1, 128KB L2 Cache
-    -	Cortex-A76: 1.6 GHz, 64KB L1, 256KB L2 Cache
+    -	Cortex-A55: 1.50 GHz, 32 KB L1, 128KB L2 Cache
+    -	Cortex-A76: 1.80 GHz, 64KB L1, 256KB L2 Cache
     -   2 MB shared L3 Cache
     -	48 Dedicated HPS I/O pins
     -   4 Hard Memory Controllers (LPDDR4, DDR4, LPDDR5)
