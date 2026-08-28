@@ -13,11 +13,11 @@ The connector image and a tabular pin assignment are shown below:
 
 ### FMC+ (J3) Pinout
 
-___Note:___ The LA00-LA33 pins are connected to an HSIO bank on the Agilex-5. This bank can only be powered by a 1.2V or 1.3V power source. If using the LA00-LA33 pins as differential pairs, the VCCIO must be set to 1.3V via a DIP switch S10. For 1.3V, The FMC_ADJ_SEL DIP switch should be in the ON position as shown below.
+___Note:___ The LA00-LA33 pins are connected to an HSIO bank on the Agilex-5. This bank can only be powered by a 1.2V or 1.3V power source. If using the LA00-LA33 pins as differential pairs, the VCCIO must be set to 1.3V via a DIP switch S10. For 1.3V, The FMC_ADJ DIP switch should be in the ON position as shown below.
 
-<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/FMC_VADJ_DIP.png" width="300" hspace="10" />
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/GoldenEagle/FMC_VADJ_DIP.png" width="300" hspace="10" />
 
-<!--
+
 
 | FMC+ Pin | FPGA Ball |Signal Name | VCCIO| | FMC+ Pin | FPGA Ball | Signal Name | VCCIO|
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -323,45 +323,50 @@ ___Note:___ The LA00-LA33 pins are connected to an HSIO bank on the Agilex-5. Th
 | Z39 | | GND | | Y39 | | |
 | Z40 | | 3P3V| | Y40 | | GND |
 
--->
+
 <br>
 
 ## SFP+ Connector
 
 There are 2x SFP+ connectors on the AXE5-GoldenEagle board and they are both connected to the same IO bank on the SoC FPGA. However, an HSIO bank can support only 1x 10Gb Ethernet Hard IP per bank. This means that if the user needs to use both 10Gb Ethernet ports, one will have to use a Soft IP.
 
+___Note:___ The SFP Control pins are connected to an HSIO banks on the Agilex-5. These bank can only be powered by a 1.2V or 1.3V power source. The Bank VCCIO must be set to either 1.2V or 1.3V via a DIP switch S10. For 1.3V, The CRUVI_VADJ_T or CRUVI_VADJ_B DIP switch should be in the ON (closed) position as shown below.
+
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/GoldenEagle/CRUVI_VADJ_DIP.png" width="300" hspace="10" />
+
+
 The SFP+ control signals go through a 1.2V to 3.3V level translator between the SoC FPGA and the connector. Similarly, the MUX_I2C signals go through a 1.8V to 3.3V level translation through the I2C MUX.
 
-<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/mux_i2c.png" width="400" hspace="10" />
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/GoldenEagle/mux_i2c_u57.png" width="400" hspace="10" />
 
 <br>
 <br>
 
 | SFPA Signal | FPGA Ball | VCCIO |
 | --- | --- | --- |
-| SFPA_TX_DIS| Y77 | 1.2V |
-| SFPA_TX_FAULT | Y74 | 1.2V |
-| SFPA_RS1 | Y58| 1.2V |
-| SFPA_RS0 | AC64 | 1.2V |
-| SFPA_LOS | AG64 | 1.2V |
-| SFPA_M-DEF0 | A80 | 1.2V |
+| SFPA_TX_DIS| Y77 | VIO_CRUVI_B |
+| SFPA_TX_FAULT | Y74 | VIO_CRUVI_B  |
+| SFPA_RS1 | AG83 | VIO_CRUVI_B  |
+| SFPA_RS0 | B73 | VIO_CRUVI_B  |
+| SFPA_LOS | A76 | VIO_CRUVI_B  |
+| SFPA_M-DEF0 | A80 | VIO_CRUVI_B  |
 | SFPA_SDA* | MUX_I2C_SDA (F4) | 1.8V |
 | SFPA_SCL* | MUX_I2C_SCL (D4) | 1.8V |
-| SFPA_TD_P | GTSL1C_TX_CH0P (AU129) |  |
-| SFPA_TD_N | GTSL1C_TX_CH0N (AU126) |  |
-| SFPA_RD_P | GTSL1C_RX_CH0P (AT135) |  |
-| SFPA_RD_N | GTSL1C_RX_CH0N (AT133) |  |
+| SFPA_TD_P | GTSL1A_TX_CH3P (BG129) |  |
+| SFPA_TD_N | GTSL1A_TX_CH3N (BG126) |  |
+| SFPA_RD_P | GTSL1A_RX_CH3P (BF135) |  |
+| SFPA_RD_N | GTSL1A_RX_CH3N (BF133) |  |
 
 <br>
 
 | SFPB Signal | FPGA Ball | VCCIO |
 | --- | --- | --- |
-| SFPB_TX_DIS| AC50| 1.2V |
-| SFPB_TX_FAULT | Y55| 1.2V |
-| SFPB_RS1 | AC53| 1.2V |
-| SFPB_RS0 | AG57| 1.2V |
-| SFPB_LOS | AC61 | 1.2V |
-| SFPB_M-DEF0 | AG83| 1.2V |
+| SFPB_TX_DIS| AC50 | VIO_CRUVI_T |
+| SFPB_TX_FAULT | AG61 | VIO_CRUVI_T |
+| SFPB_RS1 | AC53 | VIO_CRUVI_T |
+| SFPB_RS0 | A66 | VIO_CRUVI_B   |
+| SFPB_LOS | A85 | VIO_CRUVI_B  |
+| SFPB_M-DEF0 | Y58 | VIO_CRUVI_T |
 | SFPB_SDA* | MUX_I2C_SDA (F4) | 1.8V |
 | SFPB_SCL* | MUX_I2C_SCL (D4) | 1.8V |
 | SFPB_TD_P | GTSL1C_TX_CH3P (AL129) |  |
@@ -375,8 +380,8 @@ The SFP+ control signals go through a 1.2V to 3.3V level translator between the 
 
 ## HDMI Output
 
-The HDMI connector (J11) is driven by an Analog Device [ADV7511W](https://www.analog.com/en/products/adv7511w.html) HDMI Transmitter device.
-The ADV7511W is driven from the SoC FPGA with a parallel 24-bit bus and control signals described in the table below.
+The HDMI connector (J11) is driven by a Texas Instruments [TFP410](https://www.ti.com/product/TFP410) HDMI Transmitter device.
+The TFP410is driven from the SoC FPGA with a parallel 24-bit bus and control signals described in the table below.
 All signals are driven from HVIO banks powered at 1.8V.
 
 The HDMI I2C signals are driven by the I2C MUX (see TCA9544A above).
@@ -385,13 +390,12 @@ The HDMI I2C signals are driven by the I2C MUX (see TCA9544A above).
 | --- | --- |
 | HDMI_I2C_SCL | MUX_I2C_SCL (D4) |
 | HDMI_I2C_SDA | MUX_I2C_SDA (F4) |
-| CEC_CLK | BF25 |
-| CT_HPD | BW19 |
+| SDA_A | CF9 |
+| SCL_A | BW19 |
 | HDMI_CLK | BK31 |
 | HDMI_HS | CF12 |
 | HDMI_VS | BH19 |
 | HDMI_DE | BK19 |
-| HDMI_INT | BF16 |
 | HDMI_D0 | BF32 |
 | HDMI_D1 | CH12 |
 | HDMI_D2 | BM22 |
@@ -453,21 +457,21 @@ The interface to the HPS EMAC0 requires that the __ETH1_RXCK__ and __ETH1_RXD1__
 
 | Signal Name | FPGA Ball |
 | --- | --- |
-| ETH1_RST | F27|
+| ETH1_RST | C2|
 | ETH1_MDC | G1|
 | ETH1_MDIO | J1|
-| ETH1_TXCK | F24|
-| ETH1_TXCTL | F15|
-| ETH1_RXCK | D8|
-| ETH1_RXCTL | F18|
-| ETH1_TXD0 | H27|
-| ETH1_TXD1 | D24|
-| ETH1_TXD2 | H18|
-| ETH1_TXD3 | D15|
-| ETH1_RXD0 | K8|
-| ETH1_RXD1 | F8|
-| ETH1_RXD2 | H8|
-| ETH1_RXD3 | C2|
+| ETH1_TXCK | D8|
+| ETH1_TXCTL | K8|
+| ETH1_RXCK | F8|
+| ETH1_RXCTL | H8|
+| ETH1_TXD0 | F27|
+| ETH1_TXD1 | F24|
+| ETH1_TXD2 | H22|
+| ETH1_TXD3 | D24|
+| ETH1_RXD0 | H18|
+| ETH1_RXD1 | D15|
+| ETH1_RXD2 | F18|
+| ETH1_RXD3 | F15|
 
 <br>
 
@@ -475,18 +479,17 @@ The interface to the HPS EMAC0 requires that the __ETH1_RXCK__ and __ETH1_RXD1__
 
 The SD Card interface comes from the HPS MUX pins which are powered by a 1.8V rail.
 The SD_DETECT is implemented using a GPIO.
-All pins, except SD_DETECT, go through a level translator between the SoC FPGA 1.8V rail to the connector's 3.3V rail.
+All pins, except SD_VSEL_1V8, go through a level translator between the SoC FPGA 1.8V rail to the connector's selectable 3.3V/1.8V rail.
 
-| Signal Name | FPGA Ball |
-| --- | --- |
-| SD_CLK | D132 |
-| SD_CMD | AB132 |
-| SD_DETECT | P124 |
-| SD_DAT0 | E135 |
-| SD_DAT1 | F132 |
-| SD_DAT2 | AA135 |
-| SD_DAT3 | V127 |
-
+| Signal Name | FPGA Ball | Function |
+| --- | --- | --- |
+| SD_CLK | D132 | SD Clock |
+| SD_CMD | AB132 | SD Command |
+| SD_DAT0 | E135 | SD DATA 0 |
+| SD_DAT1 | F132 | SD DATA 1 |
+| SD_DAT2 | AA135 | SD DATA 2 |
+| SD_DAT3 | V127 | SD DATA 3 |
+| SD_VSEL_1V8 | P124 | HPS GPIO1_IO10, 0 -> SDIO_VCCB=3.3V, 1 -> SDIO_VCCB=1.8V |
 
 <br>
 
@@ -563,27 +566,20 @@ USB interface signals:
 
 <br>
 
-## Micro USB (UART) Connector (J5)
+## USB-C (UART) Connector (J5)
 
-J5 is connected to UART0 of the HPS MUX via an FTDI USB to UART bridge device (FT234XD).
-
-| Signal Name | FPGA Ball |
-| --- | --- |
-| UART0_TX | W134 |
-| UART0_RX | AK115 |
-
-<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/uart_j5.png" width="300" hspace="10" />
-
-
-## Debug UART Connector (J34)
-
-The 10-pin JTAG header provides a UART COM port into the FPGA fabric via the Arrow USB Blaster.
+The USB-C connector (J5) provides two UART COM ports into the FPGA fabric and HPS via the FTDI UB3 Blaster.
 These pins are connected to a 1.8V bank.
 
-| Signal Name | FPGA Ball |
-| --- | --- |
-| DBG_TXD | BK22|
-| DBG_RXD | CH4|
+| Signal Name | FPGA Ball | Function |
+| --- | --- | --- |
+| DBG_TXD | G2 | FPGA UART TXD |
+| DBG_RXD | J2 | FPGA UART RXD |
+| UART0_TXD | W134 | HPS UART TXD |
+| UART0_RXD | AK115 | HPS UART RXD |
+
+<img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/GoldenEagle/uart_j5.png" width="300" hspace="10" />
+
 
 <br>
 
