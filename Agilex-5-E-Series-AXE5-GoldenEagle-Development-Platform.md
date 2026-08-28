@@ -4,7 +4,7 @@
 1. [Getting Started](https://github.com/ArrowElectronics/Agilex-5/wiki/Getting-Started)
 1. [Overview](#overview)
 1. [Introduction](#introduction) 
-1. [Unboxing](https://github.com/ArrowElectronics/Agilex-5/wiki/Unboxing)
+1. [Unboxing](https://github.com/ArrowElectronics/Agilex-5/wiki/GoldenEagle-Unboxing)
 1. [Reference Designs](#reference-designs)
 1. [Demonstrations](#demonstrations)
 1. [Workshops](https://github.com/ArrowElectronics/Agilex-5/wiki/Workshops)
