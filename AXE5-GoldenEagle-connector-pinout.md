@@ -286,8 +286,8 @@ ___Note:___ The LA00-LA33 pins are connected to an HSIO bank on the Agilex-5. Th
 |G6 | CF19 | LA00_P | FMC_ADJ|
 |G7 | CC19 | LA00_N | FMC_ADJ|
 |G8 | | GND ||
-|G9 | CF28 | LA03_P | FMC_ADJ|
-|G10 | CC28 | LA03_N | FMC_ADJ|
+|G9 | CC28 | LA03_P | FMC_ADJ|
+|G10 | CF28 | LA03_N | FMC_ADJ|
 |G11 | | GND ||
 |G12 | CL14 | LA08_P | FMC_ADJ|
 |G13 | CL11 | LA08_N | FMC_ADJ|
@@ -342,8 +342,8 @@ ___Note:___ The LA00-LA33 pins are connected to an HSIO bank on the Agilex-5. Th
 |H19 | BE64 | LA15_P | FMC_ADJ|
 |H20 | BF64 | LA15_N | FMC_ADJ|
 |H21 | | GND ||
-|H22 | CK73 | LA19_P | FMC_ADJ|
-|H23 | CL73 | LA19_N | FMC_ADJ|
+|H22 | CK66| LA19_P | FMC_ADJ|
+|H23 | CL70| LA19_N | FMC_ADJ|
 |H24 | | GND ||
 |H25 | BR38 | LA21_P | FMC_ADJ|
 |H26 | BU38 | LA21_N | FMC_ADJ|
@@ -465,20 +465,20 @@ ___Note:___ The LA00-LA33 pins are connected to an HSIO bank on the Agilex-5. Th
 |L13 | | ||
 |L14 | | GND ||
 |L15 | | GND ||
-|L16 | DIFF_IO_2B_B9P (CH41) | SYNC_C2M_P | CML|
-|L17 | DIFF_IO_2B_B9N (CF41) | SYNC_C2M_N | CML|
+|L16 | FMC_SYNC_C2M_P (CH41) | SYNC_C2M_P | FMC_ADJ|
+|L17 | FMC_SYNC_C2M_N (CF41) | SYNC_C2M_N | FMC_ADJ|
 |L18 | | GND ||
 |L19 | | GND ||
-|L20 | DIFF_IO_2B_T16P (BE61) | REFCLK_C2M_P | CML|
-|L21 | DIFF_IO_2B_T16N (BE57) | REFCLK_C2M_N | CML|
+|L20 | FMC_REFCK_C2M_P (BE61) | REFCLK_C2M_P | FMC_ADJ|
+|L21 | FMC_REFCK_C2M_N (BE57) | REFCLK_C2M_N | FMC_ADJ|
 |L22 | | GND ||
 |L23 | | GND ||
-|L24 | CLK_B_2B_0P (CH38) | REFCLK_M2C_P | CML|
-|L25 | CLK_B_2B_0N (CF38) | REFCLK_M2C_N | CML|
+|L24 | FMC_REFCK_M2C_P (CH38) | REFCLK_M2C_P | FMC_ADJ|
+|L25 | FMC_REFCK_M2C_N (CF38) | REFCLK_M2C_N | FMC_ADJ|
 |L26 | | GND ||
 |L27 | | GND ||
-|L28 | DIFF_IO_2B_T23P (BH49) | SYNC_M2C_P | CML|
-|L29 | DIFF_IO_2B_T23N (BH52) | SYNC_M2C_N | CML|
+|L28 | FMC_SYNC_M2C_P (BH49) | SYNC_M2C_P | FMC_ADJ|
+|L29 | FMC_SYNC_M2C_N (BH52) | SYNC_M2C_N | FMC_ADJ|
 |L30 | | GND ||
 |L31 | | GND ||
 |L32 | | RES2 ||
