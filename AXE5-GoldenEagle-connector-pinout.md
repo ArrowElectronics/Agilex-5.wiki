@@ -18,311 +18,580 @@ ___Note:___ The LA00-LA33 pins are connected to an HSIO bank on the Agilex-5. Th
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/GoldenEagle/FMC_VADJ_DIP.png" width="300" hspace="10" />
 
 
+|FMC+ Pin | FPGA Ball | Signal Name | VCCIO|
+| --- | --- | --- | --- |
+|A1 | | GND ||
+|A2 | GTSR4B_RX_CH1P (BD1) | DP1_M2C_P | CML|
+|A3 | GTSR4B_RX_CH1N (BD3) | DP1_M2C_N | CML|
+|A4 | | GND ||
+|A5 | | GND ||
+|A6 | GTSR4B_RX_CH2P (BB1) | DP2_M2C_P | CML|
+|A7 | GTSR4B_RX_CH2N (BB3) | DP2_M2C_N | CML|
+|A8 | | GND ||
+|A9 | | GND ||
+|A10 | GTSR4B_RX_CH3P (AY1) | DP3_M2C_P | CML|
+|A11 | GTSR4B_RX_CH3N (AY3) | DP3_M2C_N | CML|
+|A12 | | GND ||
+|A13 | | GND ||
+|A14 | GTSR4C_RX_CH0P (AV1) | DP4_M2C_P | CML|
+|A15 | GTSR4C_RX_CH0N (AV3) | DP4_M2C_N | CML|
+|A16 | | GND ||
+|A17 | | GND ||
+|A18 | GTSR4C_RX_CH1P (AT1) | DP5_M2C_P | CML|
+|A19 | GTSR4C_RX_CH1N (AT3) | DP5_M2C_N | CML|
+|A20 | | GND ||
+|A21 | | GND ||
+|A22 | GTSR4B_TX_CH1P (BC7) | DP1_C2M_P | CML|
+|A23 | GTSR4B_TX_CH1N (BC10) | DP1_C2M_N | CML|
+|A24 | | GND ||
+|A25 | | GND ||
+|A26 | GTSR4B_TX_CH2P (BA7) | DP2_C2M_P | CML|
+|A27 | GTSR4B_TX_CH2N (BA10) | DP2_C2M_N | CML|
+|A28 | | GND ||
+|A29 | | GND ||
+|A30 | GTSR4B_TX_CH3P (AW7) | DP3_C2M_P | CML|
+|A31 | GTSR4B_TX_CH3N (AW10) | DP3_C2M_N | CML|
+|A32 | | GND ||
+|A33 | | GND ||
+|A34 | GTSR4C_TX_CH0P (AU7) | DP4_C2M_P | CML|
+|A35 | GTSR4C_TX_CH0N (AU10) | DP4_C2M_N | CML|
+|A36 | | GND ||
+|A37 | | GND ||
+|A38 | GTSR4C_TX_CH1P (AR7) | DP5_C2M_P | CML|
+|A39 | GTSR4C_TX_CH1N (AR10) | DP5_C2M_N | CML|
+|A40 | | GND ||
+|B1 | | CLK_DIR ||
+|B2 | | GND ||
+|B3 | | GND ||
+|B4 | | ||
+|B5 | | ||
+|B6 | | GND ||
+|B7 | | GND ||
+|B8 | | ||
+|B9 | | ||
+|B10 | | GND ||
+|B11 | | GND ||
+|B12 | GTSR4C_RX_CH3P (AM1) | DP7_M2C_P | CML|
+|B13 | GTSR4C_RX_CH3N (AM3) | DP7_M2C_N | CML|
+|B14 | | GND ||
+|B15 | | GND ||
+|B16 | GTSR4C_RX_CH2P (AP1) | DP6_M2C_P | CML|
+|B17 | GTSR4C_RX_CH2N (AP3) | DP6_M2C_N | CML|
+|B18 | | GND ||
+|B19 | | GND ||
+|B20 | REFCLK_GTSR4C_CH1P (AP16) | GBTCLK1_M2C_P | CML|
+|B21 | REFCLK_GTSR4C_CH1N (AP21) | GBTCLK1_M2C_N | CML|
+|B22 | | GND ||
+|B23 | | GND ||
+|B24 | | ||
+|B25 | | ||
+|B26 | | GND ||
+|B27 | | GND ||
+|B28 | | ||
+|B29 | | ||
+|B30 | | GND ||
+|B31 | | GND ||
+|B32 | GTSR4C_TX_CH3P (AL7) | DP7_C2M_P | CML|
+|B33 | GTSR4C_TX_CH3N (AL10) | DP7_C2M_N | CML|
+|B34 | | GND ||
+|B35 | | GND ||
+|B36 | GTSR4C_TX_CH2P (AN7) | DP6_C2M_P | CML|
+|B37 | GTSR4C_TX_CH2N (AN10) | DP6_C2M_N | CML|
+|B38 | | GND ||
+|B39 | | GND ||
+|B40 | | 3P3V | 3.3V|
 
-| FMC+ Pin | FPGA Ball |Signal Name | VCCIO| | FMC+ Pin | FPGA Ball | Signal Name | VCCIO|
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| A1 | | GND | | | B1 | | CLK_DIR |
-| A2 | GTSR4B_RX_CH1P (BD1) | DP1_M2C_P | 1.0V | | B2 | | GND | |
-| A3 | GTSR4B_RX_CH1N (BD3) | DP1_M2C_N | 1.0V | | B3 | | GND | |
-| A4 | | GND | | | B4 | | | |
-| A5 | | GND | | | B5 | | | |
-| A6 | GTSR4B_RX_CH2P (BB1)| DP2_M2C_P | 1.0V | | B6 | | GND | |
-| A7 | GTSR4B_RX_CH2N (BB3)| DP2_M2C_N | 1.0V | | B7 | | GND | |
-| A8 | | GND | | | B8 | | | |
-| A9 | | GND | | | B9 | | | |
-| A10 | GTSR4B_RX_CH3P (AY1)| DP3_M2C_P| 1.0V | | B10 | | GND | |
-| A11 | GTSR4B_RX_CH3N (AY3)| DP3_M2C_N| 1.0V | | B11| | GND | |
-| A12 | | GND | | | B12 | GTSR4C_RX_CH3P (AM1) | DP7_M2C_P| 1.0V |
-| A13 | | GND | | | B13 | GTSR4C_RX_CH3N (AM3) | DP7_M2C_N| 1.0V |
-| A14 | GTSR4C_RX_CH0P (AV1)| DP4_M2C_P| 1.0V | | B14 | | GND | |
-| A15 | GTSR4C_RX_CH0N (AV3)| DP4_M2C_N| 1.0V | | B15 | | GND | |
-| A16 | | GND | | | B16 | GTSR4C_RX_CH2P (AP1) | DP6_M2C_P | 1.0V |
-| A17 | | GND | | | B17 | GTSR4C_RX_CH2N (AP3)| DP6_M2C_N | 1.0V |
-| A18 | GTSR4C_RX_CH1P (AT1)| DP5_M2C_P| 1.0V | | B18| | GND | |
-| A19 | GTSR4C_RX_CH1N (AT3)| DP5_M2C_N| 1.0V | | B19 | | GND | |
-| A20 | | GND | | | B20 | REFCLK_GTSR4C_CH1P (AP16) | GBTCLK1_M2C_P | 1.0V |
-| A21 | | GND | | | B21 | REFCLK_GTSR4C_CH1N (AP21) | GBTCLK1_M2C_N | 1.0V |
-| A22 | GTSR4B_TX_CH1P (BC7) | DP1_C2M_P| 1.0V | | B22 | | GND | |
-| A23 | GTSR4B_TX_CH1N (BC10) | DP1_C2M_N| 1.0V | | B23 | | GND | |
-| A24 | | GND | | | B24 | | | |
-| A25 | | GND | | | B25 | | | |
-| A26 | GTSR4B_TX_CH2P (BA7) | DP2_C2M_P| 1.0V | | | | GND | |
-| A27 | GTSR4B_TX_CH2N (BA10) | DP2_C2M_N| 1.0V | | | | GND | |
-| A28 | | GND | | | B28 | | | |
-| A29 | | GND | | | B29 | | | |
-| A30 | GTSR4B_TX_CH3P (AW7) | DP3_C2M_P| 1.0V | | B30 | | GND | |
-| A31 | GTSR4B_TX_CH3N (AW10) | DP3_C2M_N| 1.0V | | B31 | | GND | |
-| A32 | | GND | | | B32 | GTSR4C_TX_CH3P (AL7) | DP7_C2M_P | 1.0V |
-| A33 | | GND | | | B33 | GTSR4C_TX_CH3N (AL10) | DP7_C2M_N | 1.0V |
-| A34 | GTSR4C_TX_CH0P (AU7) | DP4_C2M_P | 1.0V | | B34 | | GND | |
-| A35 | GTSR4C_TX_CH0N (AU10) | DP4_C2M_N | 1.0V | | B35 | | GND | |
-| A36 | | GND | | | B36 | GTSR4C_TX_CH2P (AN7) | DP6_C2M_P | 1.0V |
-| A37 | | GND | | | B37 | GTSR4C_TX_CH2N (AN10) | DP6_C2M_N | 1.0V |
-| A38 | GTSR4C_TX_CH1P (AR7) | DP5_C2M_P| 1.0V | | B38 | | GND | |
-| A39 | GTSR4C_TX_CH1N (AR10) | DP5_C2M_N | 1.0V | | B39 | | GND | |
-| A40 | | GND | | | B40 | | 3P3V| 3.3V |
+|FMC+ Pin | FPGA Ball | Signal Name | VCCIO|
+|C1 | | GND ||
+|C2 | GTSR4B_TX_CH0P (BE7) | DP0_C2M_P | CML|
+|C3 | GTSR4B_TX_CH0N (BE10) | DP0_C2M_N | CML|
+|C4 | | GND ||
+|C5 | | GND ||
+|C6 | GTSR4B_RX_CH0P (BF1) | DP0_M2C_P | CML|
+|C7 | GTSR4B_RX_CH0N (BF3) | DP0_M2C_N | CML|
+|C8 | | GND ||
+|C9 | | GND ||
+|C10 | CK8 | LA06_P | FMC_ADJ|
+|C11 | CL6 | LA06_N | FMC_ADJ|
+|C12 | | GND ||
+|C13 | | GND ||
+|C14 | CL20 | LA10_P | FMC_ADJ|
+|C15 | CK20 | LA10_N | FMC_ADJ|
+|C16 | | GND ||
+|C17 | | GND ||
+|C18 | BE46 | LA14_P | FMC_ADJ|
+|C19 | BF46 | LA14_N | FMC_ADJ|
+|C20 | | GND ||
+|C21 | | GND ||
+|C22 | BK49 | LA18_P | FMC_ADJ|
+|C23 | BM49 | LA18_N | FMC_ADJ|
+|C24 | | GND ||
+|C25 | | GND ||
+|C26 | CC52 | LA27_P | FMC_ADJ|
+|C27 | CA52 | LA27_N | FMC_ADJ|
+|C28 | | GND ||
+|C29 | | GND ||
+|C30 | | FMC_SCL | 3.3V|
+|C31 | | FMC_SDA | 3.3V|
+|C32 | | GND ||
+|C33 | | GND ||
+|C34 | | GND (GA0) ||
+|C35 | | 12P0V | 12.0V|
+|C36 | | GND ||
+|C37 | | 12P0V | 12.0V|
+|C38 | | GND ||
+|C39 | | 3P3V | 3.3V|
+|C40 | | GND ||
+|D1 | PG_GROUP3 (3.3V rail) | PG_C2M ||
+|D2 | | GND ||
+|D3 | | GND ||
+|D4 | REFCLK_GTSR4B_CH1P (AV16) | GBTCLK0_M2C_P | CML|
+|D5 | REFCLK_GTSR4B_CH1N (AV21) | GBTCLK0_M2C_N | CML|
+|D6 | | GND ||
+|D7 | | GND ||
+|D8 | CF22 | LA01_P | FMC_ADJ|
+|D9 | CH22 | LA01_N | FMC_ADJ|
+|D10 | | GND ||
+|D11 | CH31 | LA05_P | FMC_ADJ|
+|D12 | CF31 | LA05_N | FMC_ADJ|
+|D13 | | GND ||
+|D14 | CK17 | LA09_P | FMC_ADJ|
+|D15 | CL17 | LA09_N | FMC_ADJ|
+|D16 | | GND ||
+|D17 | BF57 | LA13_P | FMC_ADJ|
+|D18 | BF53 | LA13_N | FMC_ADJ|
+|D19 | | GND ||
+|D20 | BR41 | LA17_P | FMC_ADJ|
+|D21 | BU41 | LA17_N | FMC_ADJ|
+|D22 | | GND ||
+|D23 | BW49 | LA23_P | FMC_ADJ|
+|D24 | CA49 | LA23_N | FMC_ADJ|
+|D25 | | GND ||
+|D26 | BM52 | LA26_P | FMC_ADJ|
+|D27 | BP52 | LA26_N | FMC_ADJ|
+|D28 | | GND ||
+|D29 | | FMC_TCK ||
+|D30 | | FMC_TDI ||
+|D31 | | FMC_TDO ||
+|D32 | | 3.3V_AUX | 3.3V|
+|D33 | | FMC_TMS ||
+|D34 | GND | FMC_TRST_L ||
+|D35 | | GND ||
+|D36 | | 3P3V | 3.3V|
+|D37 | | GND ||
+|D38 | | 3P3V | 3.3V|
+|D39 | | GND ||
+|D40 | | 3P3V | 3.3V|
 
+|FMC+ Pin | FPGA Ball | Signal Name | VCCIO|
+|E1 | | GND ||
+|E2 | | ||
+|E3 | | ||
+|E4 | | GND ||
+|E5 | | GND ||
+|E6 | | ||
+|E7 | | ||
+|E8 | | GND ||
+|E9 | | ||
+|E10 | | ||
+|E11 | | GND ||
+|E12 | | ||
+|E13 | | ||
+|E14 | | GND ||
+|E15 | | ||
+|E16 | | ||
+|E17 | | GND ||
+|E18 | | ||
+|E19 | | ||
+|E20 | | GND ||
+|E21 | | ||
+|E22 | | ||
+|E23 | | GND ||
+|E24 | | ||
+|E25 | | ||
+|E26 | | GND ||
+|E27 | | ||
+|E28 | | ||
+|E29 | | GND ||
+|E30 | | ||
+|E31 | | ||
+|E32 | | GND ||
+|E33 | | ||
+|E34 | | ||
+|E35 | | GND ||
+|E36 | | ||
+|E37 | | ||
+|E38 | | GND ||
+|E39 | | VADJ ||
+|E40 | | GND ||
+|F1 | | PG_M2C ||
+|F2 | | GND ||
+|F3 | | GND ||
+|F4 | | ||
+|F5 | | ||
+|F6 | | GND ||
+|F7 | | ||
+|F8 | | ||
+|F9 | | GND ||
+|F10 | | ||
+|F11 | | ||
+|F12 | | GND ||
+|F13 | | ||
+|F14 | | ||
+|F15 | | GND ||
+|F16 | | ||
+|F17 | | ||
+|F18 | | GND ||
+|F19 | | ||
+|F20 | | ||
+|F21 | | GND ||
+|F22 | | ||
+|F23 | | ||
+|F24 | | GND ||
+|F25 | | ||
+|F26 | | ||
+|F27 | | GND ||
+|F28 | | ||
+|F29 | | ||
+|F30 | | GND ||
+|F31 | | ||
+|F32 | | ||
+|F33 | | GND ||
+|F34 | | ||
+|F35 | | ||
+|F36 | | GND ||
+|F37 | | ||
+|F38 | | ||
+|F39 | | GND ||
+|F40 | | VADJ ||
 
-| FMC+ Pin | FPGA Ball |Signal Name | VCCIO| | FMC+ Pin | FPGA Ball | Signal Name | VCCIO|
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| C1 | | GND | | | D1 | PG_GROUP3 (3.3V rail) | PG_C2M |
-| C2 | GTSR4B_TX_CH0P (BE7) | DP0_C2M_P | 1.0V | | D2 | | GND | |
-| C3 | GTSR4B_TX_CH0N (BE10) | DP0_C2M_N | 1.0V | | D3 | | GND | |
-| C4 | | GND | | | D4 | REFCLK_GTSR4B_CH1P (AV16) | GBTCLK0_M2C_P | 1.0V |
-| C5 | | GND | | | D5 | REFCLK_GTSR4B_CH1N (AV21) | GBTCLK0_M2C_N | 1.0V |
-| C6 | GTSR4B_RX_CH0P (BF1) | DP0_M2C_P | 1.0V | | D6 | | GND | |
-| C7 | GTSR4B_RX_CH0N (BF3) | DP0_M2C_N | 1.0V | | D7 | | GND | |
-| C8 | | GND | | | D8 | CF22 | LA01_P | 1.2/1.3V |
-| C9 | | GND | | | D9 | CH22 | LA01_N | 1.2/1.3V |
-| C10 | CK8 | LA06_P | 1.2/1.3V | | D10 | | GND | |
-| C11 | CL6 | LA06_N | 1.2/1.3V | | D11| CH31| LA05_P | 1.2/1.3V |
-| C12 | | GND | | | D12 | CF31| LA05_N | 1.2/1.3V |
-| C13 | | GND | | | D13 | | GND | |
-| C14 | CL20 | LA10_P | 1.2/1.3V | | D14 | CK17| LA09_P | 1.2/1.3V |
-| C15 | CK20 | LA10_N | 1.2/1.3V | | D15 | CL17| LA09_N | 1.2/1.3V |
-| C16 | | GND | | | D16 | | GND | |
-| C17 | | GND | | | D17 | BF57 | LA13_P | 1.2/1.3V |
-| C18 | BE46 | LA14_P | 1.2/1.3V | | D18 | BF53 | LA13_N | 1.2/1.3V |
-| C19 | BF46 | LA14_N | 1.2/1.3V | | D19 | | GND | |
-| C20 | | GND | | | D20 | BR41 | LA17_P | 1.2/1.3V |
-| C21 | | GND | | | D21 | BU41 | LA17_N | 1.2/1.3V |
-| C22 | BK49 | LA18_P | 1.2/1.3V | | D22 | | GND | |
-| C23 | BM49 | LA18_N | 1.2/1.3V | | D23 | BW49| LA23_P | 1.2/1.3V |
-| C24 | | GND | | | D24 | CA49 | LA23_N | 1.2/1.3V |
-| C25 | | GND | | | D25	 | | GND | |
-| C26 | CC52| LA27_P | 1.2/1.3V | | D26 | BM52| LA26_P | 1.2/1.3V |
-| C27 | CA52| LA27_N | 1.2/1.3V | | D27 | BP52| LA26_N | 1.2/1.3V |
-| C28 | | GND | | | D28 | | GND | |
-| C29 | | GND | | | D29 | | FMC_TCK | |
-| C30 | | FMC_SCL | 3.3V | | D30 | | FMC_TDI | |
-| C31 | | FMC_SDA | 3.3V | | D31 | | FMC_TDO | |
-| C32 | | GND | | | D32 | | 3.3V_AUX | 3.3V |
-| C33 | | GND | | | D33 | | FMC_TMS | |
-| C34 | | GND (GA0) | | | D34 | GND | FMC_TRST_L | |
-| C35 | | 12P0V | 12.0V | | D35 | | GND | |
-| C36 | | GND | | | D36 | | 3P3V | 3.3V |
-| C37 | | 12P0V | 12.0V | | D37 | | GND | |
-| C38 | | GND | | | D38 | | 3P3V | 3.3V | |
-| C39 | | 3P3V | 3.3V | | D39 | | GND | |
-| C40 | | GND | | | D40 | | 3P3V | 3.3V | |
+|FMC+ Pin | FPGA Ball | Signal Name | VCCIO|
+|G1 | | GND ||
+|G2 | REFCLK_GTSR4C_RX_P (AT16) | FMC_CK1_M2C_P | CML|
+|G3 | REFCLK_GTSR4C_RX_N (AT21) | FMC_CK1_M2C_N | CML|
+|G4 | | GND ||
+|G5 | | GND ||
+|G6 | CF19 | LA00_P | FMC_ADJ|
+|G7 | CC19 | LA00_N | FMC_ADJ|
+|G8 | | GND ||
+|G9 | CF28 | LA03_P | FMC_ADJ|
+|G10 | CC28 | LA03_N | FMC_ADJ|
+|G11 | | GND ||
+|G12 | CL14 | LA08_P | FMC_ADJ|
+|G13 | CL11 | LA08_N | FMC_ADJ|
+|G14 | | GND ||
+|G15 | BH38 | LA12_P | FMC_ADJ|
+|G16 | BH41 | LA12_N | FMC_ADJ|
+|G17 | | GND ||
+|G18 | BF50 | LA16_P | FMC_ADJ|
+|G19 | BE50 | LA16_N | FMC_ADJ|
+|G20 | | GND ||
+|G21 | CA38 | LA20_P | FMC_ADJ|
+|G22 | BW38 | LA20_N | FMC_ADJ|
+|G23 | | GND ||
+|G24 | CF49 | LA22_P | FMC_ADJ|
+|G25 | CH49 | LA22_N | FMC_ADJ|
+|G26 | | GND ||
+|G27 | CL51 | LA25_P | FMC_ADJ|
+|G28 | CK54 | LA25_N | FMC_ADJ|
+|G29 | | GND ||
+|G30 | CK33 | LA29_P | FMC_ADJ|
+|G31 | CL30 | LA29_N | FMC_ADJ|
+|G32 | | GND ||
+|G33 | CK39 | LA31_P | FMC_ADJ|
+|G34 | CL39 | LA31_N | FMC_ADJ|
+|G35 | | GND ||
+|G36 | CL42 | LA33_P | FMC_ADJ|
+|G37 | CK45 | LA33_N | FMC_ADJ|
+|G38 | | GND ||
+|G39 | | VADJ ||
+|G40 | | GND ||
+|H1 | | VREF_A_M2C ||
+|H2 | | PRSNT_M2C_L ||
+|H3 | | GND ||
+|H4 | REFCLK_GTSR4B_RX_P (AY16) | FMC_CK0_M2C_P | CML|
+|H5 | REFCLK_GTSR4B_RX_N (AY21) | FMC_CK0_M2C_N | CML|
+|H6 | | GND ||
+|H7 | CC22 | LA02_P | FMC_ADJ|
+|H8 | CA22 | LA02_N | FMC_ADJ|
+|H9 | | GND ||
+|H10 | CA31 | LA04_P | FMC_ADJ|
+|H11 | CC31 | LA04_N | FMC_ADJ|
+|H12 | | GND ||
+|H13 | CK11 | LA07_P | FMC_ADJ|
+|H14 | CL8 | LA07_N | FMC_ADJ|
+|H15 | | GND ||
+|H16 | CL23 | LA11_P | FMC_ADJ|
+|H17 | CK26 | LA11_N | FMC_ADJ|
+|H18 | | GND ||
+|H19 | BE64 | LA15_P | FMC_ADJ|
+|H20 | BF64 | LA15_N | FMC_ADJ|
+|H21 | | GND ||
+|H22 | CK73 | LA19_P | FMC_ADJ|
+|H23 | CL73 | LA19_N | FMC_ADJ|
+|H24 | | GND ||
+|H25 | BR38 | LA21_P | FMC_ADJ|
+|H26 | BU38 | LA21_N | FMC_ADJ|
+|H27 | | GND ||
+|H28 | CF52 | LA24_P | FMC_ADJ|
+|H29 | CH52 | LA24_N | FMC_ADJ|
+|H30 | | GND ||
+|H31 | BP41 | LA28_P | FMC_ADJ|
+|H32 | BM41 | LA28_N | FMC_ADJ|
+|H33 | | GND ||
+|H34 | CK35 | LA30_P | FMC_ADJ|
+|H35 | CL35 | LA30_N | FMC_ADJ|
+|H36 | | GND ||
+|H37 | CK48 | LA32_P | FMC_ADJ|
+|H38 | CL45 | LA32_N | FMC_ADJ|
+|H39 | | GND ||
+|H40 | | VADJ ||
 
-| FMC+ Pin | FPGA Ball |Signal Name | VCCIO| | FMC+ Pin | FPGA Ball | Signal Name | VCCIO|
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| E1 | | GND | | | F1 | | PG_M2C | |
-| E2 | | | | | F2 | | GND | |
-| E3 | | | | | F3 | | GND | |
-| E4 | | GND | | | F4 | | | |
-| E5 | | GND | | | F5 | | | |
-| E6 | | | | | F6 | | GND | |
-| E7 | | | | | F7 | | | |
-| E8 | | GND | | | F8 | | | |
-| E9 | | | | |F9 | | GND | |
-| E10 | | | | | F10 | | | |
-| E11 | | GND | | | F11 | | | |
-| E12 | | | | | F12 | | GND | |
-| E13 | | | | | F13 | | | |
-| E14 | | GND | | | F14 | | | |
-| E15 | | | | | F15 | | GND | |
-| E16 | | | | | F16 | | | |
-| E17 | | GND | | | F17 | | | |
-| E18 | | | | | F18 | | GND | |
-| E19 | | | | | F19 | | | |
-| E20 | | GND | | | F20 | | | |
-| E21 | | | | | F21 | | GND | |
-| E22 | | | | | F22 | | | |
-| E23 | | GND | | | F23 | | | |
-| E24 | | | | | F24 | | GND | |
-| E25 | | | | | F25 | | | |
-| E26 | | GND | | | F26 | | | |
-| E27 | | | | | F27 | | GND | |
-| E28 | | | | | F28 | | | |
-| E29 | | GND | | | F29 | | | |
-| E30 | | | | | F30 | | GND | |
-| E31 | | | | | F31 | | | |
-| E32 | | GND | | | F32 | | | |
-| E33 | | | | | F33 | | GND | |
-| E34 | | | | | F34 | | | |
-| E35 | | GND | | | F35 | | | |
-| E36 | | | | | F36 | | GND | |
-| E37 | | | | | F37 | | | |
-| E38 | | GND | | | F38 | | | |
-| E39 | | VADJ | | | F39 | | GND | |
-| E40 | | GND | | | F40 | | VADJ | |
+|FMC+ Pin | FPGA Ball | Signal Name | VCCIO|
+|J1 | | GND ||
+|J2 | | ||
+|J3 | | ||
+|J4 | | GND ||
+|J5 | | GND ||
+|J6 | | ||
+|J7 | | ||
+|J8 | | GND ||
+|J9 | | ||
+|J10 | | ||
+|J11 | | GND ||
+|J12 | | ||
+|J13 | | ||
+|J14 | | GND ||
+|J15 | | ||
+|J16 | | ||
+|J17 | | GND ||
+|J18 | | ||
+|J19 | | ||
+|J20 | | GND ||
+|J21 | | ||
+|J22 | | ||
+|J23 | | GND ||
+|J24 | | ||
+|J25 | | ||
+|J26 | | GND ||
+|J27 | | ||
+|J28 | | ||
+|J29 | | GND ||
+|J30 | | ||
+|J31 | | ||
+|J32 | | GND ||
+|J33 | | ||
+|J34 | | ||
+|J35 | | GND ||
+|J36 | | ||
+|J37 | | ||
+|J38 | | GND ||
+|J39 | | VIO_B_M2C ||
+|J40 | | GND ||
+|K1 | | VREF_B_M2C ||
+|K2 | | GND ||
+|K3 | | GND ||
+|K4 | | ||
+|K5 | | ||
+|K6 | | GND ||
+|K7 | | ||
+|K8 | | ||
+|K9 | | GND ||
+|K10 | | ||
+|K11 | | ||
+|K12 | | GND ||
+|K13 | | ||
+|K14 | | ||
+|K15 | | GND ||
+|K16 | | ||
+|K17 | | ||
+|K18 | | GND ||
+|K19 | | ||
+|K20 | | ||
+|K21 | | GND ||
+|K22 | | ||
+|K23 | | ||
+|K24 | | GND ||
+|K25 | | ||
+|K26 | | ||
+|K27 | | GND ||
+|K28 | | ||
+|K29 | | ||
+|K30 | | GND ||
+|K31 | | ||
+|K32 | | ||
+|K33 | | GND ||
+|K34 | | ||
+|K35 | | ||
+|K36 | | GND ||
+|K37 | | ||
+|K38 | | ||
+|K39 | | GND ||
+|K40 | | VIO_B_M2C |  |
+|
+|FMC+ Pin | FPGA Ball | Signal Name | VCCIO|
+|L1 | | RES1 ||
+|L2 | | GND ||
+|L3 | | GND ||
+|L4 | | ||
+|L5 | | ||
+|L6 | | GND ||
+|L7 | | GND ||
+|L8 | | ||
+|L9 | | ||
+|L10 | | GND ||
+|L11 | | GND ||
+|L12 | | ||
+|L13 | | ||
+|L14 | | GND ||
+|L15 | | GND ||
+|L16 | DIFF_IO_2B_B9P (CH41) | SYNC_C2M_P | CML|
+|L17 | DIFF_IO_2B_B9N (CF41) | SYNC_C2M_N | CML|
+|L18 | | GND ||
+|L19 | | GND ||
+|L20 | DIFF_IO_2B_T16P (BE61) | REFCLK_C2M_P | CML|
+|L21 | DIFF_IO_2B_T16N (BE57) | REFCLK_C2M_N | CML|
+|L22 | | GND ||
+|L23 | | GND ||
+|L24 | CLK_B_2B_0P (CH38) | REFCLK_M2C_P | CML|
+|L25 | CLK_B_2B_0N (CF38) | REFCLK_M2C_N | CML|
+|L26 | | GND ||
+|L27 | | GND ||
+|L28 | DIFF_IO_2B_T23P (BH49) | SYNC_M2C_P | CML|
+|L29 | DIFF_IO_2B_T23N (BH52) | SYNC_M2C_N | CML|
+|L30 | | GND ||
+|L31 | | GND ||
+|L32 | | RES2 ||
+|L33 | | RES3 ||
+|L34 | | GND ||
+|L35 | | GND ||
+|L36 | | 12P0V | 12.0V|
+|L37 | | 12P0V | 12.0V|
+|L38 | | GND ||
+|L39 | | GND ||
+|L40 | | 12P0V | 12.0V|
+|M1 | | GND ||
+|M2 | | ||
+|M3 | | ||
+|M4 | | GND ||
+|M5 | | GND ||
+|M6 | | ||
+|M7 | | ||
+|M8 | | GND ||
+|M9 | | GND ||
+|M10 | | ||
+|M11 | | ||
+|M12 | | GND ||
+|M13 | | GND ||
+|M14 | | ||
+|M15 | | ||
+|M16 | | GND ||
+|M17 | | GND ||
+|M18 | | ||
+|M19 | | ||
+|M20 | | GND ||
+|M21 | | GND ||
+|M22 | | ||
+|M23 | | ||
+|M24 | | GND ||
+|M25 | | GND ||
+|M26 | | ||
+|M27 | | ||
+|M28 | | GND ||
+|M29 | | GND ||
+|M30 | | ||
+|M31 | | ||
+|M32 | | GND ||
+|M33 | | GND ||
+|M34 | | ||
+|M35 | | ||
+|M36 | | GND ||
+|M37 | | GND ||
+|M38 | | ||
+|M39 | | ||
+|M40 | | GND ||
 
-| FMC+ Pin | FPGA Ball |Signal Name | VCCIO| | FMC+ Pin | FPGA Ball | Signal Name | VCCIO|
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| G1 | | GND | | | H1 | | VREF_A_M2C | |
-| G2 | REFCLK_GTSR4C_RX_P (AT16) | FMC_CK1_M2C_P | 1.0V | | H2 | | PRSNT_M2C_L | |
-| G3 | REFCLK_GTSR4C_RX_N (AT21) | FMC_CK1_M2C_N | 1.0V | | H3 | | GND | |
-| G4 | | GND | | | H4 | REFCLK_GTSR4B_RX_P (AY16) | FMC_CK0_M2C_P | 1.0V |
-| G5 | | GND | | | H5 | REFCLK_GTSR4B_RX_N (AY21) | FMC_CK0_M2C_N | 1.0V |
-| G6 | CF19 | LA00_P | 1.2/1.3V | | H6 | | GND | | |
-| G7 | CC19| LA00_N | 1.2/1.3V | | H7 | CC22 | LA02_P | 1.2/1.3V | 
-| G8 | | GND | | | H8 | CA22 | LA02_N | 1.2/1.3V | 
-| G9 | CF28 | LA03_P | 1.2/1.3V | | H9 | | GND | |
-| G10 | CC28 | LA03_N | 1.2/1.3V | | H10 | CA31 | LA04_P | 1.2/1.3V | 
-| G11 | | GND | | | H11 | CC31 | LA04_N | 1.2/1.3V | 
-| G12 | CL14 | LA08_P | 1.2/1.3V | | H12 | | GND | |
-| G13 | CL11 | LA08_N | 1.2/1.3V | | H13 | CK11 | LA07_P | 1.2/1.3V |
-| G14 | | GND | | | H14 | CL8 | LA07_N | 1.2/1.3V |
-| G15 | BH38 | LA12_P | 1.2/1.3V | | H15 | | GND | |
-| G16 | BH41 | LA12_N | 1.2/1.3V | | H16 | CL23 | LA11_P | 1.2/1.3V |
-| G17 | | GND | | | H17 | CK26 | LA11_N | 1.2/1.3V |
-| G18 | BF50 | LA16_P | 1.2/1.3V | | H18 | | GND | |
-| G19 | BE50 | LA16_N | 1.2/1.3V | | H19 | BE64 | LA15_P | 1.2/1.3V |
-| G20 | | GND | | | H20 | BF64 | LA15_N | 1.2/1.3V |
-| G21 | CA38 | LA20_P | 1.2/1.3V | | H21 | | GND | |
-| G22 | BW38 | LA20_N | 1.2/1.3V | | H22 | CK73| LA19_P | 1.2/1.3V |
-| G23 | | GND | | | H23 | CL73| LA19_N | 1.2/1.3V |
-| G24 | CF49| LA22_P | 1.2/1.3V | | H24 | | GND | |
-| G25 | CH49 | LA22_N | 1.2/1.3V | | H25 | BR38 | LA21_P | 1.2/1.3V |
-| G26 | | GND | | | H26 | BU38 | LA21_N | 1.2/1.3V |
-| G27 | CL51 | LA25_P | 1.2/1.3V | | H27 | | GND | |
-| G28 | CK54 | LA25_N | 1.2/1.3V | | H28 | CF52 | LA24_P | 1.2/1.3V |
-| G29 | | GND | | | H29 | CH52 | LA24_N | 1.2/1.3V |
-| G30 | CK33| LA29_P | 1.2/1.3V | | H30 | | GND | |
-| G31 | CL30| LA29_N | 1.2/1.3V | | H31 | BP41| LA28_P | 1.2/1.3V |
-| G32 | | GND | || H32 | BM41| LA28_N | 1.2/1.3V |
-| G33 | CK39 | LA31_P | 1.2/1.3V | | H33 | | GND | |
-| G34 | CL39| LA31_N | 1.2/1.3V | | H34 | CK35| LA30_P | 1.2/1.3V |
-| G35 | | GND | | | H35 | CL35| LA30_N | 1.2/1.3V |
-| G36 | CL42| LA33_P | 1.2/1.3V | | H36 | | GND | |
-| G37 | CK45| LA33_N | 1.2/1.3V | | H37 | CK48| LA32_P | 1.2/1.3V |
-| G38 | | GND | | | H38 | CL45| LA32_N | 1.2/1.3V |
-| G39 | | VADJ | | | H39 | | GND |
-| G40 | | GND | | | H40 | | VADJ |
-
-| FMC+ Pin | FPGA Ball |Signal Name | | FMC+ Pin | FPGA Ball | Signal Name |
-| --- | --- | --- | --- | --- | --- | --- |
-| J1 | | GND | | K1 | | VREF_B_M2C |
-| J2 | | | | K2 | | GND|
-| J3 | | | | K3 | | GND |
-| J4 | | GND | | K4 | | |
-| J5 | | GND | | K5 | | |
-| J6 | | | | K6 | | GND |
-| J7 | | | | K7 | | |
-| J8 | | GND | | K8 | | |
-| J9 | | | | K9 | | GND |
-| J10 | | | | K10 | | |
-| J11 | | GND | | K11 | | |
-| J12 | | | | K12 | | GND |
-| J13 | | | | K13 | | |
-| J14 | | GND | | K14 | | |
-| J15 | | | | K15 | | GND |
-| J16 | | | | K16 | | |
-| J17 | | GND | | K17 | | |
-| J18 | | | | K18 | | GND |
-| J19 | | | | K19 | | |
-| J20 | | GND | | K20 | | |
-| J21 | | | | K21 | | GND |
-| J22 | | | | K22 | | |
-| J23 | | GND | | K23 | | |
-| J24 | | | | K24 | | GND |
-| J25 | | | | K25 | | |
-| J26 | | GND | | K26 | | |
-| J27 | | | | K27 | | GND |
-| J28 | | | | K28 | | |
-| J29 | | GND | | K29 | | |
-| J30 | | | | K30 | | GND |
-| J31 | | | | K31 | | |
-| J32 | | GND | | K32 | | |
-| J33 | | | | K33 | | GND |
-| J34 | | | | K34 | | |
-| J35 | | GND | | K35 | | |
-| J36 | | | | K36 | | GND |
-| J37 | | | | K37 | | |
-| J38 | | GND | | K38 | | |
-| J39 | | VIO_B_M2C| | K39 | | GND |
-| J40 | | GND| | K40 | | VIO_B_M2C |
-
-
-
-| FMC+ Pin | FPGA Ball |Signal Name | VCCIO| | FMC+ Pin | FPGA Ball | Signal Name | VCCIO|
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| L1 | | RES1 | | | M1 | | GND | |
-| L2 | | GND | | | M2 | | | |
-| L3 | | GND | | | M3 | | | |
-| L4 | | | | | M4 | | GND | |
-| L5 | | | | | M5 | | GND | |
-| L6 | | GND | | | M6 | | | |
-| L7 | | GND | | | M7 | | | |
-| L8 | | | | | M8 | | GND | |
-| L9 | | | | | M9 | | GND | |
-| L10 | | GND | | | M10 | | | |
-| L11 | | GND | | | M11 | | | |
-| L12 | | | | | M12 | | GND | |
-| L13 | | | | | M13 | | GND | |
-| L14 | | GND | | | M14 | | | |
-| L15 | | GND | | | M15 | | | |
-| L16 | DIFF_IO_2B_B9P (CH41) | SYNC_C2M_P | 1.0V | | M16 | | GND | |
-| L17 | DIFF_IO_2B_B9N (CF41) | SYNC_C2M_N | 1.0V | | M17 | | GND | |
-| L18 | | GND | | | M18 | | | |
-| L19 | | GND | | | M19 | | | |
-| L20 | DIFF_IO_2B_T16P (BE61) | REFCLK_C2M_P | 1.0V | | M20 | | GND | |
-| L21 | DIFF_IO_2B_T16N (BE57) | REFCLK_C2M_N | 1.0V | | M21 | | GND | |
-| L22 | | GND | | | M22 | | | |
-| L23 | | GND | | | M23 | | | |
-| L24 | CLK_B_2B_0P (CH38) | REFCLK_M2C_P | 1.0V | | M24 | | GND | |
-| L25 | CLK_B_2B_0N (CF38) | REFCLK_M2C_N | 1.0V | | M25 | | GND | |
-| L26 | | GND | | | M26 | | | |
-| L27 | | GND | | | M27 | | | |
-| L28 | DIFF_IO_2B_T23P (BH49) | SYNC_M2C_P | 1.0V | | M28 | | GND | |
-| L29 | DIFF_IO_2B_T23N (BH52) | SYNC_M2C_N | 1.0V | | M29 | | GND | |
-| L30 | | GND | | | M30 | | | |
-| L31 | | GND | | | M31 | | | |
-| L32 | | RES2 | | | M32 | | GND | |
-| L33 | | RES3 | | | M33 | | GND | |
-| L34 | | GND | | | M34 | | | |
-| L35 | | GND | | | M35 | | | |
-| L36 | | 12P0V | 12.0V | | M36 | | GND | |
-| L37 | | 12P0V | 12.0V | | M37 | | GND | |
-| L38 | | GND | | | M38 | | | |
-| L39 | | GND | | | M39 | | | |
-| L40 | | 12P0V | 12.0V | | M40 | | GND | |
-
-| FMC+ Pin | FPGA Ball |Signal Name | | FMC+ Pin | FPGA Ball | Signal Name |
-| --- | --- | --- | --- | --- | --- | --- |
-| Z1 | 3.3V pullup | PRSNT_M2C_L | | Y1 | | GND |
-| Z2 | | GND | | Y2 | | |
-| Z3 | | GND | | Y3 | | |
-| Z4 | | | | Y4 | | GND |
-| Z5 | | | | Y5 | | GND |
-| Z6 | | GND | | Y6 | | |
-| Z7 | | GND | | Y7 | | |
-| Z8 | | | | Y8 | | GND |
-| Z9 | | | | Y9 | | GND |
-| Z10 | | GND | | Y10 | | |
-| Z11 | | GND | | Y11 | | |
-| Z12 | | | | Y12 | | GND |
-| Z13 | | | | Y13 | | GND |
-| Z14 | | GND | | Y14 | | |
-| Z15 | | GND | | Y15 | | |
-| Z16 | | | | Y16 | | GND |
-| Z17 | | | | Y17 | | GND |
-| Z18 | | GND | | Y18 | | |
-| Z19 | | GND | | Y19 | | | 
-| Z20 | | | | Y20 | | GND |
-| Z21 | | | | Y21 | | GND |
-| Z22 | | GND | | Y22 | | |
-| Z23 | | GND | | Y23 | | |
-| Z24 | | | | Y24 | | GND |
-| Z25 | | | | Y25 | | GND |
-| Z26 | | GND | | Y26 | | |
-| Z27 | | GND | | Y27 | | |
-| Z28 | | | | Y28 | | GND |
-| Z29 | | | | Y29 | | GND |
-| Z30 | | GND | | Y30 | | |
-| Z31 | | GND | | Y31 | | |
-| Z32 | | | | Y32 | | GND |
-| Z33 | | | | Y33 | | GND |
-| Z34 | | GND | | Y34 | | |
-| Z35 | | GND | | Y35 | | |
-| Z36 | | | | Y36 | | GND |
-| Z37 | | | | Y37 | | GND |
-| Z38 | | GND | | Y38 | | |
-| Z39 | | GND | | Y39 | | |
-| Z40 | | 3P3V| | Y40 | | GND |
-
+|FMC+ Pin | FPGA Ball | Signal Name | VCCIO|
+|Z1 | 3.3V pullup | PRSNT_M2C_L ||
+|Z2 | | GND ||
+|Z3 | | GND ||
+|Z4 | | ||
+|Z5 | | ||
+|Z6 | | GND ||
+|Z7 | | GND ||
+|Z8 | | ||
+|Z9 | | ||
+|Z10 | | GND ||
+|Z11 | | GND ||
+|Z12 | | ||
+|Z13 | | ||
+|Z14 | | GND ||
+|Z15 | | GND ||
+|Z16 | | ||
+|Z17 | | ||
+|Z18 | | GND ||
+|Z19 | | GND ||
+|Z20 | | ||
+|Z21 | | ||
+|Z22 | | GND ||
+|Z23 | | GND ||
+|Z24 | | ||
+|Z25 | | ||
+|Z26 | | GND ||
+|Z27 | | GND ||
+|Z28 | | ||
+|Z29 | | ||
+|Z30 | | GND ||
+|Z31 | | GND ||
+|Z32 | | ||
+|Z33 | | ||
+|Z34 | | GND ||
+|Z35 | | GND ||
+|Z36 | | ||
+|Z37 | | ||
+|Z38 | | GND ||
+|Z39 | | GND ||
+|Z40 | | 3P3V ||
+|Y1 | | GND ||
+|Y2 | | ||
+|Y3 | | ||
+|Y4 | | GND ||
+|Y5 | | GND ||
+|Y6 | | ||
+|Y7 | | ||
+|Y8 | | GND ||
+|Y9 | | GND ||
+|Y10 | | ||
+|Y11 | | ||
+|Y12 | | GND ||
+|Y13 | | GND ||
+|Y14 | | ||
+|Y15 | | ||
+|Y16 | | GND ||
+|Y17 | | GND ||
+|Y18 | | ||
+|Y19 | | ||
+|Y20 | | GND ||
+|Y21 | | GND ||
+|Y22 | | ||
+|Y23 | | ||
+|Y24 | | GND ||
+|Y25 | | GND ||
+|Y26 | | ||
+|Y27 | | ||
+|Y28 | | GND ||
+|Y29 | | GND ||
+|Y30 | | ||
+|Y31 | | ||
+|Y32 | | GND ||
+|Y33 | | GND ||
+|Y34 | | ||
+|Y35 | | ||
+|Y36 | | GND ||
+|Y37 | | GND ||
+|Y38 | | ||
+|Y39 | | ||
+|Y40 | | GND ||
 
 <br>
 
