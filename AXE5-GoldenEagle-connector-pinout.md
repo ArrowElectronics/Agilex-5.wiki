@@ -60,6 +60,9 @@ ___Note:___ The LA00-LA33 pins are connected to an HSIO bank on the Agilex-5. Th
 |A38 | GTSR4C_TX_CH1P (AR7) | DP5_C2M_P | CML|
 |A39 | GTSR4C_TX_CH1N (AR10) | DP5_C2M_N | CML|
 |A40 | | GND ||
+
+|FMC+ Pin | FPGA Ball | Signal Name | VCCIO|
+| --- | --- | --- | --- |
 |B1 | | CLK_DIR ||
 |B2 | | GND ||
 |B3 | | GND ||
@@ -102,6 +105,7 @@ ___Note:___ The LA00-LA33 pins are connected to an HSIO bank on the Agilex-5. Th
 |B40 | | 3P3V | 3.3V|
 
 |FMC+ Pin | FPGA Ball | Signal Name | VCCIO|
+| --- | --- | --- | --- |
 |C1 | | GND ||
 |C2 | GTSR4B_TX_CH0P (BE7) | DP0_C2M_P | CML|
 |C3 | GTSR4B_TX_CH0N (BE10) | DP0_C2M_N | CML|
@@ -142,6 +146,9 @@ ___Note:___ The LA00-LA33 pins are connected to an HSIO bank on the Agilex-5. Th
 |C38 | | GND ||
 |C39 | | 3P3V | 3.3V|
 |C40 | | GND ||
+
+|FMC+ Pin | FPGA Ball | Signal Name | VCCIO|
+| --- | --- | --- | --- |
 |D1 | PG_GROUP3 (3.3V rail) | PG_C2M ||
 |D2 | | GND ||
 |D3 | | GND ||
@@ -184,6 +191,7 @@ ___Note:___ The LA00-LA33 pins are connected to an HSIO bank on the Agilex-5. Th
 |D40 | | 3P3V | 3.3V|
 
 |FMC+ Pin | FPGA Ball | Signal Name | VCCIO|
+| --- | --- | --- | --- |
 |E1 | | GND ||
 |E2 | | ||
 |E3 | | ||
@@ -224,6 +232,9 @@ ___Note:___ The LA00-LA33 pins are connected to an HSIO bank on the Agilex-5. Th
 |E38 | | GND ||
 |E39 | | VADJ ||
 |E40 | | GND ||
+
+|FMC+ Pin | FPGA Ball | Signal Name | VCCIO|
+| --- | --- | --- | --- |
 |F1 | | PG_M2C ||
 |F2 | | GND ||
 |F3 | | GND ||
@@ -266,6 +277,7 @@ ___Note:___ The LA00-LA33 pins are connected to an HSIO bank on the Agilex-5. Th
 |F40 | | VADJ ||
 
 |FMC+ Pin | FPGA Ball | Signal Name | VCCIO|
+| --- | --- | --- | --- |
 |G1 | | GND ||
 |G2 | REFCLK_GTSR4C_RX_P (AT16) | FMC_CK1_M2C_P | CML|
 |G3 | REFCLK_GTSR4C_RX_N (AT21) | FMC_CK1_M2C_N | CML|
@@ -306,6 +318,9 @@ ___Note:___ The LA00-LA33 pins are connected to an HSIO bank on the Agilex-5. Th
 |G38 | | GND ||
 |G39 | | VADJ ||
 |G40 | | GND ||
+
+|FMC+ Pin | FPGA Ball | Signal Name | VCCIO|
+| --- | --- | --- | --- |
 |H1 | | VREF_A_M2C ||
 |H2 | | PRSNT_M2C_L ||
 |H3 | | GND ||
@@ -348,6 +363,7 @@ ___Note:___ The LA00-LA33 pins are connected to an HSIO bank on the Agilex-5. Th
 |H40 | | VADJ ||
 
 |FMC+ Pin | FPGA Ball | Signal Name | VCCIO|
+| --- | --- | --- | --- |
 |J1 | | GND ||
 |J2 | | ||
 |J3 | | ||
@@ -388,6 +404,9 @@ ___Note:___ The LA00-LA33 pins are connected to an HSIO bank on the Agilex-5. Th
 |J38 | | GND ||
 |J39 | | VIO_B_M2C ||
 |J40 | | GND ||
+
+|FMC+ Pin | FPGA Ball | Signal Name | VCCIO|
+| --- | --- | --- | --- |
 |K1 | | VREF_B_M2C ||
 |K2 | | GND ||
 |K3 | | GND ||
@@ -428,8 +447,9 @@ ___Note:___ The LA00-LA33 pins are connected to an HSIO bank on the Agilex-5. Th
 |K38 | | ||
 |K39 | | GND ||
 |K40 | | VIO_B_M2C |  |
-|
+
 |FMC+ Pin | FPGA Ball | Signal Name | VCCIO|
+| --- | --- | --- | --- |
 |L1 | | RES1 ||
 |L2 | | GND ||
 |L3 | | GND ||
@@ -470,6 +490,9 @@ ___Note:___ The LA00-LA33 pins are connected to an HSIO bank on the Agilex-5. Th
 |L38 | | GND ||
 |L39 | | GND ||
 |L40 | | 12P0V | 12.0V|
+
+|FMC+ Pin | FPGA Ball | Signal Name | VCCIO|
+| --- | --- | --- | --- |
 |M1 | | GND ||
 |M2 | | ||
 |M3 | | ||
@@ -512,6 +535,7 @@ ___Note:___ The LA00-LA33 pins are connected to an HSIO bank on the Agilex-5. Th
 |M40 | | GND ||
 
 |FMC+ Pin | FPGA Ball | Signal Name | VCCIO|
+| --- | --- | --- | --- |
 |Z1 | 3.3V pullup | PRSNT_M2C_L ||
 |Z2 | | GND ||
 |Z3 | | GND ||
@@ -552,6 +576,9 @@ ___Note:___ The LA00-LA33 pins are connected to an HSIO bank on the Agilex-5. Th
 |Z38 | | GND ||
 |Z39 | | GND ||
 |Z40 | | 3P3V ||
+
+|FMC+ Pin | FPGA Ball | Signal Name | VCCIO|
+| --- | --- | --- | --- |
 |Y1 | | GND ||
 |Y2 | | ||
 |Y3 | | ||
