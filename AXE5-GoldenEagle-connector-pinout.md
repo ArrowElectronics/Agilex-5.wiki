@@ -115,24 +115,24 @@ ___Note:___ The LA00-LA33 pins are connected to an HSIO bank on the Agilex-5. Th
 |C7 | GTSR4B_RX_CH0N (BF3) | DP0_M2C_N | CML|
 |C8 | | GND ||
 |C9 | | GND ||
-|C10 | CK8 | LA06_P | FMC_ADJ|
-|C11 | CL6 | LA06_N | FMC_ADJ|
+|C10 | CK8 | LA06_P | FMC_ADJ*|
+|C11 | CL6 | LA06_N | FMC_ADJ*|
 |C12 | | GND ||
 |C13 | | GND ||
-|C14 | CL20 | LA10_P | FMC_ADJ|
-|C15 | CK20 | LA10_N | FMC_ADJ|
+|C14 | CL20 | LA10_P | FMC_ADJ*|
+|C15 | CK20 | LA10_N | FMC_ADJ*|
 |C16 | | GND ||
 |C17 | | GND ||
-|C18 | BE46 | LA14_P | FMC_ADJ|
-|C19 | BF46 | LA14_N | FMC_ADJ|
+|C18 | BE46 | LA14_P | FMC_ADJ*|
+|C19 | BF46 | LA14_N | FMC_ADJ*|
 |C20 | | GND ||
 |C21 | | GND ||
-|C22 | BK49 | LA18_P | FMC_ADJ|
-|C23 | BM49 | LA18_N | FMC_ADJ|
+|C22 | BK49 | LA18_P | FMC_ADJ*|
+|C23 | BM49 | LA18_N | FMC_ADJ*|
 |C24 | | GND ||
 |C25 | | GND ||
-|C26 | CC52 | LA27_P | FMC_ADJ|
-|C27 | CA52 | LA27_N | FMC_ADJ|
+|C26 | CC52 | LA27_P | FMC_ADJ*|
+|C27 | CA52 | LA27_N | FMC_ADJ*|
 |C28 | | GND ||
 |C29 | | GND ||
 |C30 | | FMC_SCL | 3.3V|
@@ -146,6 +146,7 @@ ___Note:___ The LA00-LA33 pins are connected to an HSIO bank on the Agilex-5. Th
 |C38 | | GND ||
 |C39 | | 3P3V | 3.3V|
 |C40 | | GND ||
+* FMC_ADJ Voltage : 1.2V/1.3V depending on SEL_FMC_ADJ setting of S10D (pin4-5) . S10B OFF = 1.2V, S7B ON = 1.3V
 
 |FMC+ Pin | FPGA Ball | Signal Name | VCCIO|
 | --- | --- | --- | --- |
@@ -156,26 +157,26 @@ ___Note:___ The LA00-LA33 pins are connected to an HSIO bank on the Agilex-5. Th
 |D5 | REFCLK_GTSR4B_CH1N (AV21) | GBTCLK0_M2C_N | CML|
 |D6 | | GND ||
 |D7 | | GND ||
-|D8 | CF22 | LA01_P | FMC_ADJ|
-|D9 | CH22 | LA01_N | FMC_ADJ|
+|D8 | CF22 | LA01_P | FMC_ADJ*|
+|D9 | CH22 | LA01_N | FMC_ADJ*|
 |D10 | | GND ||
-|D11 | CH31 | LA05_P | FMC_ADJ|
-|D12 | CF31 | LA05_N | FMC_ADJ|
+|D11 | CH31 | LA05_P | FMC_ADJ*|
+|D12 | CF31 | LA05_N | FMC_ADJ*|
 |D13 | | GND ||
-|D14 | CK17 | LA09_P | FMC_ADJ|
-|D15 | CL17 | LA09_N | FMC_ADJ|
+|D14 | CK17 | LA09_P | FMC_ADJ*|
+|D15 | CL17 | LA09_N | FMC_ADJ*|
 |D16 | | GND ||
-|D17 | BF57 | LA13_P | FMC_ADJ|
-|D18 | BF53 | LA13_N | FMC_ADJ|
+|D17 | BF57 | LA13_P | FMC_ADJ*|
+|D18 | BF53 | LA13_N | FMC_ADJ*|
 |D19 | | GND ||
-|D20 | BR41 | LA17_P | FMC_ADJ|
-|D21 | BU41 | LA17_N | FMC_ADJ|
+|D20 | BR41 | LA17_P | FMC_ADJ*|
+|D21 | BU41 | LA17_N | FMC_ADJ*|
 |D22 | | GND ||
-|D23 | BW49 | LA23_P | FMC_ADJ|
-|D24 | CA49 | LA23_N | FMC_ADJ|
+|D23 | BW49 | LA23_P | FMC_ADJ*|
+|D24 | CA49 | LA23_N | FMC_ADJ*|
 |D25 | | GND ||
-|D26 | BM52 | LA26_P | FMC_ADJ|
-|D27 | BP52 | LA26_N | FMC_ADJ|
+|D26 | BM52 | LA26_P | FMC_ADJ*|
+|D27 | BP52 | LA26_N | FMC_ADJ*|
 |D28 | | GND ||
 |D29 | | FMC_TCK ||
 |D30 | | FMC_TDI ||
@@ -189,6 +190,7 @@ ___Note:___ The LA00-LA33 pins are connected to an HSIO bank on the Agilex-5. Th
 |D38 | | 3P3V | 3.3V|
 |D39 | | GND ||
 |D40 | | 3P3V | 3.3V|
+* FMC_ADJ Voltage : 1.2V/1.3V depending on SEL_FMC_ADJ setting of S10D (pin4-5) . S10B OFF = 1.2V, S7B ON = 1.3V
 
 |FMC+ Pin | FPGA Ball | Signal Name | VCCIO|
 | --- | --- | --- | --- |
@@ -283,41 +285,42 @@ ___Note:___ The LA00-LA33 pins are connected to an HSIO bank on the Agilex-5. Th
 |G3 | REFCLK_GTSR4C_RX_N (AT21) | FMC_CK1_M2C_N | CML|
 |G4 | | GND ||
 |G5 | | GND ||
-|G6 | CF19 | LA00_P | FMC_ADJ|
-|G7 | CC19 | LA00_N | FMC_ADJ|
+|G6 | CF19 | LA00_P | FMC_ADJ*|
+|G7 | CC19 | LA00_N | FMC_ADJ*|
 |G8 | | GND ||
-|G9 | CC28 | LA03_P | FMC_ADJ|
-|G10 | CF28 | LA03_N | FMC_ADJ|
+|G9 | CC28 | LA03_P | FMC_ADJ*|
+|G10 | CF28 | LA03_N | FMC_ADJ*|
 |G11 | | GND ||
-|G12 | CL14 | LA08_P | FMC_ADJ|
-|G13 | CL11 | LA08_N | FMC_ADJ|
+|G12 | CL14 | LA08_P | FMC_ADJ*|
+|G13 | CL11 | LA08_N | FMC_ADJ*|
 |G14 | | GND ||
-|G15 | BH38 | LA12_P | FMC_ADJ|
-|G16 | BH41 | LA12_N | FMC_ADJ|
+|G15 | BH38 | LA12_P | FMC_ADJ*|
+|G16 | BH41 | LA12_N | FMC_ADJ*|
 |G17 | | GND ||
-|G18 | BF50 | LA16_P | FMC_ADJ|
-|G19 | BE50 | LA16_N | FMC_ADJ|
+|G18 | BF50 | LA16_P | FMC_ADJ*|
+|G19 | BE50 | LA16_N | FMC_ADJ*|
 |G20 | | GND ||
-|G21 | CA38 | LA20_P | FMC_ADJ|
-|G22 | BW38 | LA20_N | FMC_ADJ|
+|G21 | CA38 | LA20_P | FMC_ADJ*|
+|G22 | BW38 | LA20_N | FMC_ADJ*|
 |G23 | | GND ||
-|G24 | CF49 | LA22_P | FMC_ADJ|
-|G25 | CH49 | LA22_N | FMC_ADJ|
+|G24 | CF49 | LA22_P | FMC_ADJ*|
+|G25 | CH49 | LA22_N | FMC_ADJ*|
 |G26 | | GND ||
-|G27 | CL51 | LA25_P | FMC_ADJ|
-|G28 | CK54 | LA25_N | FMC_ADJ|
+|G27 | CL51 | LA25_P | FMC_ADJ*|
+|G28 | CK54 | LA25_N | FMC_ADJ*|
 |G29 | | GND ||
-|G30 | CK33 | LA29_P | FMC_ADJ|
-|G31 | CL30 | LA29_N | FMC_ADJ|
+|G30 | CK33 | LA29_P | FMC_ADJ*|
+|G31 | CL30 | LA29_N | FMC_ADJ*|
 |G32 | | GND ||
-|G33 | CK39 | LA31_P | FMC_ADJ|
-|G34 | CL39 | LA31_N | FMC_ADJ|
+|G33 | CK39 | LA31_P | FMC_ADJ*|
+|G34 | CL39 | LA31_N | FMC_ADJ*|
 |G35 | | GND ||
-|G36 | CL42 | LA33_P | FMC_ADJ|
-|G37 | CK45 | LA33_N | FMC_ADJ|
+|G36 | CL42 | LA33_P | FMC_ADJ*|
+|G37 | CK45 | LA33_N | FMC_ADJ*|
 |G38 | | GND ||
 |G39 | | VADJ ||
 |G40 | | GND ||
+* FMC_ADJ Voltage : 1.2V/1.3V depending on SEL_FMC_ADJ setting of S10D (pin4-5) . S10B OFF = 1.2V, S7B ON = 1.3V
 
 |FMC+ Pin | FPGA Ball | Signal Name | VCCIO|
 | --- | --- | --- | --- |
@@ -327,40 +330,41 @@ ___Note:___ The LA00-LA33 pins are connected to an HSIO bank on the Agilex-5. Th
 |H4 | REFCLK_GTSR4B_RX_P (AY16) | FMC_CK0_M2C_P | CML|
 |H5 | REFCLK_GTSR4B_RX_N (AY21) | FMC_CK0_M2C_N | CML|
 |H6 | | GND ||
-|H7 | CC22 | LA02_P | FMC_ADJ|
-|H8 | CA22 | LA02_N | FMC_ADJ|
+|H7 | CC22 | LA02_P | FMC_ADJ*|
+|H8 | CA22 | LA02_N | FMC_ADJ*|
 |H9 | | GND ||
-|H10 | CA31 | LA04_P | FMC_ADJ|
-|H11 | CC31 | LA04_N | FMC_ADJ|
+|H10 | CA31 | LA04_P | FMC_ADJ*|
+|H11 | CC31 | LA04_N | FMC_ADJ*|
 |H12 | | GND ||
-|H13 | CK11 | LA07_P | FMC_ADJ|
-|H14 | CL8 | LA07_N | FMC_ADJ|
+|H13 | CK11 | LA07_P | FMC_ADJ*|
+|H14 | CL8 | LA07_N | FMC_ADJ*|
 |H15 | | GND ||
-|H16 | CL23 | LA11_P | FMC_ADJ|
-|H17 | CK26 | LA11_N | FMC_ADJ|
+|H16 | CL23 | LA11_P | FMC_ADJ*|
+|H17 | CK26 | LA11_N | FMC_ADJ*|
 |H18 | | GND ||
-|H19 | BE64 | LA15_P | FMC_ADJ|
-|H20 | BF64 | LA15_N | FMC_ADJ|
+|H19 | BE64 | LA15_P | FMC_ADJ*|
+|H20 | BF64 | LA15_N | FMC_ADJ*|
 |H21 | | GND ||
-|H22 | CK66| LA19_P | FMC_ADJ|
-|H23 | CL70| LA19_N | FMC_ADJ|
+|H22 | CK66| LA19_P | FMC_ADJ*|
+|H23 | CL70| LA19_N | FMC_ADJ*|
 |H24 | | GND ||
-|H25 | BR38 | LA21_P | FMC_ADJ|
-|H26 | BU38 | LA21_N | FMC_ADJ|
+|H25 | BR38 | LA21_P | FMC_ADJ*|
+|H26 | BU38 | LA21_N | FMC_ADJ*|
 |H27 | | GND ||
-|H28 | CF52 | LA24_P | FMC_ADJ|
-|H29 | CH52 | LA24_N | FMC_ADJ|
+|H28 | CF52 | LA24_P | FMC_ADJ*|
+|H29 | CH52 | LA24_N | FMC_ADJ*|
 |H30 | | GND ||
-|H31 | BP41 | LA28_P | FMC_ADJ|
-|H32 | BM41 | LA28_N | FMC_ADJ|
+|H31 | BP41 | LA28_P | FMC_ADJ*|
+|H32 | BM41 | LA28_N | FMC_ADJ*|
 |H33 | | GND ||
-|H34 | CK35 | LA30_P | FMC_ADJ|
-|H35 | CL35 | LA30_N | FMC_ADJ|
+|H34 | CK35 | LA30_P | FMC_ADJ*|
+|H35 | CL35 | LA30_N | FMC_ADJ*|
 |H36 | | GND ||
-|H37 | CK48 | LA32_P | FMC_ADJ|
-|H38 | CL45 | LA32_N | FMC_ADJ|
+|H37 | CK48 | LA32_P | FMC_ADJ*|
+|H38 | CL45 | LA32_N | FMC_ADJ*|
 |H39 | | GND ||
 |H40 | | VADJ ||
+* FMC_ADJ Voltage : 1.2V/1.3V depending on SEL_FMC_ADJ setting of S10D (pin4-5) . S10B OFF = 1.2V, S7B ON = 1.3V
 
 |FMC+ Pin | FPGA Ball | Signal Name | VCCIO|
 | --- | --- | --- | --- |
@@ -465,20 +469,20 @@ ___Note:___ The LA00-LA33 pins are connected to an HSIO bank on the Agilex-5. Th
 |L13 | | ||
 |L14 | | GND ||
 |L15 | | GND ||
-|L16 | FMC_SYNC_C2M_P (CH41) | SYNC_C2M_P | FMC_ADJ|
-|L17 | FMC_SYNC_C2M_N (CF41) | SYNC_C2M_N | FMC_ADJ|
+|L16 | FMC_SYNC_C2M_P (CH41) | SYNC_C2M_P | FMC_ADJ*|
+|L17 | FMC_SYNC_C2M_N (CF41) | SYNC_C2M_N | FMC_ADJ*|
 |L18 | | GND ||
 |L19 | | GND ||
-|L20 | FMC_REFCK_C2M_P (BE61) | REFCLK_C2M_P | FMC_ADJ|
-|L21 | FMC_REFCK_C2M_N (BE57) | REFCLK_C2M_N | FMC_ADJ|
+|L20 | FMC_REFCK_C2M_P (BE61) | REFCLK_C2M_P | FMC_ADJ*|
+|L21 | FMC_REFCK_C2M_N (BE57) | REFCLK_C2M_N | FMC_ADJ*|
 |L22 | | GND ||
 |L23 | | GND ||
-|L24 | FMC_REFCK_M2C_P (CH38) | REFCLK_M2C_P | FMC_ADJ|
-|L25 | FMC_REFCK_M2C_N (CF38) | REFCLK_M2C_N | FMC_ADJ|
+|L24 | FMC_REFCK_M2C_P (CH38) | REFCLK_M2C_P | FMC_ADJ*|
+|L25 | FMC_REFCK_M2C_N (CF38) | REFCLK_M2C_N | FMC_ADJ*|
 |L26 | | GND ||
 |L27 | | GND ||
-|L28 | FMC_SYNC_M2C_P (BH49) | SYNC_M2C_P | FMC_ADJ|
-|L29 | FMC_SYNC_M2C_N (BH52) | SYNC_M2C_N | FMC_ADJ|
+|L28 | FMC_SYNC_M2C_P (BH49) | SYNC_M2C_P | FMC_ADJ*|
+|L29 | FMC_SYNC_M2C_N (BH52) | SYNC_M2C_N | FMC_ADJ*|
 |L30 | | GND ||
 |L31 | | GND ||
 |L32 | | RES2 ||
@@ -876,6 +880,187 @@ These pins are connected to a 1.8V bank.
 
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/GoldenEagle/uart_j5.png" width="300" hspace="10" />
 
+<br>
+
+## PMOD Connector (J17)
+
+
+| Signal Name | FPGA Ball | VCCIO |
+| --- | --- | --- |
+| P0_IO1 | BE115 | 3.3V |
+| P0_IO2 | BF111 | 3.3V |
+| P0_IO3 | BF107 | 3.3V |
+| P0_IO4 | BE107 | 3.3V |
+| P0_IO5 | BF120 | 3.3V |
+| P0_IO6 | BE111 | 3.3V |
+| P0_IO7 | BF115 | 3.3V |
+| P0_IO8 | BH118 | 3.3V |
+
+<br>
+
+## MIPI CSI-2
+
+The GoldenEagle board has 2 22-pin MIPI CSI-2 connectors (J14 and J16) for MIPI cameras.
+
+### CSI0 (J14)
+J8 is ZIF FPC connector with 0.5mm pitch. Its pin assignment is listed below:
+The I2C pins CSI0_SCL/CSI0_SDA are driven from channel 2 of the I2C MUX (U15).
+
+| Signal Name | FPGA Ball | IO Voltage |
+| --- | :---: | -- |
+| CSI0_GPIO0 | A17 | 3.3V |
+| CSI0_GPIO1 | BU109 | 3.3V |
+| MUX I2C_SCL | D4 | 1.8V |
+| MUX I2C_SDA | F4 | 1.8V |
+| CSI0_REFCK* | BM71 | 1.1V |
+| CSI0_C_P | BF86 | 1.1V |
+| CSI0_C_N | BE86 | 1.1V |
+| CSI0_D0_P | BE96 | 1.1V |
+| CSI0_D0_N | BE93 | 1.1V |
+| CSI0_D1_P | BF93 | 1.1V |
+| CSI0_D1_N | BF90 | 1.1V |
+| CSI0_D2_P | BE83 | 1.1V |
+| CSI0_D2_N | BF83 | 1.1V |
+| CSI0_D3_P | BE79 | 1.1V |
+| CSI0_D3_N | BE75 | 1.1V |
+* DPHY 25MHz REFCLK (MIPI0_REFCK) from Si5332
+
+
+<br>
+
+### CSI1 (J16)
+J16 is ZIF FPC connector with 0.5mm pitch. Its pin assignment is listed below:
+The I2C pins CSI1_SCL/CSI1_SDA are driven from channel 3 of the I2C MUX (U15).
+
+| Signal Name | FPGA Ball | IO Voltage |
+| --- | :---: | -- |
+| CSI1_GPIO0 | A20| 3.3V |
+| CSI1_GPIO1 | BF104| 3.3V |
+| MUX I2C_SCL | D4 | 1.8V |
+| MUX I2C_SDA | F4 | 1.8V |
+| CSI1_REFCK* | V98 | 1.1V |
+| CSI1_C_P | AG90 | 1.1V |
+| CSI1_C_N | AG93 | 1.1V |
+| CSI1_D0_P | AG100 | 1.1V |
+| CSI1_D0_N | AG104 | 1.1V |
+| CSI1_D1_P | AC100 | 1.1V |
+| CSI1_D1_N | AC96 | 1.1V |
+| CSI1_D2_P | AC90 | 1.1V |
+| CSI1_D2_N | AC86 | 1.1V |
+| CSI1_D3_P | Y98 | 1.1V |
+| CSI1_D3_N | Y95 | 1.1V |
+* DPHY 25MHz REFCLK (MIPI1_REFCK) from Si5332
+
+<br>
+
+## CRUVI LS C (J20)
+The CRUVI LS C (J20) is a dual-row 2mm pitch connector. it is connected to HVIO pins driven at 3.3V.
+| Signal Name | FPGA Ball | CRUVI LS Pin |
+| --- | :---: | :---: |
+| C0 | BK109 | 3 |
+| C1 | BR109 | 5 |
+| C2 | BM118 | 7  |
+| C3 | BK118 | 9 |
+| C4 | BP112 | 4 |
+| C5 | BH109 | 8 |
+| C6 | BM112 | 1 |
+| C7 | BK112 | 2 |
+
+## CRUVI HS
+There are 2 CRUVI HS connectors (J21 (X), J19 (Y)) on the GoldenEagle board.
+They are connected to HSIO pins to provide differential signaling.
+In addition to differential pair signals, CRUVI HS connectors have single-ended signals driven from 3.3V HVIO pin.
+
+### HS_X (J21)
+
+| Signal Name | FPGA Ball | CRUVI HS J21 | IO Voltage |
+| --- | :---: | :---: | --- |
+| CX_REFCLK| BM109 | 11 | 3.3V |
+| CX_SMB_ALERT| BR112 | 3 | 3.3V |
+| CX_SMB_SCL | A11 | 7 | 3.3V |
+| CX_SMB_SDA| B11 | 5 | 3.3V |
+| CX_B5_P | P44 | 45 | VIO_CRUVI_T* |
+| CX_B5_N | T44 | 47 | VIO_CRUVI_T* |
+| CX_B4_P | V58 | 39 | VIO_CRUVI_T* |
+| CX_B4_N | T58 | 41 | VIO_CRUVI_T* |
+| CX_B3_P | P55 | 33 | VIO_CRUVI_T* |
+| CX_B3_N | T55 | 35 | VIO_CRUVI_T* |
+| CX_B2_P | K55 | 27 | VIO_CRUVI_T* |
+| CX_B2_N | M55 | 29 | VIO_CRUVI_T* |
+| CX_A4_P | V47 | 38 | VIO_CRUVI_T* |
+| CX_A4_N | T47 | 40 | VIO_CRUVI_T* |
+| CX_B0_P | F55 | 15 | VIO_CRUVI_T* |
+| CX_B0_N | D55 | 17 | VIO_CRUVI_T* |
+| CX_B1_P | M58 | 21 | VIO_CRUVI_T** |
+| CX_B1_N | K58 | 23 | VIO_CRUVI_T* |
+| CX_A0_P | D44 | 14 | VIO_CRUVI_T* |
+| CX_A0_N | F44 | 16 | VIO_CRUVI_T* |
+| CX_A1_P | H58 | 20 | VIO_CRUVI_T* |
+| CX_A1_N | F58 | 22 | VIO_CRUVI_T* |
+| CX_A2_P | F47 | 26 | VIO_CRUVI_T* |
+| CX_A2_N | H47 | 28 | VIO_CRUVI_T* |
+| CX_A3_P | M47 | 32 | VIO_CRUVI_T* |
+| CX_A3_N | K47 | 34 | VIO_CRUVI_T* |
+| CX_A5_P | K44 | 44 | VIO_CRUVI_T* |
+| CX_A5_N | M44 | 46 | VIO_CRUVI_T* |
+| CX_HSIO | B45 | 2 | VIO_CRUVI_T* |
+| CX_HSO | A48 | 6 | VIO_CRUVI_T* |
+| CX_HSI | A63 | 10 | VIO_CRUVI_T* |
+| CX_RESET | A51 | 8 | VIO_CRUVI_T* |
+
+* VIO_CRUVI_T Voltage : 1.2V/1.3V depending on CRUVI_VADJ_T setting of S10B (pin2-7) . S10B OFF = 1.2V, S10B ON = 1.3V
+
+### HS_YZ
+
+| Signal Name | FPGA Ball | CRUVI HS J19 | IO Voltage |
+| --- | :---: | :---: | --- |
+| CY_REFCLK| CL125 | 11 | 3.3V |
+| CY_SMB_ALERT| CG134 | 3 | 3.3V |
+| CY_SMB_SCL | CD134 | 7 | 3.3V |
+| CY_SMB_SDA | CD135 | 5 | 3.3V |
+| CY_B5_P | H67 | 45 | VIO_CRUVI_B * |
+| CY_B5_N | F67 | 47 | VIO_CRUVI_B * |
+| CY_B4_P | F77 | 39 | VIO_CRUVI_B * |
+| CY_B4_N | H77 | 41 | VIO_CRUVI_B * |
+| CY_B3_P | K77 | 33 | VIO_CRUVI_B * |
+| CY_B3_N | M77 | 35 | VIO_CRUVI_B * |
+| CY_B2_P | D74 | 27 | VIO_CRUVI_B * |
+| CY_B2_N | F74 | 29 | VIO_CRUVI_B * |
+| CY_A4_P | M67 | 38 | VIO_CRUVI_B * |
+| CY_A4_N | K67 | 40 | VIO_CRUVI_B * |
+| CY_B0_P | M74 | 15 | VIO_CRUVI_B * |
+| CY_B0_N | K74 | 17 | VIO_CRUVI_B * |
+| CY_B1_P | V77| 21 | VIO_CRUVI_B * |
+| CY_B1_N | T77 | 23 | VIO_CRUVI_B * |
+| CY_A0_P | T65 | 14 | VIO_CRUVI_B * |
+| CY_A0_N | P65 | 16 | VIO_CRUVI_B * |
+| CY_A1_P | P74 | 20 | VIO_CRUVI_B * |
+| CY_A1_N | T74 | 22 | VIO_CRUVI_B * |
+| CY_A2_P | M65 | 26 | VIO_CRUVI_B * |
+| CY_A2_N | K65 | 28 | VIO_CRUVI_B * |
+| CY_A3_P | V67 | 32 | VIO_CRUVI_B * |
+| CY_A3_N | T67 | 34 | VIO_CRUVI_B * |
+| CY_A5_P | F65 | 44 | VIO_CRUVI_B * |
+| CY_A5_N | D65 | 46 | VIO_CRUVI_B * |
+| CY_HSIO | A70 | 2 | VIO_CRUVI_B * |
+| CY_HSO | B70 | 6 | VIO_CRUVI_B * |
+| CY_HSI | A82 | 10 | VIO_CRUVI_B * |
+| CY_RESET | B82 | 8 | VIO_CRUVI_B * |
+* VIO_CRUVI_B Voltage : 1.2V/1.3V depending on CRUVI_VADJ_B setting of S10A (pin1-8) . S10A OFF = 1.2V, S10A ON = 1.3V
+
+<br>
+
+### CRUVI_GTX 
+| Signal Name | FPGA Ball | VCCIO |
+| --- | --- | --- |
+| | |  |
+
+<br>
+
+### nVME
+| Signal Name | FPGA Ball | VCCIO |
+| --- | --- | --- |
+| | |  |
 
 <br>
 
