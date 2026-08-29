@@ -923,7 +923,8 @@ The I2C pins CSI0_SCL/CSI0_SDA are driven from channel 2 of the I2C MUX (U15).
 | CSI0_D2_N | BF83 | 1.1V |
 | CSI0_D3_P | BE79 | 1.1V |
 | CSI0_D3_N | BE75 | 1.1V |
-* DPHY 25MHz REFCLK (MIPI0_REFCK) from Si5332
+
+\* DPHY 25MHz REFCLK (MIPI0_REFCK) from Si5332
 
 
 <br>
@@ -949,7 +950,8 @@ The I2C pins CSI1_SCL/CSI1_SDA are driven from channel 3 of the I2C MUX (U15).
 | CSI1_D2_N | AC86 | 1.1V |
 | CSI1_D3_P | Y98 | 1.1V |
 | CSI1_D3_N | Y95 | 1.1V |
-* DPHY 25MHz REFCLK (MIPI1_REFCK) from Si5332
+
+\* DPHY 25MHz REFCLK (MIPI1_REFCK) from Si5332
 
 <br>
 
@@ -1008,7 +1010,7 @@ In addition to differential pair signals, CRUVI HS connectors have single-ended 
 | CX_HSI | A63 | 10 | VIO_CRUVI_T* |
 | CX_RESET | A51 | 8 | VIO_CRUVI_T* |
 
-* VIO_CRUVI_T Voltage : 1.2V/1.3V depending on CRUVI_VADJ_T setting of S10B (pin2-7) . S10B OFF = 1.2V, S10B ON = 1.3V
+\* VIO_CRUVI_T Voltage : 1.2V/1.3V depending on CRUVI_VADJ_T setting of S10B (pin2-7) . S10B OFF = 1.2V, S10B ON = 1.3V
 
 ### HS_YZ
 
@@ -1046,7 +1048,8 @@ In addition to differential pair signals, CRUVI HS connectors have single-ended 
 | CY_HSO | B70 | 6 | VIO_CRUVI_B * |
 | CY_HSI | A82 | 10 | VIO_CRUVI_B * |
 | CY_RESET | B82 | 8 | VIO_CRUVI_B * |
-* VIO_CRUVI_B Voltage : 1.2V/1.3V depending on CRUVI_VADJ_B setting of S10A (pin1-8) . S10A OFF = 1.2V, S10A ON = 1.3V
+
+\* VIO_CRUVI_B Voltage : 1.2V/1.3V depending on CRUVI_VADJ_B setting of S10A (pin1-8) . S10A OFF = 1.2V, S10A ON = 1.3V
 
 <br>
 
@@ -1108,7 +1111,8 @@ CRUVI GTX is the Gigabit-speed version of the CRUVI ecosystem that provides a co
 |HS_D10_P | - | C14 | - | Unused | -
 |HS_D11_N | AG53 | C16 | Bidir | Differential Signal | Adjustable**
 |HS_D11_P | AG57 | C17 | Bidir | Differential Signal | Adjustable**
-** “1.2V True Differential Signaling” or “1.3V True Differential Signaling”. Depending on VIO_CRUVI_T
+
+\*\* “1.2V True Differential Signaling” or “1.3V True Differential Signaling”. Depending on VIO_CRUVI_T
 
 <br>
 
