@@ -1051,16 +1051,82 @@ In addition to differential pair signals, CRUVI HS connectors have single-ended 
 <br>
 
 ### CRUVI_GTX 
-| Signal Name | FPGA Ball | VCCIO |
-| --- | --- | --- |
-| | |  |
+
+CRUVI GTX is the Gigabit-speed version of the CRUVI ecosystem that provides a connection surface for peripheral modules using Gigabit Transceivers.
+
+|Board Reference | FPGA Pin No. | Conn. Pin No. | Pin Func. | Description | I/O Std
+| --- | --- | --- | --- | --- | --- |
+|GTSR4A_TX0_N | PIN_BY10 | A2 | Output | GTSR4A Transceiver TX0_N | CML
+|GTSR4A_TX0_P | PIN_BY7 | A3 | Output | GTSR4A Transceiver TX0_N | CML
+|GTSR4A_TX1_N | PIN_BT10 | A5 | Output | GTSR4A Transceiver TX0_N | CML
+|GTSR4A_TX1_P | PIN_BT7 | A6 | Output | GTSR4A Transceiver TX0_N | CML
+|GTSR4A_TX2_N | PIN_BL10 | A8 | Output | GTSR4A Transceiver TX0_N | CML
+|GTSR4A_TX2_P | PIN_BL7 | A9 | Output | GTSR4A Transceiver TX0_N | CML
+|GTSR4A_TX3_N | PIN_BG10 | A11 | Output | GTSR4A Transceiver TX0_N | CML
+|GTSR4A_TX3_P | PIN_BG7 | A12 | Output | GTSR4A Transceiver TX0_N | CML
+|GTSR4A_RX0_N | PIN_CB3 | D2 | Input | GTSR4A Transceiver RX0_N | CML
+|GTSR4A_RX0_P | PIN_CB1 | D3 | Bidir | GTSR4A Transceiver RX0_P | CML
+|GTSR4A_RX1_N | PIN_BV3 | D5 | Bidir | GTSR4A Transceiver RX0_N | CML
+|GTSR4A_RX1_P | PIN_BV1 | D6 | Bidir | GTSR4A Transceiver RX0_P | CML
+|GTSR4A_RX2_N | PIN_BN3 | D8 | Bidir | GTSR4A Transceiver RX0_N | CML
+|GTSR4A_RX2_P | PIN_BN1 | D9 | Bidir | GTSR4A Transceiver RX0_P | CML
+|GTSR4A_RX3_N | PIN_BJ3 | D11 | Bidir | GTSR4A Transceiver RX0_N | CML
+|GTSR4A_RX3_P | PIN_BJ1 | D12 | Bidir | GTSR4A Transceiver RX0_P | CML
+|GBTCLK0_N | PIN_BB21 | D14 | Input | GTSR4A Clock_N | CML
+|GBTCLK0_P | PIN_BB16 | D15 | Input | GTSR4A Clock_P | CML
+|LS_IO1 | PIN_BK22 | A17 | Bidir | GPIO | 3.3-V LVCMOS
+|LS_IO2 | PIN_BU19 | A18 | Bidir | GPIO | 3.3-V LVCMOS
+|LS_IO3 | PIN_BM19 | A19 | Bidir | GPIO | 3.3-V LVCMOS
+|LS_IO4 | PIN_BR19 | A20 | Bidir | GPIO | 3.3-V LVCMOS
+|LS_IO5 | PIN_CK2 | D17 | - | GPIO | 3.3-V LVCMOS
+|LS_IO6 | PIN_CJ2 | D18 | - | GPIO | 3.3-V LVCMOS
+|LS_IO7 | PIN_CK4 | D19 | - | GPIO | 3.3-V LVCMOS
+|LS_IO8 | PIN_CH4 | D20 | - | GPIO | 3.3-V LVCMOS
+|LS_SCL | PIN_BF25 | B19 | - | I2C Clock Signal | 3.3-V LVCMOS
+|LS_SDA | PIN_BF16 | B20 | - | I2C Data SIgnal | 3.3-V LVCMOS
+|HS_D0_N | - | B1 | - | Unused | -
+|HS_D0_P | - | B2 | - | Unused | -
+|HS_D1_N | - | B4 | - | Unused | -
+|HS_D1_P | - | B5 | - | Unused | -
+|HS_D2_N | - | B7 | - | Unused | -
+|HS_D2_P | - | B8 | - | Unused | -
+|HS_D3_N | - | B10 | - | Unused | -
+|HS_D3_P | - | B11 | - | Unused | -
+|HS_D4_N | - | B13 | - | Unused | -
+|HS_D4_P | - | B14 | - | Unused | -
+|HS_D5_N | Y47 | B16 | Bidir | Clock-Capable Differential Signal | Adjustable**
+|HS_D5_P | Y44 | B17 | Bidir | Clock-Capable Differential Signal | Adjustable**
+|HS_D6_N | - | C1 | - | Unused | -
+|HS_D6_P | - | C2 | - | Unused | -
+|HS_D7_N | - | C4 | - | Unused | -
+|HS_D7_P | - | C5 | - | Unused | -
+|HS_D8_N | - | C7 | - | Unused | -
+|HS_D8_P | - | C8 | - | Unused | -
+|HS_D9_N | - | C10 | - | Unused | -
+|HS_D9_P | - | C11 | - | Unused | -
+|HS_D10_N | - | C13 | - | Unused | -
+|HS_D10_P | - | C14 | - | Unused | -
+|HS_D11_N | AG53 | C16 | Bidir | Differential Signal | Adjustable**
+|HS_D11_P | AG57 | C17 | Bidir | Differential Signal | Adjustable**
+** “1.2V True Differential Signaling” or “1.3V True Differential Signaling”. Depending on VIO_CRUVI_T
 
 <br>
 
 ### nVME
-| Signal Name | FPGA Ball | VCCIO |
-| --- | --- | --- |
-| | |  |
+
+The development kit supports a single NVME interface via a Key M socket.
+
+| Board Reference | FPGA Pin No. | Pin Func. | Description | I/O Std|
+| --- | --- | --- | --- | --- |
+| GTSL1C_TX0_P | PIN_AU129 | Output | Transmitter data | High Speed Differential I/O|
+| GTSL1C_TX0_N | PIN_AU126 | Output | Transmitter data | High Speed Differential I/O|
+| GTSL1C_RX0_P | PIN_AT135 | Input | Receiver data | High Speed Differential I/O|
+| GTSL1C_RX0_N | PIN_AT133 | Input | Receiver data | High Speed Differential I/O|
+| SSD_RCLK_P | - | - | 100MHz from Si5332A (U10) | LVDS 1.8V|
+| SSD_RCLK_N | - | - | 100MHz from Si5332A (U10) | LVDS 1.8V|
+| SSD1_PERSTn | PIN_CF128 | Input | PCIe Reset | 3.3-V LVCMOS|
+| SSD1_CLKRQ | PIN_A14 | Input | Clock Request | 3.3-V LVCMOS|
+| SSD1_WAKE | PIN_B14 | Output | Wake from low-power state | 3.3-V LVCMOS|
 
 <br>
 
