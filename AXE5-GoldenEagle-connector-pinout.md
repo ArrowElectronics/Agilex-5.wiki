@@ -1,5 +1,7 @@
 # AXE5-GoldenEagle Connector Pin Assignments
 
+This page lists signal pins on expansion connectors. non-signal pins are not mentioned. For full connector pinout, consult the [schematics](https://github.com/ArrowElectronics/Agilex-5/wiki/TEI00185-G1E13-schematics) and/or [User Guide](https://github.com/ArrowElectronics/Agilex-5/wiki/AXE5-GoldenEagle-User-Guide).
+
 ## FMC+ Connector
 The FMC+ is a High Serial Pin Connector (HSPC) with 560 pins arranged in a 14x40 array. Only the colored signal boxes listed in the diagram below are connected to the Agilex 5.
 
@@ -20,609 +22,158 @@ ___Note:___ The LA00-LA33 pins are connected to an HSIO bank on the Agilex-5. Th
 
 |FMC+ Pin | FPGA Ball | Signal Name | VCCIO|
 | --- | --- | --- | --- |
-|A1 | | GND ||
 |A2 | GTSR4B_RX_CH1P (BD1) | DP1_M2C_P | CML|
 |A3 | GTSR4B_RX_CH1N (BD3) | DP1_M2C_N | CML|
-|A4 | | GND ||
-|A5 | | GND ||
 |A6 | GTSR4B_RX_CH2P (BB1) | DP2_M2C_P | CML|
 |A7 | GTSR4B_RX_CH2N (BB3) | DP2_M2C_N | CML|
-|A8 | | GND ||
-|A9 | | GND ||
 |A10 | GTSR4B_RX_CH3P (AY1) | DP3_M2C_P | CML|
 |A11 | GTSR4B_RX_CH3N (AY3) | DP3_M2C_N | CML|
-|A12 | | GND ||
-|A13 | | GND ||
 |A14 | GTSR4C_RX_CH0P (AV1) | DP4_M2C_P | CML|
 |A15 | GTSR4C_RX_CH0N (AV3) | DP4_M2C_N | CML|
-|A16 | | GND ||
-|A17 | | GND ||
 |A18 | GTSR4C_RX_CH1P (AT1) | DP5_M2C_P | CML|
 |A19 | GTSR4C_RX_CH1N (AT3) | DP5_M2C_N | CML|
-|A20 | | GND ||
-|A21 | | GND ||
 |A22 | GTSR4B_TX_CH1P (BC7) | DP1_C2M_P | CML|
 |A23 | GTSR4B_TX_CH1N (BC10) | DP1_C2M_N | CML|
-|A24 | | GND ||
-|A25 | | GND ||
 |A26 | GTSR4B_TX_CH2P (BA7) | DP2_C2M_P | CML|
 |A27 | GTSR4B_TX_CH2N (BA10) | DP2_C2M_N | CML|
-|A28 | | GND ||
-|A29 | | GND ||
 |A30 | GTSR4B_TX_CH3P (AW7) | DP3_C2M_P | CML|
 |A31 | GTSR4B_TX_CH3N (AW10) | DP3_C2M_N | CML|
-|A32 | | GND ||
-|A33 | | GND ||
 |A34 | GTSR4C_TX_CH0P (AU7) | DP4_C2M_P | CML|
 |A35 | GTSR4C_TX_CH0N (AU10) | DP4_C2M_N | CML|
-|A36 | | GND ||
-|A37 | | GND ||
 |A38 | GTSR4C_TX_CH1P (AR7) | DP5_C2M_P | CML|
 |A39 | GTSR4C_TX_CH1N (AR10) | DP5_C2M_N | CML|
-|A40 | | GND ||
 
 |FMC+ Pin | FPGA Ball | Signal Name | VCCIO|
 | --- | --- | --- | --- |
-|B1 | | CLK_DIR ||
-|B2 | | GND ||
-|B3 | | GND ||
-|B4 | | ||
-|B5 | | ||
-|B6 | | GND ||
-|B7 | | GND ||
-|B8 | | ||
-|B9 | | ||
-|B10 | | GND ||
-|B11 | | GND ||
 |B12 | GTSR4C_RX_CH3P (AM1) | DP7_M2C_P | CML|
 |B13 | GTSR4C_RX_CH3N (AM3) | DP7_M2C_N | CML|
-|B14 | | GND ||
-|B15 | | GND ||
 |B16 | GTSR4C_RX_CH2P (AP1) | DP6_M2C_P | CML|
 |B17 | GTSR4C_RX_CH2N (AP3) | DP6_M2C_N | CML|
-|B18 | | GND ||
-|B19 | | GND ||
 |B20 | REFCLK_GTSR4C_CH1P (AP16) | GBTCLK1_M2C_P | CML|
 |B21 | REFCLK_GTSR4C_CH1N (AP21) | GBTCLK1_M2C_N | CML|
-|B22 | | GND ||
-|B23 | | GND ||
-|B24 | | ||
-|B25 | | ||
-|B26 | | GND ||
-|B27 | | GND ||
-|B28 | | ||
-|B29 | | ||
-|B30 | | GND ||
-|B31 | | GND ||
 |B32 | GTSR4C_TX_CH3P (AL7) | DP7_C2M_P | CML|
 |B33 | GTSR4C_TX_CH3N (AL10) | DP7_C2M_N | CML|
-|B34 | | GND ||
-|B35 | | GND ||
 |B36 | GTSR4C_TX_CH2P (AN7) | DP6_C2M_P | CML|
 |B37 | GTSR4C_TX_CH2N (AN10) | DP6_C2M_N | CML|
-|B38 | | GND ||
-|B39 | | GND ||
-|B40 | | 3P3V | 3.3V|
 
 |FMC+ Pin | FPGA Ball | Signal Name | VCCIO|
 | --- | --- | --- | --- |
-|C1 | | GND ||
 |C2 | GTSR4B_TX_CH0P (BE7) | DP0_C2M_P | CML|
 |C3 | GTSR4B_TX_CH0N (BE10) | DP0_C2M_N | CML|
-|C4 | | GND ||
-|C5 | | GND ||
 |C6 | GTSR4B_RX_CH0P (BF1) | DP0_M2C_P | CML|
 |C7 | GTSR4B_RX_CH0N (BF3) | DP0_M2C_N | CML|
-|C8 | | GND ||
-|C9 | | GND ||
 |C10 | CK8 | LA06_P | FMC_ADJ*|
 |C11 | CL6 | LA06_N | FMC_ADJ*|
-|C12 | | GND ||
-|C13 | | GND ||
 |C14 | CL20 | LA10_P | FMC_ADJ*|
 |C15 | CK20 | LA10_N | FMC_ADJ*|
-|C16 | | GND ||
-|C17 | | GND ||
 |C18 | BE46 | LA14_P | FMC_ADJ*|
 |C19 | BF46 | LA14_N | FMC_ADJ*|
-|C20 | | GND ||
-|C21 | | GND ||
 |C22 | BK49 | LA18_P | FMC_ADJ*|
 |C23 | BM49 | LA18_N | FMC_ADJ*|
-|C24 | | GND ||
-|C25 | | GND ||
 |C26 | CC52 | LA27_P | FMC_ADJ*|
 |C27 | CA52 | LA27_N | FMC_ADJ*|
-|C28 | | GND ||
-|C29 | | GND ||
 |C30 | | FMC_SCL | 3.3V|
 |C31 | | FMC_SDA | 3.3V|
-|C32 | | GND ||
-|C33 | | GND ||
-|C34 | | GND (GA0) ||
-|C35 | | 12P0V | 12.0V|
-|C36 | | GND ||
-|C37 | | 12P0V | 12.0V|
-|C38 | | GND ||
-|C39 | | 3P3V | 3.3V|
-|C40 | | GND ||
-* FMC_ADJ Voltage : 1.2V/1.3V depending on SEL_FMC_ADJ setting of S10D (pin4-5) . S10B OFF = 1.2V, S7B ON = 1.3V
+
+\* FMC_ADJ Voltage : 1.2V/1.3V depending on SEL_FMC_ADJ setting of S10D (pin4-5) . S10B OFF = 1.2V, S7B ON = 1.3V
 
 |FMC+ Pin | FPGA Ball | Signal Name | VCCIO|
 | --- | --- | --- | --- |
 |D1 | PG_GROUP3 (3.3V rail) | PG_C2M ||
-|D2 | | GND ||
-|D3 | | GND ||
 |D4 | REFCLK_GTSR4B_CH1P (AV16) | GBTCLK0_M2C_P | CML|
 |D5 | REFCLK_GTSR4B_CH1N (AV21) | GBTCLK0_M2C_N | CML|
-|D6 | | GND ||
-|D7 | | GND ||
 |D8 | CF22 | LA01_P | FMC_ADJ*|
 |D9 | CH22 | LA01_N | FMC_ADJ*|
-|D10 | | GND ||
 |D11 | CH31 | LA05_P | FMC_ADJ*|
 |D12 | CF31 | LA05_N | FMC_ADJ*|
-|D13 | | GND ||
 |D14 | CK17 | LA09_P | FMC_ADJ*|
 |D15 | CL17 | LA09_N | FMC_ADJ*|
-|D16 | | GND ||
 |D17 | BF57 | LA13_P | FMC_ADJ*|
 |D18 | BF53 | LA13_N | FMC_ADJ*|
-|D19 | | GND ||
 |D20 | BR41 | LA17_P | FMC_ADJ*|
 |D21 | BU41 | LA17_N | FMC_ADJ*|
-|D22 | | GND ||
 |D23 | BW49 | LA23_P | FMC_ADJ*|
 |D24 | CA49 | LA23_N | FMC_ADJ*|
-|D25 | | GND ||
 |D26 | BM52 | LA26_P | FMC_ADJ*|
 |D27 | BP52 | LA26_N | FMC_ADJ*|
-|D28 | | GND ||
-|D29 | | FMC_TCK ||
-|D30 | | FMC_TDI ||
-|D31 | | FMC_TDO ||
-|D32 | | 3.3V_AUX | 3.3V|
-|D33 | | FMC_TMS ||
 |D34 | GND | FMC_TRST_L ||
-|D35 | | GND ||
-|D36 | | 3P3V | 3.3V|
-|D37 | | GND ||
-|D38 | | 3P3V | 3.3V|
-|D39 | | GND ||
-|D40 | | 3P3V | 3.3V|
-* FMC_ADJ Voltage : 1.2V/1.3V depending on SEL_FMC_ADJ setting of S10D (pin4-5) . S10B OFF = 1.2V, S7B ON = 1.3V
+
+\* FMC_ADJ Voltage : 1.2V/1.3V depending on SEL_FMC_ADJ setting of S10D (pin4-5) . S10B OFF = 1.2V, S7B ON = 1.3V
+
 
 |FMC+ Pin | FPGA Ball | Signal Name | VCCIO|
 | --- | --- | --- | --- |
-|E1 | | GND ||
-|E2 | | ||
-|E3 | | ||
-|E4 | | GND ||
-|E5 | | GND ||
-|E6 | | ||
-|E7 | | ||
-|E8 | | GND ||
-|E9 | | ||
-|E10 | | ||
-|E11 | | GND ||
-|E12 | | ||
-|E13 | | ||
-|E14 | | GND ||
-|E15 | | ||
-|E16 | | ||
-|E17 | | GND ||
-|E18 | | ||
-|E19 | | ||
-|E20 | | GND ||
-|E21 | | ||
-|E22 | | ||
-|E23 | | GND ||
-|E24 | | ||
-|E25 | | ||
-|E26 | | GND ||
-|E27 | | ||
-|E28 | | ||
-|E29 | | GND ||
-|E30 | | ||
-|E31 | | ||
-|E32 | | GND ||
-|E33 | | ||
-|E34 | | ||
-|E35 | | GND ||
-|E36 | | ||
-|E37 | | ||
-|E38 | | GND ||
-|E39 | | VADJ ||
-|E40 | | GND ||
-
-|FMC+ Pin | FPGA Ball | Signal Name | VCCIO|
-| --- | --- | --- | --- |
-|F1 | | PG_M2C ||
-|F2 | | GND ||
-|F3 | | GND ||
-|F4 | | ||
-|F5 | | ||
-|F6 | | GND ||
-|F7 | | ||
-|F8 | | ||
-|F9 | | GND ||
-|F10 | | ||
-|F11 | | ||
-|F12 | | GND ||
-|F13 | | ||
-|F14 | | ||
-|F15 | | GND ||
-|F16 | | ||
-|F17 | | ||
-|F18 | | GND ||
-|F19 | | ||
-|F20 | | ||
-|F21 | | GND ||
-|F22 | | ||
-|F23 | | ||
-|F24 | | GND ||
-|F25 | | ||
-|F26 | | ||
-|F27 | | GND ||
-|F28 | | ||
-|F29 | | ||
-|F30 | | GND ||
-|F31 | | ||
-|F32 | | ||
-|F33 | | GND ||
-|F34 | | ||
-|F35 | | ||
-|F36 | | GND ||
-|F37 | | ||
-|F38 | | ||
-|F39 | | GND ||
-|F40 | | VADJ ||
-
-|FMC+ Pin | FPGA Ball | Signal Name | VCCIO|
-| --- | --- | --- | --- |
-|G1 | | GND ||
 |G2 | REFCLK_GTSR4C_RX_P (AT16) | FMC_CK1_M2C_P | CML|
 |G3 | REFCLK_GTSR4C_RX_N (AT21) | FMC_CK1_M2C_N | CML|
-|G4 | | GND ||
-|G5 | | GND ||
 |G6 | CF19 | LA00_P | FMC_ADJ*|
 |G7 | CC19 | LA00_N | FMC_ADJ*|
-|G8 | | GND ||
 |G9 | CC28 | LA03_P | FMC_ADJ*|
 |G10 | CF28 | LA03_N | FMC_ADJ*|
-|G11 | | GND ||
 |G12 | CL14 | LA08_P | FMC_ADJ*|
 |G13 | CL11 | LA08_N | FMC_ADJ*|
-|G14 | | GND ||
 |G15 | BH38 | LA12_P | FMC_ADJ*|
 |G16 | BH41 | LA12_N | FMC_ADJ*|
-|G17 | | GND ||
 |G18 | BF50 | LA16_P | FMC_ADJ*|
 |G19 | BE50 | LA16_N | FMC_ADJ*|
-|G20 | | GND ||
 |G21 | CA38 | LA20_P | FMC_ADJ*|
 |G22 | BW38 | LA20_N | FMC_ADJ*|
-|G23 | | GND ||
 |G24 | CF49 | LA22_P | FMC_ADJ*|
 |G25 | CH49 | LA22_N | FMC_ADJ*|
-|G26 | | GND ||
 |G27 | CL51 | LA25_P | FMC_ADJ*|
 |G28 | CK54 | LA25_N | FMC_ADJ*|
-|G29 | | GND ||
 |G30 | CK33 | LA29_P | FMC_ADJ*|
 |G31 | CL30 | LA29_N | FMC_ADJ*|
-|G32 | | GND ||
 |G33 | CK39 | LA31_P | FMC_ADJ*|
 |G34 | CL39 | LA31_N | FMC_ADJ*|
-|G35 | | GND ||
 |G36 | CL42 | LA33_P | FMC_ADJ*|
 |G37 | CK45 | LA33_N | FMC_ADJ*|
-|G38 | | GND ||
-|G39 | | VADJ ||
-|G40 | | GND ||
-* FMC_ADJ Voltage : 1.2V/1.3V depending on SEL_FMC_ADJ setting of S10D (pin4-5) . S10B OFF = 1.2V, S7B ON = 1.3V
+
+\* FMC_ADJ Voltage : 1.2V/1.3V depending on SEL_FMC_ADJ setting of S10D (pin4-5) . S10B OFF = 1.2V, S7B ON = 1.3V
 
 |FMC+ Pin | FPGA Ball | Signal Name | VCCIO|
 | --- | --- | --- | --- |
-|H1 | | VREF_A_M2C ||
-|H2 | | PRSNT_M2C_L ||
-|H3 | | GND ||
 |H4 | REFCLK_GTSR4B_RX_P (AY16) | FMC_CK0_M2C_P | CML|
 |H5 | REFCLK_GTSR4B_RX_N (AY21) | FMC_CK0_M2C_N | CML|
-|H6 | | GND ||
 |H7 | CC22 | LA02_P | FMC_ADJ*|
 |H8 | CA22 | LA02_N | FMC_ADJ*|
-|H9 | | GND ||
 |H10 | CA31 | LA04_P | FMC_ADJ*|
 |H11 | CC31 | LA04_N | FMC_ADJ*|
-|H12 | | GND ||
 |H13 | CK11 | LA07_P | FMC_ADJ*|
 |H14 | CL8 | LA07_N | FMC_ADJ*|
-|H15 | | GND ||
 |H16 | CL23 | LA11_P | FMC_ADJ*|
 |H17 | CK26 | LA11_N | FMC_ADJ*|
-|H18 | | GND ||
 |H19 | BE64 | LA15_P | FMC_ADJ*|
 |H20 | BF64 | LA15_N | FMC_ADJ*|
-|H21 | | GND ||
 |H22 | CK66| LA19_P | FMC_ADJ*|
 |H23 | CL70| LA19_N | FMC_ADJ*|
-|H24 | | GND ||
 |H25 | BR38 | LA21_P | FMC_ADJ*|
 |H26 | BU38 | LA21_N | FMC_ADJ*|
-|H27 | | GND ||
 |H28 | CF52 | LA24_P | FMC_ADJ*|
 |H29 | CH52 | LA24_N | FMC_ADJ*|
-|H30 | | GND ||
 |H31 | BP41 | LA28_P | FMC_ADJ*|
 |H32 | BM41 | LA28_N | FMC_ADJ*|
-|H33 | | GND ||
 |H34 | CK35 | LA30_P | FMC_ADJ*|
 |H35 | CL35 | LA30_N | FMC_ADJ*|
-|H36 | | GND ||
 |H37 | CK48 | LA32_P | FMC_ADJ*|
 |H38 | CL45 | LA32_N | FMC_ADJ*|
-|H39 | | GND ||
-|H40 | | VADJ ||
-* FMC_ADJ Voltage : 1.2V/1.3V depending on SEL_FMC_ADJ setting of S10D (pin4-5) . S10B OFF = 1.2V, S7B ON = 1.3V
+
+\* FMC_ADJ Voltage : 1.2V/1.3V depending on SEL_FMC_ADJ setting of S10D (pin4-5) . S10B OFF = 1.2V, S7B ON = 1.3V
 
 |FMC+ Pin | FPGA Ball | Signal Name | VCCIO|
 | --- | --- | --- | --- |
-|J1 | | GND ||
-|J2 | | ||
-|J3 | | ||
-|J4 | | GND ||
-|J5 | | GND ||
-|J6 | | ||
-|J7 | | ||
-|J8 | | GND ||
-|J9 | | ||
-|J10 | | ||
-|J11 | | GND ||
-|J12 | | ||
-|J13 | | ||
-|J14 | | GND ||
-|J15 | | ||
-|J16 | | ||
-|J17 | | GND ||
-|J18 | | ||
-|J19 | | ||
-|J20 | | GND ||
-|J21 | | ||
-|J22 | | ||
-|J23 | | GND ||
-|J24 | | ||
-|J25 | | ||
-|J26 | | GND ||
-|J27 | | ||
-|J28 | | ||
-|J29 | | GND ||
-|J30 | | ||
-|J31 | | ||
-|J32 | | GND ||
-|J33 | | ||
-|J34 | | ||
-|J35 | | GND ||
-|J36 | | ||
-|J37 | | ||
-|J38 | | GND ||
-|J39 | | VIO_B_M2C ||
-|J40 | | GND ||
-
-|FMC+ Pin | FPGA Ball | Signal Name | VCCIO|
-| --- | --- | --- | --- |
-|K1 | | VREF_B_M2C ||
-|K2 | | GND ||
-|K3 | | GND ||
-|K4 | | ||
-|K5 | | ||
-|K6 | | GND ||
-|K7 | | ||
-|K8 | | ||
-|K9 | | GND ||
-|K10 | | ||
-|K11 | | ||
-|K12 | | GND ||
-|K13 | | ||
-|K14 | | ||
-|K15 | | GND ||
-|K16 | | ||
-|K17 | | ||
-|K18 | | GND ||
-|K19 | | ||
-|K20 | | ||
-|K21 | | GND ||
-|K22 | | ||
-|K23 | | ||
-|K24 | | GND ||
-|K25 | | ||
-|K26 | | ||
-|K27 | | GND ||
-|K28 | | ||
-|K29 | | ||
-|K30 | | GND ||
-|K31 | | ||
-|K32 | | ||
-|K33 | | GND ||
-|K34 | | ||
-|K35 | | ||
-|K36 | | GND ||
-|K37 | | ||
-|K38 | | ||
-|K39 | | GND ||
-|K40 | | VIO_B_M2C |  |
-
-|FMC+ Pin | FPGA Ball | Signal Name | VCCIO|
-| --- | --- | --- | --- |
-|L1 | | RES1 ||
-|L2 | | GND ||
-|L3 | | GND ||
-|L4 | | ||
-|L5 | | ||
-|L6 | | GND ||
-|L7 | | GND ||
-|L8 | | ||
-|L9 | | ||
-|L10 | | GND ||
-|L11 | | GND ||
-|L12 | | ||
-|L13 | | ||
-|L14 | | GND ||
-|L15 | | GND ||
 |L16 | FMC_SYNC_C2M_P (CH41) | SYNC_C2M_P | FMC_ADJ*|
 |L17 | FMC_SYNC_C2M_N (CF41) | SYNC_C2M_N | FMC_ADJ*|
-|L18 | | GND ||
-|L19 | | GND ||
 |L20 | FMC_REFCK_C2M_P (BE61) | REFCLK_C2M_P | FMC_ADJ*|
 |L21 | FMC_REFCK_C2M_N (BE57) | REFCLK_C2M_N | FMC_ADJ*|
-|L22 | | GND ||
-|L23 | | GND ||
 |L24 | FMC_REFCK_M2C_P (CH38) | REFCLK_M2C_P | FMC_ADJ*|
 |L25 | FMC_REFCK_M2C_N (CF38) | REFCLK_M2C_N | FMC_ADJ*|
-|L26 | | GND ||
-|L27 | | GND ||
 |L28 | FMC_SYNC_M2C_P (BH49) | SYNC_M2C_P | FMC_ADJ*|
 |L29 | FMC_SYNC_M2C_N (BH52) | SYNC_M2C_N | FMC_ADJ*|
-|L30 | | GND ||
-|L31 | | GND ||
-|L32 | | RES2 ||
-|L33 | | RES3 ||
-|L34 | | GND ||
-|L35 | | GND ||
-|L36 | | 12P0V | 12.0V|
-|L37 | | 12P0V | 12.0V|
-|L38 | | GND ||
-|L39 | | GND ||
-|L40 | | 12P0V | 12.0V|
-
-|FMC+ Pin | FPGA Ball | Signal Name | VCCIO|
-| --- | --- | --- | --- |
-|M1 | | GND ||
-|M2 | | ||
-|M3 | | ||
-|M4 | | GND ||
-|M5 | | GND ||
-|M6 | | ||
-|M7 | | ||
-|M8 | | GND ||
-|M9 | | GND ||
-|M10 | | ||
-|M11 | | ||
-|M12 | | GND ||
-|M13 | | GND ||
-|M14 | | ||
-|M15 | | ||
-|M16 | | GND ||
-|M17 | | GND ||
-|M18 | | ||
-|M19 | | ||
-|M20 | | GND ||
-|M21 | | GND ||
-|M22 | | ||
-|M23 | | ||
-|M24 | | GND ||
-|M25 | | GND ||
-|M26 | | ||
-|M27 | | ||
-|M28 | | GND ||
-|M29 | | GND ||
-|M30 | | ||
-|M31 | | ||
-|M32 | | GND ||
-|M33 | | GND ||
-|M34 | | ||
-|M35 | | ||
-|M36 | | GND ||
-|M37 | | GND ||
-|M38 | | ||
-|M39 | | ||
-|M40 | | GND ||
 
 |FMC+ Pin | FPGA Ball | Signal Name | VCCIO|
 | --- | --- | --- | --- |
 |Z1 | 3.3V pullup | PRSNT_M2C_L ||
-|Z2 | | GND ||
-|Z3 | | GND ||
-|Z4 | | ||
-|Z5 | | ||
-|Z6 | | GND ||
-|Z7 | | GND ||
-|Z8 | | ||
-|Z9 | | ||
-|Z10 | | GND ||
-|Z11 | | GND ||
-|Z12 | | ||
-|Z13 | | ||
-|Z14 | | GND ||
-|Z15 | | GND ||
-|Z16 | | ||
-|Z17 | | ||
-|Z18 | | GND ||
-|Z19 | | GND ||
-|Z20 | | ||
-|Z21 | | ||
-|Z22 | | GND ||
-|Z23 | | GND ||
-|Z24 | | ||
-|Z25 | | ||
-|Z26 | | GND ||
-|Z27 | | GND ||
-|Z28 | | ||
-|Z29 | | ||
-|Z30 | | GND ||
-|Z31 | | GND ||
-|Z32 | | ||
-|Z33 | | ||
-|Z34 | | GND ||
-|Z35 | | GND ||
-|Z36 | | ||
-|Z37 | | ||
-|Z38 | | GND ||
-|Z39 | | GND ||
-|Z40 | | 3P3V ||
 
-|FMC+ Pin | FPGA Ball | Signal Name | VCCIO|
-| --- | --- | --- | --- |
-|Y1 | | GND ||
-|Y2 | | ||
-|Y3 | | ||
-|Y4 | | GND ||
-|Y5 | | GND ||
-|Y6 | | ||
-|Y7 | | ||
-|Y8 | | GND ||
-|Y9 | | GND ||
-|Y10 | | ||
-|Y11 | | ||
-|Y12 | | GND ||
-|Y13 | | GND ||
-|Y14 | | ||
-|Y15 | | ||
-|Y16 | | GND ||
-|Y17 | | GND ||
-|Y18 | | ||
-|Y19 | | ||
-|Y20 | | GND ||
-|Y21 | | GND ||
-|Y22 | | ||
-|Y23 | | ||
-|Y24 | | GND ||
-|Y25 | | GND ||
-|Y26 | | ||
-|Y27 | | ||
-|Y28 | | GND ||
-|Y29 | | GND ||
-|Y30 | | ||
-|Y31 | | ||
-|Y32 | | GND ||
-|Y33 | | GND ||
-|Y34 | | ||
-|Y35 | | ||
-|Y36 | | GND ||
-|Y37 | | GND ||
-|Y38 | | ||
-|Y39 | | ||
-|Y40 | | GND ||
 
 <br>
 
@@ -674,7 +225,7 @@ The SFP+ control signals go through a 1.2V to 3.3V level translator between the 
 | SFPB_RD_P | GTSL1C_RX_CH3P (AK135) |  |
 | SFPB_RD_N | GTSL1C_RX_CH3N (AK133) |  |
 
-*Note: The user must set up the TCA9544A I2C MUX to select the appropriate SFP+ port to communicate with.
+\*Note: The user must set up the TCA9544A I2C MUX to select the appropriate SFP+ port to communicate with.
 
 <br>
 
@@ -903,26 +454,26 @@ These pins are connected to a 1.8V bank.
 The GoldenEagle board has 2 22-pin MIPI CSI-2 connectors (J14 and J16) for MIPI cameras.
 
 ### CSI0 (J14)
-J8 is ZIF FPC connector with 0.5mm pitch. Its pin assignment is listed below:
+J14 is ZIF FPC connector with 0.5mm pitch. Its pin assignment is listed below:
 The I2C pins CSI0_SCL/CSI0_SDA are driven from channel 2 of the I2C MUX (U15).
 
-| Signal Name | FPGA Ball | IO Voltage |
-| --- | :---: | -- |
-| CSI0_GPIO0 | A17 | 3.3V |
-| CSI0_GPIO1 | BU109 | 3.3V |
-| MUX I2C_SCL | D4 | 1.8V |
-| MUX I2C_SDA | F4 | 1.8V |
-| CSI0_REFCK* | BM71 | 1.1V |
-| CSI0_C_P | BF86 | 1.1V |
-| CSI0_C_N | BE86 | 1.1V |
-| CSI0_D0_P | BE96 | 1.1V |
-| CSI0_D0_N | BE93 | 1.1V |
-| CSI0_D1_P | BF93 | 1.1V |
-| CSI0_D1_N | BF90 | 1.1V |
-| CSI0_D2_P | BE83 | 1.1V |
-| CSI0_D2_N | BF83 | 1.1V |
-| CSI0_D3_P | BE79 | 1.1V |
-| CSI0_D3_N | BE75 | 1.1V |
+| Signal Name | FPGA Ball | CSI0 J14 | IO Voltage |
+| --- | :---: | :---: | --- |
+| CSI0_GPIO0 | A17 | 6 | 3.3V |
+| CSI0_GPIO1 | BU109 | 5 | 3.3V |
+| MUX I2C_SCL | D4 | 3 | 1.8V |
+| MUX I2C_SDA | F4 | 2 | 1.8V |
+| CSI0_REFCK* | BM71 | | 1.1V |
+| CSI0_C_P | BF86 | 14 | 1.1V |
+| CSI0_C_N | BE86 | 15 | 1.1V |
+| CSI0_D0_P | BE96 | 20 | 1.1V |
+| CSI0_D0_N | BE93 | 21 | 1.1V |
+| CSI0_D1_P | BF93 | 17 | 1.1V |
+| CSI0_D1_N | BF90 | 18 | 1.1V |
+| CSI0_D2_P | BE83 | 11 | 1.1V |
+| CSI0_D2_N | BF83 | 12 | 1.1V |
+| CSI0_D3_P | BE79 | 8 | 1.1V |
+| CSI0_D3_N | BE75 | 9 | 1.1V |
 
 \* DPHY 25MHz REFCLK (MIPI0_REFCK) from Si5332
 
@@ -933,23 +484,23 @@ The I2C pins CSI0_SCL/CSI0_SDA are driven from channel 2 of the I2C MUX (U15).
 J16 is ZIF FPC connector with 0.5mm pitch. Its pin assignment is listed below:
 The I2C pins CSI1_SCL/CSI1_SDA are driven from channel 3 of the I2C MUX (U15).
 
-| Signal Name | FPGA Ball | IO Voltage |
-| --- | :---: | -- |
-| CSI1_GPIO0 | A20| 3.3V |
-| CSI1_GPIO1 | BF104| 3.3V |
-| MUX I2C_SCL | D4 | 1.8V |
-| MUX I2C_SDA | F4 | 1.8V |
-| CSI1_REFCK* | V98 | 1.1V |
-| CSI1_C_P | AG90 | 1.1V |
-| CSI1_C_N | AG93 | 1.1V |
-| CSI1_D0_P | AG100 | 1.1V |
-| CSI1_D0_N | AG104 | 1.1V |
-| CSI1_D1_P | AC100 | 1.1V |
-| CSI1_D1_N | AC96 | 1.1V |
-| CSI1_D2_P | AC90 | 1.1V |
-| CSI1_D2_N | AC86 | 1.1V |
-| CSI1_D3_P | Y98 | 1.1V |
-| CSI1_D3_N | Y95 | 1.1V |
+| Signal Name | FPGA Ball | CSI1 J16 | IO Voltage |
+| --- | :---: | :---: | --- |
+| CSI1_GPIO0 | A20| 6 | 3.3V |
+| CSI1_GPIO1 | BF104| 5 | 3.3V |
+| MUX I2C_SCL | D4 | 3 | 1.8V |
+| MUX I2C_SDA | F4 | 2 | 1.8V |
+| CSI1_REFCK* | V98 | | 1.1V |
+| CSI1_C_P | AG90 | 14 | 1.1V |
+| CSI1_C_N | AG93 | 15 | 1.1V |
+| CSI1_D0_P | AG100 | 20 | 1.1V |
+| CSI1_D0_N | AG104 | 21 | 1.1V |
+| CSI1_D1_P | AC100 | 17 | 1.1V |
+| CSI1_D1_N | AC96 | 18 | 1.1V |
+| CSI1_D2_P | AC90 | 11 | 1.1V |
+| CSI1_D2_N | AC86 | 12 | 1.1V |
+| CSI1_D3_P | Y98 | 8 | 1.1V |
+| CSI1_D3_N | Y95 | 9 | 1.1V |
 
 \* DPHY 25MHz REFCLK (MIPI1_REFCK) from Si5332
 
@@ -957,8 +508,8 @@ The I2C pins CSI1_SCL/CSI1_SDA are driven from channel 3 of the I2C MUX (U15).
 
 ## CRUVI LS C (J20)
 The CRUVI LS C (J20) is a dual-row 2mm pitch connector. it is connected to HVIO pins driven at 3.3V.
-| Signal Name | FPGA Ball | CRUVI LS Pin |
-| --- | :---: | :---: |
+| Signal Name | FPGA Ball | CRUVI LS J20 |
+| :---: | :---: | :---: |
 | C0 | BK109 | 3 |
 | C1 | BR109 | 5 |
 | C2 | BM118 | 7  |
@@ -1053,62 +604,42 @@ In addition to differential pair signals, CRUVI HS connectors have single-ended 
 
 <br>
 
-### CRUVI_GTX 
+### CRUVI_GTX (J15)
 
-CRUVI GTX is the Gigabit-speed version of the CRUVI ecosystem that provides a connection surface for peripheral modules using Gigabit Transceivers.
+J15 is the Gigabit-speed version of the CRUVI ecosystem that provides a connection surface for peripheral modules using Gigabit Transceivers.
 
-|Board Reference | FPGA Pin No. | Conn. Pin No. | Pin Func. | Description | I/O Std
-| --- | --- | --- | --- | --- | --- |
-|GTSR4A_TX0_N | PIN_BY10 | A2 | Output | GTSR4A Transceiver TX0_N | CML
-|GTSR4A_TX0_P | PIN_BY7 | A3 | Output | GTSR4A Transceiver TX0_N | CML
-|GTSR4A_TX1_N | PIN_BT10 | A5 | Output | GTSR4A Transceiver TX0_N | CML
-|GTSR4A_TX1_P | PIN_BT7 | A6 | Output | GTSR4A Transceiver TX0_N | CML
-|GTSR4A_TX2_N | PIN_BL10 | A8 | Output | GTSR4A Transceiver TX0_N | CML
-|GTSR4A_TX2_P | PIN_BL7 | A9 | Output | GTSR4A Transceiver TX0_N | CML
-|GTSR4A_TX3_N | PIN_BG10 | A11 | Output | GTSR4A Transceiver TX0_N | CML
-|GTSR4A_TX3_P | PIN_BG7 | A12 | Output | GTSR4A Transceiver TX0_N | CML
-|GTSR4A_RX0_N | PIN_CB3 | D2 | Input | GTSR4A Transceiver RX0_N | CML
-|GTSR4A_RX0_P | PIN_CB1 | D3 | Bidir | GTSR4A Transceiver RX0_P | CML
-|GTSR4A_RX1_N | PIN_BV3 | D5 | Bidir | GTSR4A Transceiver RX0_N | CML
-|GTSR4A_RX1_P | PIN_BV1 | D6 | Bidir | GTSR4A Transceiver RX0_P | CML
-|GTSR4A_RX2_N | PIN_BN3 | D8 | Bidir | GTSR4A Transceiver RX0_N | CML
-|GTSR4A_RX2_P | PIN_BN1 | D9 | Bidir | GTSR4A Transceiver RX0_P | CML
-|GTSR4A_RX3_N | PIN_BJ3 | D11 | Bidir | GTSR4A Transceiver RX0_N | CML
-|GTSR4A_RX3_P | PIN_BJ1 | D12 | Bidir | GTSR4A Transceiver RX0_P | CML
-|GBTCLK0_N | PIN_BB21 | D14 | Input | GTSR4A Clock_N | CML
-|GBTCLK0_P | PIN_BB16 | D15 | Input | GTSR4A Clock_P | CML
-|LS_IO1 | PIN_BK22 | A17 | Bidir | GPIO | 3.3-V LVCMOS
-|LS_IO2 | PIN_BU19 | A18 | Bidir | GPIO | 3.3-V LVCMOS
-|LS_IO3 | PIN_BM19 | A19 | Bidir | GPIO | 3.3-V LVCMOS
-|LS_IO4 | PIN_BR19 | A20 | Bidir | GPIO | 3.3-V LVCMOS
-|LS_IO5 | PIN_CK2 | D17 | - | GPIO | 3.3-V LVCMOS
-|LS_IO6 | PIN_CJ2 | D18 | - | GPIO | 3.3-V LVCMOS
-|LS_IO7 | PIN_CK4 | D19 | - | GPIO | 3.3-V LVCMOS
-|LS_IO8 | PIN_CH4 | D20 | - | GPIO | 3.3-V LVCMOS
-|LS_SCL | PIN_BF25 | B19 | - | I2C Clock Signal | 3.3-V LVCMOS
-|LS_SDA | PIN_BF16 | B20 | - | I2C Data SIgnal | 3.3-V LVCMOS
-|HS_D0_N | - | B1 | - | Unused | -
-|HS_D0_P | - | B2 | - | Unused | -
-|HS_D1_N | - | B4 | - | Unused | -
-|HS_D1_P | - | B5 | - | Unused | -
-|HS_D2_N | - | B7 | - | Unused | -
-|HS_D2_P | - | B8 | - | Unused | -
-|HS_D3_N | - | B10 | - | Unused | -
-|HS_D3_P | - | B11 | - | Unused | -
-|HS_D4_N | - | B13 | - | Unused | -
-|HS_D4_P | - | B14 | - | Unused | -
+|Signal Name | FPGA Ball | CRUVI GTX J15 | Pin Func. | Description | I/O Std
+| --- | --- | :---: | --- | --- | --- |
+|GTSR4A_TX0_N | BY10 | A2 | Output | GTSR4A Transceiver TX0_N | CML
+|GTSR4A_TX0_P | BY7 | A3 | Output | GTSR4A Transceiver TX0_N | CML
+|GTSR4A_TX1_N | BT10 | A5 | Output | GTSR4A Transceiver TX0_N | CML
+|GTSR4A_TX1_P | BT7 | A6 | Output | GTSR4A Transceiver TX0_N | CML
+|GTSR4A_TX2_N | BL10 | A8 | Output | GTSR4A Transceiver TX0_N | CML
+|GTSR4A_TX2_P | BL7 | A9 | Output | GTSR4A Transceiver TX0_N | CML
+|GTSR4A_TX3_N | BG10 | A11 | Output | GTSR4A Transceiver TX0_N | CML
+|GTSR4A_TX3_P | BG7 | A12 | Output | GTSR4A Transceiver TX0_N | CML
+|GTSR4A_RX0_N | CB3 | D2 | Input | GTSR4A Transceiver RX0_N | CML
+|GTSR4A_RX0_P | CB1 | D3 | Bidir | GTSR4A Transceiver RX0_P | CML
+|GTSR4A_RX1_N | BV3 | D5 | Bidir | GTSR4A Transceiver RX0_N | CML
+|GTSR4A_RX1_P | BV1 | D6 | Bidir | GTSR4A Transceiver RX0_P | CML
+|GTSR4A_RX2_N | BN3 | D8 | Bidir | GTSR4A Transceiver RX0_N | CML
+|GTSR4A_RX2_P | BN1 | D9 | Bidir | GTSR4A Transceiver RX0_P | CML
+|GTSR4A_RX3_N | BJ3 | D11 | Bidir | GTSR4A Transceiver RX0_N | CML
+|GTSR4A_RX3_P | BJ1 | D12 | Bidir | GTSR4A Transceiver RX0_P | CML
+|GBTCLK0_N | BB21 | D14 | Input | GTSR4A Clock_N | CML
+|GBTCLK0_P | BB16 | D15 | Input | GTSR4A Clock_P | CML
+|LS_IO1 | BK22 | A17 | Bidir | GPIO | 3.3-V LVCMOS
+|LS_IO2 | BU19 | A18 | Bidir | GPIO | 3.3-V LVCMOS
+|LS_IO3 | BM19 | A19 | Bidir | GPIO | 3.3-V LVCMOS
+|LS_IO4 | BR19 | A20 | Bidir | GPIO | 3.3-V LVCMOS
+|LS_IO5 | CK2 | D17 | - | GPIO | 3.3-V LVCMOS
+|LS_IO6 | CJ2 | D18 | - | GPIO | 3.3-V LVCMOS
+|LS_IO7 | CK4 | D19 | - | GPIO | 3.3-V LVCMOS
+|LS_IO8 | CH4 | D20 | - | GPIO | 3.3-V LVCMOS
+|LS_SCL | BF25 | B19 | - | I2C Clock Signal | 3.3-V LVCMOS
+|LS_SDA | BF16 | B20 | - | I2C Data SIgnal | 3.3-V LVCMOS
 |HS_D5_N | Y47 | B16 | Bidir | Clock-Capable Differential Signal | Adjustable**
 |HS_D5_P | Y44 | B17 | Bidir | Clock-Capable Differential Signal | Adjustable**
-|HS_D6_N | - | C1 | - | Unused | -
-|HS_D6_P | - | C2 | - | Unused | -
-|HS_D7_N | - | C4 | - | Unused | -
-|HS_D7_P | - | C5 | - | Unused | -
-|HS_D8_N | - | C7 | - | Unused | -
-|HS_D8_P | - | C8 | - | Unused | -
-|HS_D9_N | - | C10 | - | Unused | -
-|HS_D9_P | - | C11 | - | Unused | -
-|HS_D10_N | - | C13 | - | Unused | -
-|HS_D10_P | - | C14 | - | Unused | -
 |HS_D11_N | AG53 | C16 | Bidir | Differential Signal | Adjustable**
 |HS_D11_P | AG57 | C17 | Bidir | Differential Signal | Adjustable**
 
@@ -1116,21 +647,21 @@ CRUVI GTX is the Gigabit-speed version of the CRUVI ecosystem that provides a co
 
 <br>
 
-### nVME
+### M.2 nVME Socket (U22)
 
 The development kit supports a single NVME interface via a Key M socket.
 
-| Board Reference | FPGA Pin No. | Pin Func. | Description | I/O Std|
-| --- | --- | --- | --- | --- |
-| GTSL1C_TX0_P | PIN_AU129 | Output | Transmitter data | High Speed Differential I/O|
-| GTSL1C_TX0_N | PIN_AU126 | Output | Transmitter data | High Speed Differential I/O|
-| GTSL1C_RX0_P | PIN_AT135 | Input | Receiver data | High Speed Differential I/O|
-| GTSL1C_RX0_N | PIN_AT133 | Input | Receiver data | High Speed Differential I/O|
-| SSD_RCLK_P | - | - | 100MHz from Si5332A (U10) | LVDS 1.8V|
-| SSD_RCLK_N | - | - | 100MHz from Si5332A (U10) | LVDS 1.8V|
-| SSD1_PERSTn | PIN_CF128 | Input | PCIe Reset | 3.3-V LVCMOS|
-| SSD1_CLKRQ | PIN_A14 | Input | Clock Request | 3.3-V LVCMOS|
-| SSD1_WAKE | PIN_B14 | Output | Wake from low-power state | 3.3-V LVCMOS|
+| Signal Name | FPGA Ball | U22 Socket | Pin Func. | Description | I/O Std|
+| --- | --- | --- | --- | --- | --- |
+| GTSL1C_TX0_P | AU129 | 49 | Output | Transmitter data | High Speed Differential I/O|
+| GTSL1C_TX0_N | AU126 | 47 | Output | Transmitter data | High Speed Differential I/O|
+| GTSL1C_RX0_P | AT135 | 43 | Input | Receiver data | High Speed Differential I/O|
+| GTSL1C_RX0_N | AT133 | 41 | Input | Receiver data | High Speed Differential I/O|
+| SSD_RCLK_P | - | - | - | 100MHz from Si5332A (U10) | LVDS 1.8V|
+| SSD_RCLK_N | - | - | - | 100MHz from Si5332A (U10) | LVDS 1.8V|
+| SSD1_PERSTn | CF128 | 50 | Input | PCIe Reset | 3.3-V LVCMOS|
+| SSD1_CLKRQ | A14 | 52 | Input | Clock Request | 3.3-V LVCMOS|
+| SSD1_WAKE | B14 | 54 | Output | Wake from low-power state | 3.3-V LVCMOS|
 
 <br>
 
