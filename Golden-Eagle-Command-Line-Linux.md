@@ -1,0 +1,1 @@
+[26.1 revision](https://github.com/ArrowElectronics/Agilex-5/wiki/Golden-Eagle-Command-Line-Linux-26.1)
