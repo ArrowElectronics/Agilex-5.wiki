@@ -537,18 +537,18 @@ Clone the repository
 
         $ cd $TOP_FOLDER
         $ git clone -b QPDS26.1_REL_GSRD_PR https://github.com/ArrowElectronics/ghrd-socfpga ghrd-socfpga
-        $ cd ghrd-socfpga/axe5_eagle_ghrd
+        $ cd ghrd-socfpga/golden_axe5_eagle_ghrd
 
 Add pin assignments
 
-        quartus_sh -t sources/axe5_eagle_top.tcl
+        quartus_sh -t sources/axe5_golden_eagle_top.tcl
 
 Compile the Quartus project
 
-        quartus_sh --flow compile axe5_eagle_top
+        quartus_sh --flow compile axe5_golden_eagle_top
 
 The following file is created:
-* $TOP_FOLDER/ghrd-socfpga/axe5_eagle_ghrd/output_files/axe5_eagle_top.sof
+* $TOP_FOLDER/ghrd-socfpga/axe5_eagle_ghrd/output_files/axe5_golden_eagle_top.sof
 
 ### Build Arm Trusted Firmware
 
@@ -607,14 +607,14 @@ Download and compile Linux
         $ make defconfig 
 
         use created custom configuration file to merge with the default configuration obtained in .config file.
-        $ ./scripts/kconfig/merge_config.sh -O ./ ./.config ./config-fragment-eagle
+        $ ./scripts/kconfig/merge_config.sh -O ./ ./.config ./config-fragment-golden-eagle
 
         make oldconfig
-        $ make -j 64 Image && make arrow/socfpga_agilex5_axe5_eagle.dtb 
+        $ make -j 64 Image && make arrow/socfpga_agilex5_axe5_golden_eagle.dtb 
 
 The following files are created:
 * $TOP_FOLDER/linux-socfpga/arch/arm64/boot/Image
-* $TOP_FOLDER/linux-socfpga/arch/arm64/boot/dts/arrow/socfpga_agilex5_axe5_eagle.dtb
+* $TOP_FOLDER/linux-socfpga/arch/arm64/boot/dts/arrow/socfpga_agilex5_axe5_golden_eagle.dtb
 
 ### Download or build the Yocto Rootfs
 
@@ -640,15 +640,15 @@ This section presents how to add the FSBL to the SOF file which is the output of
 #### Linux Environment
 
         $ export PATH="<path to >/altera_pro/26.1/quartus/bin:$PATH"
-        $ cd $TOP_FOLDER/ghrd-socfpga/axe5_eagle_ghrd/output_files/
-        $ quartus_pfg -c axe5_eagle_top.sof  axe5_eagle_top_hps.sof -o hps_path=$TOP_FOLDER/u-boot-socfpga/spl/u-boot-spl-dtb.hex
+        $ cd $TOP_FOLDER/ghrd-socfpga/axe5_golden_eagle_ghrd/output_files/
+        $ quartus_pfg -c axe5_golden_eagle_top.sof  axe5_golden_eagle_top_hps.sof -o hps_path=$TOP_FOLDER/u-boot-socfpga/spl/u-boot-spl-dtb.hex
 
 #### Windows Environment
 
         $ open a Nios V Command Shell
-        $ cd <path to>/ghrd-socfpga/axe5_eagle_ghrd/output_files/
+        $ cd <path to>/ghrd-socfpga/axe5_golden_eagle_ghrd/output_files/
         $ copy u-boot-spl.ihex from the linux host to the output_files directory
-        $ quartus_pfg -c axe5_eagle_top.sof  axe5_eagle_top_hps.sof -o hps_path=u-boot-spl-dtb.hex
+        $ quartus_pfg -c axe5_golden_eagle_top.sof  axe5_golden_eagle_top_hps.sof -o hps_path=u-boot-spl-dtb.hex
 
 ### Create an Integrated JIC file
 
@@ -658,18 +658,18 @@ This section shows how to take the integrated sof file and create a jic file tha
 
         $ export PATH="<path to >/altera_pro/26.1/quartus/bin64:$PATH"        
         $ cd $TOP_FOLDER/ghrd-socfpga/axe5_eagle_ghrd/output_files/
-        $ quartus_pfg -c axe5_eagle_top.sof axe5_eagle_top.jic -o hps=on -o device=MT25QU02G -o flash_loader=A5ED065BB32AE5SR0 -o hps_path=$TOP_FOLDER/u-boot-socfpga/spl/u-boot-spl-dtb.hex -o mode=ASX4
+        $ quartus_pfg -c axe5_golden_eagle_top.sof axe5_golden_eagle_top.jic -o hps=on -o device=MT25QU02G -o flash_loader=A5ED065BB32AE5SR0 -o hps_path=$TOP_FOLDER/u-boot-socfpga/spl/u-boot-spl-dtb.hex -o mode=ASX4
 
 #### Windows Environment
 
         $ open a Nios V Command Shell
         $ cd <path to>/ghrd-socfpga/axe5_eagle_ghrd/output_files/
         $ copy u-boot-spl.ihex from linux host to the output_files directory
-        $ quartus_pfg -c axe5_eagle_top.sof axe5_eagle_top.jic -o hps=on -o device=MT25QU02G -o flash_loader=A5ED065BB32AE5SR0 -o hps_path=u-boot-spl-dtb.hex -o mode=ASX4
+        $ quartus_pfg -c axe5_golden_eagle_top.sof axe5_golden_eagle_top.jic -o hps=on -o device=MT25QU02G -o flash_loader=A5ED065BB32AE5SR0 -o hps_path=u-boot-spl-dtb.hex -o mode=ASX4
 
 The following files are created:
-* $TOP_FOLDER/ghrd-socfpga/axe5_eagle_ghrd/output_files/axe5_eagle_top.hps.jic
-* $TOP_FOLDER/ghrd-socfpga/axe5_eagle_ghrd/output_files/axe5_eagle_top.core.rbf (rename it to ghrd.core.rbf)
+* $TOP_FOLDER/ghrd-socfpga/axe5_eagle_ghrd/output_files/axe5_golden_eagle_top.hps.jic
+* $TOP_FOLDER/ghrd-socfpga/axe5_eagle_ghrd/output_files/axe5_golden_eagle_top.core.rbf (rename it to ghrd.core.rbf)
 
 ### Downloading via JTAG
 
@@ -696,11 +696,11 @@ Substitute @n below with @1 for one device and @2 for two devices.
 
 Download the sof. 
 
-        $ quartus_pgm -c 1 -m jtag -o "p;axe5_eagle_top_hps.sof@n"
+        $ quartus_pgm -c 1 -m jtag -o "p;axe5_golden_eagle_top_hps.sof@n"
 
 Flash the QSPI.
 
-        $ quartus_pgm -c 1 -m jtag -o "pvi;axe5_eagle_top.hps.jic@n"
+        $ quartus_pgm -c 1 -m jtag -o "pvi;axe5_golden_eagle_top.hps.jic@n"
 
 ### Build the SD Card Image
 
@@ -717,10 +717,10 @@ Determine the device associated with the SD card on the host. Run the command be
 
         $ chmod +x make_sdimage_p3.py
         $ mkdir fatfs &&  cd fatfs
-        $ cp $TOP_FOLDER/ghrd-socfpga/axe5_eagle_ghrd/output_files/ghrd.core.rbf .
+        $ cp $TOP_FOLDER/ghrd-socfpga/axe5_golden_eagle_ghrd/output_files/ghrd.core.rbf .
         $ cp $TOP_FOLDER/u-boot-socfpga/u-boot.itb .
         $ cp $TOP_FOLDER/linux-socfpga/arch/arm64/boot/Image .
-        $ cp $TOP_FOLDER/linux-socfpga/arch/arm64/boot/dts/arrow/socfpga_agilex5_axe5_eagle.dtb .
+        $ cp $TOP_FOLDER/linux-socfpga/arch/arm64/boot/dts/arrow/socfpga_agilex5_axe5_golden_eagle.dtb .
         $ cd ..
         $ mkdir rootfs && cd rootfs
         $ sudo tar xf $TOP_FOLDER/yocto/build/tmp/deploy/images/agilex5/core-image-minimal-agilex5.rootfs.tar.gz
@@ -765,7 +765,7 @@ Flush the changes to the SD card.
         $ make socfpga_agilex5_defconfig 
 
         use created custom configuration file to merge with the default configuration obtained in .config file. 
-        $ ./scripts/kconfig/merge_config.sh -O . -m .config config-fragment-eagle
+        $ ./scripts/kconfig/merge_config.sh -O . -m .config config-fragment-golden-eagle
         $ make -j 64
 
 ### Modify linux
@@ -773,16 +773,16 @@ Flush the changes to the SD card.
         $ cd $TOP_FOLDER/linux-socfpga
 
         omit the ghrd devicetree
-        $ sed -i 's|#include "socfpga_agilex_ghrd.dtsi"|// &|' arch/arm64/boot/dts/arrow/socfpga_agilex5_axe5_eagle.dts
+        $ sed -i 's|#include "socfpga_agilex_ghrd.dtsi"|// &|' arch/arm64/boot/dts/arrow/socfpga_agilex5_axe5_golden_eagle.dts
 
         disable the emac routed through the fpga
-        $ sed -i '/&gmac0 {/,/}/{s/status = "okay"/status = "disabled"/}' arch/arm64/boot/dts/arrow/socfpga_agilex5_axe5_eagle.dts
+        $ sed -i '/&gmac0 {/,/}/{s/status = "okay"/status = "disabled"/}' arch/arm64/boot/dts/arrow/socfpga_agilex5_axe5_golden_eagle.dts
 
         modify the defconfig to support overlays
         $ make defconfig 
 
         use created custom configuration file to merge with the default configuration obtained in .config file.
-        $ ./scripts/kconfig/merge_config.sh -O ./ ./.config ./config-fragment-eagle-overlay
+        $ ./scripts/kconfig/merge_config.sh -O ./ ./.config ./config-fragment-golden-eagle-overlay
 
         $ make -j 64 Image && make arrow/socfpga_agilex5_axe5_eagle.dtb && make arrow/overlay.dtb
 
@@ -799,7 +799,7 @@ Flush the changes to the SD card.
 
         copy the updated linux files to the FAT partition of the SD card
         $ Image
-        $ socfpga_agilex5_axe5_eagle.dtb
+        $ socfpga_agilex5_axe5_golden_eagle.dtb
         $ overlay.dtb
 
 ### Boot Linux and execute the overlay
