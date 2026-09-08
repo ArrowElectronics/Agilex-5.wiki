@@ -1,6 +1,7 @@
 # Arrow AXE5-Falcon Development Platform featuring the [Altera&reg; Agilex&trade; 5 E-Series](https://www.intel.com/content/www/us/en/products/details/fpga/agilex/5.html)
 
 # Table of Contents
+1. [Unboxing](https://github.com/ArrowElectronics/Agilex-5/wiki/Falcon-Unboxing)
 1. [Getting Started](https://github.com/ArrowElectronics/Agilex-5/wiki/Getting-Started-Falcon)
 1. [Overview](#overview)
 1. [Introduction](#introduction) 
@@ -11,7 +12,6 @@
 1. [Terms of Use](#terms-of-use)
 
 <!--
-1. [Unboxing](https://github.com/ArrowElectronics/Agilex-5/wiki/Falcon-Unboxing)
 1. [Tutorials](https://github.com/ArrowElectronics/Agilex-5/wiki/tutorials)
 -->
 
