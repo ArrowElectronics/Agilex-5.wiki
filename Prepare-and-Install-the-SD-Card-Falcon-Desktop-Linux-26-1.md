@@ -1,7 +1,7 @@
 **Note : This requires a 32GB micro-SD card**
 
 ### Copy the bootable image to the SD card using a Windows host
-Download the SD card compressed image [sd_card_desktop_linux.img.bz2](https://downloads.raspberrypi.com/raspios_full_armhf/images/raspios_full_armhf-2026-06-19/)
+Download the SD card compressed image [sd_card_desktop_linux.img.bz2](https://axe5-falcon.s3.us-east-1.amazonaws.com/QPDS26.1_REL_AGILEX5_REFDES/desktop_linux/sd_card_desktop_linux.img.bz2)
 
 Extract the SD card image, sd_card_desktop_linux.img
 
