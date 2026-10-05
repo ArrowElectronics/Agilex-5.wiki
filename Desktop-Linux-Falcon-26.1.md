@@ -7,7 +7,7 @@
 
 This _Quick Start Guide_ describes the architecture, hardware, and software setup needed to run the Desktop Linux demo_.
 
-To run the Yocto Linux Command-Line demo, follow the steps below:
+To run the demo, follow the steps below:
 1. [Overview](#overview)
 1. [Theory of Operation](#theory-of-operation)
 1. [Driver Development Summary](https://github.com/ArrowElectronics/Agilex-5/wiki/driver-development-summary-26-1).
