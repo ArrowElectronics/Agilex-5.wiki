@@ -13,7 +13,7 @@ To run the demo, follow the steps below:
 1. [Driver Development Summary](https://github.com/ArrowElectronics/Agilex-5/wiki/driver-development-summary-26-1).
 1. [Golden Hardware Reference Design (GHRD)](#golden-hardware-reference-design-ghrd)
 1. Install the Quartus Prime Pro Programmer
-1. [Prepare and install the SD Card](https://github.com/ArrowElectronics/Agilex-5/wiki/Prepare-and-Install-the-SD-Card-Falcon-Desktop-Linux-26-1).
+1. [Prepare and install the SD Card](#prepare-and-install-the-sd-card).
 1. [Configure the Board for the Demo](#configure-the-board-for-the-demo)
 1. [Flash the FPGA configuration file](#flash-the-fpga-configuration-file). 
 1. [Connect to the HPS target terminal](#connect-to-the-target-terminal).
@@ -76,6 +76,10 @@ The GHRD is constructed with a hierarchy. There is a top level that instantiates
 The MIPI subsystem can be included to support dual camera inputs. 
 
 <img src="https://github.com/ArrowElectronics/Agilex-5/blob/main/images/promo3/AXE5-Falcon_GHRD.png" width="800" /> 
+
+## Prepare and install the SD Card
+
+[Prepare and install the SD Card](https://github.com/ArrowElectronics/Agilex-5/wiki/Prepare-and-Install-the-SD-Card-Falcon-Desktop-Linux-26-1).
 
 ## Configure the Board for the Demo
 
