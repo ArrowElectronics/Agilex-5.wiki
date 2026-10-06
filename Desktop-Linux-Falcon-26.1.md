@@ -5,7 +5,7 @@
 
 ## Quick Start Guide
 
-This _Quick Start Guide_ describes the architecture, hardware, and software setup needed to run the Desktop Linux demo_.
+This _Quick Start Guide_ describes the architecture, hardware, and software setup needed to run the Desktop Linux demo.
 
 To run the demo, follow the steps below:
 1. [Overview](#overview)
