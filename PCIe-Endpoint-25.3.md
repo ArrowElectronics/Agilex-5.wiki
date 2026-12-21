@@ -1,5 +1,3 @@
-# Under Construction
-
 # Table of Contents
 [Overview](#overview)\
 [Quick Start Guide](#quick-start-guide)\
